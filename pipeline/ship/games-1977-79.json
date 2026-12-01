@@ -1,5 +1,5 @@
 {
- "_about": "blitz ship: which puzzles of the batch are shipped (in the publication repo's xd/), shippable (pass the ship rule, not written yet) or held, with the reason. Format: blitz design/ship.md.",
+ "_about": "blitz ship: which puzzles of the batch are shipped (in the publication repo's xd/), shippable (pass the ship rule, not written yet) or held, with the reason, and the queue each is in: what the batch page asks of people. Format: blitz design/ship.md.",
  "batch": "games-1977-79",
  "run": "run15-restart",
  "packets": "games-7779/proof/run15-restart",
@@ -13,30 +13,493 @@
   ],
   "owner": [
    "oops6498"
-  ]
+  ],
+  "marks": "people",
+  "grid_fixes": "people",
+  "typed_clues": "people",
+  "ship_grades": []
  },
- "at": "2026-11-10T19:46:38+00:00",
+ "at": "2026-12-01T23:50:23+00:00",
  "counts": {
   "puzzles": 76,
-  "shipped": 35,
+  "shipped": 37,
   "shippable": 0,
-  "held": 37,
-  "out": 4,
+  "held": 24,
+  "out": 15,
   "held_by": {
    "proof-stale": 1,
    "incomplete": 5,
    "owner-hold": 1,
-   "edits-unapplied": 4,
-   "not-ready": 21,
+   "edits-unapplied": 1,
+   "not-ready": 11,
    "no-ready": 1,
    "needs-work": 3,
    "packet-stale": 1
   },
   "ships_with": {
    "off": 22,
-   "both": 23,
-   "either": 1
+   "both": 22,
+   "ai": 1
+  },
+  "queues": {
+   "question": 12,
+   "unchecked": 2,
+   "broken": 10,
+   "shippable": 0,
+   "shipped": 37,
+   "set-aside": 3,
+   "not-a-crossword": 1,
+   "deferred": 11
+  },
+  "reviewed": 24,
+  "spot_check": 3,
+  "grades": {
+   "clean": 12,
+   "reviewed": 24,
+   "doubts": 0,
+   "incomplete": 9,
+   "held": 16,
+   "deferred": 14,
+   "not-a-crossword": 1
+  },
+  "grade_ships": {
+   "clean": 12,
+   "reviewed": 23,
+   "doubts": 0,
+   "incomplete": 2,
+   "held": 0,
+   "deferred": 0,
+   "not-a-crossword": 0
+  },
+  "incomplete": {
+   "unsolved-squares": {
+    "first": 1,
+    "any": 4
+   },
+   "part-missing": {
+    "first": 2,
+    "any": 5
+   },
+   "clues-missing": {
+    "first": 3,
+    "any": 4
+   },
+   "no-key": {
+    "first": 3,
+    "any": 3
+   }
   }
+ },
+ "format": "ship-record/1",
+ "grades": {
+  "order": [
+   "clean",
+   "reviewed",
+   "doubts",
+   "incomplete",
+   "held",
+   "deferred",
+   "not-a-crossword"
+  ],
+  "ships": [],
+  "lacks": [
+   {
+    "key": "no-key",
+    "means": "no answer key: none printed (a cryptic's answers as text, a contest), or none found"
+   },
+   {
+    "key": "page-not-found",
+    "means": "a page the puzzle runs onto was asked for and never found"
+   },
+   {
+    "key": "clues-missing",
+    "means": "clues or a clue list missing, empty or unread"
+   },
+   {
+    "key": "unsolved-squares",
+    "means": "squares of the answer grid unread or unsolved"
+   },
+   {
+    "key": "part-missing",
+    "means": "another part the text step found missing"
+   }
+  ]
+ },
+ "sample": {
+  "per_grade": 10,
+  "of": [
+   "clean",
+   "reviewed",
+   "doubts"
+  ],
+  "from": "the puzzles that ship (shipped, or ready to ship)",
+  "by": "the smallest sha1 of \"<batch>:<pid>\" in each grade: random with respect to the puzzles, the same each time",
+  "pool": {
+   "clean": 12,
+   "reviewed": 23,
+   "doubts": 0
+  },
+  "picked": {
+   "clean": [
+    "games1978-01-01-L030b",
+    "games1978-03-01-L028",
+    "games1978-07-01-L028",
+    "games1978-09-01-L034",
+    "games1979-01-01-L032",
+    "games1979-01-01-L034",
+    "games1979-05-01-L030",
+    "games1979-07-01-L033",
+    "games1979-09-01-L036",
+    "games1979-09-01-L041"
+   ],
+   "reviewed": [
+    "games1977-11-01-L026",
+    "games1978-01-01-L030",
+    "games1978-03-01-L032",
+    "games1978-05-01-L030",
+    "games1978-09-01-L030",
+    "games1979-03-01-L034",
+    "games1979-03-01-L040",
+    "games1979-05-01-L034",
+    "games1979-11-01-L049",
+    "games1979-11-01-L072"
+   ],
+   "doubts": []
+  }
+ },
+ "walk": [
+  "games1978-01-01-L030b",
+  "games1978-03-01-L028",
+  "games1978-07-01-L028",
+  "games1978-09-01-L034",
+  "games1978-11-01-L036",
+  "games1979-01-01-L032",
+  "games1979-01-01-L034",
+  "games1979-03-01-L032",
+  "games1979-05-01-L030",
+  "games1979-07-01-L033",
+  "games1979-09-01-L036",
+  "games1979-09-01-L041",
+  "games1977-09-01-L032",
+  "games1977-09-01-L036",
+  "games1977-11-01-L026",
+  "games1977-11-01-L028",
+  "games1978-01-01-L026",
+  "games1978-01-01-L028",
+  "games1978-01-01-L030",
+  "games1978-03-01-L030",
+  "games1978-03-01-L032",
+  "games1978-05-01-L028b",
+  "games1978-05-01-L030",
+  "games1978-09-01-L030",
+  "games1978-11-01-L034",
+  "games1978-11-01-L052",
+  "games1979-01-01-L036",
+  "games1979-03-01-L034",
+  "games1979-03-01-L040",
+  "games1979-05-01-L034",
+  "games1979-05-01-L038",
+  "games1979-07-01-L030",
+  "games1979-11-01-L046",
+  "games1979-11-01-L049",
+  "games1979-11-01-L072",
+  "games1977-09-01-L040",
+  "games1977-11-01-L040"
+ ],
+ "failures": [
+  {
+   "code": "ai-question",
+   "kind": "doubt",
+   "stage": "",
+   "means": "the AI proof reviewer's own question, left open",
+   "puzzles": 12,
+   "pids": [
+    "games1977-09-01-L032b",
+    "games1978-03-01-L032b",
+    "games1978-03-01-L050",
+    "games1978-05-01-L040",
+    "games1978-07-01-L028b",
+    "games1978-07-01-L030",
+    "games1978-07-01-L040",
+    "games1978-09-01-L032",
+    "games1978-09-01-L042",
+    "games1978-11-01-L032",
+    "games1979-03-01-L040b",
+    "games1979-07-01-L042"
+   ]
+  },
+  {
+   "code": "ai-not-ready",
+   "kind": "held",
+   "stage": "proof review",
+   "means": "an AI reviewer said Not ready with a flag of no kind: held, as nothing tells a structural problem from a reading doubt",
+   "puzzles": 11,
+   "pids": [
+    "games1978-03-01-L032b",
+    "games1978-03-01-L050",
+    "games1978-05-01-L040",
+    "games1978-07-01-L028b",
+    "games1978-07-01-L030",
+    "games1978-07-01-L040",
+    "games1978-09-01-L032",
+    "games1978-09-01-L042",
+    "games1978-11-01-L032",
+    "games1979-03-01-L040b",
+    "games1979-07-01-L042"
+   ]
+  },
+  {
+   "code": "clue-empty",
+   "kind": "gap",
+   "stage": "parts",
+   "means": "clues with no text (the ship check)",
+   "puzzles": 5,
+   "pids": [
+    "games1977-09-01-L030",
+    "games1977-11-01-L030",
+    "games1979-01-01-L040",
+    "games1979-05-01-L042",
+    "games1979-09-01-L064"
+   ]
+  },
+  {
+   "code": "grid-unsolved",
+   "kind": "gap",
+   "stage": "key reading",
+   "means": "squares of the answer grid unread or unsolved (the ship check)",
+   "puzzles": 5,
+   "pids": [
+    "games1977-09-01-L028",
+    "games1979-01-01-L040",
+    "games1979-03-01-L036",
+    "games1979-07-01-L042",
+    "games1979-11-01-L066"
+   ]
+  },
+  {
+   "code": "not-printed",
+   "kind": "gap",
+   "stage": "",
+   "means": "a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+   "puzzles": 5,
+   "pids": [
+    "games1977-09-01-L030",
+    "games1977-09-01-L040",
+    "games1977-11-01-L030",
+    "games1977-11-01-L032",
+    "games1977-11-01-L040"
+   ]
+  },
+  {
+   "code": "unsure",
+   "kind": "doubt",
+   "stage": "",
+   "means": "items the text step was unsure of",
+   "puzzles": 4,
+   "pids": [
+    "games1977-09-01-L026",
+    "games1979-01-01-L040",
+    "games1979-03-01-L036",
+    "games1979-11-01-L066"
+   ]
+  },
+  {
+   "code": "unsure-unseen",
+   "kind": "doubt",
+   "stage": "",
+   "means": "items the text step changed or kept without seeing them (no crop, not on the sheet)",
+   "puzzles": 4,
+   "pids": [
+    "games1977-09-01-L026",
+    "games1979-01-01-L040",
+    "games1979-03-01-L036",
+    "games1979-11-01-L066"
+   ]
+  },
+  {
+   "code": "key-missing",
+   "kind": "gap",
+   "stage": "assembly",
+   "means": "no key matched (not a cryptic), and none confirmed not printed",
+   "puzzles": 3,
+   "pids": [
+    "games1979-01-01-L040",
+    "games1979-03-01-L036",
+    "games1979-11-01-L066"
+   ]
+  },
+  {
+   "code": "edits-unapplied",
+   "kind": "held",
+   "stage": "import",
+   "means": "",
+   "puzzles": 2,
+   "pids": [
+    "games1977-09-01-L030",
+    "games1977-11-01-L032"
+   ]
+  },
+  {
+   "code": "verdict-missing",
+   "kind": "gap",
+   "stage": "assembly",
+   "means": "verdict: something is missing from the packet",
+   "puzzles": 2,
+   "pids": [
+    "games1979-01-01-L040",
+    "games1979-03-01-L036"
+   ]
+  },
+  {
+   "code": "request-other",
+   "kind": "doubt",
+   "stage": "",
+   "means": "the text step asked for something else",
+   "puzzles": 2,
+   "pids": [
+    "games1979-01-01-L040",
+    "games1979-03-01-L036"
+   ]
+  },
+  {
+   "code": "owner-hold",
+   "kind": "held",
+   "stage": "proof review",
+   "means": "held by the owner",
+   "puzzles": 1,
+   "pids": [
+    "games1977-09-01-L032b"
+   ]
+  },
+  {
+   "code": "packet-stale",
+   "kind": "held",
+   "stage": "proof packet",
+   "means": "",
+   "puzzles": 1,
+   "pids": [
+    "games1979-05-01-L042"
+   ]
+  },
+  {
+   "code": "proof-stale",
+   "kind": "held",
+   "stage": "proof review",
+   "means": "the owner's Ready was on an earlier version: look again",
+   "puzzles": 1,
+   "pids": [
+    "games1977-09-01-L026"
+   ]
+  },
+  {
+   "code": "clues-unread",
+   "kind": "gap",
+   "stage": "parts",
+   "means": "clues still without text after the text step (more than 2: a block, not ready)",
+   "puzzles": 1,
+   "pids": [
+    "games1979-01-01-L040"
+   ]
+  },
+  {
+   "code": "list-missing-A",
+   "kind": "gap",
+   "stage": "parts",
+   "means": "no Across clue list linked",
+   "puzzles": 1,
+   "pids": [
+    "games1979-01-01-L040"
+   ]
+  },
+  {
+   "code": "request-list",
+   "kind": "gap",
+   "stage": "parts",
+   "means": "the text step says a clue list is missing or another puzzle's",
+   "puzzles": 1,
+   "pids": [
+    "games1979-01-01-L040"
+   ]
+  },
+  {
+   "code": "second-set-missing",
+   "kind": "gap",
+   "stage": "assembly",
+   "means": "a second clue set that doesn't cover every clue (the ship check)",
+   "puzzles": 1,
+   "pids": [
+    "games1978-01-01-L040"
+   ]
+  },
+  {
+   "code": "byline-none",
+   "kind": "doubt",
+   "stage": "",
+   "means": "no byline found: the proof page asks the reviewer to find it (problems.ASK_REVIEWER)",
+   "puzzles": 1,
+   "pids": [
+    "games1979-01-01-L040"
+   ]
+  },
+  {
+   "code": "clue-hygiene",
+   "kind": "doubt",
+   "stage": "",
+   "means": "a clue's text looks damaged (the ship check)",
+   "puzzles": 1,
+   "pids": [
+    "games1979-01-01-L040"
+   ]
+  },
+  {
+   "code": "request-crop",
+   "kind": "doubt",
+   "stage": "",
+   "means": "the text step asked for a crop it couldn't see",
+   "puzzles": 1,
+   "pids": [
+    "games1979-11-01-L066"
+   ]
+  },
+  {
+   "code": "title-none",
+   "kind": "doubt",
+   "stage": "",
+   "means": "no title found: the proof page asks the reviewer to find it (problems.ASK_REVIEWER)",
+   "puzzles": 1,
+   "pids": [
+    "games1979-01-01-L040"
+   ]
+  }
+ ],
+ "scope": {
+  "rule": {
+   "crossword": "import",
+   "cryptic": "defer"
+  },
+  "recorded_by": {
+   "cryptic": "triage: cryptic-unflagged"
+  },
+  "stubs": 14
+ },
+ "groups": [
+  {
+   "key": "byline",
+   "label": "the byline",
+   "puzzles": 2,
+   "asks": 2
+  },
+  {
+   "key": "notes",
+   "label": "the notes",
+   "puzzles": 1,
+   "asks": 1
+  }
+ ],
+ "spot": {
+  "one_in": 10,
+  "of": "puzzles shipped on someone else's word than the owner's",
+  "by": "sha1 of the puzzle's id"
  },
  "puzzles": [
   {
@@ -48,7 +511,15 @@
    "reason": "proof-stale",
    "rule": "",
    "ships_with": "",
+   "queue": "unchecked",
+   "group": "",
+   "order": 12,
+   "reviewed": true,
+   "spot_check": false,
    "why": "Reviewer 2's Ready was on an earlier version of the puzzle: look again",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -67,6 +538,48 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): Reviewer 2's Ready was on an earlier version of the puzzle: look again",
+   "flags": 2,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "line:B5",
+     "text": "L5: closing quote assumed; the end of the line is not on the sheet",
+     "code": "unsure-unseen",
+     "from": "triage"
+    },
+    {
+     "row": "clue:A17",
+     "text": "A17: the crop shows only part of the drawing (trunk and tusk, a small figure); likely an elephant or two",
+     "code": "unsure",
+     "from": "triage"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "Reviewer 2's Ready was on an earlier version of the puzzle: look again",
+    "code": "proof-stale",
+    "detail": ""
+   },
+   "grade_order": 45,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     5
+    ],
+    "edits": "applied",
+    "fixed": [
+     3,
+     4,
+     6,
+     7
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -78,7 +591,22 @@
    "reason": "incomplete",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 14,
+   "reviewed": true,
+   "spot_check": false,
    "why": "Ready, but incomplete: 8 square(s) unsolved",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "8 square(s) unsolved",
+     "stage": "key reading",
+     "code": "incomplete",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -99,6 +627,44 @@
      "grid-unsolved",
      "triage-doubt"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: 8 square(s) unsolved",
+   "flags": 4,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "8 square(s) unsolved",
+     "code": "grid-unsolved",
+     "stage": "key reading",
+     "detail": "",
+     "row": "grid",
+     "sub": "unsolved-squares"
+    }
+   ],
+   "lacks": [
+    "unsolved-squares"
+   ],
+   "diagnosis": null,
+   "grade_order": 36,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -110,7 +676,22 @@
    "reason": "incomplete",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 15,
+   "reviewed": true,
+   "spot_check": false,
    "why": "Ready, but incomplete: clues with no text: D40 D53",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "clues with no text: D40 D53",
+     "stage": "parts",
+     "code": "incomplete",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -131,6 +712,58 @@
      "clue-empty",
      "triage-doubt"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise incomplete): proof-page edits the import can't apply yet: ev:title",
+   "flags": 6,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "clues with no text: D40 D53",
+     "code": "clue-empty",
+     "stage": "parts",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    },
+    {
+     "what": "a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+     "code": "not-printed",
+     "stage": "",
+     "detail": "no title printed: confirmed by agent (remedy): the page prints only the feature name 'Illustrated Crossword' and a tagline ('With a few low blows, like 19 Across'); no puzzle title",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "clues-missing",
+    "part-missing"
+   ],
+   "diagnosis": {
+    "stage": "import",
+    "what": "proof-page edits the import can't apply yet: ev:title",
+    "code": "edits-unapplied",
+    "detail": ""
+   },
+   "grade_order": 46,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2,
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -142,7 +775,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 24,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1977-09-01e: Ready by Reviewer 2",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -160,6 +801,39 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by Reviewer 2",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Reviewer 2 (2026-10-18)",
+   "flags": 1,
+   "settled": {
+    "by": "Reviewer 2",
+    "kind": "owner",
+    "at": "2026-10-18"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 12,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "0e7f72dd9f7f",
+   "edition": {
+    "status": "made",
+    "xd_fp": "0e7f72dd9f7f",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -171,7 +845,24 @@
    "reason": "owner-hold",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 3,
+   "reviewed": true,
+   "spot_check": false,
    "why": "the owner said Not ready on the proof page",
+   "asks": [
+    {
+     "who": "the owner",
+     "kind": "owner",
+     "at": "2026-10-22",
+     "row": "clue:D49",
+     "group": "",
+     "text": "D49 and D50 got picked up in B4 in the headers. if you can rescue that it should be salvageable."
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -191,18 +882,59 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): the owner said Not ready on the proof page",
+   "flags": 5,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D50",
+     "text": "D50 reads 'Saint- France's West Point' ~ CYR; the answer and gxd both point to a dropped blank (Saint-___, France's West Point), but there is no crop to see how it was printed. Change it to 'Saint-——, France's West Point'? Suggest: Saint-——, France's West Point",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "the owner said Not ready on the proof page",
+    "code": "owner-hold",
+    "detail": ""
+   },
+   "grade_order": 47,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
    "pid": "games1977-09-01-L036",
-   "xdid": "",
+   "xdid": "games1977-09-01f",
    "title": "Murphy's Law",
    "date": "1977-09-01",
-   "status": "held",
-   "reason": "edits-unapplied",
+   "status": "shipped",
+   "reason": "",
    "rule": "owner",
    "ships_with": "off",
-   "why": "proof-page edits the import can't apply yet: keep:B5, label:B5",
+   "queue": "shipped",
+   "group": "",
+   "order": 25,
+   "reviewed": true,
+   "spot_check": false,
+   "why": "in xd/ as games1977-09-01f: Ready by the owner, over a Not ready by Claude (AI proof reviewer, claude-opus-5-5) given after it",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -226,6 +958,41 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 13,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "625ea6763626",
+   "edition": {
+    "status": "made",
+    "xd_fp": "e3d0ef9b3ad8",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -237,7 +1004,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 26,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1977-09-01g: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -257,6 +1032,49 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "incomplete",
+   "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+   "flags": 4,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+     "code": "not-printed",
+     "stage": "",
+     "detail": "no title printed: confirmed by agent (remedy): the page prints only 'Crossword Puzzle #7' and 'by J.L.' above the grid; no puzzle title",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "part-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 37,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "37a3bfa9e22f",
+   "edition": {
+    "status": "made",
+    "xd_fp": "37a3bfa9e22f",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -268,7 +1086,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 27,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1977-11-01d: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -288,6 +1114,42 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 14,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     6,
+     7
+    ],
+    "edits": "applied",
+    "fixed": [
+     3,
+     4,
+     5
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "f3e6b43fed76",
+   "edition": {
+    "status": "made",
+    "xd_fp": "88ed0d5595d9",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -299,7 +1161,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 28,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1977-11-01: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -319,6 +1189,42 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 15,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4,
+     5
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "40277453d1ea",
+   "edition": {
+    "status": "made",
+    "xd_fp": "a1d116dfdc42",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -330,7 +1236,22 @@
    "reason": "incomplete",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 16,
+   "reviewed": true,
+   "spot_check": false,
    "why": "Ready, but incomplete: clues with no text: A45",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "clues with no text: A45",
+     "stage": "parts",
+     "code": "incomplete",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -351,6 +1272,52 @@
      "clue-empty",
      "triage-doubt"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: clues with no text: A45; a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+   "flags": 6,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "clues with no text: A45",
+     "code": "clue-empty",
+     "stage": "parts",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    },
+    {
+     "what": "a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+     "code": "not-printed",
+     "stage": "",
+     "detail": "no title printed: confirmed by agent (remedy): the page prints only the feature name 'Illustrated Crossword' above the grid, no puzzle title",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "clues-missing",
+    "part-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 38,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     1
+    ],
+    "edits": "applied",
+    "fixed": [
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -362,7 +1329,22 @@
    "reason": "edits-unapplied",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 17,
+   "reviewed": true,
+   "spot_check": false,
    "why": "proof-page edits the import can't apply yet: ev:title",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "proof-page edits the import can't apply yet: ev:title",
+     "stage": "import",
+     "code": "edits-unapplied",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -386,6 +1368,49 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise incomplete): proof-page edits the import can't apply yet: ev:title",
+   "flags": 1,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+     "code": "not-printed",
+     "stage": "",
+     "detail": "no title printed: confirmed by agent (remedy): the page prints only the feature name 'Illustrated Crossword' and 'If you fall behind, do 1 ACROSS first.'; no puzzle title",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "part-missing"
+   ],
+   "diagnosis": {
+    "stage": "import",
+    "what": "proof-page edits the import can't apply yet: ev:title",
+    "code": "edits-unapplied",
+    "detail": ""
+   },
+   "grade_order": 48,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -397,7 +1422,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 29,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1977-11-01e: Ready by the owner, over a Not ready by Claude (AI proof reviewer, claude-opus-5-5) given after it",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -417,6 +1450,49 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "incomplete",
+   "grade_why": "not whole: a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+   "flags": 5,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "a part confirmed not printed (gap:<pid>/<part> in the ledger): labelled on the proof page",
+     "code": "not-printed",
+     "stage": "",
+     "detail": "no title printed: confirmed by agent (remedy): the page prints only 'CROSSWORD PUZZLE #5' and 'By JACK LUZZATTO' above the grid; no puzzle title",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "part-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 39,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "48e4a788dd9f",
+   "edition": {
+    "status": "made",
+    "xd_fp": "48e4a788dd9f",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -428,7 +1504,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 30,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1978-01-01d: Ready by the owner, over a Not ready by Claude (AI proof reviewer, claude-opus-5-5) given after it",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -449,18 +1533,62 @@
      "notes-other-list",
      "triage-doubt"
     ]
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "2 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 2,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 16,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     6,
+     7
+    ],
+    "edits": "applied",
+    "fixed": [
+     3,
+     4,
+     5
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "ddc59fd85a46",
+   "edition": {
+    "status": "made",
+    "xd_fp": "9d5e7a48230e",
+    "held": [],
+    "corrections": 0
    }
   },
   {
    "pid": "games1978-01-01-L028",
-   "xdid": "",
+   "xdid": "games1978-01-01",
    "title": "Fair Play",
    "date": "1978-01-01",
-   "status": "held",
-   "reason": "edits-unapplied",
+   "status": "shipped",
+   "reason": "",
    "rule": "owner",
    "ships_with": "off",
-   "why": "proof-page edits the import can't apply yet: line:B3, line:B5",
+   "queue": "shipped",
+   "group": "",
+   "order": 31,
+   "reviewed": true,
+   "spot_check": false,
+   "why": "in xd/ as games1978-01-01: Ready by the owner",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -484,6 +1612,42 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "2 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 2,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 17,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     5
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     4
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "c7d4ef410f1f",
+   "edition": {
+    "status": "made",
+    "xd_fp": "2bdea53f1a73",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -495,7 +1659,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 32,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1978-01-01b: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -515,6 +1687,41 @@
     "findings": [
      "triage-doubt"
     ]
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "3 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 3,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 18,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "faaaef8dd880",
+   "edition": {
+    "status": "made",
+    "xd_fp": "6cc214094260",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -526,7 +1733,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 33,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1978-01-01c: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -550,6 +1765,41 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 0,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "3046faac946f",
+   "edition": {
+    "status": "made",
+    "xd_fp": "1322b10e2c17",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -561,7 +1811,22 @@
    "reason": "incomplete",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 18,
+   "reviewed": true,
+   "spot_check": false,
    "why": "Ready, but incomplete: the printed text promises a second clue set; the xd has none",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "the printed text promises a second clue set; the xd has none",
+     "stage": "assembly",
+     "code": "incomplete",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -581,6 +1846,46 @@
     "findings": [
      "second-set-missing"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: the printed text promises a second clue set; the xd has none",
+   "flags": 1,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "the printed text promises a second clue set; the xd has none",
+     "code": "second-set-missing",
+     "stage": "assembly",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    }
+   ],
+   "lacks": [
+    "clues-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 40,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4,
+     7,
+     12
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2,
+     13
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -592,7 +1897,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 34,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1978-03-01c: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -616,6 +1929,40 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 1,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     5
+    ],
+    "edits": "applied",
+    "fixed": [
+     3,
+     4
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "33d302de281e",
+   "edition": {
+    "status": "made",
+    "xd_fp": "afeaa431d7dd",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -627,7 +1974,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 35,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1978-03-01: Ready by the owner, no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -651,6 +2006,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by the owner",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by the owner (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "the owner",
+    "kind": "owner",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 19,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "9d374727c382",
+   "edition": {
+    "status": "made",
+    "xd_fp": "9d374727c382",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -662,7 +2048,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 36,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-03-01d: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -680,6 +2074,38 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 20,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "011ede538d26",
+   "edition": {
+    "status": "made",
+    "xd_fp": "011ede538d26",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -691,7 +2117,33 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "byline",
+   "order": 1,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: The byline 'by J.L. Wilkinson' is the same as the sibling puzzle on this page (games1978-03-01-L032), and there is no crop of this puzzle's header to show it was printed with this one. Did J.L. Wilkinson write both, or was the byline copied from the other puzzle?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:D55",
+     "group": "",
+     "text": "The crop shows curly quotes on both sides, “all roads”; the straight closing quote was an OCR slip."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "ev:byline",
+     "group": "byline",
+     "text": "The byline 'by J.L. Wilkinson' is the same as the sibling puzzle on this page (games1978-03-01-L032), and there is no crop of this puzzle's header to show it was printed with this one. Did J.L. Wilkinson write both, or was the byline copied from the other puzzle?",
+     "suggest": "check the page header; keep if printed above this puzzle, else remove"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -705,6 +2157,43 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: The byline 'by J.L. Wilkinson' is the same as the sibling puzzle on this page (games1978-03-01-L032), and there is no crop of this puzzle's header to show it was printed with this one. Did J.L. Wilkinson write both, or was the byline copied from the other puzzle?",
+   "flags": 2,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D55",
+     "text": "The crop shows curly quotes on both sides, “all roads”; the straight closing quote was an OCR slip.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "ev:byline",
+     "text": "The byline 'by J.L. Wilkinson' is the same as the sibling puzzle on this page (games1978-03-01-L032), and there is no crop of this puzzle's header to show it was printed with this one. Did J.L. Wilkinson write both, or was the byline copied from the other puzzle? Suggest: check the page header; keep if printed above this puzzle, else remove",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: The byline 'by J.L. Wilkinson' is the same as the sibling puzzle on this page (games1978-03-01-L032), and there is no crop of this puzzle's header to show it was printed with this one. Did J.L. Wilkinson write both, or was the byline copied from the other puzzle?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 49,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -716,7 +2205,25 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "byline",
+   "order": 0,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: The crop shows 'by Jack Luzzatto' in the same sans-serif type as the title 'It's Fun to be Fooled', but the text step recorded it as printed near the 'On the Tiles' feature, and the crop doesn't show where it sits. Is this byline printed for the crossword?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "ev:byline",
+     "group": "byline",
+     "text": "The crop shows 'by Jack Luzzatto' in the same sans-serif type as the title 'It's Fun to be Fooled', but the text step recorded it as printed near the 'On the Tiles' feature, and the crop doesn't show where it sits. Is this byline printed for the crossword?",
+     "suggest": "keep 'by Jack Luzzatto' if it sits under the crossword's title"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -734,6 +2241,43 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: The crop shows 'by Jack Luzzatto' in the same sans-serif type as the title 'It's Fun to be Fooled', but the text step recorded it as printed near the 'On the Tiles' feature, and the crop doesn't show where it sits. Is this byline printed for the crossword?",
+   "flags": 2,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "ev:byline",
+     "text": "The crop shows 'by Jack Luzzatto' in the same sans-serif type as the title 'It's Fun to be Fooled', but the text step recorded it as printed near the 'On the Tiles' feature, and the crop doesn't show where it sits. Is this byline printed for the crossword? Suggest: keep 'by Jack Luzzatto' if it sits under the crossword's title",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: The crop shows 'by Jack Luzzatto' in the same sans-serif type as the title 'It's Fun to be Fooled', but the text step recorded it as printed near the 'On the Tiles' feature, and the crop doesn't show where it sits. Is this byline printed for the crossword?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 50,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2,
+     4,
+     6
+    ],
+    "edits": "applied",
+    "fixed": [
+     7,
+     9,
+     12
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -741,25 +2285,57 @@
    "xdid": "",
    "title": "Crossword à l'Anglaise",
    "date": "1978-05-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): line:B3: The instructions paragraph is garbled in the middle ('but is aliso , n o a the clue'). The crop reads clearly, but the missing part is a whole clause (about eight words, an explanation of the RENT AMOUNT anagram and 'changing'), more than a small fix. Should this line be re-read by the OCR stage rather than typed in?; grid: No key letters were read (the grid is all dots); the answers sit in the notes as two 'other list' blocks (A1 Tournament ... D19 Testers), which all fit their slot lengths. Should assembly treat that list as this cryptic's answer key and fill the grid from it? Note",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 65,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "notes-other-list",
      "triage-doubt"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 61,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-05-01-L026",
+    "issue": "1978-05-01",
+    "scan": "Games-Magazine-May_June-1978-images",
+    "leaf": "26",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3
+    ],
+    "edits": "applied",
+    "fixed": [
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -770,8 +2346,16 @@
    "status": "held",
    "reason": "no-ready",
    "rule": "",
-   "ships_with": "either",
+   "ships_with": "ai",
+   "queue": "unchecked",
+   "group": "",
+   "order": 13,
+   "reviewed": false,
+   "spot_check": false,
    "why": "no person has said Ready (the AI proof reviewer said Ready)",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -785,6 +2369,29 @@
     "findings": [
      "triage-doubt"
     ]
+   },
+   "grade": "reviewed",
+   "grade_why": "2 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-27)",
+   "flags": 2,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-27"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 21,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -796,7 +2403,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 37,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-05-01: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -814,6 +2429,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 22,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "8b1c18c90f16",
+   "edition": {
+    "status": "made",
+    "xd_fp": "8b1c18c90f16",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -825,7 +2471,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 38,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-05-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -843,6 +2497,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 23,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "96ae6ce5bf5d",
+   "edition": {
+    "status": "made",
+    "xd_fp": "96ae6ce5bf5d",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -854,7 +2539,43 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 9,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:A36^Easy: No crop for the Easy clue. 'The Call of the' for WILD reads as a fill-in whose trailing blank (——) was likely not read. Was a blank printed after 'the'?; clue:A85: The crop shows the clue ending 'Sign not seen at', with a column heading on the next line, so this looks like the whole printed clue (probably a misprint dropping a word such as 'flops'). Keep it as printed?; line:B5: The crop shows only the first two lines of the 'The giant puzzle on this and the following pages...' paragraph, and they match; the rest was copied from games1978-03-01's text, not read from this puzzle'",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A36^Easy",
+     "group": "",
+     "text": "No crop for the Easy clue. 'The Call of the' for WILD reads as a fill-in whose trailing blank (——) was likely not read. Was a blank printed after 'the'?",
+     "suggest": "'The Call of the ——' if the blank is printed"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A85",
+     "group": "",
+     "text": "The crop shows the clue ending 'Sign not seen at', with a column heading on the next line, so this looks like the whole printed clue (probably a misprint dropping a word such as 'flops'). Keep it as printed?",
+     "suggest": "keep 'Sign not seen at' as printed (sic), with a note"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "line:B5",
+     "group": "",
+     "text": "The crop shows only the first two lines of the 'The giant puzzle on this and the following pages...' paragraph, and they match; the rest was copied from games1978-03-01's text, not read from this puzzle's scan. Accept it, or check the rest against this page?",
+     "suggest": "check the remainder against this issue's page"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -868,6 +2589,56 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:A36^Easy: No crop for the Easy clue. 'The Call of the' for WILD reads as a fill-in whose trailing blank (——) was likely not read. Was a blank printed after 'the'?; clue:A85: The crop shows the clue ending 'Sign not seen at', with a column heading on the next line, so this looks like the whole printed clue (probably a misprint dropping a word such as 'flops'). Keep it as printed?; line:B5: The crop shows only the first two lines of the 'The giant puzzle on this and the following pages...' paragraph, and they match; the rest was copied from games1978-03-01's text, not read from this puzzle'",
+   "flags": 3,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:A36^Easy",
+     "text": "No crop for the Easy clue. 'The Call of the' for WILD reads as a fill-in whose trailing blank (——) was likely not read. Was a blank printed after 'the'? Suggest: 'The Call of the ——' if the blank is printed",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A85",
+     "text": "The crop shows the clue ending 'Sign not seen at', with a column heading on the next line, so this looks like the whole printed clue (probably a misprint dropping a word such as 'flops'). Keep it as printed? Suggest: keep 'Sign not seen at' as printed (sic), with a note",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "line:B5",
+     "text": "The crop shows only the first two lines of the 'The giant puzzle on this and the following pages...' paragraph, and they match; the rest was copied from games1978-03-01's text, not read from this puzzle's scan. Accept it, or check the rest against this page? Suggest: check the remainder against this issue's page",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:A36^Easy: No crop for the Easy clue. 'The Call of the' for WILD reads as a fill-in whose trailing blank (——) was likely not read. Was a blank printed after 'the'?; clue:A85: The crop shows the clue ending 'Sign not seen at', with a column heading on the next line, so this looks like the whole printed clue (probably a misprint dropping a word such as 'flops'). Keep it as printed?; line:B5: The crop shows only the first two lines of the 'The giant puzzle on this and the following pages...' paragraph, and they match; the rest was copied from games1978-03-01's text, not read from this puzzle'",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 51,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     5,
+     6,
+     7,
+     10
+    ],
+    "edits": "applied",
+    "fixed": [
+     4,
+     8
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -875,25 +2646,56 @@
    "xdid": "",
    "title": "Warmup Puzzle for New Solvers",
    "date": "1978-07-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The block labelled 'Another list that fits the grid, Across' is not a second clue list: it is the printed explanation of the Across answers (REPEL, MILES, NO SIR), so it is answer text for this cryptic, and no Down explanations were picked up. Should assembly link it as the solution/explanation part (and look for the Down half) rather than as another list in the notes?; ev:byline: No crop: the printed lines are only 'Warmup Puzzle' / 'for New Solvers', and the text step says no byline is printed (the September warmup credits Will Shortz). Ship with no byline?",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 66,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "no-author",
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 62,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-07-01-L026",
+    "issue": "1978-07-01",
+    "scan": "Games-Magazine-July_August-1978-images",
+    "leaf": "26",
+    "size": "5x5",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     1,
+     2
+    ],
+    "edits": "applied",
+    "fixed": [],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -901,28 +2703,54 @@
    "xdid": "",
    "title": "Crossword à l'Anglaise",
    "date": "1978-07-01",
-   "status": "held",
-   "reason": "edits-unapplied",
-   "rule": "ai",
-   "ships_with": "both",
-   "why": "proof-page edits the import can't apply yet: line:B3",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "ready",
-     "at": "2026-10-22",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    },
-    {
-     "kind": "check",
-     "answer": "ready",
-     "at": "2026-10-27",
-     "who": "the ship check (xword-ocr shipcheck)"
-    }
-   ],
+   "status": "out",
+   "reason": "deferred",
+   "rule": "",
+   "ships_with": "",
+   "queue": "deferred",
+   "group": "",
+   "order": 67,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": true,
     "findings": []
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 63,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-07-01-L026b",
+    "issue": "1978-07-01",
+    "scan": "Games-Magazine-July_August-1978-images",
+    "leaf": "26",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3
+    ],
+    "edits": "applied",
+    "fixed": [
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -934,7 +2762,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 39,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-07-01: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -952,6 +2788,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 2,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "85f57c1af7db",
+   "edition": {
+    "status": "made",
+    "xd_fp": "85f57c1af7db",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -963,7 +2830,25 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 4,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D51: The scan plainly prints 'Variant of Kaiyi, city in Taiwan' (so the xd matches the print). The city is usually spelled Kiayi (Chiayi; KAGI is its Japanese name), so 'Kaiyi' looks like a printer's transposition. Keep it as printed (sic)?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:D51",
+     "group": "",
+     "text": "The scan plainly prints 'Variant of Kaiyi, city in Taiwan' (so the xd matches the print). The city is usually spelled Kiayi (Chiayi; KAGI is its Japanese name), so 'Kaiyi' looks like a printer's transposition. Keep it as printed (sic)?",
+     "suggest": "keep 'Kaiyi' as printed, marked sic"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -981,6 +2866,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D51: The scan plainly prints 'Variant of Kaiyi, city in Taiwan' (so the xd matches the print). The city is usually spelled Kiayi (Chiayi; KAGI is its Japanese name), so 'Kaiyi' looks like a printer's transposition. Keep it as printed (sic)?",
+   "flags": 2,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D51",
+     "text": "The scan plainly prints 'Variant of Kaiyi, city in Taiwan' (so the xd matches the print). The city is usually spelled Kiayi (Chiayi; KAGI is its Japanese name), so 'Kaiyi' looks like a printer's transposition. Keep it as printed (sic)? Suggest: keep 'Kaiyi' as printed, marked sic",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D51: The scan plainly prints 'Variant of Kaiyi, city in Taiwan' (so the xd matches the print). The city is usually spelled Kiayi (Chiayi; KAGI is its Japanese name), so 'Kaiyi' looks like a printer's transposition. Keep it as printed (sic)?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 52,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -992,7 +2908,34 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 7,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D109: The crop shows the clue's second line, '49 DOWN)', which the read cut off: printed '___ Marie (with 49 DOWN)'. The missing line is a reading gap, so not typed here; add it via the stage (or approve the two-word fix)?; clue:A60: No crop: D60 'Secular senorita' (the text step's 'A60' means 60 Down) may be printed 'señorita' with a tilde. Keep plain 'senorita'?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:D109",
+     "group": "",
+     "text": "The crop shows the clue's second line, '49 DOWN)', which the read cut off: printed '___ Marie (with 49 DOWN)'. The missing line is a reading gap, so not typed here; add it via the stage (or approve the two-word fix)?",
+     "suggest": "'___ Marie (with 49 Down)'"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A60",
+     "group": "",
+     "text": "No crop: D60 'Secular senorita' (the text step's 'A60' means 60 Down) may be printed 'señorita' with a tilde. Keep plain 'senorita'?",
+     "suggest": "keep 'senorita' unless the scan shows a tilde"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1006,6 +2949,46 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D109: The crop shows the clue's second line, '49 DOWN)', which the read cut off: printed '___ Marie (with 49 DOWN)'. The missing line is a reading gap, so not typed here; add it via the stage (or approve the two-word fix)?; clue:A60: No crop: D60 'Secular senorita' (the text step's 'A60' means 60 Down) may be printed 'señorita' with a tilde. Keep plain 'senorita'?",
+   "flags": 5,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D109",
+     "text": "The crop shows the clue's second line, '49 DOWN)', which the read cut off: printed '___ Marie (with 49 DOWN)'. The missing line is a reading gap, so not typed here; add it via the stage (or approve the two-word fix)? Suggest: '___ Marie (with 49 Down)'",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A60",
+     "text": "No crop: D60 'Secular senorita' (the text step's 'A60' means 60 Down) may be printed 'señorita' with a tilde. Keep plain 'senorita'? Suggest: keep 'senorita' unless the scan shows a tilde",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D109: The crop shows the clue's second line, '49 DOWN)', which the read cut off: printed '___ Marie (with 49 DOWN)'. The missing line is a reading gap, so not typed here; add it via the stage (or approve the two-word fix)?; clue:A60: No crop: D60 'Secular senorita' (the text step's 'A60' means 60 Down) may be printed 'señorita' with a tilde. Keep plain 'senorita'?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 53,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2,
+     4
+    ],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1017,7 +3000,75 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 10,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:A29^Easy: No crop: the Easy clue reads '...as in old-style plays where poor Nell' and looks cut off mid-sentence. Is the rest of the clue on the page?; clue:A35^Easy: No crop: 'Poisonous snakes (that don't 'multiply?)' has a lone quote before 'multiply'. Printed with quotes around 'multiply', or no quote?; clue:D155^Easy: No crop: 'That's the living' for END looks like a fill-in, probably printed 'That's the living ___!'. Confirm the blank and '!'?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:D68",
+     "group": "",
+     "text": "The crop shows 'ill-' at the line end and 'humors' on the next line; 'ill-humors' is a hyphenated word, so the hyphen stays."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:D121",
+     "group": "",
+     "text": "The crop shows 'high-' / 'flown'; 'high-flown' is a hyphenated word, so the hyphen stays."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A11^Easy",
+     "group": "",
+     "text": "Hygiene: the opening quote was curly and the closing one straight; both made plain double quotes."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "line:B5",
+     "group": "",
+     "text": "The crop reads 'sets of clues: \"Hard\" and \"Easy.\"' with a colon, not a comma; only that character changed."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A29^Easy",
+     "group": "",
+     "text": "No crop: the Easy clue reads '...as in old-style plays where poor Nell' and looks cut off mid-sentence. Is the rest of the clue on the page?",
+     "suggest": "re-read the end of A29^Easy from the Easy page"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A35^Easy",
+     "group": "",
+     "text": "No crop: 'Poisonous snakes (that don't 'multiply?)' has a lone quote before 'multiply'. Printed with quotes around 'multiply', or no quote?",
+     "suggest": "check the crop; likely drop the stray quote"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:D155^Easy",
+     "group": "",
+     "text": "No crop: 'That's the living' for END looks like a fill-in, probably printed 'That's the living ___!'. Confirm the blank and '!'?",
+     "suggest": "'That's the living ___!' if the scan shows it"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1031,6 +3082,78 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:A29^Easy: No crop: the Easy clue reads '...as in old-style plays where poor Nell' and looks cut off mid-sentence. Is the rest of the clue on the page?; clue:A35^Easy: No crop: 'Poisonous snakes (that don't 'multiply?)' has a lone quote before 'multiply'. Printed with quotes around 'multiply', or no quote?; clue:D155^Easy: No crop: 'That's the living' for END looks like a fill-in, probably printed 'That's the living ___!'. Confirm the blank and '!'?",
+   "flags": 4,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D68",
+     "text": "The crop shows 'ill-' at the line end and 'humors' on the next line; 'ill-humors' is a hyphenated word, so the hyphen stays.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:D121",
+     "text": "The crop shows 'high-' / 'flown'; 'high-flown' is a hyphenated word, so the hyphen stays.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A11^Easy",
+     "text": "Hygiene: the opening quote was curly and the closing one straight; both made plain double quotes.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "line:B5",
+     "text": "The crop reads 'sets of clues: \"Hard\" and \"Easy.\"' with a colon, not a comma; only that character changed.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A29^Easy",
+     "text": "No crop: the Easy clue reads '...as in old-style plays where poor Nell' and looks cut off mid-sentence. Is the rest of the clue on the page? Suggest: re-read the end of A29^Easy from the Easy page",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A35^Easy",
+     "text": "No crop: 'Poisonous snakes (that don't 'multiply?)' has a lone quote before 'multiply'. Printed with quotes around 'multiply', or no quote? Suggest: check the crop; likely drop the stray quote",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:D155^Easy",
+     "text": "No crop: 'That's the living' for END looks like a fill-in, probably printed 'That's the living ___!'. Confirm the blank and '!'? Suggest: 'That's the living ___!' if the scan shows it",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:A29^Easy: No crop: the Easy clue reads '...as in old-style plays where poor Nell' and looks cut off mid-sentence. Is the rest of the clue on the page?; clue:A35^Easy: No crop: 'Poisonous snakes (that don't 'multiply?)' has a lone quote before 'multiply'. Printed with quotes around 'multiply', or no quote?; clue:D155^Easy: No crop: 'That's the living' for END looks like a fill-in, probably printed 'That's the living ___!'. Confirm the blank and '!'?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 54,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     5,
+     7
+    ],
+    "edits": "applied",
+    "fixed": [
+     4,
+     6
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1038,24 +3161,57 @@
    "xdid": "",
    "title": "Warmup Puzzle for New Solvers",
    "date": "1978-09-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The 'Another list that fits the grid' block is not a clue list. Its A1 and A4 are the printed answer explanations (A4 also runs into the start of 5's: 'Faithful is LOYAL... recasting'), and its 'A5' ('This city is in Germany. 6. The son has a wife...') is unrelated text from somewhere else on the page. Should assembly/parts re-link the explanations as the answer part and drop the stray text, rather than shipping this block in the notes?",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 68,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 64,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-09-01-L028",
+    "issue": "1978-09-01",
+    "scan": "Games-Magazine-September-October-1978-images",
+    "leaf": "28",
+    "size": "5x5",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1063,24 +3219,58 @@
    "xdid": "",
    "title": "Crossword à l'Anglaise",
    "date": "1978-09-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): line:B4: The intro paragraph is garbled after 'OPERATOR, which': the crop reads 'is defined by \"telephone worker\" and also \"smooth one.\"' (about ten words, more than I may type). Re-read or fix this sentence in the notes?; clue:A24: The printed enumeration is (9) (the crop confirms it), but the answer STRATEGIST and its slot are 10 letters. Keep (9) as printed and note it as a misprint?; meta:note: The notes hold two 'another list' blocks that are the printed answers (Stop sign, Operator, ...), not a second clue set, while the grid has no letters. Keep them in the notes as the printed solution",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 69,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 65,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-09-01-L028b",
+    "issue": "1978-09-01",
+    "scan": "Games-Magazine-September-October-1978-images",
+    "leaf": "28",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     4,
+     5
+    ],
+    "edits": "applied",
+    "fixed": [
+     2,
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1092,7 +3282,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 40,
+   "reviewed": false,
+   "spot_check": true,
    "why": "in xd/ as games1978-09-01: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1110,6 +3308,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 24,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "35ae13163ccc",
+   "edition": {
+    "status": "made",
+    "xd_fp": "35ae13163ccc",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1121,7 +3350,25 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "notes",
+   "order": 2,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The notes hold an 'another list' block of two-definition clues (Metal; riches / Cogwheel; equipment ...) that don't match this grid's answers and are garbled (merged numbers, split lines): it looks like a neighbouring puzzle's clues linked in by mistake. Drop the block from this puzzle's notes?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "meta:note",
+     "group": "notes",
+     "text": "The notes hold an 'another list' block of two-definition clues (Metal; riches / Cogwheel; equipment ...) that don't match this grid's answers and are garbled (merged numbers, split lines): it looks like a neighbouring puzzle's clues linked in by mistake. Drop the block from this puzzle's notes?",
+     "suggest": "drop the block"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1136,6 +3383,37 @@
      "notes-other-list",
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The notes hold an 'another list' block of two-definition clues (Metal; riches / Cogwheel; equipment ...) that don't match this grid's answers and are garbled (merged numbers, split lines): it looks like a neighbouring puzzle's clues linked in by mistake. Drop the block from this puzzle's notes?",
+   "flags": 4,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "meta:note",
+     "text": "The notes hold an 'another list' block of two-definition clues (Metal; riches / Cogwheel; equipment ...) that don't match this grid's answers and are garbled (merged numbers, split lines): it looks like a neighbouring puzzle's clues linked in by mistake. Drop the block from this puzzle's notes? Suggest: drop the block",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The notes hold an 'another list' block of two-definition clues (Metal; riches / Cogwheel; equipment ...) that don't match this grid's answers and are garbled (merged numbers, split lines): it looks like a neighbouring puzzle's clues linked in by mistake. Drop the block from this puzzle's notes?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 55,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1147,7 +3425,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 41,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-09-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1165,6 +3451,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 3,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "a58986d708d0",
+   "edition": {
+    "status": "made",
+    "xd_fp": "a58986d708d0",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1176,7 +3493,34 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 8,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D82^Easy: The Easy clue ends '(111- ton jumbles)', garbled OCR of an italic anagram hint for INITIO; there's no crop of the Easy clue, so I can't read it. Re-read it from the Easy clue page?; clue:A34^Easy: The Easy clue reads '\"When it it pours\"' with no crop; it is surely the saying with a blank ('When it ___, it pours'), as gxd has it. Change it to that?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:D82^Easy",
+     "group": "",
+     "text": "The Easy clue ends '(111- ton jumbles)', garbled OCR of an italic anagram hint for INITIO; there's no crop of the Easy clue, so I can't read it. Re-read it from the Easy clue page?",
+     "suggest": "re-read the italic hint from the Easy clue page"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "clue:A34^Easy",
+     "group": "",
+     "text": "The Easy clue reads '\"When it it pours\"' with no crop; it is surely the saying with a blank ('When it ___, it pours'), as gxd has it. Change it to that?",
+     "suggest": "\"When it ___, it pours\""
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1190,6 +3534,48 @@
     "findings": [
      "clue-hygiene"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D82^Easy: The Easy clue ends '(111- ton jumbles)', garbled OCR of an italic anagram hint for INITIO; there's no crop of the Easy clue, so I can't read it. Re-read it from the Easy clue page?; clue:A34^Easy: The Easy clue reads '\"When it it pours\"' with no crop; it is surely the saying with a blank ('When it ___, it pours'), as gxd has it. Change it to that?",
+   "flags": 5,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D82^Easy",
+     "text": "The Easy clue ends '(111- ton jumbles)', garbled OCR of an italic anagram hint for INITIO; there's no crop of the Easy clue, so I can't read it. Re-read it from the Easy clue page? Suggest: re-read the italic hint from the Easy clue page",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A34^Easy",
+     "text": "The Easy clue reads '\"When it it pours\"' with no crop; it is surely the saying with a blank ('When it ___, it pours'), as gxd has it. Change it to that? Suggest: \"When it ___, it pours\"",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): clue:D82^Easy: The Easy clue ends '(111- ton jumbles)', garbled OCR of an italic anagram hint for INITIO; there's no crop of the Easy clue, so I can't read it. Re-read it from the Easy clue page?; clue:A34^Easy: The Easy clue reads '\"When it it pours\"' with no crop; it is surely the saying with a blank ('When it ___, it pours'), as gxd has it. Change it to that?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 56,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     5,
+     8
+    ],
+    "edits": "applied",
+    "fixed": [
+     4,
+     6
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1201,7 +3587,15 @@
    "reason": "set-aside",
    "rule": "",
    "ships_with": "",
+   "queue": "set-aside",
+   "group": "",
+   "order": 61,
+   "reviewed": false,
+   "spot_check": false,
    "why": "set aside: cryptic: not a priority (person)",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [],
    "check": {
     "ok": false,
@@ -1209,6 +3603,38 @@
      "notes-other-list",
      "triage-doubt"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "set aside: cryptic: not a priority (person)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 66,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-11-01-L030",
+    "issue": "1978-11-01",
+    "scan": "Games-Magazine-November-December-1978-images",
+    "leaf": "30",
+    "size": "5x5",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "set aside by person: cryptic: not a priority"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     3,
+     5
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1220,7 +3646,15 @@
    "reason": "set-aside",
    "rule": "",
    "ships_with": "",
+   "queue": "set-aside",
+   "group": "",
+   "order": 62,
+   "reviewed": false,
+   "spot_check": false,
    "why": "set aside: cryptic: not a priority (person)",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [],
    "check": {
     "ok": false,
@@ -1228,6 +3662,38 @@
      "notes-other-list",
      "triage-doubt"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "set aside: cryptic: not a priority (person)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 67,
+   "to_read": false,
+   "stub": {
+    "pid": "games1978-11-01-L030b",
+    "issue": "1978-11-01",
+    "scan": "Games-Magazine-November-December-1978-images",
+    "leaf": "30",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "set aside by person: cryptic: not a priority"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1239,7 +3705,25 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 5,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): cell:r13c15: The printed key clearly reads R at r13c15, giving A57 GENER ('Hereditary units') and D54 ERNE ('Laborer of yore'). Both clues want S: GENES and ESNE. Is this an answer-key misprint to correct to S, with a note?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "cell:r13c15",
+     "group": "",
+     "text": "The printed key clearly reads R at r13c15, giving A57 GENER ('Hereditary units') and D54 ERNE ('Laborer of yore'). Both clues want S: GENES and ESNE. Is this an answer-key misprint to correct to S, with a note?",
+     "suggest": "correct r13c15 to S (GENES / ESNE) and add a note that the printed key has R"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1257,6 +3741,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): cell:r13c15: The printed key clearly reads R at r13c15, giving A57 GENER ('Hereditary units') and D54 ERNE ('Laborer of yore'). Both clues want S: GENES and ESNE. Is this an answer-key misprint to correct to S, with a note?",
+   "flags": 1,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "cell:r13c15",
+     "text": "The printed key clearly reads R at r13c15, giving A57 GENER ('Hereditary units') and D54 ERNE ('Laborer of yore'). Both clues want S: GENES and ESNE. Is this an answer-key misprint to correct to S, with a note? Suggest: correct r13c15 to S (GENES / ESNE) and add a note that the printed key has R",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): cell:r13c15: The printed key clearly reads R at r13c15, giving A57 GENER ('Hereditary units') and D54 ERNE ('Laborer of yore'). Both clues want S: GENES and ESNE. Is this an answer-key misprint to correct to S, with a note?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 57,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1268,7 +3783,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 42,
+   "reviewed": false,
+   "spot_check": true,
    "why": "in xd/ as games1978-11-01b: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1286,6 +3809,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 25,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "2123e3dd823a",
+   "edition": {
+    "status": "made",
+    "xd_fp": "2123e3dd823a",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1297,7 +3851,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 43,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-11-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1315,6 +3877,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 4,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "c68bc0550da6",
+   "edition": {
+    "status": "made",
+    "xd_fp": "c68bc0550da6",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1326,7 +3919,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 44,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1978-11-01d: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1344,6 +3945,42 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "4 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 4,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 26,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     5,
+     7
+    ],
+    "edits": "applied",
+    "fixed": [
+     4,
+     6
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "bb30b6028994",
+   "edition": {
+    "status": "made",
+    "xd_fp": "8820c378eeb1",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1355,13 +3992,48 @@
    "reason": "not-a-crossword",
    "rule": "",
    "ships_with": "",
+   "queue": "not-a-crossword",
+   "group": "",
+   "order": 64,
+   "reviewed": false,
+   "spot_check": false,
    "why": "not a crossword: right angles puzzle-- a different kind (person)",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [],
    "check": {
     "ok": false,
     "findings": [
      "triage-doubt"
     ]
+   },
+   "grade": "not-a-crossword",
+   "grade_why": "not a crossword: right angles puzzle-- a different kind (person)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 75,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2,
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "edits": "applied",
+    "fixed": [
+     3,
+     8
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1373,7 +4045,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 45,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1979-01-01: Ready by Reviewer 2",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -1391,6 +4071,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by Reviewer 2",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Reviewer 2",
+    "kind": "owner",
+    "at": "2026-10-19"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 5,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "a5ba53a6cca0",
+   "edition": {
+    "status": "made",
+    "xd_fp": "a5ba53a6cca0",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1402,7 +4113,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 46,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1979-01-01b: Ready by Reviewer 2",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -1420,6 +4139,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "the owner's Ready; by Reviewer 2",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Reviewer 2",
+    "kind": "owner",
+    "at": "2026-10-19"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 6,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "90913f7b1c43",
+   "edition": {
+    "status": "made",
+    "xd_fp": "90913f7b1c43",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1431,7 +4181,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 47,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-01-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1449,6 +4207,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 27,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "049a712b977f",
+   "edition": {
+    "status": "made",
+    "xd_fp": "049a712b977f",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1460,7 +4249,46 @@
    "reason": "needs-work",
    "rule": "",
    "ships_with": "",
+   "queue": "broken",
+   "group": "",
+   "order": 19,
+   "reviewed": false,
+   "spot_check": false,
    "why": "needs work: clues-unread; key-missing; list-missing-A; request-list; verdict-missing; no person has said Ready",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "the Across clue list",
+     "stage": "parts",
+     "code": "list-missing-A",
+     "detail": ""
+    },
+    {
+     "what": "the answer key",
+     "stage": "assembly",
+     "code": "key-missing",
+     "detail": ""
+    },
+    {
+     "what": "a block of clues",
+     "stage": "parts",
+     "code": "clues-unread",
+     "detail": "A1 A6 A11 A15 A18 A22 A23 A24 …"
+    },
+    {
+     "what": "a clue list",
+     "stage": "parts",
+     "code": "request-list",
+     "detail": "the whole Across list (A1-A173) and the puzzle's title/byline heading"
+    },
+    {
+     "what": "a part the text step found missing",
+     "stage": "assembly",
+     "code": "verdict-missing",
+     "detail": ""
+    }
+   ],
    "said": [],
    "check": {
     "ok": false,
@@ -1472,6 +4300,126 @@
      "clue-hygiene",
      "triage-doubt"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: clues with no text: A1 A6 A11 A15 A18 A22 A23 A24; 520 square(s) unsolved; the Across clue list; the answer key (+3)",
+   "flags": 6,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:D29",
+     "text": "D29 slip 'h- W'",
+     "code": "clue-hygiene",
+     "from": "ship check"
+    },
+    {
+     "row": "",
+     "text": "the answer key: no grid letters were read for this 25x25",
+     "code": "request-other",
+     "from": "triage"
+    },
+    {
+     "row": "clue:D106",
+     "rows": [
+      "clue:D106",
+      "clue:D150"
+     ],
+     "text": "D106: \"Will you you, I will marry you\" looks like a dropped blank (Will you ___ you?); not on the sheet",
+     "code": "unsure-unseen",
+     "from": "triage"
+    },
+    {
+     "row": "ev:title",
+     "text": "title: no title, byline or Across list in the packet",
+     "code": "unsure",
+     "from": "triage"
+    },
+    {
+     "row": "ev:title",
+     "text": "title: none found",
+     "code": "title-none",
+     "from": "triage"
+    },
+    {
+     "row": "ev:byline",
+     "text": "byline: none found",
+     "code": "byline-none",
+     "from": "triage"
+    }
+   ],
+   "gaps": [
+    {
+     "what": "clues with no text: A1 A6 A11 A15 A18 A22 A23 A24",
+     "code": "clue-empty",
+     "stage": "parts",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    },
+    {
+     "what": "520 square(s) unsolved",
+     "code": "grid-unsolved",
+     "stage": "key reading",
+     "detail": "",
+     "row": "grid",
+     "sub": "unsolved-squares"
+    },
+    {
+     "what": "the Across clue list",
+     "code": "list-missing-A",
+     "stage": "parts",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    },
+    {
+     "what": "the answer key",
+     "code": "key-missing",
+     "stage": "assembly",
+     "detail": "",
+     "row": "grid",
+     "sub": "no-key"
+    },
+    {
+     "what": "a block of clues",
+     "code": "clues-unread",
+     "stage": "parts",
+     "detail": "A1 A6 A11 A15 A18 A22 A23 A24 …",
+     "row": "",
+     "sub": "clues-missing"
+    },
+    {
+     "what": "a clue list",
+     "code": "request-list",
+     "stage": "parts",
+     "detail": "the whole Across list (A1-A173) and the puzzle's title/byline heading",
+     "row": "",
+     "sub": "clues-missing"
+    },
+    {
+     "what": "a part the text step found missing",
+     "code": "verdict-missing",
+     "stage": "assembly",
+     "detail": "",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "no-key",
+    "clues-missing",
+    "unsolved-squares",
+    "part-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 41,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1479,19 +4427,20 @@
    "xdid": "",
    "title": "Warmup Puzzle for New Solvers",
    "date": "1979-03-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): ev:byline: No Author or Byline: the text step saw a cut-off 'by W. S...' line under the title, not captured, and there's no crop of it. Re-read the byline from the page (likely 'by Will Shortz')?; meta:note: The notes hold 5 'another list' blocks: two are this puzzle's printed answers with explanations (NOBEL, SALON, YEATS / NASTY, BALSA, LINKS), three are other puzzles' clues (Bureaucratic routines..., digit puzzles, colour lists). Drop the three stray blocks and fill the grid from the answer explanations?",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 70,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
@@ -1499,6 +4448,35 @@
      "notes-other-list",
      "triage-doubt"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 68,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-03-01-L030",
+    "issue": "1979-03-01",
+    "scan": "Games-Magazine-March-April-1979-images",
+    "leaf": "30",
+    "size": "5x5",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1506,24 +4484,57 @@
    "xdid": "",
    "title": "Crossword à l'Anglaise",
    "date": "1979-03-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The notes' Across 'another list' is this puzzle's printed answers (Minimum, Chassis, ...), but the Down block (RADON; AND/OR, CESIUM, ... and a scoring note about Searjeant) is the answers to a different puzzle, an element-word game, and none fit these Down clues. Drop the Down block, and fill the grid from the Across answers plus the Down answers once found?",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 71,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 69,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-03-01-L030b",
+    "issue": "1979-03-01",
+    "scan": "Games-Magazine-March-April-1979-images",
+    "leaf": "30",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1535,7 +4546,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 48,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-03-01: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1553,6 +4572,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 7,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "c5ebdc6ff7f5",
+   "edition": {
+    "status": "made",
+    "xd_fp": "c5ebdc6ff7f5",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1564,7 +4614,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 49,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-03-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1582,6 +4640,38 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "2 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 2,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 28,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "5f19363310f6",
+   "edition": {
+    "status": "made",
+    "xd_fp": "5f19363310f6",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1593,7 +4683,15 @@
    "reason": "set-aside",
    "rule": "",
    "ships_with": "",
+   "queue": "set-aside",
+   "group": "",
+   "order": 63,
+   "reviewed": false,
+   "spot_check": false,
    "why": "set aside: number cross: not a priority (person)",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [],
    "check": {
     "ok": false,
@@ -1602,6 +4700,37 @@
      "notes-other-list",
      "triage-doubt"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "set aside: number cross: not a priority (person)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 70,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-03-01-L034b",
+    "issue": "1979-03-01",
+    "scan": "Games-Magazine-March-April-1979-images",
+    "leaf": "34",
+    "size": "5x5",
+    "kind": "",
+    "kind_from": "",
+    "why": "set aside by person: number cross: not a priority"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1613,7 +4742,28 @@
    "reason": "needs-work",
    "rule": "",
    "ships_with": "",
+   "queue": "broken",
+   "group": "",
+   "order": 20,
+   "reviewed": false,
+   "spot_check": false,
    "why": "needs work: key-missing; verdict-missing; no person has said Ready",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "the answer key",
+     "stage": "assembly",
+     "code": "key-missing",
+     "detail": ""
+    },
+    {
+     "what": "a part the text step found missing",
+     "stage": "assembly",
+     "code": "verdict-missing",
+     "detail": ""
+    }
+   ],
    "said": [],
    "check": {
     "ok": false,
@@ -1621,6 +4771,77 @@
      "grid-unsolved",
      "triage-doubt"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: 204 square(s) unsolved; the answer key; a part the text step found missing",
+   "flags": 3,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "",
+     "text": "the answer key: no grid letters were read (Answer Drawer, page 62)",
+     "code": "request-other",
+     "from": "triage"
+    },
+    {
+     "row": "clue:A44",
+     "rows": [
+      "clue:A44",
+      "clue:D27"
+     ],
+     "text": "A44: not on the sheet; Much Ado About may be printed with no blank (title)",
+     "code": "unsure-unseen",
+     "from": "triage"
+    },
+    {
+     "row": "clue:D42",
+     "text": "D42: printed as just \"This:\" (the joke: the answer is nothing); kept as printed",
+     "code": "unsure",
+     "from": "triage"
+    }
+   ],
+   "gaps": [
+    {
+     "what": "204 square(s) unsolved",
+     "code": "grid-unsolved",
+     "stage": "key reading",
+     "detail": "",
+     "row": "grid",
+     "sub": "unsolved-squares"
+    },
+    {
+     "what": "the answer key",
+     "code": "key-missing",
+     "stage": "assembly",
+     "detail": "",
+     "row": "grid",
+     "sub": "no-key"
+    },
+    {
+     "what": "a part the text step found missing",
+     "code": "verdict-missing",
+     "stage": "assembly",
+     "detail": "",
+     "row": "",
+     "sub": "part-missing"
+    }
+   ],
+   "lacks": [
+    "no-key",
+    "unsolved-squares",
+    "part-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 42,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1632,7 +4853,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 50,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-03-01d: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1650,6 +4879,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "2 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 2,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 29,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "0353bc747dc8",
+   "edition": {
+    "status": "made",
+    "xd_fp": "0353bc747dc8",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1661,7 +4921,117 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 11,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): grid:r20c8: A147/D132: the printed key clearly shows MIMIC (I at r20c8); the xd has MTMIC/SPTNSTES. A key-reading slip, not a misprint. Change r20c8 T to I?; grid:r25c8: A179/D132: the printed key itself shows MAS (S at r25c8), but Scratch / After Feb. = MAR and She plays old maid = SPINSTER, so the crossing proves R. Is this a key misprint (or a joke in a puzzle titled 'Misteaks')? Correct to R and note the printed S?; grid:r25c24: A182/D160: the printed key shows SSY (S at r25c24), but Propounder of economic 'law' / \"You don't ___!\" = SAY and Addis ___ = ABABA, so the crossing proves A. Key misprint? Correct to A and note it?; grid:r12c12: A92/D76: the printed key shows TOTO (T at r12c12), but Disgraced Japanese leader = TOJO and Moslem title / Meccan pilgrim (seen in 'such a jive') = HAJI, so the crossing proves J. Key misprint? Correct to J and note it?; clue:D1^Alt: D1^Alt and D2^Alt (Easy set) were never read: assembly gave them the illustration's box. Their text is printed in the column beside A134^Alt-A137^Alt on the Easy page (the A134^Alt crop shows '...see . . .': 2 wds.' and '2 Foreigner: Hawaiian (discovered in a hole)'). Send back to parts/assembly to link that box?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:A49^Alt",
+     "group": "",
+     "text": "The scan reads 'Seen ___ nor hair of'; the blank between 'Seen' and 'nor' was dropped."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:A50^Alt",
+     "group": "",
+     "text": "The scan reads 'Mercury, Venus, Earth, . . .'; the ellipsis had become a single period."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:A56^Alt",
+     "group": "",
+     "text": "The scan reads '(it's U.N.-' then 'recognized)' on the next line; the hyphen is part of the word and was dropped."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:A61^Alt",
+     "group": "",
+     "text": "The scan reads 'Actor Max Von' with the blank on the next line; the OCR dropped the blank (also matches gxd 'actor max von _')."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:A166^Alt",
+     "group": "",
+     "text": "The scan reads 'Cakes ___:' then '2 wds.'; the blank and colon were dropped."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:D97",
+     "group": "",
+     "text": "The scan reads 'Author Shere' with no accent; the OCR added an accent."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:D171",
+     "group": "",
+     "text": "The scan reads 'Anti-' at a line end then 'Prohibitionist'; the hyphen is the word's own, so no space."
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "cell:r20c8",
+     "group": "",
+     "text": "A147/D132: the printed key clearly shows MIMIC (I at r20c8); the xd has MTMIC/SPTNSTES. A key-reading slip, not a misprint. Change r20c8 T to I?",
+     "suggest": "r20c8 = I (MIMIC; SPINSTER with r25c8)"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "cell:r25c8",
+     "group": "",
+     "text": "A179/D132: the printed key itself shows MAS (S at r25c8), but Scratch / After Feb. = MAR and She plays old maid = SPINSTER, so the crossing proves R. Is this a key misprint (or a joke in a puzzle titled 'Misteaks')? Correct to R and note the printed S?",
+     "suggest": "r25c8 = R, note 'answer key printed S (MAS/SPINSTES)'"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "cell:r25c24",
+     "group": "",
+     "text": "A182/D160: the printed key shows SSY (S at r25c24), but Propounder of economic 'law' / \"You don't ___!\" = SAY and Addis ___ = ABABA, so the crossing proves A. Key misprint? Correct to A and note it?",
+     "suggest": "r25c24 = A, note 'answer key printed S (SSY/ABABS)'"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "cell:r12c12",
+     "group": "",
+     "text": "A92/D76: the printed key shows TOTO (T at r12c12), but Disgraced Japanese leader = TOJO and Moslem title / Meccan pilgrim (seen in 'such a jive') = HAJI, so the crossing proves J. Key misprint? Correct to J and note it?",
+     "suggest": "r12c12 = J, note 'answer key printed T (TOTO/HATI)'"
+    },
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-22",
+     "row": "clue:D1^Alt",
+     "group": "",
+     "text": "D1^Alt and D2^Alt (Easy set) were never read: assembly gave them the illustration's box. Their text is printed in the column beside A134^Alt-A137^Alt on the Easy page (the A134^Alt crop shows '...see . . .': 2 wds.' and '2 Foreigner: Hawaiian (discovered in a hole)'). Send back to parts/assembly to link that box?",
+     "suggest": "re-link D1^Alt/D2^Alt to the box beside A134^Alt-A137^Alt; don't type them"
+    }
+   ],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1676,6 +5046,108 @@
      "clue-hygiene",
      "triage-doubt"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise doubts): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): grid:r20c8: A147/D132: the printed key clearly shows MIMIC (I at r20c8); the xd has MTMIC/SPTNSTES. A key-reading slip, not a misprint. Change r20c8 T to I?; grid:r25c8: A179/D132: the printed key itself shows MAS (S at r25c8), but Scratch / After Feb. = MAR and She plays old maid = SPINSTER, so the crossing proves R. Is this a key misprint (or a joke in a puzzle titled 'Misteaks')? Correct to R and note the printed S?; grid:r25c24: A182/D160: the printed key shows SSY (S at r25c24), but Propounder of economic 'law' / \"You don't ___!\" = SAY and Addis ___ = ABABA, so the crossing proves A. Key misprint? Correct to A and note it?; grid:r12c12: A92/D76: the printed key shows TOTO (T at r12c12), but Disgraced Japanese leader = TOJO and Moslem title / Meccan pilgrim (seen in 'such a jive') = HAJI, so the crossing proves J. Key misprint? Correct to J and note it?; clue:D1^Alt: D1^Alt and D2^Alt (Easy set) were never read: assembly gave them the illustration's box. Their text is printed in the column beside A134^Alt-A137^Alt on the Easy page (the A134^Alt crop shows '...see . . .': 2 wds.' and '2 Foreigner: Hawaiian (discovered in a hole)'). Send back to parts/assembly to link that box?",
+   "flags": 10,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:A49^Alt",
+     "text": "The scan reads 'Seen ___ nor hair of'; the blank between 'Seen' and 'nor' was dropped.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A50^Alt",
+     "text": "The scan reads 'Mercury, Venus, Earth, . . .'; the ellipsis had become a single period.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A56^Alt",
+     "text": "The scan reads '(it's U.N.-' then 'recognized)' on the next line; the hyphen is part of the word and was dropped.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A61^Alt",
+     "text": "The scan reads 'Actor Max Von' with the blank on the next line; the OCR dropped the blank (also matches gxd 'actor max von _').",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:A166^Alt",
+     "text": "The scan reads 'Cakes ___:' then '2 wds.'; the blank and colon were dropped.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:D97",
+     "text": "The scan reads 'Author Shere' with no accent; the OCR added an accent.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:D171",
+     "text": "The scan reads 'Anti-' at a line end then 'Prohibitionist'; the hyphen is the word's own, so no space.",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "cell:r20c8",
+     "text": "A147/D132: the printed key clearly shows MIMIC (I at r20c8); the xd has MTMIC/SPTNSTES. A key-reading slip, not a misprint. Change r20c8 T to I? Suggest: r20c8 = I (MIMIC; SPINSTER with r25c8)",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "cell:r25c8",
+     "text": "A179/D132: the printed key itself shows MAS (S at r25c8), but Scratch / After Feb. = MAR and She plays old maid = SPINSTER, so the crossing proves R. Is this a key misprint (or a joke in a puzzle titled 'Misteaks')? Correct to R and note the printed S? Suggest: r25c8 = R, note 'answer key printed S (MAS/SPINSTES)'",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "cell:r25c24",
+     "text": "A182/D160: the printed key shows SSY (S at r25c24), but Propounder of economic 'law' / \"You don't ___!\" = SAY and Addis ___ = ABABA, so the crossing proves A. Key misprint? Correct to A and note it? Suggest: r25c24 = A, note 'answer key printed S (SSY/ABABS)'",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "cell:r12c12",
+     "text": "A92/D76: the printed key shows TOTO (T at r12c12), but Disgraced Japanese leader = TOJO and Moslem title / Meccan pilgrim (seen in 'such a jive') = HAJI, so the crossing proves J. Key misprint? Correct to J and note it? Suggest: r12c12 = J, note 'answer key printed T (TOTO/HATI)'",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    },
+    {
+     "row": "clue:D1^Alt",
+     "text": "D1^Alt and D2^Alt (Easy set) were never read: assembly gave them the illustration's box. Their text is printed in the column beside A134^Alt-A137^Alt on the Easy page (the A134^Alt crop shows '...see . . .': 2 wds.' and '2 Foreigner: Hawaiian (discovered in a hole)'). Send back to parts/assembly to link that box? Suggest: re-link D1^Alt/D2^Alt to the box beside A134^Alt-A137^Alt; don't type them",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): grid:r20c8: A147/D132: the printed key clearly shows MIMIC (I at r20c8); the xd has MTMIC/SPTNSTES. A key-reading slip, not a misprint. Change r20c8 T to I?; grid:r25c8: A179/D132: the printed key itself shows MAS (S at r25c8), but Scratch / After Feb. = MAR and She plays old maid = SPINSTER, so the crossing proves R. Is this a key misprint (or a joke in a puzzle titled 'Misteaks')? Correct to R and note the printed S?; grid:r25c24: A182/D160: the printed key shows SSY (S at r25c24), but Propounder of economic 'law' / \"You don't ___!\" = SAY and Addis ___ = ABABA, so the crossing proves A. Key misprint? Correct to A and note it?; grid:r12c12: A92/D76: the printed key shows TOTO (T at r12c12), but Disgraced Japanese leader = TOJO and Moslem title / Meccan pilgrim (seen in 'such a jive') = HAJI, so the crossing proves J. Key misprint? Correct to J and note it?; clue:D1^Alt: D1^Alt and D2^Alt (Easy set) were never read: assembly gave them the illustration's box. Their text is printed in the column beside A134^Alt-A137^Alt on the Easy page (the A134^Alt crop shows '...see . . .': 2 wds.' and '2 Foreigner: Hawaiian (discovered in a hole)'). Send back to parts/assembly to link that box?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 58,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     4,
+     8
+    ],
+    "edits": "applied",
+    "fixed": [
+     6,
+     9
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1683,25 +5155,57 @@
    "xdid": "",
    "title": "Warmup Puzzle for New Solvers",
    "date": "1979-05-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The notes hold three 'another list' blocks that aren't alternate clue sets: the first is fragments of a different puzzle's clues (Pouring bucketfuls, Teasing game, Baseball star...), and the other two are this puzzle's printed solution explanations (SCRUB, MINOR, AMEND / SAMOA, RANGE, BORED), the last ending in OCR garbage. Drop the first block and route the explanations to the answer key (the grid is unsolved, with 'no key found')?; ev:byline: There's no Author or Byline, and the only credit in the text is 'Illustrated by Steven Guarnaccia' (the illustrator). No crop shows the head",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 72,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "no-author",
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 71,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-05-01-L028",
+    "issue": "1979-05-01",
+    "scan": "Games-Magazine-May-June-1979-images",
+    "leaf": "28",
+    "size": "5x5",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1709,24 +5213,57 @@
    "xdid": "",
    "title": "Crossword à l'Anglaise",
    "date": "1979-05-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): line:B3: The crop of the instructions paragraph is clean, but both garbled stretches need whole clauses, not a word or two: 'ae a at a ,, a ail' stands for the clause on 'back' and 'returning' as reversal indicators, and '(indi- Cat) s , , f nt)' for '(indicated by the words \"breaks for\"): \"the stake\" (ANTE)'. Re-OCR this line from the crop (or let a person fix it) rather than have it typed here?; meta:note: The notes hold two 'another list' blocks that aren't alternate clue sets: the first is this cryptic's printed answers with their parsing (Antelope (ante + lope) ... Ignorant), and the seco",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 73,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 72,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-05-01-L028b",
+    "issue": "1979-05-01",
+    "scan": "Games-Magazine-May-June-1979-images",
+    "leaf": "28",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1738,7 +5275,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 51,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-05-01b: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1756,6 +5301,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 8,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "3da7cf3587a6",
+   "edition": {
+    "status": "made",
+    "xd_fp": "3da7cf3587a6",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1767,7 +5343,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 52,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-05-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1785,6 +5369,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 30,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "d829b9065d04",
+   "edition": {
+    "status": "made",
+    "xd_fp": "d829b9065d04",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1796,7 +5411,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 53,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-05-01d: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1814,6 +5437,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 31,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "0c9f00119917",
+   "edition": {
+    "status": "made",
+    "xd_fp": "0c9f00119917",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1825,7 +5479,22 @@
    "reason": "packet-stale",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 21,
+   "reviewed": true,
+   "spot_check": false,
    "why": "its proof packet doesn't show its xd: rebuild the packet",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "its proof packet doesn't show its xd: rebuild the packet",
+     "stage": "proof packet",
+     "code": "packet-stale",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -1843,6 +5512,48 @@
      "clue-hygiene",
      "triage-doubt"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise incomplete): its proof packet doesn't show its xd: rebuild the packet",
+   "flags": 13,
+   "settled": {
+    "by": "Reviewer 2",
+    "kind": "owner",
+    "at": "2026-10-27"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "clues with no text: D1 D2",
+     "code": "clue-empty",
+     "stage": "parts",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    }
+   ],
+   "lacks": [
+    "clues-missing"
+   ],
+   "diagnosis": {
+    "stage": "proof packet",
+    "what": "its proof packet doesn't show its xd: rebuild the packet",
+    "code": "packet-stale",
+    "detail": ""
+   },
+   "grade_order": 59,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     1,
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1850,25 +5561,57 @@
    "xdid": "",
    "title": "Warmup Puzzle for New Solvers",
    "date": "1979-07-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): meta:note: The notes hold five 'another list' blocks. Only the fourth belongs to this puzzle: its printed solution explanations (MIGHT, SPOOL, NANCY across; the down ones aren't there). The other four are other puzzles' material (clue fragments, a phobia matching list, another clue list, and song lyrics). Drop those four and route the explanation block to the answer key (the grid is unsolved, with 'no key found')?; ev:byline: There's no Author or Byline, and the only credit in the text is 'Illustrations by Jackie Chwast' (the illustrator). No crop shows the header. Ship without a constructor b",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 74,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "no-author",
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 73,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-07-01-L026",
+    "issue": "1979-07-01",
+    "scan": "Games-Magazine-July-August-1979-images",
+    "leaf": "26",
+    "size": "5x5",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     3
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1876,24 +5619,56 @@
    "xdid": "",
    "title": "Crossword á l'Anglaise",
    "date": "1979-07-01",
-   "status": "held",
-   "reason": "not-ready",
+   "status": "out",
+   "reason": "deferred",
    "rule": "",
    "ships_with": "",
-   "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): line:B2: The crop of the instructions paragraph is clean, and the text step's guesses are wrong: it prints 'poor condition, like \"poor\" and \"stupidly,\" are telltale' and 'N for \"north\" and S for \"south,\" may be used to indicate word parts'. Each fix is a whole clause, too much to type here. Re-OCR this line from the crop (or let a person fix it)?; meta:note: The one 'another list' block in the notes is this cryptic's printed Across answers with their parsing (Enigmas ... Sprayer), not an alternate clue set; the Down answers are absent. Move it to the solution (Solution: printed as text) and no",
-   "said": [
-    {
-     "kind": "ai",
-     "answer": "notready",
-     "at": "2026-10-27",
-     "who": "Claude (AI proof reviewer, claude-opus-5-5)"
-    }
-   ],
+   "queue": "deferred",
+   "group": "",
+   "order": 75,
+   "reviewed": false,
+   "spot_check": false,
+   "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "asks": [],
+   "also": [],
+   "broken": [],
+   "said": [],
    "check": {
     "ok": false,
     "findings": [
      "notes-other-list"
     ]
+   },
+   "grade": "deferred",
+   "grade_why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)",
+   "flags": 0,
+   "settled": null,
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 74,
+   "to_read": false,
+   "stub": {
+    "pid": "games1979-07-01-L026b",
+    "issue": "1979-07-01",
+    "scan": "Games-Magazine-July-August-1979-images",
+    "leaf": "26",
+    "size": "15x15",
+    "kind": "cryptic",
+    "kind_from": "triage: cryptic-no-key",
+    "why": "deferred: a cryptic (triage: cryptic-no-key), out of scope for now (the publication's fixes/scope.json)"
+   },
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     2
+    ],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1905,7 +5680,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 54,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-07-01b: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1923,6 +5706,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 32,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "ad5e857bd3b0",
+   "edition": {
+    "status": "made",
+    "xd_fp": "ad5e857bd3b0",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1934,7 +5748,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 55,
+   "reviewed": false,
+   "spot_check": true,
    "why": "in xd/ as games1979-07-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1952,6 +5774,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 9,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     5
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "3f27dfb6714d",
+   "edition": {
+    "status": "made",
+    "xd_fp": "3f27dfb6714d",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -1963,7 +5816,27 @@
    "reason": "not-ready",
    "rule": "",
    "ships_with": "",
+   "queue": "question",
+   "group": "",
+   "order": 6,
+   "reviewed": false,
+   "spot_check": false,
    "why": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): grid: The printed key uses digits as rebus squares, which is the puzzle's theme ('4-Warned Is 4-Armed'), and the key reading turned them into letters or left them blank: r1c2 is printed 8 (8CROW = ate crow, 8OUT = ate out), read as B; r2c3, r3c9 and r10c19 are printed 2 (GO2THE, O2BINENGLAND, SO2 / 2AMAN, T42), read as Z; the two unsolved squares r2c9 and r10c10 are printed 4 (F4E, T42; LOOKB4ULEAP, ANI4ANI). Set those six squares to the printed digits, re-reading at the key stage?",
+   "asks": [
+    {
+     "who": "Claude (AI proof reviewer, claude-opus-5-5)",
+     "kind": "ai",
+     "at": "2026-10-27",
+     "row": "grid",
+     "group": "",
+     "text": "The printed key uses digits as rebus squares, which is the puzzle's theme ('4-Warned Is 4-Armed'), and the key reading turned them into letters or left them blank: r1c2 is printed 8 (8CROW = ate crow, 8OUT = ate out), read as B; r2c3, r3c9 and r10c19 are printed 2 (GO2THE, O2BINENGLAND, SO2 / 2AMAN, T42), read as Z; the two unsolved squares r2c9 and r10c10 are printed 4 (F4E, T42; LOOKB4ULEAP, ANI4ANI). Set those six squares to the printed digits, re-reading at the key stage?",
+     "suggest": "r1c2=8; r2c3, r3c9, r10c19=2; r2c9, r10c10=4. The real Z's in EOZOIC/ZSA stay"
+    }
+   ],
+   "also": [
+    "2 square(s) unsolved"
+   ],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -1978,6 +5851,52 @@
      "grid-unsolved",
      "triage-doubt"
     ]
+   },
+   "grade": "held",
+   "grade_why": "held whatever its grade (otherwise incomplete): said Not ready by Claude (AI proof reviewer, claude-opus-5-5): grid: The printed key uses digits as rebus squares, which is the puzzle's theme ('4-Warned Is 4-Armed'), and the key reading turned them into letters or left them blank: r1c2 is printed 8 (8CROW = ate crow, 8OUT = ate out), read as B; r2c3, r3c9 and r10c19 are printed 2 (GO2THE, O2BINENGLAND, SO2 / 2AMAN, T42), read as Z; the two unsolved squares r2c9 and r10c10 are printed 4 (F4E, T42; LOOKB4ULEAP, ANI4ANI). Set those six squares to the printed digits, re-reading at the key stage?",
+   "flags": 3,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "grid",
+     "text": "The printed key uses digits as rebus squares, which is the puzzle's theme ('4-Warned Is 4-Armed'), and the key reading turned them into letters or left them blank: r1c2 is printed 8 (8CROW = ate crow, 8OUT = ate out), read as B; r2c3, r3c9 and r10c19 are printed 2 (GO2THE, O2BINENGLAND, SO2 / 2AMAN, T42), read as Z; the two unsolved squares r2c9 and r10c10 are printed 4 (F4E, T42; LOOKB4ULEAP, ANI4ANI). Set those six squares to the printed digits, re-reading at the key stage? Suggest: r1c2=8; r2c3, r3c9, r10c19=2; r2c9, r10c10=4. The real Z's in EOZOIC/ZSA stay",
+     "code": "ai-question",
+     "from": "Claude (AI proof reviewer, claude-opus-5-5)"
+    }
+   ],
+   "gaps": [
+    {
+     "what": "2 square(s) unsolved",
+     "code": "grid-unsolved",
+     "stage": "key reading",
+     "detail": "",
+     "row": "grid",
+     "sub": "unsolved-squares"
+    }
+   ],
+   "lacks": [
+    "unsolved-squares"
+   ],
+   "diagnosis": {
+    "stage": "proof review",
+    "what": "said Not ready by Claude (AI proof reviewer, claude-opus-5-5): grid: The printed key uses digits as rebus squares, which is the puzzle's theme ('4-Warned Is 4-Armed'), and the key reading turned them into letters or left them blank: r1c2 is printed 8 (8CROW = ate crow, 8OUT = ate out), read as B; r2c3, r3c9 and r10c19 are printed 2 (GO2THE, O2BINENGLAND, SO2 / 2AMAN, T42), read as Z; the two unsolved squares r2c9 and r10c10 are printed 4 (F4E, T42; LOOKB4ULEAP, ANI4ANI). Set those six squares to the printed digits, re-reading at the key stage?",
+    "code": "ai-not-ready",
+    "detail": ""
+   },
+   "grade_order": 60,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3,
+     6
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -1989,7 +5908,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 56,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-09-01b: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -2007,6 +5934,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 10,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "37006c18e3fd",
+   "edition": {
+    "status": "made",
+    "xd_fp": "37006c18e3fd",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -2018,7 +5976,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 57,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-09-01c: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -2036,6 +6002,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "clean",
+   "grade_why": "the ship check passed and nothing was flagged",
+   "flags": 0,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 11,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "d434da1c49e9",
+   "edition": {
+    "status": "made",
+    "xd_fp": "d434da1c49e9",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -2047,7 +6044,22 @@
    "reason": "incomplete",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "broken",
+   "group": "",
+   "order": 22,
+   "reviewed": true,
+   "spot_check": false,
    "why": "Ready, but incomplete: clues with no text: A148 A149 A150 D13 D14 D15 D16 D17",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "clues with no text: A148 A149 A150 D13 D14 D15 D16 D17",
+     "stage": "parts",
+     "code": "incomplete",
+     "detail": ""
+    }
+   ],
    "said": [
     {
      "kind": "owner",
@@ -2063,6 +6075,45 @@
      "clue-hygiene",
      "triage-doubt"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: clues with no text: A148 A149 A150 D13 D14 D15 D16 D17",
+   "flags": 4,
+   "settled": {
+    "by": "Reviewer 2",
+    "kind": "owner",
+    "at": "2026-10-27"
+   },
+   "doubts": [],
+   "gaps": [
+    {
+     "what": "clues with no text: A148 A149 A150 D13 D14 D15 D16 D17",
+     "code": "clue-empty",
+     "stage": "parts",
+     "detail": "",
+     "row": "",
+     "sub": "clues-missing"
+    }
+   ],
+   "lacks": [
+    "clues-missing"
+   ],
+   "diagnosis": null,
+   "grade_order": 43,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     6,
+     10,
+     13
+    ],
+    "edits": "applied",
+    "fixed": [
+     7,
+     11
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -2074,7 +6125,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 58,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-11-01: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "ai",
@@ -2092,6 +6151,37 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "2 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-22)",
+   "flags": 2,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-22"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 33,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "5435202161d4",
+   "edition": {
+    "status": "made",
+    "xd_fp": "5435202161d4",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -2103,7 +6193,15 @@
    "reason": "",
    "rule": "ai",
    "ships_with": "both",
+   "queue": "shipped",
+   "group": "",
+   "order": 59,
+   "reviewed": false,
+   "spot_check": false,
    "why": "in xd/ as games1979-11-01b: the AI proof reviewer's Ready and the ship check passes (ai_ready: both), no Not ready",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "check",
@@ -2121,6 +6219,40 @@
    "check": {
     "ok": true,
     "findings": []
+   },
+   "review": "All seven clue items match their crops and the whole printed key matches the grid; nothing to change.; an AI's Ready; no person's review; by the AI proof reviewer's Ready and the ship check passes",
+   "grade": "reviewed",
+   "grade_why": "1 flag(s) raised by the checks, settled by Claude (AI proof reviewer, claude-opus-5-5) (2026-10-27)",
+   "flags": 1,
+   "settled": {
+    "by": "Claude (AI proof reviewer, claude-opus-5-5)",
+    "kind": "ai",
+    "at": "2026-10-27"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 34,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [
+     3
+    ],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "21c59f7dfd50",
+   "edition": {
+    "status": "made",
+    "xd_fp": "f7b16ae226a3",
+    "held": [],
+    "corrections": 0
    }
   },
   {
@@ -2132,13 +6264,87 @@
    "reason": "needs-work",
    "rule": "",
    "ships_with": "",
+   "queue": "broken",
+   "group": "",
+   "order": 23,
+   "reviewed": false,
+   "spot_check": false,
    "why": "needs work: key-missing; no person has said Ready",
+   "asks": [],
+   "also": [],
+   "broken": [
+    {
+     "what": "the answer key",
+     "stage": "assembly",
+     "code": "key-missing",
+     "detail": ""
+    }
+   ],
    "said": [],
    "check": {
     "ok": false,
     "findings": [
      "grid-unsolved"
     ]
+   },
+   "grade": "incomplete",
+   "grade_why": "not whole: 350 square(s) unsolved; the answer key",
+   "flags": 3,
+   "settled": null,
+   "doubts": [
+    {
+     "row": "clue:A73",
+     "text": "the printed A73 clue, to confirm the blank and quotes",
+     "code": "request-crop",
+     "from": "triage"
+    },
+    {
+     "row": "clue:A73",
+     "text": "A73: 'Kilroy was is likely '\"Kilroy was ___\"' (a blank and closing quote); not shown on the sheet, left as read",
+     "code": "unsure-unseen",
+     "from": "triage"
+    },
+    {
+     "row": "clue:A47",
+     "text": "A47: the clue as printed reads 'For Pete's ___!' with the blank on the next line",
+     "code": "unsure",
+     "from": "triage"
+    }
+   ],
+   "gaps": [
+    {
+     "what": "350 square(s) unsolved",
+     "code": "grid-unsolved",
+     "stage": "key reading",
+     "detail": "",
+     "row": "grid",
+     "sub": "unsolved-squares"
+    },
+    {
+     "what": "the answer key",
+     "code": "key-missing",
+     "stage": "assembly",
+     "detail": "",
+     "row": "grid",
+     "sub": "no-key"
+    }
+   ],
+   "lacks": [
+    "no-key",
+    "unsolved-squares"
+   ],
+   "diagnosis": null,
+   "grade_order": 44,
+   "to_read": false,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     1,
+     2
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    }
   },
   {
@@ -2150,7 +6356,15 @@
    "reason": "",
    "rule": "owner",
    "ships_with": "off",
+   "queue": "shipped",
+   "group": "",
+   "order": 60,
+   "reviewed": true,
+   "spot_check": false,
    "why": "in xd/ as games1979-11-01c: Ready by Reviewer 2",
+   "asks": [],
+   "also": [],
+   "broken": [],
    "said": [
     {
      "kind": "owner",
@@ -2166,7 +6380,44 @@
      "no-author",
      "triage-doubt"
     ]
+   },
+   "review": "the owner's Ready; by Reviewer 2",
+   "grade": "reviewed",
+   "grade_why": "7 flag(s) raised by the checks, settled by Reviewer 2 (2026-10-27)",
+   "flags": 7,
+   "settled": {
+    "by": "Reviewer 2",
+    "kind": "owner",
+    "at": "2026-10-27"
+   },
+   "doubts": [],
+   "gaps": [],
+   "lacks": [],
+   "diagnosis": null,
+   "grade_order": 35,
+   "to_read": true,
+   "printed": {
+    "head": "Printed with puzzle:",
+    "lines": [],
+    "edits": "applied",
+    "fixed": [
+     4
+    ],
+    "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
+   },
+   "as_shipped": "80d6e2807010",
+   "edition": {
+    "status": "made",
+    "xd_fp": "80d6e2807010",
+    "held": [],
+    "corrections": 0
    }
   }
- ]
+ ],
+ "edition_published": {
+  "published": true,
+  "at": "2026-12-01T23:50:06.503+00:00",
+  "by": "the owner"
+ },
+ "editions_published": 37
 }
