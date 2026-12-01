@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-01T02:17:54+00:00",
+ "at": "2026-12-01T15:42:58+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 72,
@@ -3803,7 +3803,7 @@
   {
    "pid": "games1980-11-01-L072",
    "xdid": "games1980-11-01d",
-   "title": "",
+   "title": "Bits & Pieces",
    "date": "1980-11-01",
    "status": "shipped",
    "reason": "",
@@ -3829,28 +3829,18 @@
    "check": {
     "ok": false,
     "findings": [
-     "no-title",
-     "no-author",
-     "clue-hygiene",
-     "triage-doubt"
+     "clue-hygiene"
     ]
    },
    "review": "shipped by its grade; no person's review; by its grade (doubts)",
    "grade": "doubts",
-   "grade_why": "2 open doubt(s): the AI reviewer's doubts",
+   "grade_why": "1 open doubt(s): the AI reviewer's doubts",
    "flags": 8,
    "settled": null,
    "doubts": [
     {
-     "row": "ev:title",
-     "text": "No Title header: the Hard clues here are headed 'Hard Clues (cont'd)', so the puzzle's title (and feature heading) is printed on the page before (leaf 70), which no part was linked from. Find the heading on that page? Suggest: link the heading from leaf 70",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "header"
-    },
-    {
-     "row": "ev:byline",
-     "text": "No Author/Byline header, for the same reason as the title: the heading with the byline is on the page where the Hard clues begin, not on this one. Find it with the title? Suggest: link the byline from leaf 70",
+     "row": "line:B3",
+     "text": "The crop shows the banner 'The World's Most Ornery Crossword', then 'Bits & Pieces', 'By Henry Hook', 'Hard Clues ***'. Title and Byline are right, but the Feature header holds the whole combined line. Should Feature be just 'The World's Most Ornery Crossword' (the title, byline and the 'Hard Clues ***' set heading dropped from it)? Suggest: Feature: The World's Most Ornery Crossword",
      "code": "ai-question",
      "from": "Claude (AI proof reviewer, claude-opus-5-5)",
      "kind": "header"
@@ -3864,16 +3854,19 @@
    "printed": {
     "head": "Printed with puzzle:",
     "lines": [
-     1
+     1,
+     4
     ],
     "edits": "applied",
-    "fixed": [],
+    "fixed": [
+     3
+    ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "f5761dfdfcb1",
+   "as_shipped": "2b20a319b8e6",
    "edition": {
     "status": "made",
-    "xd_fp": "f5761dfdfcb1",
+    "xd_fp": "2b20a319b8e6",
     "held": [],
     "corrections": 0
    }
