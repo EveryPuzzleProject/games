@@ -19,7 +19,7 @@
   "typed_clues": "people",
   "ship_grades": []
  },
- "at": "2026-12-01T23:50:23+00:00",
+ "at": "2026-12-02T15:12:39+00:00",
  "counts": {
   "puzzles": 76,
   "shipped": 37,
@@ -1070,6 +1070,20 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "37a3bfa9e22f",
+   "gxd": {
+    "outcome": "held",
+    "level": "held",
+    "findings": [
+     {
+      "code": "no-title",
+      "level": "held",
+      "says": "no Title: the paper printed none, and gxd's files need one",
+      "where": "header:Title",
+      "row": "ev:title"
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "37a3bfa9e22f",
@@ -6418,6 +6432,27 @@
   "published": true,
   "at": "2026-12-01T23:50:06.503+00:00",
   "by": "the owner"
+ },
+ "gxd_import": {
+  "made": "2026-12-02T15:11:19Z",
+  "by": "gxd-downloader epp --dry-run",
+  "repo": "EveryPuzzleProject/games",
+  "commit": "22a625e38b202acc2eb41623ed97af61f9c6aac4",
+  "counts": {
+   "published": 110,
+   "due": 110,
+   "converted": 104,
+   "held": 6,
+   "error": 0
+  },
+  "lint": {
+   "tool": "xdlint",
+   "version": "0.1.1"
+  },
+  "policy": [],
+  "listed": 1,
+  "elsewhere": 11,
+  "stale": 0
  },
  "editions_published": 37
 }
