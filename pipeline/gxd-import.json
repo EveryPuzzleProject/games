@@ -1,19 +1,25 @@
 {
  "format": "gxd-import-findings/1",
- "made": "2026-12-02T13:19:09Z",
+ "made": "2026-12-02T14:38:12Z",
  "by": "gxd-downloader epp --dry-run",
  "pubid": "games",
  "repo": "EveryPuzzleProject/games",
  "commit": "22a625e38b202acc2eb41623ed97af61f9c6aac4",
  "counts": {
   "published": 110,
+  "due": 110,
   "converted": 104,
   "held": 6,
   "error": 0
  },
+ "lint": {
+  "tool": "xdlint",
+  "version": "0.1.1"
+ },
  "puzzles": [
   {
    "xdid": "games1977-09-01g",
+   "gxd_xdid": "",
    "outcome": "held",
    "findings": [
     {
@@ -26,6 +32,7 @@
   },
   {
    "xdid": "games1980-03-01c",
+   "gxd_xdid": "games1980-03-01c",
    "outcome": "converted",
    "findings": [
     {
@@ -38,6 +45,7 @@
   },
   {
    "xdid": "games1980-03-01d",
+   "gxd_xdid": "",
    "outcome": "held",
    "findings": [
     {
@@ -50,6 +58,7 @@
   },
   {
    "xdid": "games1980-05-01g",
+   "gxd_xdid": "games1980-05-01e",
    "outcome": "converted",
    "findings": [
     {
@@ -62,6 +71,7 @@
   },
   {
    "xdid": "games1980-11-01",
+   "gxd_xdid": "",
    "outcome": "held",
    "findings": [
     {
@@ -74,6 +84,7 @@
   },
   {
    "xdid": "games1981-03-01",
+   "gxd_xdid": "games1981-03-01",
    "outcome": "converted",
    "findings": [
     {
@@ -86,6 +97,7 @@
   },
   {
    "xdid": "games1982-01-01d",
+   "gxd_xdid": "games1982-01-01d",
    "outcome": "converted",
    "findings": [
     {
@@ -98,6 +110,7 @@
   },
   {
    "xdid": "games1982-03-01b",
+   "gxd_xdid": "games1982-03-01b",
    "outcome": "converted",
    "findings": [
     {
@@ -110,6 +123,7 @@
   },
   {
    "xdid": "games1982-03-01d",
+   "gxd_xdid": "",
    "outcome": "held",
    "findings": [
     {
@@ -122,6 +136,7 @@
   },
   {
    "xdid": "games1982-05-01e",
+   "gxd_xdid": "",
    "outcome": "held",
    "findings": [
     {
@@ -134,6 +149,7 @@
   },
   {
    "xdid": "games1982-09-01",
+   "gxd_xdid": "",
    "outcome": "held",
    "findings": [
     {
@@ -146,6 +162,7 @@
   },
   {
    "xdid": "games1982-12-01d",
+   "gxd_xdid": "games1982-12-01c",
    "outcome": "converted",
    "findings": [
     {
@@ -157,53 +174,5 @@
    ]
   }
  ],
- "policy": [
-  {
-   "code": "GX008",
-   "says": "41 letter suffixes out of gxd's order (gxd-check GX008, a warning): gxd gives the next free letter, and the plain id to the first puzzle; these keep EPP's letters, which follow each puzzle's place in the issue and so have gaps. 11 issues have no plain id (games1977-09-01, games1978-11-01, games1979-05-01, games1979-07-01, games1979-09-01, games1980-07-01, games1980-11-01, games1981-05-01, games1981-11-01, games1982-09-01, games1982-11-01). Keep EPP's ids, or re-letter on import or on EPP's side.",
-   "xdids": [
-    "games1977-09-01e",
-    "games1977-09-01f",
-    "games1977-11-01d",
-    "games1977-11-01e",
-    "games1978-03-01c",
-    "games1978-03-01d",
-    "games1978-05-01c",
-    "games1978-09-01c",
-    "games1978-11-01b",
-    "games1979-03-01c",
-    "games1979-03-01d",
-    "games1979-05-01b",
-    "games1979-07-01b",
-    "games1979-09-01b",
-    "games1980-05-01c",
-    "games1980-05-01e",
-    "games1980-05-01f",
-    "games1980-05-01g",
-    "games1980-07-01b",
-    "games1980-07-01e",
-    "games1980-07-01f",
-    "games1980-11-01c",
-    "games1980-11-01d",
-    "games1981-01-01c",
-    "games1981-01-01d",
-    "games1981-01-01f",
-    "games1981-03-01c",
-    "games1981-03-01d",
-    "games1981-05-01b",
-    "games1981-05-01h",
-    "games1981-09-01e",
-    "games1981-11-01b",
-    "games1981-11-01e",
-    "games1982-01-01f",
-    "games1982-07-01d",
-    "games1982-07-01e",
-    "games1982-09-01b",
-    "games1982-09-01e",
-    "games1982-11-01c",
-    "games1982-11-01d",
-    "games1982-12-01d"
-   ]
-  }
- ]
+ "policy": []
 }
