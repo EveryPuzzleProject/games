@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-03T19:14:39+00:00",
+ "at": "2026-12-03T22:36:59+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 66,
@@ -3828,7 +3828,7 @@
      {
       "code": "byline-form",
       "level": "warning",
-      "says": "the Byline “Illustrated Crossword * by Jack Luzzatto” carries more than the credit",
+      "says": "the Byline “Illustrated Crossword * by Jack Luzzatto” carries marks",
       "where": "header:Byline",
       "row": "ev:byline"
      }
@@ -10282,6 +10282,19 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "dff5c36a96d7",
+   "edcheck": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "clues-in-notes",
+      "level": "warning",
+      "says": "1 line(s) of the notes read as clues run together, the first: “majesté 47 Aggregate Answer Drawer, page 88 48 Boot part 49 German pronouns”",
+      "where": "header:Notes",
+      "row": "notes"
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "dff5c36a96d7",
@@ -12410,15 +12423,15 @@
   "stale": 7
  },
  "edition_check": {
-  "made": "2026-12-03T19:13:49Z",
+  "made": "2026-12-03T22:36:51Z",
   "by": "blitz edition-check",
-  "commit": "dfea21ba63c41888aa88673174df4abf7db5da2e",
+  "commit": "1c830312ab9ce9ddbe7937bbaa294a1f59375afe",
   "counts": {
    "published": 100,
    "checked": 100,
-   "clean": 61,
+   "clean": 59,
    "error": 1,
-   "warning": 38,
+   "warning": 40,
    "skipped": 0
   },
   "checks": [
@@ -12432,14 +12445,14 @@
    {
     "code": "not-letters",
     "level": "warning",
-    "looks_for": "squares that are not letters, with no Rebus header to say what they are",
+    "looks_for": "squares that are not letters, which no Rebus header explains",
     "ran": true,
     "found": 1
    },
    {
     "code": "numbering",
     "level": "error",
-    "looks_for": "clue numbers that don't fit the grid: an answer with no clue, a clue with no answer, a number twice",
+    "looks_for": "clue numbers that don't fit the grid: an answer with no clue, a clue with no answer, a number twice, a line among the clues that is not a clue",
     "ran": true,
     "found": 0
    },
@@ -12500,6 +12513,13 @@
     "found": 0
    },
    {
+    "code": "clues-in-notes",
+    "level": "warning",
+    "looks_for": "a line of the notes that reads as clues run together",
+    "ran": true,
+    "found": 1
+   },
+   {
     "code": "no-title",
     "level": "error",
     "looks_for": "no Title",
@@ -12523,9 +12543,9 @@
    {
     "code": "author-form",
     "level": "warning",
-    "looks_for": "an Author that is more than a name, or initials only",
+    "looks_for": "an Author that is more than a name, initials only, or all in capitals",
     "ran": true,
-    "found": 5
+    "found": 9
    },
    {
     "code": "author-variant",
@@ -12537,7 +12557,7 @@
    {
     "code": "byline-form",
     "level": "warning",
-    "looks_for": "a Byline that carries more than the credit",
+    "looks_for": "a Byline that carries marks, or opens as few of the publication's do",
     "ran": true,
     "found": 1
    }
@@ -12545,7 +12565,9 @@
   "answers": {
    "gxd_commit": "90bf62f68ef0f5b1bc3af9948c03443e423b2692",
    "made": "2026-12-03T19:13:20Z",
-   "puzzles": 171803
+   "puzzles": 171803,
+   "exclude": "games",
+   "sha256": "f5d312245521872a00cf02c44ae317984b038065afc126f2260e13e1b28b3acf"
   },
   "policy": [
    {
@@ -12579,8 +12601,8 @@
     ]
    }
   ],
-  "listed": 29,
-  "elsewhere": 10,
+  "listed": 30,
+  "elsewhere": 11,
   "stale": 0
  },
  "editions_published": 66
