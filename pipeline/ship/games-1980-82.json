@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-03T02:21:27+00:00",
+ "at": "2026-12-03T02:31:38+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 70,
@@ -52,8 +52,8 @@
   "grades": {
    "clean": 10,
    "reviewed": 18,
-   "doubts": 8,
-   "incomplete": 34,
+   "doubts": 9,
+   "incomplete": 33,
    "held": 17,
    "deferred": 32,
    "not-a-crossword": 6
@@ -61,16 +61,16 @@
   "grade_ships": {
    "clean": 10,
    "reviewed": 18,
-   "doubts": 8,
-   "incomplete": 34,
+   "doubts": 9,
+   "incomplete": 33,
    "held": 0,
    "deferred": 0,
    "not-a-crossword": 0
   },
   "incomplete": {
    "clues-missing": {
-    "first": 14,
-    "any": 17
+    "first": 13,
+    "any": 16
    },
    "part-missing": {
     "first": 10,
@@ -142,7 +142,7 @@
   "pool": {
    "clean": 10,
    "reviewed": 18,
-   "doubts": 8
+   "doubts": 9
   },
   "picked": {
    "clean": [
@@ -171,6 +171,7 @@
    ],
    "doubts": [
     "games1980-03-01-L054",
+    "games1980-05-01-L046",
     "games1980-11-01-L072",
     "games1981-01-01-L030",
     "games1981-01-01-L033",
@@ -211,6 +212,7 @@
   "games1982-10-01-L030b",
   "games1982-12-01-L038",
   "games1980-03-01-L054",
+  "games1980-05-01-L046",
   "games1980-11-01-L072",
   "games1981-01-01-L030",
   "games1981-01-01-L033",
@@ -220,7 +222,6 @@
   "games1982-09-01-L050",
   "games1980-01-01-L044",
   "games1980-03-01-L032",
-  "games1980-05-01-L046",
   "games1980-05-01-L048",
   "games1980-07-01-L046",
   "games1980-07-01-L052",
@@ -358,10 +359,9 @@
    "kind": "gap",
    "stage": "parts",
    "means": "clues with no text (the ship check)",
-   "puzzles": 19,
+   "puzzles": 18,
    "pids": [
     "games1980-03-01-L032",
-    "games1980-05-01-L046",
     "games1980-05-01-L048",
     "games1980-07-01-L005",
     "games1980-07-01-L052",
@@ -667,16 +667,6 @@
    "puzzles": 1,
    "pids": [
     "games1981-07-01-L044"
-   ]
-  },
-  {
-   "code": "clues-unread",
-   "kind": "doubt",
-   "stage": "",
-   "means": "clues still without text after the text step (more than 2: a block, not ready)",
-   "puzzles": 1,
-   "pids": [
-    "games1980-05-01-L046"
    ]
   },
   {
@@ -1036,7 +1026,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 36,
+   "grade_order": 37,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -1261,7 +1251,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 37,
+   "grade_order": 38,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -2291,7 +2281,7 @@
    "order": 28,
    "reviewed": false,
    "spot_check": false,
-   "why": "in xd/ as games1980-05-01f: graded incomplete: ships by its grade (ship_grades), with no person's Ready, no Not ready; ships incomplete, by its grade: clues with no text: D14",
+   "why": "in xd/ as games1980-05-01f: graded doubts: ships by its grade (ship_grades), with no person's Ready, no Not ready",
    "asks": [],
    "also": [],
    "broken": [],
@@ -2305,24 +2295,15 @@
     }
    ],
    "check": {
-    "ok": false,
-    "findings": [
-     "clue-empty",
-     "triage-doubt"
-    ]
+    "ok": true,
+    "findings": []
    },
-   "review": "shipped by its grade; no person's review; by its grade (incomplete)",
-   "grade": "incomplete",
-   "grade_why": "not whole: clues with no text: D14",
-   "flags": 3,
+   "review": "shipped by its grade; no person's review; by its grade (doubts)",
+   "grade": "doubts",
+   "grade_why": "2 open doubt(s): flagged by the checks, and no review has settled them",
+   "flags": 2,
    "settled": null,
    "doubts": [
-    {
-     "row": "clue:D14",
-     "text": "D14",
-     "code": "clues-unread",
-     "from": "triage"
-    },
     {
      "row": "clue:D14^Easy",
      "rows": [
@@ -2340,22 +2321,11 @@
      "from": "triage"
     }
    ],
-   "gaps": [
-    {
-     "what": "clues with no text: D14",
-     "code": "clue-empty",
-     "stage": "parts",
-     "detail": "",
-     "row": "clue:D14",
-     "sub": "clues-missing"
-    }
-   ],
-   "lacks": [
-    "clues-missing"
-   ],
+   "gaps": [],
+   "lacks": [],
    "diagnosis": null,
-   "grade_order": 38,
-   "to_read": false,
+   "grade_order": 29,
+   "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
     "lines": [
@@ -2370,10 +2340,10 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "497473c5849e",
+   "as_shipped": "071284b92287",
    "edition": {
     "status": "made",
-    "xd_fp": "e38335471028",
+    "xd_fp": "7e7a0a2f2f27",
     "held": [],
     "corrections": 0
    }
@@ -3980,7 +3950,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 29,
+   "grade_order": 30,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -4109,7 +4079,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 30,
+   "grade_order": 31,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -4200,7 +4170,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 31,
+   "grade_order": 32,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -5821,7 +5791,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 32,
+   "grade_order": 33,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -8769,7 +8739,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 33,
+   "grade_order": 34,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -9009,7 +8979,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 34,
+   "grade_order": 35,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -9892,7 +9862,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 35,
+   "grade_order": 36,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
