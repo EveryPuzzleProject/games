@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-03T01:30:42+00:00",
+ "at": "2026-12-03T01:58:35+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 71,
@@ -74,7 +74,7 @@
    },
    "part-missing": {
     "first": 10,
-    "any": 31
+    "any": 30
    },
    "no-key": {
     "first": 6,
@@ -261,7 +261,7 @@
    "kind": "doubt",
    "stage": "",
    "means": "the AI proof reviewer's own question, left open",
-   "puzzles": 45,
+   "puzzles": 44,
    "pids": [
     "games1980-01-01-L044",
     "games1980-03-01-L050",
@@ -296,7 +296,6 @@
     "games1982-01-01-L048",
     "games1982-01-01-L054",
     "games1982-03-01-L036",
-    "games1982-03-01-L052",
     "games1982-05-01-L044",
     "games1982-05-01-L046c",
     "games1982-07-01-L046b",
@@ -315,7 +314,7 @@
    "kind": "gap",
    "stage": "",
    "means": "an AI reviewer says a part is missing or was never read",
-   "puzzles": 41,
+   "puzzles": 40,
    "pids": [
     "games1980-01-01-L044",
     "games1980-03-01-L032",
@@ -344,7 +343,6 @@
     "games1982-01-01-L048",
     "games1982-01-01-L054",
     "games1982-03-01-L036",
-    "games1982-03-01-L052",
     "games1982-05-01-L034",
     "games1982-07-01-L044",
     "games1982-07-01-L046b",
@@ -483,7 +481,7 @@
    "kind": "gap",
    "stage": "assembly",
    "means": "verdict: something is missing from the packet",
-   "puzzles": 9,
+   "puzzles": 8,
    "pids": [
     "games1980-05-01-L048",
     "games1980-07-01-L052",
@@ -491,7 +489,6 @@
     "games1981-11-01-L064",
     "games1982-01-01-L048",
     "games1982-01-01-L054",
-    "games1982-03-01-L052",
     "games1982-07-01-L052",
     "games1982-11-01-L044"
    ]
@@ -615,6 +612,28 @@
    ]
   },
   {
+   "code": "unsure",
+   "kind": "doubt",
+   "stage": "",
+   "means": "items the text step was unsure of",
+   "puzzles": 2,
+   "pids": [
+    "games1981-01-01-L042",
+    "games1982-03-01-L052"
+   ]
+  },
+  {
+   "code": "unsure-unseen",
+   "kind": "doubt",
+   "stage": "",
+   "means": "items the text step changed or kept without seeing them (no crop, not on the sheet)",
+   "puzzles": 2,
+   "pids": [
+    "games1980-03-01-L054",
+    "games1982-03-01-L052"
+   ]
+  },
+  {
    "code": "key-digits",
    "kind": "held",
    "stage": "key reading",
@@ -672,26 +691,6 @@
    "puzzles": 1,
    "pids": [
     "games1981-01-01-L042"
-   ]
-  },
-  {
-   "code": "unsure",
-   "kind": "doubt",
-   "stage": "",
-   "means": "items the text step was unsure of",
-   "puzzles": 1,
-   "pids": [
-    "games1981-01-01-L042"
-   ]
-  },
-  {
-   "code": "unsure-unseen",
-   "kind": "doubt",
-   "stage": "",
-   "means": "items the text step changed or kept without seeing them (no crop, not on the sheet)",
-   "puzzles": 1,
-   "pids": [
-    "games1980-03-01-L054"
    ]
   }
  ],
@@ -8374,7 +8373,7 @@
   {
    "pid": "games1982-03-01-L052",
    "xdid": "games1982-03-01d",
-   "title": "",
+   "title": "Qualifying Puzzle ★★★",
    "date": "1982-03-01",
    "status": "shipped",
    "reason": "",
@@ -8394,38 +8393,33 @@
      "kind": "ai",
      "answer": "notready",
      "at": "2026-12-01",
+     "stale": true,
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
     }
    ],
    "check": {
     "ok": false,
     "findings": [
-     "no-title",
-     "no-author",
-     "grid-unsolved",
-     "clue-hygiene",
-     "triage-doubt"
+     "grid-unsolved"
     ]
    },
    "review": "shipped by its grade; no person's review; by its grade (incomplete)",
    "grade": "incomplete",
-   "grade_why": "not whole: 536 square(s) unsolved; the answer key; a part the text step found missing; The answer key was not found (searched this issue's answer pages and the next issue; the puzzle itself says 'Answer in the July/August issue'), so all 536 squares are unsolved. Locate the key in the July/August 1982 issue?",
-   "flags": 5,
+   "grade_why": "not whole: 536 square(s) unsolved; the answer key",
+   "flags": 2,
    "settled": null,
    "doubts": [
     {
-     "row": "ev:title",
-     "text": "No title was read and no crop shows the puzzle's heading; the only printed line found is the answer notice. Is there a printed title (or confirm none)? Suggest: check the heading of the grid page (n52) and record a title or 'none printed'",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "header"
+     "row": "clue:D157",
+     "text": "D157: 'Alway' has no crop; may be a cut-off reading (e.g. 'Always'), left as read",
+     "code": "unsure-unseen",
+     "from": "triage"
     },
     {
-     "row": "ev:byline",
-     "text": "No byline was read and no crop shows one. Is a constructor printed with this puzzle (or confirm none)? Suggest: check the grid page (n52) and record a byline or 'none printed'",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "header"
+     "row": "line:B8",
+     "text": "L8: 'Qualifying Puzzle' is the contest's label rather than a distinct name, but no other title line is printed; kept as Title",
+     "code": "unsure",
+     "from": "triage"
     }
    ],
    "gaps": [
@@ -8444,28 +8438,11 @@
      "detail": "searched the issue's own pieces and answer pages, the next issue: nothing fits; asked for: a page (look)",
      "row": "grid",
      "sub": "no-key"
-    },
-    {
-     "what": "a part the text step found missing",
-     "code": "verdict-missing",
-     "stage": "assembly",
-     "detail": "",
-     "row": "",
-     "sub": "part-missing"
-    },
-    {
-     "what": "The answer key was not found (searched this issue's answer pages and the next issue; the puzzle itself says 'Answer in the July/August issue'), so all 536 squares are unsolved. Locate the key in the July/August 1982 issue?",
-     "code": "ai-missing",
-     "stage": "",
-     "detail": "Claude (AI proof reviewer, claude-opus-5-5); suggest: find the key page in the July/August 1982 issue and re-run harvest for it",
-     "row": "grid",
-     "sub": "part-missing"
     }
    ],
    "lacks": [
     "no-key",
-    "unsolved-squares",
-    "part-missing"
+    "unsolved-squares"
    ],
    "diagnosis": null,
    "grade_order": 62,
@@ -8476,10 +8453,13 @@
      1
     ],
     "edits": "applied",
-    "fixed": [],
+    "fixed": [
+     8,
+     9
+    ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "c561aae9bd21",
+   "as_shipped": "fbb4f6e7464b",
    "gxd": {
     "outcome": "held",
     "level": "held",
@@ -8492,11 +8472,11 @@
       "row": "ev:title"
      }
     ],
-    "stale": false
+    "stale": true
    },
    "edition": {
     "status": "made",
-    "xd_fp": "c561aae9bd21",
+    "xd_fp": "fbb4f6e7464b",
     "held": [],
     "corrections": 0
    }
@@ -11971,7 +11951,7 @@
   "policy": [],
   "listed": 9,
   "elsewhere": 3,
-  "stale": 2
+  "stale": 3
  },
  "editions_published": 71
 }
