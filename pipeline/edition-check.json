@@ -1,0 +1,823 @@
+{
+ "format": "edition-check/1",
+ "made": "2026-12-03T19:13:49Z",
+ "by": "blitz edition-check",
+ "pubid": "games",
+ "commit": "dfea21ba63c41888aa88673174df4abf7db5da2e",
+ "counts": {
+  "published": 100,
+  "checked": 100,
+  "clean": 61,
+  "error": 1,
+  "warning": 38,
+  "skipped": 0
+ },
+ "checks": [
+  {
+   "code": "unknown-squares",
+   "level": "error",
+   "looks_for": "squares still unknown in a grid whose answer key was matched",
+   "ran": true,
+   "found": 0
+  },
+  {
+   "code": "not-letters",
+   "level": "warning",
+   "looks_for": "squares that are not letters, with no Rebus header to say what they are",
+   "ran": true,
+   "found": 1
+  },
+  {
+   "code": "numbering",
+   "level": "error",
+   "looks_for": "clue numbers that don't fit the grid: an answer with no clue, a clue with no answer, a number twice",
+   "ran": true,
+   "found": 0
+  },
+  {
+   "code": "answer-differs",
+   "level": "error",
+   "looks_for": "a clue's answer that is not the grid's",
+   "ran": true,
+   "found": 0
+  },
+  {
+   "code": "short-answers",
+   "level": "warning",
+   "looks_for": "answers under three letters",
+   "ran": true,
+   "found": 1
+  },
+  {
+   "code": "asymmetric",
+   "level": "warning",
+   "looks_for": "black squares that are not symmetric",
+   "ran": true,
+   "found": 1
+  },
+  {
+   "code": "no-clue-text",
+   "level": "warning",
+   "looks_for": "clues with no text",
+   "ran": true,
+   "found": 14
+  },
+  {
+   "code": "odd-clue",
+   "level": "warning",
+   "looks_for": "a clue that is one or two characters, or has characters a printed clue rarely has",
+   "ran": true,
+   "found": 8
+  },
+  {
+   "code": "unseen-answers",
+   "level": "warning",
+   "looks_for": "2 or more answers of 6 letters or fewer that no puzzle in gxd has",
+   "ran": true,
+   "found": 11
+  },
+  {
+   "code": "garbled-notes",
+   "level": "warning",
+   "looks_for": "a line of the notes that reads as broken OCR",
+   "ran": true,
+   "found": 9
+  },
+  {
+   "code": "notes-twice",
+   "level": "warning",
+   "looks_for": "a line of the notes that is there twice",
+   "ran": true,
+   "found": 0
+  },
+  {
+   "code": "no-title",
+   "level": "error",
+   "looks_for": "no Title",
+   "ran": true,
+   "found": 1
+  },
+  {
+   "code": "title-form",
+   "level": "warning",
+   "looks_for": "a Title that ends in marks or carries a byline",
+   "ran": true,
+   "found": 1
+  },
+  {
+   "code": "no-author",
+   "level": "warning",
+   "looks_for": "no Author",
+   "ran": true,
+   "found": 0
+  },
+  {
+   "code": "author-form",
+   "level": "warning",
+   "looks_for": "an Author that is more than a name, or initials only",
+   "ran": true,
+   "found": 5
+  },
+  {
+   "code": "author-variant",
+   "level": "warning",
+   "looks_for": "an Author spelled another way on more of the publication's puzzles",
+   "ran": true,
+   "found": 6
+  },
+  {
+   "code": "byline-form",
+   "level": "warning",
+   "looks_for": "a Byline that carries more than the credit",
+   "ran": true,
+   "found": 1
+  }
+ ],
+ "answers": {
+  "gxd_commit": "90bf62f68ef0f5b1bc3af9948c03443e423b2692",
+  "made": "2026-12-03T19:13:20Z",
+  "puzzles": 171803,
+  "exclude": "games",
+  "sha256": "f5d312245521872a00cf02c44ae317984b038065afc126f2260e13e1b28b3acf"
+ },
+ "skipped": [],
+ "policy": [
+  {
+   "code": "author-variant",
+   "says": "“Jack Luzzatto” (10) is also spelled “JACK LUZZATTO” (1)",
+   "xdids": [
+    "games1977-11-01e"
+   ]
+  },
+  {
+   "code": "author-variant",
+   "says": "“Jordan Lasher” (2) is also spelled “JORDAN S. LASHER” (1), “Jordan S. Lasher” (1)",
+   "xdids": [
+    "games1978-01-01c",
+    "games1980-01-01c"
+   ]
+  },
+  {
+   "code": "author-variant",
+   "says": "“Merl Reagle” (4) is also spelled “Merl H. Reagle” (2)",
+   "xdids": [
+    "games1979-11-01b",
+    "games1981-05-01d"
+   ]
+  },
+  {
+   "code": "author-variant",
+   "says": "“William Lutwiniak” (14) is also spelled “WILLIAM LUTWINIAK” (1)",
+   "xdids": [
+    "games1977-11-01"
+   ]
+  }
+ ],
+ "puzzles": [
+  {
+   "xdid": "games1977-09-01e",
+   "edition_sha256": "7861d4017b94b1b4acd50e7db205e78311d7e5bba2774e7a3b65bc972b66844f",
+   "findings": [
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “J.L.” is initials only",
+     "where": "header:Author"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1977-09-01f",
+   "edition_sha256": "37e04db3ccbd20b93f093ec8117c524fc3a35c52741a11f3ef14caaa25117d97",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: OPNG (D4), TOSOW (D42): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:D4"
+    },
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “J.L.” is initials only",
+     "where": "header:Author"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1977-09-01g",
+   "edition_sha256": "60431510aa00cc6acfd7a61f7d7ab9517adb77a01a7750615c10e5d5483ec12a",
+   "findings": [
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D83 reads “X”",
+     "where": "clue:D83"
+    },
+    {
+     "code": "no-title",
+     "level": "error",
+     "says": "no Title",
+     "where": "header:Title"
+    },
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “J.L.” is initials only",
+     "where": "header:Author"
+    }
+   ],
+   "outcome": "error"
+  },
+  {
+   "xdid": "games1977-11-01",
+   "edition_sha256": "a565a27b13055dcf82428de6692816b39df2efe8f4a3b616e8cafe33d848643e",
+   "findings": [
+    {
+     "code": "author-variant",
+     "level": "warning",
+     "where": "header:Author",
+     "says": "the Author “WILLIAM LUTWINIAK” is “William Lutwiniak” on 14 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1977-11-01e",
+   "edition_sha256": "9d108a69ad3238b746e8560d2bb849b80b692c441638066c581376cebe01aecf",
+   "findings": [
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D118^Easy reads “+”",
+     "where": "clue:D118^Easy"
+    },
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "4 answer(s) of 6 letters or fewer that no puzzle in gxd has: BEWEEP (D9), ROUTA (D78), OLG (D117), CANSET (A122): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:D9"
+    },
+    {
+     "code": "author-variant",
+     "level": "warning",
+     "where": "header:Author",
+     "says": "the Author “JACK LUZZATTO” is “Jack Luzzatto” on 10 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1978-01-01b",
+   "edition_sha256": "171db01b1b975283d4619bdc82a127be930a84e05eb04edd70dcd902dde603e3",
+   "findings": [
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “J.L.” is initials only",
+     "where": "header:Author"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1978-01-01c",
+   "edition_sha256": "34dd5e187102f9daab341af317883dee277f9077d4324a3c162467a9fcc2917b",
+   "findings": [
+    {
+     "code": "author-variant",
+     "level": "warning",
+     "where": "header:Author",
+     "says": "the Author “JORDAN S. LASHER” is “Jordan Lasher” on 2 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1978-05-01c",
+   "edition_sha256": "9905b357249c2e944a3c8d7c85e374a1fff80fa85a8130581cb4425205654b31",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: IMPENS (A59), AWAGER (A92): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:A59"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1978-11-01d",
+   "edition_sha256": "baefd32bdab1d8f46af5990949a0b74f09067d58dea4abe2560f77f87a68f8bc",
+   "findings": [
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D60^Easy reads “Na”",
+     "where": "clue:D60^Easy"
+    },
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D76 reads “0”",
+     "where": "clue:D76"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1979-11-01b",
+   "edition_sha256": "9d0f6892bdc2db48a459fb234052f297017f77db1c6ba9b226676b183c2bfd8f",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: MDN (D27), IPE (D33): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:D27"
+    },
+    {
+     "code": "author-variant",
+     "level": "warning",
+     "where": "header:Author",
+     "says": "the Author “Merl H. Reagle” is “Merl Reagle” on 4 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-01-01c",
+   "edition_sha256": "1b5a187b563fc7303c8a3700461aa321277aba3fba438c397cb57ec0e0abac65",
+   "findings": [
+    {
+     "code": "author-variant",
+     "level": "warning",
+     "where": "header:Author",
+     "says": "the Author “Jordan S. Lasher” is “Jordan Lasher” on 2 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-01-01d",
+   "edition_sha256": "b3da014e4e2e4c936c3de4bab8c60e2d9a15d2622f3d47ffed3539045c42f5f3",
+   "findings": [
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “The s s ss sd ls  s s o  os clu    s   ,  , ues (below, and beneath the diagram on the following right-hand page), you'l”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-03-01",
+   "edition_sha256": "4309c560dd7eb218a6644e16f3db0214ebedb7c239a05825c5899a532ddb5ef5",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "1 clue(s) with no text: D55",
+     "where": "clue:D55"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-03-01c",
+   "edition_sha256": "2b44be790f34aec1d355f9e0608043827bb3b91e3667187bb0e8ed8ffe69187d",
+   "findings": [
+    {
+     "code": "not-letters",
+     "level": "warning",
+     "says": "square(s) that are not letters (1) and no Rebus header",
+     "where": "cell:r5c1"
+    },
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: GAMEIS (A20), ERVINS (D66): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:A20"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-03-01d",
+   "edition_sha256": "ca183324bbf5f85b946ebec0bd7b41a49b972545cb046e4348d61006aba78165",
+   "findings": [
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "2 line(s) of the notes read as broken OCR, the first: “The puzzle on this and the following pages has two sets of clu    s  t . ,   ,  ues (below, and beneath the diagram on t”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-05-01g",
+   "edition_sha256": "850f0c398d9bd2b6b5462160a45fc49df2e5bdae9f9146de4b6790e0632fd0dc",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "46 clue(s) with no text: D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12 and 34 more",
+     "where": "clue:D1"
+    },
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “Eugene T. Maleska, Crossword Puzzle Editor, The New York Times” is more than a name",
+     "where": "header:Author"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-07-01f",
+   "edition_sha256": "c277209f437c6be78763cf11fd7b2ce5a92c3c508ff48f44646cffa7b0e2bb65",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "3 clue(s) with no text: A146, A162, A163",
+     "where": "clue:A146"
+    },
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "A28^Easier reads “¹/ of a baseball game”",
+     "where": "clue:A28^Easier"
+    },
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pent t   ,   ,  , ft  this page back on the dashed line so th”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-09-01",
+   "edition_sha256": "62b6d331361d168ee30dd0a93eb3fd585cf012efff7c69662d8fc0334357a0ed",
+   "findings": [
+    {
+     "code": "title-form",
+     "level": "warning",
+     "says": "the Title “Score: 3-0*” ends in marks",
+     "where": "header:Title"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-11-01",
+   "edition_sha256": "8cd744f37abb181558491c906313eca31d776dd8e0eb79274f1652ac41ff69cc",
+   "findings": [
+    {
+     "code": "byline-form",
+     "level": "warning",
+     "says": "the Byline “Illustrated Crossword * by Jack Luzzatto” carries more than the credit",
+     "where": "header:Byline"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1980-11-01d",
+   "edition_sha256": "1205a8f37bc547debbb063e09a1f8907b59a841ae767e5fae6fb33b52ebe03b4",
+   "findings": [
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "A48^Easier reads “XC”",
+     "where": "clue:A48^Easier"
+    },
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "A104 reads “O₃”",
+     "where": "clue:A104"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-01-01c",
+   "edition_sha256": "3a20eea207375bc60cf2b31f9a2ff54fa788e2bb02157589626f1112aabfd7c0",
+   "findings": [
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “One of our staff members who works in the back room made this crossword. We're not sure why she picked this title or why”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-01-01f",
+   "edition_sha256": "4e8a7be29f22885c16e8e606518ba833e2c2526bcf649a05e04ffa2c28d21c3c",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "5 answer(s) of 6 letters or fewer that no puzzle in gxd has: FAUSTS (A11), OFEYES (D23), NIBBED (D72), TESTOF (D102), GIGAS (D145): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:A11"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-03-01c",
+   "edition_sha256": "090409de07d17c6b1d73bfd69a14484f24a2876326b80ef7e5dda708dd7b0fb6",
+   "findings": [
+    {
+     "code": "asymmetric",
+     "level": "warning",
+     "says": "73 pair(s) of squares where a black square has no partner opposite: a grid read wrong, or a puzzle that breaks the rule",
+     "where": "grid"
+    },
+    {
+     "code": "short-answers",
+     "level": "warning",
+     "says": "1 answer(s) under three letters: D157",
+     "where": "cell:r24c12"
+    },
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "2 clue(s) with no text: A63, D45^Easier",
+     "where": "clue:A63"
+    },
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pennt t t, , ,  ,,   ft  this page back on the dashed line so”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-03-01d",
+   "edition_sha256": "8c159ee4f7f1d7f2cf7f03f743261eb2f9b9069ca7880839f320215a9f911e9a",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "5 clue(s) with no text: A17, A39, A54, A62, D54",
+     "where": "clue:A17"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-05-01d",
+   "edition_sha256": "1f26ba55d2c26457a7877c221b0a43a0ea4c76a4072af31193dfa04ab70bf8d7",
+   "findings": [
+    {
+     "code": "author-variant",
+     "level": "warning",
+     "where": "header:Author",
+     "says": "the Author “Merl H. Reagle” is “Merl Reagle” on 4 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-05-01h",
+   "edition_sha256": "1e56b3640a5c967d88f49950ce7164b603eeaa785f78d22838e9f9277eb1ccaa",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "1 clue(s) with no text: D93",
+     "where": "clue:D93"
+    },
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: NASIAL (D17), LUREST (A76): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:D17"
+    },
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "2 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- Pent   , ,   ,   s thnis page back on the dashed line so the ”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-07-01",
+   "edition_sha256": "7fd159822a8e6482db8158464c1e10e534d29c4b8efb079f1bd51e9ef67c41ae",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "1 clue(s) with no text: D45",
+     "where": "clue:D45"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-07-01b",
+   "edition_sha256": "358feb079af413010184e43427e54eb80270a647672bd94b628f8bacebde0cd5",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "3 answer(s) of 6 letters or fewer that no puzzle in gxd has: SBAGS (D10), HUSHS (D55), SORDER (A71): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:D10"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-11-01c",
+   "edition_sha256": "847b9788ab69c68bf74211eef6756b611d0e9126b4e4dc7d25d1531b18df01d4",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "7 clue(s) with no text: A27, A62, A99, D4, D15, D68, D71",
+     "where": "clue:A27"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1981-11-01e",
+   "edition_sha256": "9ac2a93bb479681f2723927db0c96ba7e4bab54170592ecd79d6914849a7b3f8",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "1 clue(s) with no text: A155",
+     "where": "clue:A155"
+    },
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pen  d ,   ,   s his page back on the dashed line so the clue”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-01-01c",
+   "edition_sha256": "cde908b03a88e15ba8c1542a49fb373087c99c2d17d7cf0ff564e33b7e9411df",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "1 clue(s) with no text: D55",
+     "where": "clue:D55"
+    },
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "A20 reads “πr² for a circle”",
+     "where": "clue:A20"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-01-01d",
+   "edition_sha256": "d9658e406ca56e2d96bb21f41036fb35ce915b612ac8c1156155ec355eea89f8",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "4 clue(s) with no text: D1, D2, D3, D4",
+     "where": "clue:D1"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-01-01f",
+   "edition_sha256": "580ced1b437a4ffa3a51b1d1f8e6227d0a5f278f5912c93d69263814d3354a7d",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "2 clue(s) with no text: D4, D28",
+     "where": "clue:D4"
+    },
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D13 reads “Up”",
+     "where": "clue:D13"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-05-01b",
+   "edition_sha256": "0c46b18e741236b742cd44c41b7912e68ddf4af1e2d56d75076f8756b5f7d8c9",
+   "findings": [
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D3 reads “3”",
+     "where": "clue:D3"
+    },
+    {
+     "code": "odd-clue",
+     "level": "warning",
+     "says": "D35 reads “14”",
+     "where": "clue:D35"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-05-01d",
+   "edition_sha256": "702bb3da649a4961592b61acd1193f312b33f389b60fd6202b922c21e69f3f31",
+   "findings": [
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pea t , , ,,  ,    s his page back on the dashed line so the ”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-07-01e",
+   "edition_sha256": "3341b6e3c5640936f95248c9e3a0511e9b572436d87dae434f73d8ff6c0e50f2",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "2 clue(s) with no text: A22, A23",
+     "where": "clue:A22"
+    },
+    {
+     "code": "garbled-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pent  ,  ,  ,    s this page back on the dashed line so the c”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-09-01e",
+   "edition_sha256": "fa6298f3dc69a9f7a069dae897526bd1dbd31f5ae2dbf44b20aad472187bcb4a",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: APIU (A59), UPYOU (D78): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:A59"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-10-01c",
+   "edition_sha256": "1490301aa18a2f6e590ebb556b8ef8355895db9166ddcc62a058b52a720cb381",
+   "findings": [
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "3 answer(s) of 6 letters or fewer that no puzzle in gxd has: CATOUT (D12), HELPIT (D53), PHASO (D90): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:D12"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-11-01c",
+   "edition_sha256": "12c6dcef8ddb5819fc855104f20c19feba66140448372c86f7386435a7b33eff",
+   "findings": [
+    {
+     "code": "no-clue-text",
+     "level": "warning",
+     "says": "3 clue(s) with no text: A174^Easy, D45^Easy, D161",
+     "where": "clue:A174^Easy"
+    },
+    {
+     "code": "unseen-answers",
+     "level": "warning",
+     "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: DRIAS (A114), HUNC (A131): letters read wrong, or squares that hold more than a letter",
+     "where": "clue:A114"
+    }
+   ],
+   "outcome": "warning"
+  }
+ ]
+}
