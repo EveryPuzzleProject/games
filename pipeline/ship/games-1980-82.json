@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-03T02:43:55+00:00",
+ "at": "2026-12-03T02:56:36+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 69,
@@ -52,8 +52,8 @@
   "grades": {
    "clean": 10,
    "reviewed": 18,
-   "doubts": 9,
-   "incomplete": 32,
+   "doubts": 10,
+   "incomplete": 31,
    "held": 17,
    "deferred": 33,
    "not-a-crossword": 6
@@ -61,8 +61,8 @@
   "grade_ships": {
    "clean": 10,
    "reviewed": 18,
-   "doubts": 9,
-   "incomplete": 32,
+   "doubts": 10,
+   "incomplete": 31,
    "held": 0,
    "deferred": 0,
    "not-a-crossword": 0
@@ -73,8 +73,8 @@
     "any": 15
    },
    "part-missing": {
-    "first": 10,
-    "any": 28
+    "first": 9,
+    "any": 27
    },
    "no-key": {
     "first": 6,
@@ -142,7 +142,7 @@
   "pool": {
    "clean": 10,
    "reviewed": 18,
-   "doubts": 9
+   "doubts": 10
   },
   "picked": {
    "clean": [
@@ -176,6 +176,7 @@
     "games1981-01-01-L030",
     "games1981-01-01-L033",
     "games1981-07-01-L026",
+    "games1981-09-01-L052",
     "games1982-05-01-L044",
     "games1982-05-01-L046c",
     "games1982-09-01-L050"
@@ -217,6 +218,7 @@
   "games1981-01-01-L030",
   "games1981-01-01-L033",
   "games1981-07-01-L026",
+  "games1981-09-01-L052",
   "games1982-05-01-L044",
   "games1982-05-01-L046c",
   "games1982-09-01-L050",
@@ -237,7 +239,6 @@
   "games1981-05-01-L048",
   "games1981-07-01-L024",
   "games1981-09-01-L046",
-  "games1981-09-01-L052",
   "games1981-11-01-L058",
   "games1981-11-01-L064",
   "games1982-01-01-L034",
@@ -259,7 +260,7 @@
    "kind": "doubt",
    "stage": "",
    "means": "the AI proof reviewer's own question, left open",
-   "puzzles": 39,
+   "puzzles": 37,
    "pids": [
     "games1980-01-01-L044",
     "games1980-03-01-L050",
@@ -282,7 +283,6 @@
     "games1981-07-01-L026",
     "games1981-07-01-L044",
     "games1981-09-01-L048",
-    "games1981-09-01-L052",
     "games1981-11-01-L020",
     "games1981-11-01-L033",
     "games1981-11-01-L058",
@@ -292,7 +292,6 @@
     "games1982-01-01-L054",
     "games1982-03-01-L036",
     "games1982-05-01-L044",
-    "games1982-05-01-L046c",
     "games1982-07-01-L046b",
     "games1982-09-01-L050",
     "games1982-09-01-L064",
@@ -307,7 +306,7 @@
    "kind": "gap",
    "stage": "",
    "means": "an AI reviewer says a part is missing or was never read",
-   "puzzles": 36,
+   "puzzles": 35,
    "pids": [
     "games1980-01-01-L044",
     "games1980-03-01-L032",
@@ -327,7 +326,6 @@
     "games1981-07-01-L024",
     "games1981-07-01-L044",
     "games1981-09-01-L048",
-    "games1981-09-01-L052",
     "games1981-11-01-L064",
     "games1982-01-01-L034",
     "games1982-01-01-L046",
@@ -494,6 +492,37 @@
    ]
   },
   {
+   "code": "unsure-unseen",
+   "kind": "doubt",
+   "stage": "",
+   "means": "items the text step changed or kept without seeing them (no crop, not on the sheet)",
+   "puzzles": 7,
+   "pids": [
+    "games1980-03-01-L054",
+    "games1980-05-01-L046",
+    "games1980-07-01-L052",
+    "games1981-09-01-L052",
+    "games1982-03-01-L052",
+    "games1982-05-01-L046c",
+    "games1982-07-01-L052"
+   ]
+  },
+  {
+   "code": "unsure",
+   "kind": "doubt",
+   "stage": "",
+   "means": "items the text step was unsure of",
+   "puzzles": 6,
+   "pids": [
+    "games1980-05-01-L046",
+    "games1980-07-01-L052",
+    "games1981-01-01-L042",
+    "games1981-09-01-L052",
+    "games1982-03-01-L052",
+    "games1982-07-01-L052"
+   ]
+  },
+  {
    "code": "clues-unread",
    "kind": "gap",
    "stage": "parts",
@@ -508,6 +537,20 @@
    ]
   },
   {
+   "code": "gxd-unknown-answers",
+   "kind": "doubt",
+   "stage": "",
+   "means": "3 or more short answers gxd has never seen (key misreads?)",
+   "puzzles": 5,
+   "pids": [
+    "games1980-03-01-L054",
+    "games1980-07-01-L052",
+    "games1981-01-01-L042",
+    "games1981-09-01-L046",
+    "games1982-05-01-L046c"
+   ]
+  },
+  {
    "code": "header-typed",
    "kind": "doubt",
    "stage": "",
@@ -519,34 +562,6 @@
     "games1981-09-01-L048",
     "games1981-11-01-L020",
     "games1982-01-01-L048"
-   ]
-  },
-  {
-   "code": "unsure",
-   "kind": "doubt",
-   "stage": "",
-   "means": "items the text step was unsure of",
-   "puzzles": 5,
-   "pids": [
-    "games1980-05-01-L046",
-    "games1980-07-01-L052",
-    "games1981-01-01-L042",
-    "games1982-03-01-L052",
-    "games1982-07-01-L052"
-   ]
-  },
-  {
-   "code": "unsure-unseen",
-   "kind": "doubt",
-   "stage": "",
-   "means": "items the text step changed or kept without seeing them (no crop, not on the sheet)",
-   "puzzles": 5,
-   "pids": [
-    "games1980-03-01-L054",
-    "games1980-05-01-L046",
-    "games1980-07-01-L052",
-    "games1982-03-01-L052",
-    "games1982-07-01-L052"
    ]
   },
   {
@@ -576,16 +591,16 @@
    ]
   },
   {
-   "code": "gxd-unknown-answers",
+   "code": "gxd-blank-mismatch",
    "kind": "doubt",
    "stage": "",
-   "means": "3 or more short answers gxd has never seen (key misreads?)",
+   "means": "a clue that matches gxd's for the same answer but for a fill-in blank",
    "puzzles": 4,
    "pids": [
     "games1980-03-01-L054",
     "games1980-07-01-L052",
-    "games1981-01-01-L042",
-    "games1981-09-01-L046"
+    "games1981-09-01-L052",
+    "games1982-07-01-L052"
    ]
   },
   {
@@ -601,18 +616,6 @@
    ]
   },
   {
-   "code": "gxd-blank-mismatch",
-   "kind": "doubt",
-   "stage": "",
-   "means": "a clue that matches gxd's for the same answer but for a fill-in blank",
-   "puzzles": 3,
-   "pids": [
-    "games1980-03-01-L054",
-    "games1980-07-01-L052",
-    "games1982-07-01-L052"
-   ]
-  },
-  {
    "code": "key-unread",
    "kind": "gap",
    "stage": "key reading",
@@ -621,6 +624,28 @@
    "pids": [
     "games1980-05-01-L042",
     "games1982-10-01-L030"
+   ]
+  },
+  {
+   "code": "clue-hygiene",
+   "kind": "doubt",
+   "stage": "",
+   "means": "a clue's text looks damaged (the ship check)",
+   "puzzles": 2,
+   "pids": [
+    "games1981-09-01-L052",
+    "games1982-07-01-L052"
+   ]
+  },
+  {
+   "code": "clue-words-unsourced",
+   "kind": "doubt",
+   "stage": "",
+   "means": "corrections that add words the OCR didn't read, or drop words from inside the reading, and have no source: not applied, the OCR's reading stands and the row shows the text that wasn't applied. A doubt on the clue's row. Not a hold",
+   "puzzles": 2,
+   "pids": [
+    "games1980-07-01-L052",
+    "games1982-05-01-L046c"
    ]
   },
   {
@@ -675,23 +700,13 @@
    ]
   },
   {
-   "code": "clue-hygiene",
+   "code": "clue-runs-on",
    "kind": "doubt",
    "stage": "",
-   "means": "a clue's text looks damaged (the ship check)",
+   "means": "a clue's text holds another clue's number followed by a clue (two clues read as one: 'Rarin' to go 118 Photo of the interior?'): a doubt on the row",
    "puzzles": 1,
    "pids": [
-    "games1982-07-01-L052"
-   ]
-  },
-  {
-   "code": "clue-words-unsourced",
-   "kind": "doubt",
-   "stage": "",
-   "means": "corrections that add words the OCR didn't read, or drop words from inside the reading, and have no source: not applied, the OCR's reading stands and the row shows the text that wasn't applied. A doubt on the clue's row. Not a hold",
-   "puzzles": 1,
-   "pids": [
-    "games1980-07-01-L052"
+    "games1982-05-01-L046c"
    ]
   },
   {
@@ -1061,7 +1076,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 37,
+   "grade_order": 38,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -1291,7 +1306,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 38,
+   "grade_order": 39,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -2527,7 +2542,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 39,
+   "grade_order": 40,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -2946,7 +2961,7 @@
     "unsolved-squares"
    ],
    "diagnosis": null,
-   "grade_order": 40,
+   "grade_order": 41,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -3272,7 +3287,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 41,
+   "grade_order": 42,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -3356,7 +3371,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 42,
+   "grade_order": 43,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -3431,7 +3446,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 43,
+   "grade_order": 44,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -3708,7 +3723,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 44,
+   "grade_order": 45,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -4349,7 +4364,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 45,
+   "grade_order": 46,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -4621,7 +4636,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 46,
+   "grade_order": 47,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -4732,7 +4747,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 47,
+   "grade_order": 48,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -4849,7 +4864,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 48,
+   "grade_order": 49,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -5110,7 +5125,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 49,
+   "grade_order": 50,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -5433,7 +5448,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 50,
+   "grade_order": 51,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -5664,7 +5679,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 51,
+   "grade_order": 52,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -5755,7 +5770,7 @@
     "part-missing"
    ],
    "diagnosis": null,
-   "grade_order": 52,
+   "grade_order": 53,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -6434,7 +6449,7 @@
     "unsolved-squares"
    ],
    "diagnosis": null,
-   "grade_order": 53,
+   "grade_order": 54,
    "to_read": false,
    "printed": {
     "head": "Printed with puzzle:",
@@ -6632,7 +6647,7 @@
    "order": 57,
    "reviewed": false,
    "spot_check": false,
-   "why": "in xd/ as games1981-09-01e: graded incomplete: ships by its grade (ship_grades), with no person's Ready, no Not ready",
+   "why": "in xd/ as games1981-09-01e: graded doubts: ships by its grade (ship_grades), with no person's Ready, no Not ready",
    "asks": [],
    "also": [],
    "broken": [],
@@ -6641,6 +6656,7 @@
      "kind": "ai",
      "answer": "notready",
      "at": "2026-12-01",
+     "stale": true,
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
     }
    ],
@@ -6650,64 +6666,66 @@
      "clue-hygiene"
     ]
    },
-   "review": "shipped by its grade; no person's review; by its grade (incomplete)",
-   "grade": "incomplete",
-   "grade_why": "not whole: The crop shows 'Chekhov's' and only the cut-off top of a second line (it looks like 'Ravine'); the clue's end was never read. Re-read D3 at the text step so it holds the whole printed clue (likely a blank plus a title word)?",
+   "review": "shipped by its grade; no person's review; by its grade (doubts)",
+   "grade": "doubts",
+   "grade_why": "6 open doubt(s): flagged by the checks, and no review has settled them",
    "flags": 6,
    "settled": null,
    "doubts": [
     {
+     "row": "clue:A22",
+     "text": "A22^ hygiene",
+     "code": "clue-hygiene",
+     "from": "ship check"
+    },
+    {
      "row": "clue:A22^Easier",
-     "text": "No crop. 'The Night of the' for IGUANA must end in a blank ('The Night of the ___'). Add the blank once a crop confirms it? Suggest: The Night of the ___",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
-    },
-    {
-     "row": "clue:D18^Easier",
-     "text": "No crop. 'Of Bondage' for HUMAN has lost its blank ('Of ___ Bondage'). Add it once a crop confirms? Suggest: Of ___ Bondage",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
-    },
-    {
-     "row": "clue:D19^Easier",
-     "text": "No crop. 'You getting any younger' for ARENT has lost its blank and probably quotes and a question mark ('\"___ you getting any younger?\"'). Re-read from a crop? Suggest: \"___ you getting any younger?\"",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
-    },
-    {
-     "row": "clue:D132^Easier",
-     "text": "No crop. 'Forthe Bell Tolls' for WHOM has lost its blank and a space ('For ___ the Bell Tolls'). Add it once a crop confirms? Suggest: For ___ the Bell Tolls",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
+     "rows": [
+      "clue:A22^Easier",
+      "clue:A107",
+      "clue:D3",
+      "clue:D18^Easier",
+      "clue:D19^Easier",
+      "clue:D132^Easier"
+     ],
+     "text": "A22^Easier: 'The Night of the' probably ends in a blank (The Night of the Iguana); no crop shows it",
+     "code": "unsure-unseen",
+     "from": "triage"
     },
     {
      "row": "ev:title",
-     "text": "The Author header reads 'Mike Shenk Hard Clues **★' and Feature 'The World's Most Ornery Crossword Play Ball! by Mike Shenk Hard Clues **★' (the heading run together). Should they be 'Mike Shenk' and 'The World's Most Ornery Crossword'? Title 'Play Ball!' is right. Suggest: Author: Mike Shenk; Feature: The World's Most Ornery Crossword",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "header"
-    }
-   ],
-   "gaps": [
+     "rows": [
+      "ev:title",
+      "clue:A109"
+     ],
+     "text": "title: L5 runs the feature, title, byline and set heading together; title given as 'Play Ball!', byline 'by Mike Shenk', feature 'The World's Most Ornery Crossword'",
+     "code": "unsure",
+     "from": "triage"
+    },
     {
-     "what": "The crop shows 'Chekhov's' and only the cut-off top of a second line (it looks like 'Ravine'); the clue's end was never read. Re-read D3 at the text step so it holds the whole printed clue (likely a blank plus a title word)?",
-     "code": "ai-missing",
-     "stage": "",
-     "detail": "Claude (AI proof reviewer, claude-opus-5-5); suggest: re-read D3 from the page",
-     "row": "clue:D3",
-     "sub": "part-missing"
+     "row": "clue:A22^Easier",
+     "text": "A22^Easier: 'The Night of the' vs gxd 'the night of the _' ~ IGUANA",
+     "code": "gxd-blank-mismatch",
+     "from": "triage"
+    },
+    {
+     "row": "clue:D18^Easier",
+     "text": "D18^Easier: 'Of Bondage' vs gxd 'of _ bondage' ~ HUMAN",
+     "code": "gxd-blank-mismatch",
+     "from": "triage"
+    },
+    {
+     "row": "clue:D132^Easier",
+     "text": "D132^Easier: 'Forthe Bell Tolls' vs gxd 'for _ the bell tolls' ~ WHOM",
+     "code": "gxd-blank-mismatch",
+     "from": "triage"
     }
    ],
-   "lacks": [
-    "part-missing"
-   ],
+   "gaps": [],
+   "lacks": [],
    "diagnosis": null,
-   "grade_order": 54,
-   "to_read": false,
+   "grade_order": 34,
+   "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
     "lines": [
@@ -6721,10 +6739,10 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "6d7cd057ea68",
+   "as_shipped": "32add71b6d96",
    "edition": {
     "status": "made",
-    "xd_fp": "6d066c92e1b5",
+    "xd_fp": "8226fcb55bdf",
     "held": [],
     "corrections": 0,
     "difficulty": {
@@ -8812,7 +8830,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 34,
+   "grade_order": 35,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -8980,12 +8998,14 @@
      "kind": "check",
      "answer": "ready",
      "at": "2026-12-01",
+     "stale": true,
      "who": "the ship check (xword-ocr shipcheck)"
     },
     {
      "kind": "ai",
      "answer": "notready",
      "at": "2026-12-01",
+     "stale": true,
      "who": "Claude (AI proof reviewer, claude-opus-5-5)"
     }
    ],
@@ -8995,64 +9015,49 @@
    },
    "review": "shipped by its grade; no person's review; by its grade (doubts)",
    "grade": "doubts",
-   "grade_why": "7 open doubt(s): the AI reviewer's doubts",
-   "flags": 6,
+   "grade_why": "4 open doubt(s): flagged by the checks, and no review has settled them",
+   "flags": 4,
    "settled": null,
    "doubts": [
     {
      "row": "clue:A14",
-     "text": "The crop shows 'MacLeish's /B' in italics: the '/' looks like an italic J of MacLeish's play J.B., but the periods can't be seen at this size. Change to 'J.B.'? Suggest: Basis of MacLeish's J.B.",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
-    },
-    {
-     "row": "line:B5",
-     "text": "The intro paragraph is garbled mid-line ('two inde- pea t , , ,,  ,    s his page back'); several words are lost and there is no crop. Re-read it from the page? Suggest: re-read; it is likely the standard 'two independent sets of clues ... First, fold this page back' wording",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
-    },
-    {
-     "row": "ev:title",
-     "text": "The Author and Feature headers still carry the whole heading line ('Merl Reagle Hard Clues **★'; 'The World's Most Ornery Crossword Featuring the Odd Letters by Merl Reagle Hard Clues **★'). Set Author 'Merl Reagle', Feature 'The World's Most Ornery Crossword', and keep Title 'Featuring the Odd Letters'? No crop of the heading to confirm the title split. Suggest: Author: Merl Reagle; Feature: The World's Most Ornery Crossword",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "header"
-    },
-    {
-     "row": "clue:A111^Easier",
-     "text": "'Nick Charles gop' (ASTA) is surely 'Nick Charles' dog', but there is no crop to tell an OCR slip from the print. Check and fix? Suggest: Nick Charles' dog",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
-    },
-    {
-     "row": "clue:A32^Easier",
-     "text": "'International 2 wds.' (DATELINE) looks to have lost its blank ('International ___: 2 wds.'); no crop. Check? Suggest: International ___: 2 wds.",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
+     "text": "1 not applied: A14",
+     "code": "clue-words-unsourced",
+     "from": "triage"
     },
     {
      "row": "clue:D2^Easier",
-     "text": "'January 20. February 18 births' (AQUARIANS): the period is likely a dash in print; no crop. Check? Suggest: January 20-February 18 births",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
+     "text": "D2^Easier: 'January 20. February 18 births' (holds 20)",
+     "code": "clue-runs-on",
+     "from": "triage"
     },
     {
-     "row": "clue:D118^Easier",
-     "text": "'Opposite of lower right. center: Abbr.' (ULC) reads garbled; no crop of the Easier clue. Check the printed text? Suggest: re-read from the Easier clue list",
-     "code": "ai-question",
-     "from": "Claude (AI proof reviewer, claude-opus-5-5)",
-     "kind": "clue-reading"
+     "row": "ev:title",
+     "rows": [
+      "ev:title",
+      "line:B5",
+      "clue:A32^Easier",
+      "clue:A111^Easier",
+      "clue:D2^Easier",
+      "clue:D100^Easier",
+      "clue:D124",
+      "clue:D163^Easier"
+     ],
+     "text": "title: L7 runs feature, title, byline and set heading together on no crop; title given as 'Featuring the Odd Letters' from that line, feature 'The World's Most Ornery Crossword', byline 'by Merl Re",
+     "code": "unsure-unseen",
+     "from": "triage"
+    },
+    {
+     "row": "clue:A62",
+     "text": "A62 OSGOODS A62^Easier OSGOODS A80 ERHARDS A80^Easier ERHARDS D118 ULC D118^Easier ULC D164 WEM D164^Easier WEM",
+     "code": "gxd-unknown-answers",
+     "from": "triage"
     }
    ],
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 35,
+   "grade_order": 36,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
@@ -9067,10 +9072,10 @@
     ],
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
-   "as_shipped": "9eb5eb57f423",
+   "as_shipped": "7568930c176f",
    "edition": {
     "status": "made",
-    "xd_fp": "b7cd38727799",
+    "xd_fp": "3a5ee23670fd",
     "held": [],
     "corrections": 0,
     "difficulty": {
@@ -9961,7 +9966,7 @@
    "gaps": [],
    "lacks": [],
    "diagnosis": null,
-   "grade_order": 36,
+   "grade_order": 37,
    "to_read": true,
    "printed": {
     "head": "Printed with puzzle:",
