@@ -1,20 +1,14 @@
 {
  "format": "scan-audit-verdict/1",
  "xdid": "games1977-09-01f",
- "edition_sha256": "37e04db3ccbd20b93f093ec8117c524fc3a35c52741a11f3ef14caaa25117d97",
+ "edition_sha256": "70e54fa81cc5555a20d289a2b41847bd4f7fae457e68f24f703dc6b0fd42faf6",
  "by": "claude-opus-5-5",
- "at": "2026-12-04T13:44:19Z",
+ "at": "2026-12-04T22:50:50Z",
  "looked_at": [
   "answers.png",
   "grid.png"
  ],
- "verdict": "differs",
- "says": "Every square agrees with the printed key except one: in row 17 the key prints E where the edition has F. The shape matches the printed grid.",
- "findings": [
-  {
-   "code": "square-differs",
-   "where": "cell:r17c17",
-   "says": "the answer key prints the letter E here; the edition has F"
-  }
- ]
+ "verdict": "agrees",
+ "says": "Every row of the 21x21 grid compared square by square with the printed answer key (enlarged in four bands of rows), and the black squares with the printed empty grid: all agree. The two answers the edition check had not seen, OPNG (D4) and TOSOW (D42), are what the key prints.",
+ "findings": []
 }
