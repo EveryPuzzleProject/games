@@ -1,15 +1,15 @@
 {
  "format": "edition-check/1",
- "made": "2026-12-03T19:13:49Z",
+ "made": "2026-12-03T22:36:51Z",
  "by": "blitz edition-check",
  "pubid": "games",
- "commit": "dfea21ba63c41888aa88673174df4abf7db5da2e",
+ "commit": "1c830312ab9ce9ddbe7937bbaa294a1f59375afe",
  "counts": {
   "published": 100,
   "checked": 100,
-  "clean": 61,
+  "clean": 59,
   "error": 1,
-  "warning": 38,
+  "warning": 40,
   "skipped": 0
  },
  "checks": [
@@ -23,14 +23,14 @@
   {
    "code": "not-letters",
    "level": "warning",
-   "looks_for": "squares that are not letters, with no Rebus header to say what they are",
+   "looks_for": "squares that are not letters, which no Rebus header explains",
    "ran": true,
    "found": 1
   },
   {
    "code": "numbering",
    "level": "error",
-   "looks_for": "clue numbers that don't fit the grid: an answer with no clue, a clue with no answer, a number twice",
+   "looks_for": "clue numbers that don't fit the grid: an answer with no clue, a clue with no answer, a number twice, a line among the clues that is not a clue",
    "ran": true,
    "found": 0
   },
@@ -91,6 +91,13 @@
    "found": 0
   },
   {
+   "code": "clues-in-notes",
+   "level": "warning",
+   "looks_for": "a line of the notes that reads as clues run together",
+   "ran": true,
+   "found": 1
+  },
+  {
    "code": "no-title",
    "level": "error",
    "looks_for": "no Title",
@@ -114,9 +121,9 @@
   {
    "code": "author-form",
    "level": "warning",
-   "looks_for": "an Author that is more than a name, or initials only",
+   "looks_for": "an Author that is more than a name, initials only, or all in capitals",
    "ran": true,
-   "found": 5
+   "found": 9
   },
   {
    "code": "author-variant",
@@ -128,7 +135,7 @@
   {
    "code": "byline-form",
    "level": "warning",
-   "looks_for": "a Byline that carries more than the credit",
+   "looks_for": "a Byline that carries marks, or opens as few of the publication's do",
    "ran": true,
    "found": 1
   }
@@ -236,6 +243,12 @@
    "edition_sha256": "a565a27b13055dcf82428de6692816b39df2efe8f4a3b616e8cafe33d848643e",
    "findings": [
     {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “WILLIAM LUTWINIAK” is all in capitals",
+     "where": "header:Author"
+    },
+    {
      "code": "author-variant",
      "level": "warning",
      "where": "header:Author",
@@ -261,10 +274,29 @@
      "where": "clue:D9"
     },
     {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “JACK LUZZATTO” is all in capitals",
+     "where": "header:Author"
+    },
+    {
      "code": "author-variant",
      "level": "warning",
      "where": "header:Author",
      "says": "the Author “JACK LUZZATTO” is “Jack Luzzatto” on 10 other puzzle(s) of the publication"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1978-01-01",
+   "edition_sha256": "7bc1cdcdbe3e782d6cf0fba9f289a9047fb2a39c57c0985c161f312b2a05328c",
+   "findings": [
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “JOSEPH LAFAUCI” is all in capitals",
+     "where": "header:Author"
     }
    ],
    "outcome": "warning"
@@ -286,6 +318,12 @@
    "xdid": "games1978-01-01c",
    "edition_sha256": "34dd5e187102f9daab341af317883dee277f9077d4324a3c162467a9fcc2917b",
    "findings": [
+    {
+     "code": "author-form",
+     "level": "warning",
+     "says": "the Author “JORDAN S. LASHER” is all in capitals",
+     "where": "header:Author"
+    },
     {
      "code": "author-variant",
      "level": "warning",
@@ -481,7 +519,7 @@
     {
      "code": "byline-form",
      "level": "warning",
-     "says": "the Byline “Illustrated Crossword * by Jack Luzzatto” carries more than the credit",
+     "says": "the Byline “Illustrated Crossword * by Jack Luzzatto” carries marks",
      "where": "header:Byline"
     }
    ],
@@ -769,6 +807,19 @@
      "code": "garbled-notes",
      "level": "warning",
      "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pent  ,  ,  ,    s this page back on the dashed line so the c”",
+     "where": "header:Notes"
+    }
+   ],
+   "outcome": "warning"
+  },
+  {
+   "xdid": "games1982-09-01c",
+   "edition_sha256": "282f29e41b6cb6aef3bae1f8855912431853c48305a9e16a30fda3529395ae2c",
+   "findings": [
+    {
+     "code": "clues-in-notes",
+     "level": "warning",
+     "says": "1 line(s) of the notes read as clues run together, the first: “majesté 47 Aggregate Answer Drawer, page 88 48 Boot part 49 German pronouns”",
      "where": "header:Notes"
     }
    ],
