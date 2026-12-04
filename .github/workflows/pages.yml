@@ -23,6 +23,19 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/render.py
+      # Each puzzle's record page (everypuzzleproject.org/games/<date><letter>/, gxd-exports.tsv's record_url), by
+      # blitz's generator, as judge does. The review packages it reads are cached between runs and refetched when the
+      # puzzles change.
+      - uses: actions/checkout@v4
+        with:
+          repository: EveryPuzzleProject/blitz
+          path: .blitz
+      - uses: actions/cache@v4
+        with:
+          path: .records-cache
+          key: records-${{ hashFiles('xd/**', 'gxd-exports.tsv', 'fixes/corrections.jsonl') }}
+      - run: pip install pillow
+      - run: PYTHONPATH=.blitz/src python -m blitz.cli records . --pub games --out site --cache .records-cache
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
