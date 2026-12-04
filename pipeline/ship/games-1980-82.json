@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-03T22:36:59+00:00",
+ "at": "2026-12-04T13:45:45+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 66,
@@ -1433,6 +1433,30 @@
       "says": "2 answer(s) of 6 letters or fewer that no puzzle in gxd has: GAMEIS (A20), ERVINS (D66): letters read wrong, or squares that hold more than a letter",
       "where": "clue:A20",
       "row": "clue:A20"
+     }
+    ],
+    "stale": false
+   },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: not-letters",
+     "edition check: unseen-answers"
+    ],
+    "says": "Every letter matches the printed key, including the digit 1 the key prints at row 5, column 1, which the edition also has. The six theme entries are printed shaded in the grid and key, and the edition does not show that.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:19Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [
+     {
+      "code": "square-marked",
+      "level": "warning",
+      "says": "the printed grid and key shade the squares of six theme entries (row 3 columns 8-19, row 5 columns 1-14, row 9 columns 7-19, row 11 columns 1-13, row 15 columns 6-19, row 17 columns 1-12); the edition does not mark them",
+      "where": "grid",
+      "row": "grid"
      }
     ],
     "stale": false
@@ -2860,6 +2884,21 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "7f0e0347dbc9",
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "sample"
+    ],
+    "says": "All 15 rows of the printed answer key match the edition square for square, and the printed grid's black squares match its shape.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:05Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "6aaf6a97f10b",
@@ -4724,6 +4763,21 @@
     ],
     "stale": false
    },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: unseen-answers"
+    ],
+    "says": "Every square of all 25 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:22Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "763b2320f7e5",
@@ -5255,6 +5309,21 @@
       "row": "notes"
      }
     ],
+    "stale": false
+   },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: asymmetric"
+    ],
+    "says": "Every row of the printed answer key matches the edition's 25x25 grid square for square. The grid is asymmetric as printed (the puzzle's theme), and the edition's black squares match the printed grid.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:30Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
     "stale": false
    },
    "edition": {
@@ -5852,6 +5921,21 @@
     ],
     "stale": false
    },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: unseen-answers"
+    ],
+    "says": "Every square of all 25 rows matches the printed answer key, and the black squares match the printed grid.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:19Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "8515a48e50ba",
@@ -6055,6 +6139,64 @@
       "says": "3 answer(s) of 6 letters or fewer that no puzzle in gxd has: SBAGS (D10), HUSHS (D55), SORDER (A71): letters read wrong, or squares that hold more than a letter",
       "where": "clue:D10",
       "row": "clue:D10"
+     }
+    ],
+    "stale": false
+   },
+   "audit": {
+    "verdict": "differs",
+    "why": [
+     "edition check: unseen-answers"
+    ],
+    "says": "Six squares of the answer key print a dollar sign where the edition has S; every other square and the grid's shape match the scan.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:05Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [
+     {
+      "code": "square-not-a-letter",
+      "level": "error",
+      "says": "the key prints a dollar sign here; the edition has S",
+      "where": "cell:r1c11",
+      "row": "cell:r1c11"
+     },
+     {
+      "code": "square-not-a-letter",
+      "level": "error",
+      "says": "the key prints a dollar sign here; the edition has S",
+      "where": "cell:r5c1",
+      "row": "cell:r5c1"
+     },
+     {
+      "code": "square-not-a-letter",
+      "level": "error",
+      "says": "the key prints a dollar sign here; the edition has S",
+      "where": "cell:r7c11",
+      "row": "cell:r7c11"
+     },
+     {
+      "code": "square-not-a-letter",
+      "level": "error",
+      "says": "the key prints a dollar sign here; the edition has S",
+      "where": "cell:r8c1",
+      "row": "cell:r8c1"
+     },
+     {
+      "code": "square-not-a-letter",
+      "level": "error",
+      "says": "the key prints a dollar sign here; the edition has S",
+      "where": "cell:r15c5",
+      "row": "cell:r15c5"
+     },
+     {
+      "code": "square-not-a-letter",
+      "level": "error",
+      "says": "the key prints a dollar sign here; the edition has S",
+      "where": "cell:r15c15",
+      "row": "cell:r15c15"
      }
     ],
     "stale": false
@@ -9558,6 +9700,21 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "8696b496bf30",
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "sample"
+    ],
+    "says": "Every square of all 15 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:22Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "47c8058ea067",
@@ -10200,6 +10357,21 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "76aecb344a71",
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "sample"
+    ],
+    "says": "Every row of the printed answer key matches the edition's 15x15 grid square for square, and the black squares agree with the printed grid.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:30Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "76aecb344a71",
@@ -10295,6 +10467,21 @@
     ],
     "stale": false
    },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "sample"
+    ],
+    "says": "Every square of all 15 rows matches the printed answer key, and the black squares (including the rounded corners) match the printed grid.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:19Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "dff5c36a96d7",
@@ -10371,6 +10558,21 @@
       "row": "clue:A59"
      }
     ],
+    "stale": false
+   },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: unseen-answers"
+    ],
+    "says": "All 21 rows of the printed answer key match the edition square for square, and the printed grid's black squares match its shape.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:05Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
     "stale": false
    },
    "edition": {
@@ -10972,6 +11174,21 @@
       "row": "clue:D12"
      }
     ],
+    "stale": false
+   },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: unseen-answers"
+    ],
+    "says": "Every square of all 21 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:22Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
     "stale": false
    },
    "edition": {
@@ -11611,6 +11828,21 @@
       "row": "clue:A114"
      }
     ],
+    "stale": false
+   },
+   "audit": {
+    "verdict": "agrees",
+    "why": [
+     "edition check: unseen-answers"
+    ],
+    "says": "Every row of the printed answer key matches the edition's 25x25 grid square for square, including the unusual answers the edition check could not place; the black squares agree with the printed grid.",
+    "by": "claude-opus-5-5",
+    "at": "2026-12-04T13:44:30Z",
+    "looked_at": [
+     "answers.png",
+     "grid.png"
+    ],
+    "findings": [],
     "stale": false
    },
    "edition": {
@@ -12603,6 +12835,47 @@
   ],
   "listed": 30,
   "elsewhere": 11,
+  "stale": 0
+ },
+ "scan_audit": {
+  "made": "2026-12-04T13:45:39Z",
+  "by": "blitz scan-audit",
+  "commit": "d55bfdd3b82c34ba4714cca9049eb3660bea74a9",
+  "rule": {
+   "targets": [
+    "unseen-answers",
+    "not-letters",
+    "asymmetric"
+   ],
+   "one_in": 8
+  },
+  "counts": {
+   "planned": 20,
+   "audited": 20,
+   "waiting": 0,
+   "refused": 0,
+   "agrees": 18,
+   "differs": 2,
+   "cannot-tell": 0
+  },
+  "verdicts": [
+   {
+    "verdict": "agrees",
+    "means": "every square of the edition's grid is what the scan prints"
+   },
+   {
+    "verdict": "differs",
+    "means": "at least one square is not what the scan prints"
+   },
+   {
+    "verdict": "cannot-tell",
+    "means": "the scan could not be read well enough to say"
+   }
+  ],
+  "waiting": [],
+  "listed": 12,
+  "differs": 1,
+  "elsewhere": 8,
   "stale": 0
  },
  "editions_published": 66
