@@ -1,0 +1,418 @@
+{
+ "format": "scan-audit/1",
+ "made": "2026-12-04T13:45:39Z",
+ "by": "blitz scan-audit",
+ "pubid": "games",
+ "commit": "d55bfdd3b82c34ba4714cca9049eb3660bea74a9",
+ "rule": {
+  "targets": [
+   "unseen-answers",
+   "not-letters",
+   "asymmetric"
+  ],
+  "one_in": 8,
+  "edition_check": {
+   "made": "2026-12-03T22:36:51Z",
+   "commit": "1c830312ab9ce9ddbe7937bbaa294a1f59375afe"
+  }
+ },
+ "verdicts": [
+  {
+   "verdict": "agrees",
+   "means": "every square of the edition's grid is what the scan prints"
+  },
+  {
+   "verdict": "differs",
+   "means": "at least one square is not what the scan prints"
+  },
+  {
+   "verdict": "cannot-tell",
+   "means": "the scan could not be read well enough to say"
+  }
+ ],
+ "counts": {
+  "planned": 20,
+  "audited": 20,
+  "waiting": 0,
+  "refused": 0,
+  "agrees": 18,
+  "differs": 2,
+  "cannot-tell": 0
+ },
+ "waiting": [],
+ "refused": [],
+ "puzzles": [
+  {
+   "xdid": "games1977-09-01f",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "differs",
+   "says": "Every square agrees with the printed key except one: in row 17 the key prints E where the edition has F. The shape matches the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:19Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "37e04db3ccbd20b93f093ec8117c524fc3a35c52741a11f3ef14caaa25117d97",
+   "findings": [
+    {
+     "code": "square-differs",
+     "level": "error",
+     "says": "the answer key prints the letter E here; the edition has F",
+     "where": "cell:r17c17"
+    }
+   ]
+  },
+  {
+   "xdid": "games1977-11-01e",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "All 25 rows of the printed answer key match the edition square for square; the key prints the long theme answers in bold, but every square is one capital letter. The printed grid's black squares match the edition's shape.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:05Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "9d108a69ad3238b746e8560d2bb849b80b692c441638066c581376cebe01aecf",
+   "findings": []
+  },
+  {
+   "xdid": "games1978-03-01",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 21 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:22Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "c87d0f29092a7e7407b89d0b3dcde7f67c9de8cd55a858e6f0f90ceeaf747bb8",
+   "findings": []
+  },
+  {
+   "xdid": "games1978-05-01c",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every row of the printed answer key matches the edition's 21x21 grid square for square, including the unusual answers the edition check could not place; the black squares agree with the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:30Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "9905b357249c2e944a3c8d7c85e374a1fff80fa85a8130581cb4425205654b31",
+   "findings": []
+  },
+  {
+   "xdid": "games1979-01-01c",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 21 rows matches the printed answer key, and the black squares match the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:19Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "a1926260da050d2b4f0d4abc1b2a2eb6fcceea1048527aa9367b72e083e86ee3",
+   "findings": []
+  },
+  {
+   "xdid": "games1979-07-01b",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "All 15 rows of the printed answer key match the edition square for square, and the printed grid's black squares match its shape. The scanned grid has a previous owner's pencil solving in it, which does not change the shape.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:05Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "cbabdbd6452c49ccb86ebd71eb23c7f989b00ae635da6da864fd3251348a1f13",
+   "findings": []
+  },
+  {
+   "xdid": "games1979-11-01b",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 15 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:22Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "9d0f6892bdc2db48a459fb234052f297017f77db1c6ba9b226676b183c2bfd8f",
+   "findings": []
+  },
+  {
+   "xdid": "games1979-11-01c",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "Every row of the printed answer key matches the edition's 25x25 grid square for square, and the black squares agree with the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:30Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "f11bafcd57f654332b61cb2120a93c221cb8678147227b4810bd8959f29974f9",
+   "findings": []
+  },
+  {
+   "xdid": "games1980-03-01c",
+   "why": [
+    "edition check: not-letters",
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every letter matches the printed key, including the digit 1 the key prints at row 5, column 1, which the edition also has. The six theme entries are printed shaded in the grid and key, and the edition does not show that.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:19Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "2b44be790f34aec1d355f9e0608043827bb3b91e3667187bb0e8ed8ffe69187d",
+   "findings": [
+    {
+     "code": "square-marked",
+     "level": "warning",
+     "says": "the printed grid and key shade the squares of six theme entries (row 3 columns 8-19, row 5 columns 1-14, row 9 columns 7-19, row 11 columns 1-13, row 15 columns 6-19, row 17 columns 1-12); the edition does not mark them",
+     "where": "grid"
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-07-01b",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "All 15 rows of the printed answer key match the edition square for square, and the printed grid's black squares match its shape.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:05Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "3318ecf306d326793798edc2fb621121718d126a94305dc150d3f2f59196489e",
+   "findings": []
+  },
+  {
+   "xdid": "games1981-01-01f",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 25 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:22Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "4e8a7be29f22885c16e8e606518ba833e2c2526bcf649a05e04ffa2c28d21c3c",
+   "findings": []
+  },
+  {
+   "xdid": "games1981-03-01c",
+   "why": [
+    "edition check: asymmetric"
+   ],
+   "verdict": "agrees",
+   "says": "Every row of the printed answer key matches the edition's 25x25 grid square for square. The grid is asymmetric as printed (the puzzle's theme), and the edition's black squares match the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:30Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "090409de07d17c6b1d73bfd69a14484f24a2876326b80ef7e5dda708dd7b0fb6",
+   "findings": []
+  },
+  {
+   "xdid": "games1981-05-01h",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 25 rows matches the printed answer key, and the black squares match the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:19Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "1e56b3640a5c967d88f49950ce7164b603eeaa785f78d22838e9f9277eb1ccaa",
+   "findings": []
+  },
+  {
+   "xdid": "games1981-07-01b",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "differs",
+   "says": "Six squares of the answer key print a dollar sign where the edition has S; every other square and the grid's shape match the scan.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:05Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "358feb079af413010184e43427e54eb80270a647672bd94b628f8bacebde0cd5",
+   "findings": [
+    {
+     "code": "square-not-a-letter",
+     "level": "error",
+     "says": "the key prints a dollar sign here; the edition has S",
+     "where": "cell:r1c11"
+    },
+    {
+     "code": "square-not-a-letter",
+     "level": "error",
+     "says": "the key prints a dollar sign here; the edition has S",
+     "where": "cell:r5c1"
+    },
+    {
+     "code": "square-not-a-letter",
+     "level": "error",
+     "says": "the key prints a dollar sign here; the edition has S",
+     "where": "cell:r7c11"
+    },
+    {
+     "code": "square-not-a-letter",
+     "level": "error",
+     "says": "the key prints a dollar sign here; the edition has S",
+     "where": "cell:r8c1"
+    },
+    {
+     "code": "square-not-a-letter",
+     "level": "error",
+     "says": "the key prints a dollar sign here; the edition has S",
+     "where": "cell:r15c5"
+    },
+    {
+     "code": "square-not-a-letter",
+     "level": "error",
+     "says": "the key prints a dollar sign here; the edition has S",
+     "where": "cell:r15c15"
+    }
+   ]
+  },
+  {
+   "xdid": "games1982-07-01b",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 15 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:22Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "312a7ad771f5dcc9b6f31f19f01b16322d7fab8be6340436b51fb7a81c03dac3",
+   "findings": []
+  },
+  {
+   "xdid": "games1982-09-01b",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "Every row of the printed answer key matches the edition's 15x15 grid square for square, and the black squares agree with the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:30Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "b59eebc684e03240d776c14c299b85df1851f197c47bf554732df533a6ddea47",
+   "findings": []
+  },
+  {
+   "xdid": "games1982-09-01c",
+   "why": [
+    "sample"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 15 rows matches the printed answer key, and the black squares (including the rounded corners) match the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:19Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "282f29e41b6cb6aef3bae1f8855912431853c48305a9e16a30fda3529395ae2c",
+   "findings": []
+  },
+  {
+   "xdid": "games1982-09-01e",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "All 21 rows of the printed answer key match the edition square for square, and the printed grid's black squares match its shape.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:05Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "fa6298f3dc69a9f7a069dae897526bd1dbd31f5ae2dbf44b20aad472187bcb4a",
+   "findings": []
+  },
+  {
+   "xdid": "games1982-10-01c",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every square of all 21 rows of the printed answer key matches the edition's grid, and the black squares match the printed grid; no marked squares.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:22Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "1490301aa18a2f6e590ebb556b8ef8355895db9166ddcc62a058b52a720cb381",
+   "findings": []
+  },
+  {
+   "xdid": "games1982-11-01c",
+   "why": [
+    "edition check: unseen-answers"
+   ],
+   "verdict": "agrees",
+   "says": "Every row of the printed answer key matches the edition's 25x25 grid square for square, including the unusual answers the edition check could not place; the black squares agree with the printed grid.",
+   "by": "claude-opus-5-5",
+   "at": "2026-12-04T13:44:30Z",
+   "looked_at": [
+    "answers.png",
+    "grid.png"
+   ],
+   "edition_sha256": "12c6dcef8ddb5819fc855104f20c19feba66140448372c86f7386435a7b33eff",
+   "findings": []
+  }
+ ]
+}
