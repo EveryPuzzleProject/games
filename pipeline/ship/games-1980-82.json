@@ -24,7 +24,7 @@
    "incomplete"
   ]
  },
- "at": "2026-12-04T23:17:27+00:00",
+ "at": "2026-12-06T16:58:19+00:00",
  "counts": {
   "puzzles": 125,
   "shipped": 65,
@@ -1458,6 +1458,24 @@
     ],
     "stale": false
    },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "other",
+      "level": "warning",
+      "header": "Title",
+      "value": "Secret Message",
+      "says": "the same Title, 'Secret Message', and the same Author, Henry Hook, on two puzzles two years apart and of different sizes (19x19 and 15x15)",
+      "where": "header:Title",
+      "row": "ev:title",
+      "with": [
+       "games1982-03-01b"
+      ]
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "8c5e8b72577d",
@@ -1762,6 +1780,22 @@
       "says": "2 line(s) of the notes read as broken OCR, the first: “The puzzle on this and the following pages has two sets of clu    s  t . ,   ,  ues (below, and beneath the diagram on t”",
       "where": "header:Notes",
       "row": "notes"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "outlier",
+      "level": "warning",
+      "header": "Difficulty",
+      "value": "Hard: ★",
+      "says": "'Hard: ★' has one star; every other 'Hard:' rating in the table has three",
+      "where": "header:Difficulty",
+      "row": "ev:difficulty",
+      "with": []
      }
     ],
     "stale": false
@@ -2462,6 +2496,22 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "071284b92287",
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "FOLD THIS PAGE The World's Most Ornery Crossword Puzzle",
+      "says": "begins with 'FOLD THIS PAGE' before 'The World's Most Ornery Crossword Puzzle': words of the page, which no other Feature has",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": []
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "d27e63913ae8",
@@ -2649,6 +2699,22 @@
       "says": "the Author “Eugene T. Maleska, Crossword Puzzle Editor, The New York Times” is more than a name",
       "where": "header:Author",
       "row": "ev:author"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Author",
+      "value": "Eugene T. Maleska, Crossword Puzzle Editor, The New York Times",
+      "says": "runs on past the name into a job title and a newspaper (', Crossword Puzzle Editor, The New York Times'): the only Author with commas; every other Author is a name alone",
+      "where": "header:Author",
+      "row": "ev:author",
+      "with": []
      }
     ],
     "stale": false
@@ -3395,6 +3461,38 @@
     ],
     "stale": false
    },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "The World's Most Ornery Crossword by Henry Hook Hard Clues **★",
+      "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": [
+       "games1980-11-01d",
+       "games1981-03-01c",
+       "games1981-09-01e",
+       "games1981-11-01e",
+       "games1982-05-01d"
+      ]
+     },
+     {
+      "code": "wrong-header",
+      "level": "error",
+      "header": "Title",
+      "value": "The World's Most Ornery Crossword",
+      "says": "the Title 'The World's Most Ornery Crossword' is the feature's name (it is how the row's own Feature begins); every other Ornery puzzle has its own title",
+      "where": "header:Title",
+      "row": "ev:title",
+      "with": []
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "088b98f73982",
@@ -3484,6 +3582,22 @@
       "says": "the Title “Score: 3-0*” ends in marks",
       "where": "header:Title",
       "row": "ev:title"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "marks",
+      "level": "warning",
+      "header": "Title",
+      "value": "Score: 3-0*",
+      "says": "the only Title ending in an asterisk ('Score: 3-0*')",
+      "where": "header:Title",
+      "row": "ev:title",
+      "with": []
      }
     ],
     "stale": false
@@ -3871,6 +3985,52 @@
     ],
     "stale": false
    },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "Illustrated Crossword * by Jack Luzzatto",
+      "says": "the Feature 'Illustrated Crossword * by Jack Luzzatto' runs on into the byline, with a star between; it is the same text as the row's Byline",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": []
+     },
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Byline",
+      "value": "Illustrated Crossword * by Jack Luzzatto",
+      "says": "the only Byline that does not start with 'by': it carries 'Illustrated Crossword *' before 'by Jack Luzzatto'",
+      "where": "header:Byline",
+      "row": "ev:byline",
+      "with": []
+     },
+     {
+      "code": "wrong-header",
+      "level": "error",
+      "header": "Title",
+      "value": "Illustrated Crossword",
+      "says": "the Title 'Illustrated Crossword' is the name in the row's Feature, not a puzzle title like the others",
+      "where": "header:Title",
+      "row": "ev:title",
+      "with": []
+     },
+     {
+      "code": "outlier",
+      "level": "warning",
+      "header": "Editor",
+      "value": "Will Shortz",
+      "says": "the only puzzle in the table with an Editor (Will Shortz)",
+      "where": "header:Editor",
+      "row": "ev:editor",
+      "with": []
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "230f7d3e4bbb",
@@ -4157,6 +4317,28 @@
       "says": "A104 reads “O₃”",
       "where": "clue:A104",
       "row": "clue:A104"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "The World's Most Ornery Crossword Bits & Pieces By Henry Hook Hard Clues ***",
+      "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": [
+       "games1980-07-01f",
+       "games1981-03-01c",
+       "games1981-09-01e",
+       "games1981-11-01e",
+       "games1982-05-01d"
+      ]
      }
     ],
     "stale": false
@@ -4775,6 +4957,22 @@
     "findings": [],
     "stale": false
    },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "missing",
+      "level": "warning",
+      "header": "Difficulty",
+      "value": "",
+      "says": "the only Most Ornery puzzle from 1980 on with no Difficulty; the other thirteen have a 'Hard: ...' rating",
+      "where": "header:Difficulty",
+      "row": "ev:difficulty",
+      "with": []
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "763b2320f7e5",
@@ -5323,6 +5521,28 @@
     "findings": [],
     "stale": false
    },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "The World's Most Ornery Crossword Breaking Conventions by Henry Hook Hard Clues * * ★",
+      "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": [
+       "games1980-07-01f",
+       "games1980-11-01d",
+       "games1981-09-01e",
+       "games1981-11-01e",
+       "games1982-05-01d"
+      ]
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "f37e3dc9ac50",
@@ -5654,6 +5874,24 @@
       "says": "the Author “Merl H. Reagle” is “Merl Reagle” on 4 other puzzle(s) of the publication",
       "where": "header:Author",
       "row": "ev:author"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "name-variant",
+      "level": "warning",
+      "header": "Author",
+      "value": "Merl H. Reagle",
+      "says": "'Merl H. Reagle' with a middle initial; four other puzzles have 'Merl Reagle'",
+      "where": "header:Author",
+      "row": "ev:author",
+      "with": [
+       "games1979-11-01b"
+      ]
      }
     ],
     "stale": false
@@ -6944,6 +7182,28 @@
     "says": "the import writes this block again from the kept lines, in the packet's order, with each line's text as edited"
    },
    "as_shipped": "32add71b6d96",
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "The World's Most Ornery Crossword Play Ball! by Mike Shenk Hard Clues **★",
+      "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": [
+       "games1980-07-01f",
+       "games1980-11-01d",
+       "games1981-03-01c",
+       "games1981-11-01e",
+       "games1982-05-01d"
+      ]
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "8226fcb55bdf",
@@ -7637,6 +7897,28 @@
       "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pen  d ,   ,   s his page back on the dashed line so the clue”",
       "where": "header:Notes",
       "row": "notes"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "The World's Most Ornery Crossword Across and Down by Henry Hook",
+      "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": [
+       "games1980-07-01f",
+       "games1980-11-01d",
+       "games1981-03-01c",
+       "games1981-09-01e",
+       "games1982-05-01d"
+      ]
      }
     ],
     "stale": false
@@ -8662,6 +8944,24 @@
     "gxd_xdid": "games1982-03-01b",
     "stale": true
    },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "other",
+      "level": "warning",
+      "header": "Title",
+      "value": "Secret Message",
+      "says": "the same Title, 'Secret Message', and the same Author, Henry Hook, on two puzzles two years apart and of different sizes (19x19 and 15x15)",
+      "where": "header:Title",
+      "row": "ev:title",
+      "with": [
+       "games1980-03-01c"
+      ]
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "89e6908482e4",
@@ -8895,6 +9195,22 @@
      }
     ],
     "stale": true
+   },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "other",
+      "level": "warning",
+      "header": "Difficulty",
+      "value": "★★★",
+      "says": "a plain '★★★' where the other 25x25s from 1980 on have the 'Hard: ...' form; it is also the only 25x25 from 1978-11 on with no Feature, so it may be another kind of puzzle",
+      "where": "header:Difficulty",
+      "row": "ev:difficulty",
+      "with": []
+     }
+    ],
+    "stale": false
    },
    "edition": {
     "status": "made",
@@ -9392,6 +9708,28 @@
       "says": "1 line(s) of the notes read as broken OCR, the first: “The crossword on this and the next two pages has two inde- pea t , , ,,  ,    s his page back on the dashed line so the ”",
       "where": "header:Notes",
       "row": "notes"
+     }
+    ],
+    "stale": false
+   },
+   "hreview": {
+    "level": "error",
+    "findings": [
+     {
+      "code": "run-on",
+      "level": "error",
+      "header": "Feature",
+      "value": "The World's Most Ornery Crossword Featuring the Odd Letters by Merl Reagle Hard Clues **★",
+      "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+      "where": "header:Feature",
+      "row": "ev:feature",
+      "with": [
+       "games1980-07-01f",
+       "games1980-11-01d",
+       "games1981-03-01c",
+       "games1981-09-01e",
+       "games1981-11-01e"
+      ]
      }
     ],
     "stale": false
@@ -11745,6 +12083,22 @@
     "findings": [],
     "stale": false
    },
+   "hreview": {
+    "level": "warning",
+    "findings": [
+     {
+      "code": "outlier",
+      "level": "warning",
+      "header": "Difficulty",
+      "value": "Hard: ★★★; Easy: ★",
+      "says": "'Easy: ★' where the eight other two-part ratings have 'Easier: ★'",
+      "where": "header:Difficulty",
+      "row": "ev:difficulty",
+      "with": []
+     }
+    ],
+    "stale": false
+   },
    "edition": {
     "status": "made",
     "xd_fp": "800596eb66bc",
@@ -12778,6 +13132,103 @@
   "listed": 11,
   "differs": 0,
   "elsewhere": 8,
+  "stale": 0
+ },
+ "header_review": {
+  "made": "2026-12-06T16:58:18Z",
+  "by": "blitz header-review",
+  "commit": "535eb662ecc5f56b7e1d0ba620a20168f922ca72",
+  "state": "reviewed",
+  "table": {
+   "made": "2026-12-06T16:56:42Z",
+   "commit": "535eb662ecc5f56b7e1d0ba620a20168f922ca72",
+   "headers": [
+    "Title",
+    "Author",
+    "Editor",
+    "Byline",
+    "Feature",
+    "Difficulty",
+    "Number",
+    "Date"
+   ],
+   "puzzles": 99,
+   "skipped": 0
+  },
+  "reviewer": {
+   "by": "claude-opus-5-5",
+   "at": "2026-12-06T16:57:25Z",
+   "says": "Read all 99 rows. Most Ornery Features from 1980 on run on into the title, byline and star rating, one Author carries a job title and a newspaper, the Illustrated Crossword's headers are tangled together, and several constructors are written more than one way."
+  },
+  "codes": [
+   {
+    "code": "not-a-name",
+    "level": "error",
+    "looks_for": "an Author or Editor that is not a person's name: a job title, a feature's name, words of the page",
+    "found": 0
+   },
+   {
+    "code": "wrong-header",
+    "level": "error",
+    "looks_for": "a value that belongs under another header: a byline in the Title, a feature's name as the Title",
+    "found": 2
+   },
+   {
+    "code": "run-on",
+    "level": "error",
+    "looks_for": "a value that runs on into other printed text",
+    "found": 9
+   },
+   {
+    "code": "marks",
+    "level": "warning",
+    "looks_for": "a value that carries marks the others do not: stars, stray punctuation, a difficulty's symbols",
+    "found": 1
+   },
+   {
+    "code": "name-variant",
+    "level": "warning",
+    "looks_for": "one person written more than one way",
+    "found": 5
+   },
+   {
+    "code": "disagrees",
+    "level": "warning",
+    "looks_for": "two headers of one puzzle that do not agree: an Author that is not the Byline's",
+    "found": 0
+   },
+   {
+    "code": "missing",
+    "level": "warning",
+    "looks_for": "no value where the publication's other puzzles of its kind have one",
+    "found": 2
+   },
+   {
+    "code": "outlier",
+    "level": "warning",
+    "looks_for": "a value unlike the rest of the publication's in its form",
+    "found": 12
+   },
+   {
+    "code": "other",
+    "level": "warning",
+    "looks_for": "something else about a header that a person should look at",
+    "found": 3
+   }
+  ],
+  "counts": {
+   "read": 99,
+   "findings": 21,
+   "named": 30,
+   "clean": 69,
+   "error": 9,
+   "warning": 21,
+   "remade": 0,
+   "gone": 0,
+   "new": 0
+  },
+  "listed": 17,
+  "elsewhere": 13,
   "stale": 0
  },
  "editions_published": 65
