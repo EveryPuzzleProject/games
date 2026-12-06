@@ -1,0 +1,707 @@
+{
+ "format": "header-review/1",
+ "made": "2026-12-06T17:32:12Z",
+ "by": "blitz header-review",
+ "pubid": "games",
+ "commit": "f15fa016409a45d64adf64449cc2f5d53fec0567",
+ "state": "reviewed",
+ "table": {
+  "made": "2026-12-06T16:56:42Z",
+  "commit": "535eb662ecc5f56b7e1d0ba620a20168f922ca72",
+  "sha256": "3ddd90b454843786ce2210191ba4e593f4bc8838e6135741a103406f7ed53d5c",
+  "headers": [
+   "Title",
+   "Author",
+   "Editor",
+   "Byline",
+   "Feature",
+   "Difficulty",
+   "Number",
+   "Date"
+  ],
+  "puzzles": 99,
+  "skipped": 0
+ },
+ "reviewer": {
+  "by": "claude-opus-5-5",
+  "at": "2026-12-06T16:57:25Z",
+  "says": "Read all 99 rows. Most Ornery Features from 1980 on run on into the title, byline and star rating, one Author carries a job title and a newspaper, the Illustrated Crossword's headers are tangled together, and several constructors are written more than one way."
+ },
+ "codes": [
+  {
+   "code": "not-a-name",
+   "level": "error",
+   "looks_for": "an Author or Editor that is not a person's name: a job title, a feature's name, words of the page",
+   "found": 0
+  },
+  {
+   "code": "wrong-header",
+   "level": "error",
+   "looks_for": "a value that belongs under another header: a byline in the Title, a feature's name as the Title",
+   "found": 2
+  },
+  {
+   "code": "run-on",
+   "level": "error",
+   "looks_for": "a value that runs on into other printed text",
+   "found": 9
+  },
+  {
+   "code": "marks",
+   "level": "warning",
+   "looks_for": "a value that carries marks the others do not: stars, stray punctuation, a difficulty's symbols",
+   "found": 1
+  },
+  {
+   "code": "name-variant",
+   "level": "warning",
+   "looks_for": "one person written more than one way",
+   "found": 5
+  },
+  {
+   "code": "disagrees",
+   "level": "warning",
+   "looks_for": "two headers of one puzzle that do not agree: an Author that is not the Byline's",
+   "found": 0
+  },
+  {
+   "code": "missing",
+   "level": "warning",
+   "looks_for": "no value where the publication's other puzzles of its kind have one",
+   "found": 2
+  },
+  {
+   "code": "outlier",
+   "level": "warning",
+   "looks_for": "a value unlike the rest of the publication's in its form",
+   "found": 12
+  },
+  {
+   "code": "other",
+   "level": "warning",
+   "looks_for": "something else about a header that a person should look at",
+   "found": 3
+  }
+ ],
+ "counts": {
+  "read": 99,
+  "findings": 21,
+  "named": 30,
+  "clean": 69,
+  "error": 9,
+  "warning": 21,
+  "remade": 0,
+  "gone": 0,
+  "new": 0
+ },
+ "remade": [],
+ "gone": [],
+ "new": [],
+ "puzzles": [
+  {
+   "xdid": "games1977-09-01e",
+   "level": "warning",
+   "edition_sha256": "7861d4017b94b1b4acd50e7db205e78311d7e5bba2774e7a3b65bc972b66844f",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "J.L.",
+     "says": "the only Authors that are initials alone ('J.L.'); two later puzzles have 'J.L. Wilkinson', which may be the same constructor",
+     "with": [
+      "games1977-09-01f",
+      "games1977-09-01g",
+      "games1978-01-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1977-09-01f",
+   "level": "warning",
+   "edition_sha256": "70e54fa81cc5555a20d289a2b41847bd4f7fae457e68f24f703dc6b0fd42faf6",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "J.L.",
+     "says": "the only Authors that are initials alone ('J.L.'); two later puzzles have 'J.L. Wilkinson', which may be the same constructor",
+     "with": [
+      "games1977-09-01e",
+      "games1977-09-01g",
+      "games1978-01-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1977-09-01g",
+   "level": "warning",
+   "edition_sha256": "60431510aa00cc6acfd7a61f7d7ab9517adb77a01a7750615c10e5d5483ec12a",
+   "findings": [
+    {
+     "code": "missing",
+     "level": "warning",
+     "header": "Title",
+     "where": "header:Title",
+     "value": "",
+     "says": "the only puzzle of the 99 with no Title",
+     "with": []
+    },
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "J.L.",
+     "says": "the only Authors that are initials alone ('J.L.'); two later puzzles have 'J.L. Wilkinson', which may be the same constructor",
+     "with": [
+      "games1977-09-01e",
+      "games1977-09-01f",
+      "games1978-01-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1977-11-01",
+   "level": "warning",
+   "edition_sha256": "a565a27b13055dcf82428de6692816b39df2efe8f4a3b616e8cafe33d848643e",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "WILLIAM LUTWINIAK",
+     "says": "the only Authors in capitals; the same names elsewhere in the table (William Lutwiniak, Jack Luzzatto, Jordan S. Lasher) are in mixed case",
+     "with": [
+      "games1977-11-01e",
+      "games1978-01-01",
+      "games1978-01-01c"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1977-11-01e",
+   "level": "warning",
+   "edition_sha256": "9d108a69ad3238b746e8560d2bb849b80b692c441638066c581376cebe01aecf",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "JACK LUZZATTO",
+     "says": "the only Authors in capitals; the same names elsewhere in the table (William Lutwiniak, Jack Luzzatto, Jordan S. Lasher) are in mixed case",
+     "with": [
+      "games1977-11-01",
+      "games1978-01-01",
+      "games1978-01-01c"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1978-01-01",
+   "level": "warning",
+   "edition_sha256": "7bc1cdcdbe3e782d6cf0fba9f289a9047fb2a39c57c0985c161f312b2a05328c",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "JOSEPH LAFAUCI",
+     "says": "the only Authors in capitals; the same names elsewhere in the table (William Lutwiniak, Jack Luzzatto, Jordan S. Lasher) are in mixed case",
+     "with": [
+      "games1977-11-01",
+      "games1977-11-01e",
+      "games1978-01-01c"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1978-01-01b",
+   "level": "warning",
+   "edition_sha256": "171db01b1b975283d4619bdc82a127be930a84e05eb04edd70dcd902dde603e3",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "J.L.",
+     "says": "the only Authors that are initials alone ('J.L.'); two later puzzles have 'J.L. Wilkinson', which may be the same constructor",
+     "with": [
+      "games1977-09-01e",
+      "games1977-09-01f",
+      "games1977-09-01g"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1978-01-01c",
+   "level": "warning",
+   "edition_sha256": "34dd5e187102f9daab341af317883dee277f9077d4324a3c162467a9fcc2917b",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "JORDAN S. LASHER",
+     "says": "the only Authors in capitals; the same names elsewhere in the table (William Lutwiniak, Jack Luzzatto, Jordan S. Lasher) are in mixed case",
+     "with": [
+      "games1977-11-01",
+      "games1977-11-01e",
+      "games1978-01-01"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1978-03-01",
+   "level": "warning",
+   "edition_sha256": "c87d0f29092a7e7407b89d0b3dcde7f67c9de8cd55a858e6f0f90ceeaf747bb8",
+   "findings": [
+    {
+     "code": "name-variant",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "Bill Lutwiniak",
+     "says": "'Bill Lutwiniak' here; the Author of 14 other puzzles is 'William Lutwiniak' (and one more 'WILLIAM LUTWINIAK')",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1978-09-01c",
+   "level": "warning",
+   "edition_sha256": "7dd0abd23aae5311c5a7d66814001ae3a4883e8dfc0e0767c5dc94a0bd33c185",
+   "findings": [
+    {
+     "code": "name-variant",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "Jordan Lasher",
+     "says": "'Jordan Lasher' without the middle initial; two other puzzles have 'Jordan S. Lasher' (one in capitals)",
+     "with": [
+      "games1979-03-01d"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1978-11-01d",
+   "level": "warning",
+   "edition_sha256": "baefd32bdab1d8f46af5990949a0b74f09067d58dea4abe2560f77f87a68f8bc",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "THE WORLD'S MOST ORNERY CROSSWORD PUZZLE",
+     "says": "the only Feature in capitals; the other Ornery Features are in mixed case",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1979-03-01d",
+   "level": "warning",
+   "edition_sha256": "4c7430102c9d8ad9395672feb4a2d7c4c84b51ff666886d6d7281adba3069afd",
+   "findings": [
+    {
+     "code": "name-variant",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "Jordan Lasher",
+     "says": "'Jordan Lasher' without the middle initial; two other puzzles have 'Jordan S. Lasher' (one in capitals)",
+     "with": [
+      "games1978-09-01c"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1979-11-01b",
+   "level": "warning",
+   "edition_sha256": "9d0f6892bdc2db48a459fb234052f297017f77db1c6ba9b226676b183c2bfd8f",
+   "findings": [
+    {
+     "code": "name-variant",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "Merl H. Reagle",
+     "says": "'Merl H. Reagle' with a middle initial; four other puzzles have 'Merl Reagle'",
+     "with": [
+      "games1981-05-01d"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-03-01c",
+   "level": "warning",
+   "edition_sha256": "2b44be790f34aec1d355f9e0608043827bb3b91e3667187bb0e8ed8ffe69187d",
+   "findings": [
+    {
+     "code": "other",
+     "level": "warning",
+     "header": "Title",
+     "where": "header:Title",
+     "value": "Secret Message",
+     "says": "the same Title, 'Secret Message', and the same Author, Henry Hook, on two puzzles two years apart and of different sizes (19x19 and 15x15)",
+     "with": [
+      "games1982-03-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-03-01d",
+   "level": "warning",
+   "edition_sha256": "ca183324bbf5f85b946ebec0bd7b41a49b972545cb046e4348d61006aba78165",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Difficulty",
+     "where": "header:Difficulty",
+     "value": "Hard: ★",
+     "says": "'Hard: ★' has one star; every other 'Hard:' rating in the table has three",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-05-01f",
+   "level": "error",
+   "edition_sha256": "c45cd572afd6b85b2cba6138faefcb56f6afa05e4cf25178e9a7e33b7451619c",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "FOLD THIS PAGE The World's Most Ornery Crossword Puzzle",
+     "says": "begins with 'FOLD THIS PAGE' before 'The World's Most Ornery Crossword Puzzle': words of the page, which no other Feature has",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-05-01g",
+   "level": "error",
+   "edition_sha256": "850f0c398d9bd2b6b5462160a45fc49df2e5bdae9f9146de4b6790e0632fd0dc",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "Eugene T. Maleska, Crossword Puzzle Editor, The New York Times",
+     "says": "runs on past the name into a job title and a newspaper (', Crossword Puzzle Editor, The New York Times'): the only Author with commas; every other Author is a name alone",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-07-01f",
+   "level": "error",
+   "edition_sha256": "c277209f437c6be78763cf11fd7b2ce5a92c3c508ff48f44646cffa7b0e2bb65",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "The World's Most Ornery Crossword by Henry Hook Hard Clues **★",
+     "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+     "with": [
+      "games1980-11-01d",
+      "games1981-03-01c",
+      "games1981-09-01e",
+      "games1981-11-01e",
+      "games1982-05-01d"
+     ]
+    },
+    {
+     "code": "wrong-header",
+     "level": "error",
+     "header": "Title",
+     "where": "header:Title",
+     "value": "The World's Most Ornery Crossword",
+     "says": "the Title 'The World's Most Ornery Crossword' is the feature's name (it is how the row's own Feature begins); every other Ornery puzzle has its own title",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-09-01",
+   "level": "warning",
+   "edition_sha256": "62b6d331361d168ee30dd0a93eb3fd585cf012efff7c69662d8fc0334357a0ed",
+   "findings": [
+    {
+     "code": "marks",
+     "level": "warning",
+     "header": "Title",
+     "where": "header:Title",
+     "value": "Score: 3-0*",
+     "says": "the only Title ending in an asterisk ('Score: 3-0*')",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-11-01",
+   "level": "error",
+   "edition_sha256": "8cd744f37abb181558491c906313eca31d776dd8e0eb79274f1652ac41ff69cc",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "Illustrated Crossword * by Jack Luzzatto",
+     "says": "the Feature 'Illustrated Crossword * by Jack Luzzatto' runs on into the byline, with a star between; it is the same text as the row's Byline",
+     "with": []
+    },
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Byline",
+     "where": "header:Byline",
+     "value": "Illustrated Crossword * by Jack Luzzatto",
+     "says": "the only Byline that does not start with 'by': it carries 'Illustrated Crossword *' before 'by Jack Luzzatto'",
+     "with": []
+    },
+    {
+     "code": "wrong-header",
+     "level": "error",
+     "header": "Title",
+     "where": "header:Title",
+     "value": "Illustrated Crossword",
+     "says": "the Title 'Illustrated Crossword' is the name in the row's Feature, not a puzzle title like the others",
+     "with": []
+    },
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Editor",
+     "where": "header:Editor",
+     "value": "Will Shortz",
+     "says": "the only puzzle in the table with an Editor (Will Shortz)",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1980-11-01d",
+   "level": "error",
+   "edition_sha256": "1205a8f37bc547debbb063e09a1f8907b59a841ae767e5fae6fb33b52ebe03b4",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "The World's Most Ornery Crossword Bits & Pieces By Henry Hook Hard Clues ***",
+     "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+     "with": [
+      "games1980-07-01f",
+      "games1981-03-01c",
+      "games1981-09-01e",
+      "games1981-11-01e",
+      "games1982-05-01d"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1981-01-01f",
+   "level": "warning",
+   "edition_sha256": "4e8a7be29f22885c16e8e606518ba833e2c2526bcf649a05e04ffa2c28d21c3c",
+   "findings": [
+    {
+     "code": "missing",
+     "level": "warning",
+     "header": "Difficulty",
+     "where": "header:Difficulty",
+     "value": "",
+     "says": "the only Most Ornery puzzle from 1980 on with no Difficulty; the other thirteen have a 'Hard: ...' rating",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1981-03-01c",
+   "level": "error",
+   "edition_sha256": "090409de07d17c6b1d73bfd69a14484f24a2876326b80ef7e5dda708dd7b0fb6",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "The World's Most Ornery Crossword Breaking Conventions by Henry Hook Hard Clues * * ★",
+     "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+     "with": [
+      "games1980-07-01f",
+      "games1980-11-01d",
+      "games1981-09-01e",
+      "games1981-11-01e",
+      "games1982-05-01d"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1981-05-01d",
+   "level": "warning",
+   "edition_sha256": "1f26ba55d2c26457a7877c221b0a43a0ea4c76a4072af31193dfa04ab70bf8d7",
+   "findings": [
+    {
+     "code": "name-variant",
+     "level": "warning",
+     "header": "Author",
+     "where": "header:Author",
+     "value": "Merl H. Reagle",
+     "says": "'Merl H. Reagle' with a middle initial; four other puzzles have 'Merl Reagle'",
+     "with": [
+      "games1979-11-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1981-09-01e",
+   "level": "error",
+   "edition_sha256": "48acbd3eeb78231afde44b061c1c9ae4c64ce47570233ba0704c56fdb2458d1a",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "The World's Most Ornery Crossword Play Ball! by Mike Shenk Hard Clues **★",
+     "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+     "with": [
+      "games1980-07-01f",
+      "games1980-11-01d",
+      "games1981-03-01c",
+      "games1981-11-01e",
+      "games1982-05-01d"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1981-11-01e",
+   "level": "error",
+   "edition_sha256": "9ac2a93bb479681f2723927db0c96ba7e4bab54170592ecd79d6914849a7b3f8",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "The World's Most Ornery Crossword Across and Down by Henry Hook",
+     "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+     "with": [
+      "games1980-07-01f",
+      "games1980-11-01d",
+      "games1981-03-01c",
+      "games1981-09-01e",
+      "games1982-05-01d"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1982-03-01b",
+   "level": "warning",
+   "edition_sha256": "47f10bf859b44a0f1062f240e4237d6354a6cb3e84446f640c24742dfedee244",
+   "findings": [
+    {
+     "code": "other",
+     "level": "warning",
+     "header": "Title",
+     "where": "header:Title",
+     "value": "Secret Message",
+     "says": "the same Title, 'Secret Message', and the same Author, Henry Hook, on two puzzles two years apart and of different sizes (19x19 and 15x15)",
+     "with": [
+      "games1980-03-01c"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1982-03-01d",
+   "level": "warning",
+   "edition_sha256": "1fceb7a60218585f62ae9bce382744b8bc033e58073cd0f229896697d0b29d98",
+   "findings": [
+    {
+     "code": "other",
+     "level": "warning",
+     "header": "Difficulty",
+     "where": "header:Difficulty",
+     "value": "★★★",
+     "says": "a plain '★★★' where the other 25x25s from 1980 on have the 'Hard: ...' form; it is also the only 25x25 from 1978-11 on with no Feature, so it may be another kind of puzzle",
+     "with": []
+    }
+   ]
+  },
+  {
+   "xdid": "games1982-05-01d",
+   "level": "error",
+   "edition_sha256": "702bb3da649a4961592b61acd1193f312b33f389b60fd6202b922c21e69f3f31",
+   "findings": [
+    {
+     "code": "run-on",
+     "level": "error",
+     "header": "Feature",
+     "where": "header:Feature",
+     "value": "The World's Most Ornery Crossword Featuring the Odd Letters by Merl Reagle Hard Clues **★",
+     "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone",
+     "with": [
+      "games1980-07-01f",
+      "games1980-11-01d",
+      "games1981-03-01c",
+      "games1981-09-01e",
+      "games1981-11-01e"
+     ]
+    }
+   ]
+  },
+  {
+   "xdid": "games1982-11-01c",
+   "level": "warning",
+   "edition_sha256": "12c6dcef8ddb5819fc855104f20c19feba66140448372c86f7386435a7b33eff",
+   "findings": [
+    {
+     "code": "outlier",
+     "level": "warning",
+     "header": "Difficulty",
+     "where": "header:Difficulty",
+     "value": "Hard: ★★★; Easy: ★",
+     "says": "'Easy: ★' where the eight other two-part ratings have 'Easier: ★'",
+     "with": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "format": "header-review-findings/1",
+ "table_sha256": "3ddd90b454843786ce2210191ba4e593f4bc8838e6135741a103406f7ed53d5c",
+ "by": "claude-opus-5-5",
+ "at": "2026-12-06T16:57:25Z",
+ "says": "Read all 99 rows. Most Ornery Features from 1980 on run on into the title, byline and star rating, one Author carries a job title and a newspaper, the Illustrated Crossword's headers are tangled together, and several constructors are written more than one way.",
+ "findings": [
+  {"code": "run-on", "header": "Author", "xdids": ["games1980-05-01g"], "says": "runs on past the name into a job title and a newspaper (', Crossword Puzzle Editor, The New York Times'): the only Author with commas; every other Author is a name alone"},
+  {"code": "run-on", "header": "Feature", "xdids": ["games1980-07-01f", "games1980-11-01d", "games1981-03-01c", "games1981-09-01e", "games1981-11-01e", "games1982-05-01d"], "says": "the Feature runs on past 'The World's Most Ornery Crossword' into the row's own Title, its byline, and in five of them 'Hard Clues' with stars; the other Ornery Features hold the feature's name alone"},
+  {"code": "run-on", "header": "Feature", "xdids": ["games1980-05-01f"], "says": "begins with 'FOLD THIS PAGE' before 'The World's Most Ornery Crossword Puzzle': words of the page, which no other Feature has"},
+  {"code": "run-on", "header": "Feature", "xdids": ["games1980-11-01"], "says": "the Feature 'Illustrated Crossword * by Jack Luzzatto' runs on into the byline, with a star between; it is the same text as the row's Byline"},
+  {"code": "run-on", "header": "Byline", "xdids": ["games1980-11-01"], "says": "the only Byline that does not start with 'by': it carries 'Illustrated Crossword *' before 'by Jack Luzzatto'"},
+  {"code": "wrong-header", "header": "Title", "xdids": ["games1980-11-01"], "says": "the Title 'Illustrated Crossword' is the name in the row's Feature, not a puzzle title like the others"},
+  {"code": "wrong-header", "header": "Title", "xdids": ["games1980-07-01f"], "says": "the Title 'The World's Most Ornery Crossword' is the feature's name (it is how the row's own Feature begins); every other Ornery puzzle has its own title"},
+  {"code": "outlier", "header": "Editor", "xdids": ["games1980-11-01"], "says": "the only puzzle in the table with an Editor (Will Shortz)"},
+  {"code": "marks", "header": "Title", "xdids": ["games1980-09-01"], "says": "the only Title ending in an asterisk ('Score: 3-0*')"},
+  {"code": "missing", "header": "Title", "xdids": ["games1977-09-01g"], "says": "the only puzzle of the 99 with no Title"},
+  {"code": "missing", "header": "Difficulty", "xdids": ["games1981-01-01f"], "says": "the only Most Ornery puzzle from 1980 on with no Difficulty; the other thirteen have a 'Hard: ...' rating"},
+  {"code": "outlier", "header": "Difficulty", "xdids": ["games1980-03-01d"], "says": "'Hard: ★' has one star; every other 'Hard:' rating in the table has three"},
+  {"code": "outlier", "header": "Difficulty", "xdids": ["games1982-11-01c"], "says": "'Easy: ★' where the eight other two-part ratings have 'Easier: ★'"},
+  {"code": "other", "header": "Difficulty", "xdids": ["games1982-03-01d"], "says": "a plain '★★★' where the other 25x25s from 1980 on have the 'Hard: ...' form; it is also the only 25x25 from 1978-11 on with no Feature, so it may be another kind of puzzle"},
+  {"code": "outlier", "header": "Feature", "xdids": ["games1978-11-01d"], "says": "the only Feature in capitals; the other Ornery Features are in mixed case"},
+  {"code": "outlier", "header": "Author", "xdids": ["games1977-11-01", "games1977-11-01e", "games1978-01-01", "games1978-01-01c"], "says": "the only Authors in capitals; the same names elsewhere in the table (William Lutwiniak, Jack Luzzatto, Jordan S. Lasher) are in mixed case"},
+  {"code": "name-variant", "header": "Author", "xdids": ["games1978-03-01"], "says": "'Bill Lutwiniak' here; the Author of 14 other puzzles is 'William Lutwiniak' (and one more 'WILLIAM LUTWINIAK')"},
+  {"code": "name-variant", "header": "Author", "xdids": ["games1978-09-01c", "games1979-03-01d"], "says": "'Jordan Lasher' without the middle initial; two other puzzles have 'Jordan S. Lasher' (one in capitals)"},
+  {"code": "name-variant", "header": "Author", "xdids": ["games1979-11-01b", "games1981-05-01d"], "says": "'Merl H. Reagle' with a middle initial; four other puzzles have 'Merl Reagle'"},
+  {"code": "outlier", "header": "Author", "xdids": ["games1977-09-01e", "games1977-09-01f", "games1977-09-01g", "games1978-01-01b"], "says": "the only Authors that are initials alone ('J.L.'); two later puzzles have 'J.L. Wilkinson', which may be the same constructor"},
+  {"code": "other", "header": "Title", "xdids": ["games1980-03-01c", "games1982-03-01b"], "says": "the same Title, 'Secret Message', and the same Author, Henry Hook, on two puzzles two years apart and of different sizes (19x19 and 15x15)"}
+ ]
+}
