@@ -1,0 +1,73 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/2",
+ "made": "2026-12-07T02:07:23Z",
+ "inputs": {
+  "readings/1.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
+  "readings/2.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
+  "compare.json": "sha256:55f0fceeac2c7fb0086b44bddae8cbd9772ee8abc865a9c594d00a25157b2c6c"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "4x4"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "8 clues for 8 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-07T02:07:24Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:60e6f01047422fb7cdb9f2abeacd8895b77adbe0a67dd4b9c55ec430205b3cd7",
+  "readings/2.xd": "sha256:60e6f01047422fb7cdb9f2abeacd8895b77adbe0a67dd4b9c55ec430205b3cd7",
+  "readings/3.xd": "sha256:5f400dfb5202aeda4e742485ec63f3f8b48bfa6f0e378aedd73be2de201d4d55"
+ },
+ "counts": {
+  "values": 590,
+  "agreed": 590,
+  "differ": 0,
+  "agreement": 1.0,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 144,
+    "agreed": 144
+   }
+  }
+ },
+ "differ": [],
+ "extra": {
+  "3": {
+   "model": "claude-sonnet-5-5",
+   "agrees with 1": 0.9966,
+   "agrees with 2": 0.9966,
+   "on the pair's agreed values": {
+    "values": 590,
+    "differs": 2,
+    "differs_by_kind": {
+     "clue": 2
+    },
+    "first": [
+     {
+      "id": "clue:D15",
+      "extra": "\"___ the news today, oh boy...\"",
+      "pair": "\"___ the news today, oh boy ...\""
+     },
+     {
+      "id": "clue:D49",
+      "extra": "Thanksgiving role",
+      "pair": "Thanksgiving"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 0,
+    "neither": 0
+   }
+  }
+ }
+}
