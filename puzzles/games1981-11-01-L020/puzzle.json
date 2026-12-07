@@ -142,10 +142,36 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words",
    "state": "held"
+  },
+  {
+   "at": "2026-12-07T02:24:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 8, loose 0, page only 0; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T02:24:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-07T02:24:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-07T02:37:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/2",
+  "version": "decide/3",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -156,6 +182,73 @@
   ],
   "solved_not_read": [],
   "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "A puzzle sampler",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature line)",
+    "why": "section heading over several puzzles; taken as the feature name"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 1,
+    "where": "Difficulty",
+    "wrote": "★☆",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(omit)",
+    "why": "marks belong to the section heading \"A puzzle sampler\", not printed on this puzzle itself"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "A puzzle sampler",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature)",
+    "why": "page heading over several puzzles, script type; may be a section title rather than a feature"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 2,
+    "where": "Difficulty",
+    "wrote": "★☆",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(none)",
+    "why": "mark is on the sampler heading, not on this puzzle alone"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "MMMM/OOOO/LLLL/EEEE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r2c1": 5,
+   "r3c1": 6,
+   "r4c1": 7
+  },
   "transcription": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
   "inputs": {
    "readings/1.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
@@ -163,8 +256,9 @@
    "readings/2.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
    "readings/2.doubts.tsv": "sha256:3425b8bcd1519986f9c7a70cbc2d580d1bfb677e85092a3b7473c6951a65a509",
    "compare.json": "sha256:55f0fceeac2c7fb0086b44bddae8cbd9772ee8abc865a9c594d00a25157b2c6c",
-   "trace.json": "sha256:1902cab0322d0222e0300414c5cb24226cb3caee2a29127c56cb4b4e79f842f9",
-   "checks.json": "sha256:564baa8d655ebd2b9ccb657d8502797dd698561ae67dab77a5d8b10c5884e8fe"
+   "trace.json": "sha256:88e77fbbe0440493b3f2c38444319b04650fd3e8c5c52c503533436a70996919",
+   "checks.json": "sha256:d6bc4aace69dfcd0298b85b13ab897b3b2ed5470a5b69660cf1c6ce4241854ad",
+   "calls.jsonl": null
   }
  }
 }
