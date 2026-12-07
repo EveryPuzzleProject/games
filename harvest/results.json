@@ -2,23 +2,24 @@
  "format": "harvest-results/1",
  "publication": "games",
  "title": "GAMES 1980-82: links against the old run",
- "made": "2026-12-07T13:58:57Z",
- "scope": "20 issues mapped; truth: the old run's links after xword-ocr #88 with design/rethink-slice3/games-truth-corrections.tsv applied (2 corrections)",
- "summary": "Old puzzles found 118 of 119 (99.2%); clue pages differ on 0 of 74 (0.0%); solution page same on 65 of 71 (91.5%) (+4 for readers to choose). 11 puzzles in scope the old run did not have. Recall of what was printed: not counted yet (the count page).",
+ "made": "2026-12-07T14:45:46Z",
+ "scope": "20 issues mapped; truth: the old run's links after xword-ocr #88, scored before and after design/rethink-slice3/games-truth-corrections.tsv (2 corrections, 0 confirmed by a person)",
+ "summary": "Agreement with the old run: 118 of 119 (99.2%) of its puzzles found. Clue pages differ on 3 of 78 (3.8%) against the old links as they were, 1 of 78 (1.3%) after the 2 corrections (0 confirmed). Solution page the same on 59 of 65 (90.8%) (+4 for readers to choose), in-sample: pattern_fit \"named\" was chosen after the first, blind run, which had 48 of 71. 12 puzzles in scope the old run did not have. Recall of what was printed: not measured until 1980-01-01, 1980-11-01, 1982-01-01, 1982-09-01 are marked on the count page. Left out of the count: 344 outs and not-puzzles, 344 still doubts (unconfirmed).",
  "stop_conditions": [
   {
    "rule": "puzzles found below 95%",
-   "value": "118 of 119 (99.2%)",
+   "value": "not measured",
    "threshold": "< 95%",
-   "met": false,
-   "on": "against the old run's puzzles; recall of the printed count: not counted yet"
+   "met": null,
+   "on": "recall of what was printed, from the owner's marks on 1980-01-01, 1980-11-01, 1982-01-01, 1982-09-01; waiting for every page of 1980-01-01, 1980-11-01, 1982-01-01, 1982-09-01 to be marked"
   },
   {
    "rule": "wrong clue page linked over 2%",
-   "value": "0 of 74 (0.0%)",
+   "value": "1 of 78 (1.3%) after the corrections; 3 of 78 (3.8%) before",
    "threshold": "> 2%",
-   "met": false,
-   "on": "a difference from the corrected old links; each is in the list below"
+   "met": null,
+   "on": "against the old links with 2 corrections, 0 confirmed by a person (the list below)",
+   "state": "waits: not met with the corrections, met without; confirm them"
   },
   {
    "rule": "fewer Collegian keys right than the old matcher",
@@ -37,16 +38,36 @@
    ],
    "rows": [
     [
-     "old puzzles found",
+     "recall of what was printed (count page marks)",
+     "not measured"
+    ],
+    [
+     "agreement with the old run: its puzzles found",
      "118 of 119 (99.2%)"
     ],
     [
-     "clue pages the same",
-     "74 of 74 (100.0%)"
+     "clue pages differ, against the old links as they were",
+     "3 of 78 (3.8%)"
     ],
     [
-     "solution page the same",
-     "65 of 71 (91.5%)"
+     "clue pages differ, after the corrections",
+     "1 of 78 (1.3%)"
+    ],
+    [
+     "solution page the same (in-sample; the first, blind run: 48 of 71)",
+     "59 of 65 (90.8%)"
+    ],
+    [
+     "solutions left out: slice 1-2 folders the harvest does not pair",
+     6
+    ],
+    [
+     "left out of the count (outs, not-puzzles)",
+     344
+    ],
+    [
+     "  of them, doubts until confirmed",
+     344
     ],
     [
      "solution for readers to choose (old one among them)",
@@ -62,11 +83,11 @@
     ],
     [
      "harvest puzzles in scope",
-     89
+     90
     ],
     [
      "in scope, not in the old run",
-     11
+     12
     ]
    ]
   },
@@ -631,8 +652,8 @@
       "text": "games1980-11-01-L045",
       "link": "/review/puzzle/?p=games1980-11-01-L045"
      },
-     "no clue link (located)",
-     "same"
+     "same",
+     "left out: a slice 1-2 folder, not paired by the harvest"
     ],
     [
      "games1980-11-01-L072",
@@ -653,8 +674,8 @@
       "text": "games1981-01-01-L030",
       "link": "/review/puzzle/?p=games1981-01-01-L030"
      },
-     "no clue link (located)",
-     "same"
+     "same",
+     "left out: a slice 1-2 folder, not paired by the harvest"
     ],
     [
      "games1981-01-01-L033",
@@ -709,7 +730,7 @@
       "link": "/review/puzzle/?p=games1981-01-01-L048"
      },
      "same",
-     "same"
+     "left out: a slice 1-2 folder, not paired by the harvest"
     ],
     [
      "games1981-03-01-L034",
@@ -961,8 +982,8 @@
       "text": "games1981-11-01-L020",
       "link": "/review/puzzle/?p=games1981-11-01-L020"
      },
-     "no clue link (located)",
-     "same"
+     "same",
+     "left out: a slice 1-2 folder, not paired by the harvest"
     ],
     [
      "games1981-11-01-L033",
@@ -1192,8 +1213,8 @@
       "text": "games1982-05-01-L044",
       "link": "/review/puzzle/?p=games1982-05-01-L044"
      },
-     "no clue link (located)",
-     "same"
+     "same",
+     "left out: a slice 1-2 folder, not paired by the harvest"
     ],
     [
      "games1982-05-01-L046",
@@ -1445,8 +1466,8 @@
       "text": "games1982-11-01-L040",
       "link": "/review/puzzle/?p=games1982-11-01-L040"
      },
-     "same",
-     "same"
+     "differs",
+     "left out: a slice 1-2 folder, not paired by the harvest"
     ],
     [
      "games1982-11-01-L044",
@@ -1582,6 +1603,123 @@
  ],
  "lists": [
   {
+   "title": "Truth corrections (confirm each after its proof page)",
+   "items": [
+    {
+     "text": "games1981-01-01-L048 clue_pages+ [\"games-21-1981-january\", 47]: the Easier Clues set (page 46) was never linked by the old run (known: v3 handoff, \"L048 1981-01 lacked Easier set\")",
+     "link": "/review/puzzle/?p=games1981-01-01-L048",
+     "confirm": {
+      "pid": "games1981-01-01-L048",
+      "field": "clue_pages+",
+      "value": [
+       "games-21-1981-january",
+       47
+      ]
+     },
+     "state": "not confirmed"
+    },
+    {
+     "text": "games1981-07-01-L044 clue_pages+ [\"games-24-1981-July\", 43]: the Easier Clues set (page 42) was never linked by the old run, like games1981-01-01-L048",
+     "link": "/review/puzzle/?p=games1981-07-01-L044",
+     "confirm": {
+      "pid": "games1981-07-01-L044",
+      "field": "clue_pages+",
+      "value": [
+       "games-24-1981-July",
+       43
+      ]
+     },
+     "state": "not confirmed"
+    }
+   ],
+   "note": "Each changes the old links the harvest is scored against. Open the puzzle's proof page, then confirm or say it is wrong; the decision is recorded in harvest/decisions.jsonl with your name."
+  },
+  {
+   "title": "Issues with outs and not-puzzles to confirm (the count page)",
+   "items": [
+    {
+     "text": "1980-01-01: 14 of 14 to confirm",
+     "link": "/review/count/?pub=games&issue=1980-01-01"
+    },
+    {
+     "text": "1980-03-01: 20 of 20 to confirm",
+     "link": "/review/count/?pub=games&issue=1980-03-01"
+    },
+    {
+     "text": "1980-05-01: 13 of 13 to confirm",
+     "link": "/review/count/?pub=games&issue=1980-05-01"
+    },
+    {
+     "text": "1980-07-01: 10 of 10 to confirm",
+     "link": "/review/count/?pub=games&issue=1980-07-01"
+    },
+    {
+     "text": "1980-09-01: 10 of 10 to confirm",
+     "link": "/review/count/?pub=games&issue=1980-09-01"
+    },
+    {
+     "text": "1980-11-01: 20 of 20 to confirm",
+     "link": "/review/count/?pub=games&issue=1980-11-01"
+    },
+    {
+     "text": "1981-01-01: 29 of 29 to confirm",
+     "link": "/review/count/?pub=games&issue=1981-01-01"
+    },
+    {
+     "text": "1981-03-01: 13 of 13 to confirm",
+     "link": "/review/count/?pub=games&issue=1981-03-01"
+    },
+    {
+     "text": "1981-05-01: 20 of 20 to confirm",
+     "link": "/review/count/?pub=games&issue=1981-05-01"
+    },
+    {
+     "text": "1981-07-01: 20 of 20 to confirm",
+     "link": "/review/count/?pub=games&issue=1981-07-01"
+    },
+    {
+     "text": "1981-09-01: 30 of 30 to confirm",
+     "link": "/review/count/?pub=games&issue=1981-09-01"
+    },
+    {
+     "text": "1981-11-01: 15 of 15 to confirm",
+     "link": "/review/count/?pub=games&issue=1981-11-01"
+    },
+    {
+     "text": "1982-01-01: 15 of 15 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-01-01"
+    },
+    {
+     "text": "1982-03-01: 9 of 9 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-03-01"
+    },
+    {
+     "text": "1982-05-01: 16 of 16 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-05-01"
+    },
+    {
+     "text": "1982-07-01: 17 of 17 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-07-01"
+    },
+    {
+     "text": "1982-09-01: 11 of 11 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-09-01"
+    },
+    {
+     "text": "1982-10-01: 27 of 27 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-10-01"
+    },
+    {
+     "text": "1982-11-01: 15 of 15 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-11-01"
+    },
+    {
+     "text": "1982-12-01: 20 of 20 to confirm",
+     "link": "/review/count/?pub=games&issue=1982-12-01"
+    }
+   ]
+  },
+  {
    "title": "Old puzzles not found",
    "items": [
     {
@@ -1615,7 +1753,12 @@
   },
   {
    "title": "Clue pages that differ",
-   "items": []
+   "items": [
+    {
+     "text": "games1982-11-01-L040 'On the Rise': old [\"('1982-11-01', 31)\", \"('1982-11-01', 65)\"], harvest [\"('1982-11-01', 31)\"]",
+     "link": "/review/puzzle/?p=games1982-11-01-L040"
+    }
+   ]
   },
   {
    "title": "Solutions that differ or are missing",
@@ -1644,6 +1787,10 @@
     {
      "text": "games1980-09-01-L050 \"The World's Most Ornery Crossword\" (crossword, located)",
      "link": "/review/puzzle/?p=games1980-09-01-L050"
+    },
+    {
+     "text": "games1980-11-01-L064 'Complementary Copies' (crossword, counted)",
+     "link": "/review/puzzle/?p=games1980-11-01-L064"
     },
     {
      "text": "games1980-11-01-L066 'Complementary Copies' (crossword, located)",
@@ -1683,15 +1830,17 @@
  "counts": {
   "truth": 119,
   "found": 118,
-  "clue_compared": 74,
-  "clue_wrong": 0,
-  "sol_truth": 71,
-  "sol_right": 65,
+  "clue_compared": 78,
+  "clue_wrong": 1,
+  "clue_wrong_raw": 3,
+  "sol_truth": 65,
+  "sol_right": 59,
   "sol_choose": 4,
+  "sol_kept": 6,
   "sol_wrong": 0,
   "sol_none": 2,
-  "new_in_scope": 89,
-  "new_not_in_old": 11
+  "new_in_scope": 90,
+  "new_not_in_old": 12
  },
- "recorded": "2026-12-07T14:01:38Z"
+ "recorded": "2026-12-07T14:45:46Z"
 }

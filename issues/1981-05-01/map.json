@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1981-05-01",
  "publication": "games",
- "made": "2026-12-07T13:11:20Z",
+ "made": "2026-12-07T14:43:33Z",
  "tool": "blitz 0.1.0",
  "rules": "map/1 sha256:bee87f754bd5",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 178883,
  "seconds": 122.0,
  "inputs": {
@@ -346,7 +346,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "57 of the grid's 58 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.983,
+     "share_valid": 1.0,
+     "says": "57 of the grid's 58 clue numbers start OCR lines in the areas named (98%, at least 40%); 57 of the 57 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -397,7 +399,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "103 of the grid's 105 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.981,
+     "share_valid": 1.0,
+     "says": "103 of the grid's 105 clue numbers start OCR lines in the areas named (98%, at least 40%); 103 of the 103 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -522,7 +526,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "64 of the grid's 67 clue numbers start OCR lines in the areas named (96%)"
+     "share_found": 0.955,
+     "share_valid": 1.0,
+     "says": "64 of the grid's 67 clue numbers start OCR lines in the areas named (96%, at least 40%); 64 of the 64 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -570,7 +576,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%, at least 40%); 29 of the 29 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -617,7 +625,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%, at least 40%); 5 of the 5 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -664,7 +674,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 85 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 85 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -711,7 +723,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "15 of the grid's 15 clue numbers start OCR lines in the areas named (100%); 6 numbers above its last, 15"
+     "share_found": 1.0,
+     "share_valid": 0.652,
+     "says": "15 of the grid's 15 clue numbers start OCR lines in the areas named (100%, at least 40%); 15 of the 23 numbers read are start squares of the grid (65%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -759,7 +773,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "15 of the grid's 15 clue numbers start OCR lines in the areas named (100%); 8 numbers above its last, 15"
+     "share_found": 1.0,
+     "share_valid": 0.6,
+     "says": "15 of the grid's 15 clue numbers start OCR lines in the areas named (100%, at least 40%); 15 of the 25 numbers read are start squares of the grid (60%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -838,7 +854,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "165 of the grid's 167 clue numbers start OCR lines in the areas named (99%); 2 clue sets"
+     "share_found": 0.988,
+     "share_valid": 1.0,
+     "says": "165 of the grid's 167 clue numbers start OCR lines in the areas named (99%, at least 40%); 165 of the 165 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -1162,6 +1180,8 @@
   "doubts": 1,
   "links": 44,
   "links_failed": 4,
+  "repeats": 0,
+  "repeats_refused": 0,
   "by_kind": {
    "crossword": 4,
    "cryptic": 2,

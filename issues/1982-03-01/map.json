@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1982-03-01",
  "publication": "games",
- "made": "2026-12-07T13:40:06Z",
+ "made": "2026-12-07T14:43:37Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 176159,
  "seconds": 102.0,
  "inputs": {
@@ -247,7 +247,19 @@
     "where": "not said"
    },
    "notes": "Same printed page as s0-L014 photographed with a subscription card over it: photo of a giant chessboard on a building, not a puzzle grid.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x8 grid's black squares on the 12x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 11 and 11"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L012"
   },
   {
@@ -311,7 +323,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "62 of the grid's 65 clue numbers start OCR lines in the areas named (95%)"
+     "share_found": 0.954,
+     "share_valid": 1.0,
+     "says": "62 of the grid's 65 clue numbers start OCR lines in the areas named (95%, at least 40%); 62 of the 62 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -340,7 +354,19 @@
     "where": "later issue"
    },
    "notes": "Same printed page as s0-L036 photographed with a subscription card over the clues.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x9 grid's black squares on the 15x15's: 0 differ (at most 11)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 31 and 31"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L034"
   },
   {
@@ -378,7 +404,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "60 of the grid's 62 clue numbers start OCR lines in the areas named (97%)"
+     "share_found": 0.968,
+     "share_valid": 1.0,
+     "says": "60 of the grid's 62 clue numbers start OCR lines in the areas named (97%, at least 40%); 60 of the 60 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -424,7 +452,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "124 of the grid's 127 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.976,
+     "share_valid": 1.0,
+     "says": "124 of the grid's 127 clue numbers start OCR lines in the areas named (98%, at least 40%); 124 of the 124 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -503,7 +533,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 76 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 76 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -532,7 +564,19 @@
     "where": "page"
    },
    "notes": "Same printed page as s0-L050 photographed with a gift-subscription card over it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x8 grid's black squares on the 15x15's: 0 differ (at most 10)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 43 and 43"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L048"
   },
   {
@@ -548,7 +592,19 @@
     "where": "page"
    },
    "notes": "Same printed page as s0-L050 with a card over it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x5 grid's black squares on the 5x5's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 43 and 43"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L048"
   },
   {
@@ -564,7 +620,19 @@
     "where": "page"
    },
    "notes": "Same printed page as s0-L047 photographed with a business reply card over most of it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x6 grid's black squares on the 10x25's: 0 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 42 and 42"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L049"
   },
   {
@@ -598,7 +666,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%, at least 40%); 29 of the 29 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -644,7 +714,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%, at least 40%); 5 of the 5 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -708,7 +780,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "157 of the grid's 165 clue numbers start OCR lines in the areas named (95%)"
+     "share_found": 0.952,
+     "share_valid": 1.0,
+     "says": "157 of the grid's 165 clue numbers start OCR lines in the areas named (95%, at least 40%); 157 of the 157 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -822,7 +896,19 @@
     "where": "not said"
    },
    "notes": "Other scan's copy of page 11 (chessboard photo).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 12x8 grid's black squares on the 12x8's: 3 differ (at most 8)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 11 and 11"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L012"
   },
   {
@@ -838,7 +924,19 @@
     "where": "not said"
    },
    "notes": "Other scan's copy of page 64 (Scoundrels checkerboard diagram).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x5 grid's black squares on the 8x7's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 64 and 64"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L065"
   },
   {
@@ -854,7 +952,19 @@
     "where": "not said"
    },
    "notes": "Other scan's copy of page 65 (Pente ad).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 16x16 grid's black squares on the 18x17's: 0 differ (at most 21)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 65 and 65"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L066"
   },
   {
@@ -870,7 +980,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 72; here the finder boxed the whole 15x15.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 8x9 grid's black squares on the 15x15's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 72 and 72"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L073"
   }
  ],
@@ -887,9 +1009,10 @@
   "grids": 24,
   "gridless": 0,
   "doubts": 1,
-  "links": 31,
+  "links": 49,
   "links_failed": 3,
   "repeats": 9,
+  "repeats_refused": 0,
   "by_kind": {
    "crossword": 5,
    "cryptic": 4,

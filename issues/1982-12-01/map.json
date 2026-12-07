@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1982-12-01",
  "publication": "games",
- "made": "2026-12-07T13:46:35Z",
+ "made": "2026-12-07T14:43:43Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 208471,
  "seconds": 164.0,
  "inputs": {
@@ -342,7 +342,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Same printed page 29 photographed with a subscription card over it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 13x4 grid's black squares on the 13x13's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L034"
   },
   {
@@ -379,7 +391,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "13 of the grid's 27 clue numbers start OCR lines in the areas named (48%)"
+     "share_found": 0.481,
+     "share_valid": 1.0,
+     "says": "13 of the grid's 27 clue numbers start OCR lines in the areas named (48%, at least 40%); 13 of the 13 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -428,7 +442,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "64 of the grid's 68 clue numbers start OCR lines in the areas named (94%)"
+     "share_found": 0.941,
+     "share_valid": 1.0,
+     "says": "64 of the grid's 68 clue numbers start OCR lines in the areas named (94%, at least 40%); 64 of the 64 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -474,7 +490,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "7 of the grid's 17 clue numbers start OCR lines in the areas named (41%)"
+     "share_found": 0.412,
+     "share_valid": 1.0,
+     "says": "7 of the grid's 17 clue numbers start OCR lines in the areas named (41%, at least 40%); 7 of the 7 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -498,7 +516,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Same printed page 33 photographed with a gift card over it; letter chart.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 25x10 grid's black squares on the 26x10's: 17 differ (at most 20)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L040"
   },
   {
@@ -509,7 +539,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Same printed page 33 with a gift card over it; position chart.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 3x27 grid's black squares on the 3x27's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L040"
   },
   {
@@ -765,7 +807,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "22 of the grid's 28 clue numbers start OCR lines in the areas named (79%)"
+     "share_found": 0.786,
+     "share_valid": 1.0,
+     "says": "22 of the grid's 28 clue numbers start OCR lines in the areas named (79%, at least 40%); 22 of the 22 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -811,7 +855,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "7 of the grid's 7 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "7 of the grid's 7 clue numbers start OCR lines in the areas named (100%, at least 40%); 7 of the 7 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -864,7 +910,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 70 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 70 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -888,7 +936,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Same printed page 57 photographed with a reply card over it; grid partly covered.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x19 grid's black squares on the 19x19's: 0 differ (at most 9)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L066"
   },
   {
@@ -899,7 +959,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Same printed page 57 photographed with a reply card over it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x6 grid's black squares on the 6x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L066"
   },
   {
@@ -910,7 +982,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Same printed page 56 photographed with a gift card over it; only the top rows show.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 3x23 grid's black squares on the 10x23's: 3 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L067"
   },
   {
@@ -946,7 +1030,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 39 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 39 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -1066,7 +1152,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "96 of the grid's 98 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.98,
+     "share_valid": 1.0,
+     "says": "96 of the grid's 98 clue numbers start OCR lines in the areas named (98%, at least 40%); 96 of the 96 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -1115,7 +1203,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "56 of the grid's 57 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.982,
+     "share_valid": 1.0,
+     "says": "56 of the grid's 57 clue numbers start OCR lines in the areas named (98%, at least 40%); 56 of the 56 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -1243,7 +1333,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 14.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x5 grid's black squares on the 7x5's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L017"
   },
   {
@@ -1254,7 +1356,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 29.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 13x13 grid's black squares on the 13x13's: 0 differ (at most 14)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L032"
   },
   {
@@ -1265,7 +1379,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 31.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L034"
   },
   {
@@ -1276,7 +1402,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 32.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x11 grid's black squares on the 7x11's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L035"
   },
   {
@@ -1302,7 +1440,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 49 (Pac-Man screenshot).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 7x7 grid's black squares on the 7x7's: 23 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L052"
   },
   {
@@ -1313,7 +1463,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 55; finder split the grid in two (top part).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 9x15 grid's black squares on the 15x15's: 0 differ (at most 11)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L058"
   },
   {
@@ -1324,7 +1486,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 55; finder split the grid in two (bottom part).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x15 grid's black squares on the 15x15's: 0 differ (at most 7)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L058"
   },
   {
@@ -1335,7 +1509,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 57.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 19x19 grid's black squares on the 19x19's: 0 differ (at most 30)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L060"
   },
   {
@@ -1346,7 +1532,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 57.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x6 grid's black squares on the 10x7's: 0 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L060"
   },
   {
@@ -1357,7 +1555,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 57.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x6 grid's black squares on the 6x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L060"
   },
   {
@@ -1368,7 +1578,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 58.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 19x19 grid's black squares on the 19x19's: 0 differ (at most 30)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L061"
   },
   {
@@ -1379,7 +1601,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 59.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L062"
   },
   {
@@ -1390,7 +1624,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 82; part of the answer grid.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 11x12 grid's black squares on the 20x17's: 4 differ (at most 11)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L085"
   },
   {
@@ -1401,7 +1647,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 86.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 19x19 grid's black squares on the 19x19's: 0 differ (at most 30)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [3, 33, 157], [43, 46, 47, 49]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L089"
   },
   {
@@ -1412,7 +1670,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 86.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x6 grid's black squares on the 6x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [3, 33, 157], [43, 46, 47, 49]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L089"
   },
   {
@@ -1423,7 +1693,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 87.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x11 grid's black squares on the 7x11's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L090"
   },
   {
@@ -1434,7 +1716,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 88.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L091"
   }
  ],
@@ -1454,16 +1748,22 @@
    "page": "s0-L037",
    "what": "grid missed",
    "why": "Word search grid of 'Just What Is a Buccaneer?' (letter grid filling the middle of the page) is not in the grid list; a variety puzzle, not a crossword."
+  },
+  {
+   "page": "s1-L052",
+   "what": "repeat unchecked",
+   "why": "s1-L052-g1 same_as s0-L058-g1: the 7x7 grid's black squares on the 7x7's: 23 differ (at most 4)"
   }
  ],
  "notes": "Two scans of one issue: s0 (Games-Magazine-December-1982-images) and s1 (games-34-1982-december); s1 grids are mapped same_as their s0 copies. Code's folio reading for s0 pages is wrong (printed folio = leaf - 13; e.g. s0-L093 prints 80), so the pointer table's s0 target pages are off; solution pages here use the printed folios: 80=s0-L093, 82=s0-L095, 83=s0-L096, 84=s0-L097, 86=s0-L099, 87=s0-L100, 88=s0-L101. s1 folios read correctly (leaf - 3). Several s0 pages were photographed twice, once with a subscription/gift card over them (L034/L036, L040/L042, L066/L068, L067/L065). Crosswords proper: A \"Hard\" Puzzle, Booze and Hisses, For the Championship, Ristisanatehtävä (arrowword), Cryptic Crossword and its Warm-Up.",
  "counts": {
   "grids": 53,
   "gridless": 0,
-  "doubts": 3,
-  "links": 53,
-  "links_failed": 6,
-  "repeats": 23,
+  "doubts": 4,
+  "links": 99,
+  "links_failed": 7,
+  "repeats": 22,
+  "repeats_refused": 1,
   "by_kind": {
    "crossword": 7,
    "cryptic": 4,

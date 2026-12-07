@@ -3,11 +3,11 @@
  "version": "count/1",
  "issue": "1982-12-01",
  "publication": "games",
- "made": "2026-12-07T13:46:36Z",
+ "made": "2026-12-07T14:43:44Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:3ca5db3dd21ea46742049dd24c47de4c34b2148a83cfa20e1817c3986b97c549",
-  "map.json": "sha256:29ac2649ca25858b39953c977096e8cfdc330a7f75063204647ff870d5e6e0c9"
+  "map.json": "sha256:27239ab39f2661cdbbc2b5ff619c199f547c6fd33b3ea234cce5b7051c8b1aaf"
  },
  "puzzles": [
   {
@@ -233,7 +233,7 @@
    "held": [],
    "doubts": [
     "clues-text: 0 of 41 OCR lines start with a clue number",
-    "numbers-fit: 0 of the grid's 70 clue numbers start OCR lines in the areas named (0%)"
+    "numbers-fit: 0 of the grid's 70 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 80",
@@ -283,7 +283,7 @@
    "held": [],
    "doubts": [
     "clues-text: 0 of 40 OCR lines start with a clue number",
-    "numbers-fit: 0 of the grid's 39 clue numbers start OCR lines in the areas named (0%)"
+    "numbers-fit: 0 of the grid's 39 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 86",
@@ -763,6 +763,20 @@
    ],
    "rows": 4,
    "cols": 7
+  },
+  {
+   "id": "s1-L052-g1",
+   "page": "s1-L052",
+   "kind": "other",
+   "notes": "Other scan's copy of page 49 (Pac-Man screenshot).",
+   "box": [
+    154,
+    2102,
+    240,
+    2188
+   ],
+   "rows": 7,
+   "cols": 7
   }
  ],
  "doubts": [
@@ -780,6 +794,11 @@
    "page": "s0-L037",
    "what": "grid missed",
    "why": "Word search grid of 'Just What Is a Buccaneer?' (letter grid filling the middle of the page) is not in the grid list; a variety puzzle, not a crossword."
+  },
+  {
+   "page": "s1-L052",
+   "what": "repeat unchecked",
+   "why": "s1-L052-g1 same_as s0-L058-g1: the 7x7 grid's black squares on the 7x7's: 23 differ (at most 4)"
   }
  ],
  "counts": {
@@ -798,7 +817,7 @@
    "out": 11
   },
   "answer_grids": 12,
-  "not_puzzles": 8,
-  "doubts": 3
+  "not_puzzles": 9,
+  "doubts": 4
  }
 }

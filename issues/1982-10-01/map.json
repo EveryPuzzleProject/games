@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1982-10-01",
  "publication": "games",
- "made": "2026-12-07T13:46:33Z",
+ "made": "2026-12-07T14:43:41Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 236588,
  "seconds": 194.0,
  "inputs": {
@@ -465,7 +465,19 @@
    "title": "Knightmare",
    "same_as": "s0-L026-g1",
    "notes": "same page photographed with a gift card over it; only the bottom rows show",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x10 grid's black squares on the 10x10's: 1 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L024"
   },
   {
@@ -690,7 +702,19 @@
    "title": "Cross Sets",
    "same_as": "s0-L030-g3",
    "notes": "other scan's copy (grid no. 4)",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 12x7 grid's black squares on the 12x8's: 0 differ (at most 7)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L028"
   },
   {
@@ -699,7 +723,19 @@
    "title": "Cross Sets",
    "same_as": "s0-L030-g1",
    "notes": "other scan's copy (grid no. 7)",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 9x10 grid's black squares on the 11x11's: 57 differ (at most 7)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L028"
   },
   {
@@ -708,7 +744,19 @@
    "title": "Cross Sets",
    "same_as": "s0-L030-g2",
    "notes": "other scan's copy (grid no. 6)",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x9 grid's black squares on the 10x9's: 3 differ (at most 7)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L028"
   },
   {
@@ -717,7 +765,19 @@
    "title": "Cross Sets",
    "same_as": "s0-L030-g7",
    "notes": "other scan's copy (Example grid)",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x6 grid's black squares on the 7x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L028"
   },
   {
@@ -754,7 +814,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "60 of the grid's 63 clue numbers start OCR lines in the areas named (95%)"
+     "share_found": 0.952,
+     "share_valid": 1.0,
+     "says": "60 of the grid's 63 clue numbers start OCR lines in the areas named (95%, at least 40%); 60 of the 60 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -803,7 +865,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "64 of the grid's 67 clue numbers start OCR lines in the areas named (96%)"
+     "share_found": 0.955,
+     "share_valid": 1.0,
+     "says": "64 of the grid's 67 clue numbers start OCR lines in the areas named (96%, at least 40%); 64 of the 64 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -825,7 +889,19 @@
    "title": "Boo!",
    "same_as": "s0-L036-g1",
    "notes": "same page photographed with subscription cards over it",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x11 grid's black squares on the 15x15's: 0 differ (at most 13)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L034"
   },
   {
@@ -834,7 +910,19 @@
    "title": "Boo!",
    "same_as": "s0-L036-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L032"
   },
   {
@@ -868,7 +956,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "106 of the grid's 109 clue numbers start OCR lines in the areas named (97%)"
+     "share_found": 0.972,
+     "share_valid": 1.0,
+     "says": "106 of the grid's 109 clue numbers start OCR lines in the areas named (97%, at least 40%); 106 of the 106 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -890,7 +980,19 @@
    "title": "Happy Haunting Ground",
    "same_as": "s0-L044-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 21x21 grid's black squares on the 21x21's: 0 differ (at most 36)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L040"
   },
   {
@@ -926,7 +1028,19 @@
    "title": "Domino Logic",
    "same_as": "s0-L045-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x8 grid's black squares on the 7x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L041"
   },
   {
@@ -959,7 +1073,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%, at least 40%); 29 of the 29 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -1005,7 +1121,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "7 of the grid's 7 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "7 of the grid's 7 clue numbers start OCR lines in the areas named (100%, at least 40%); 7 of the 7 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -1027,7 +1145,19 @@
    "title": "Cryptic Crossword",
    "same_as": "s0-L046-g1",
    "notes": "other scan's copy; the finder's box misses the top rows",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 11x15 grid's black squares on the 15x15's: 0 differ (at most 13)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L042"
   },
   {
@@ -1036,7 +1166,19 @@
    "title": "Warm-Up Puzzle for New Solvers",
    "same_as": "s0-L046-g2",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x7 grid's black squares on the 7x7's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L042"
   },
   {
@@ -1073,7 +1215,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 76 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 76 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -1095,7 +1239,19 @@
    "title": "Double Cross",
    "same_as": "s0-L047-g1",
    "notes": "same page photographed with reply cards over it",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x8 grid's black squares on the 10x26's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [30, 49, 62, 64, 76, 80, 115, 162, 196, 204], [30, 49, 62, 64, 76, 80, 115, 196, 204]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L049"
   },
   {
@@ -1104,7 +1260,19 @@
    "title": "Double Cross",
    "same_as": "s0-L047-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x26 grid's black squares on the 10x26's: 0 differ (at most 21)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], [30, 49, 62, 64, 76, 80, 115, 196, 204]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L043"
   },
   {
@@ -1140,7 +1308,19 @@
    "title": "The Idiot Box",
    "same_as": "s0-L050-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x6 grid's black squares on the 6x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L044"
   },
   {
@@ -1209,7 +1389,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "159 of the grid's 159 clue numbers start OCR lines in the areas named (100%); 2 clue sets"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "159 of the grid's 159 clue numbers start OCR lines in the areas named (100%, at least 40%); 159 of the 159 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -1231,7 +1413,19 @@
    "title": "The World's Most Ornery Crossword",
    "same_as": "s0-L052-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 25x25 grid's black squares on the 25x25's: 0 differ (at most 52)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 24]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L046"
   },
   {
@@ -1255,7 +1449,19 @@
    "title": "",
    "same_as": "s0-L054-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 7x24 grid does not fit inside the 8x23"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L048"
   },
   {
@@ -1291,7 +1497,19 @@
    "title": "Cryptotiles",
    "same_as": "s0-L060-g1",
    "notes": "same page photographed with a gift card over it",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 27x22 grid's black squares on the 27x22's: 37 differ (at most 49)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L058"
   },
   {
@@ -1300,7 +1518,19 @@
    "title": "Cryptotiles",
    "same_as": "s0-L060-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 27x21 grid's black squares on the 27x22's: 3 differ (at most 47)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [0], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L052"
   },
   {
@@ -1336,7 +1566,19 @@
    "title": "Toads-and-Frogs",
    "same_as": "s0-L065-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x4 grid's black squares on the 5x4's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 56 and 56"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L057"
   },
   {
@@ -1360,7 +1602,19 @@
    "title": "",
    "same_as": "s0-L066-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x7 grid's black squares on the 4x7's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L058"
   },
   {
@@ -1396,7 +1650,19 @@
    "title": "Checker Out",
    "same_as": "s0-L073-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 6x6 grid's black squares on the 6x6's: 17 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L065"
   },
   {
@@ -1432,7 +1698,19 @@
    "title": "Crypto-Chess",
    "same_as": "s0-L074-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x8 grid's black squares on the 7x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L066"
   },
   {
@@ -1471,7 +1749,19 @@
    "title": "40 Domino Logic",
    "same_as": "s0-L075-g2",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x8 grid's black squares on the 7x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L067"
   },
   {
@@ -1495,7 +1785,19 @@
    "title": "29 Kiddie Lit",
    "same_as": "s1-L069-g1",
    "notes": "top half of the Kiddie Lit answer grid (finder split it in two; bottom half is s0-L077-g2)",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 7x15 grid does not fit inside the 15x14"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s0-L077"
   },
   {
@@ -1504,7 +1806,19 @@
    "title": "29 Kiddie Lit",
    "same_as": "s1-L069-g1",
    "notes": "bottom half of the Kiddie Lit answer grid (top half is s0-L077-g3)",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 9x15 grid does not fit inside the 15x14"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s0-L077"
   },
   {
@@ -1588,7 +1902,19 @@
    "title": "51 Cryptotiles",
    "same_as": "s0-L078-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 23x11 grid's black squares on the 23x11's: 0 differ (at most 21)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [69], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L070"
   },
   {
@@ -1597,7 +1923,19 @@
    "title": "53 Odd & Even",
    "same_as": "s0-L078-g2",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x6 grid's black squares on the 7x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [69], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L070"
   },
   {
@@ -1621,7 +1959,19 @@
    "title": "31 Boo!",
    "same_as": "s0-L079-g1",
    "notes": "other scan's copy; the finder's box covers only the lower rows",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 8x15 grid's black squares on the 15x16's: 0 differ (at most 10)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L071"
   },
   {
@@ -1659,7 +2009,19 @@
    "title": "Checker Out",
    "same_as": "s0-L081-g1",
    "notes": "other scan's copy",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 8x6 grid's black squares on the 8x7's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L073"
   }
  ],
@@ -1674,16 +2036,42 @@
    "page": "s0-L060",
    "what": "grid missed",
    "why": "the eight 5x5 Color-Coded Crossword grids (Cryptotiles 1-8) are not listed separately; the finder took the whole tile background as one 27x22 grid (also s0-L058, s1-L052)"
+  },
+  {
+   "page": "s1-L028",
+   "what": "repeat unchecked",
+   "why": "s1-L028-g2 same_as s0-L030-g1: the 9x10 grid's black squares on the 11x11's: 57 differ (at most 7)"
+  },
+  {
+   "page": "s1-L048",
+   "what": "repeat unchecked",
+   "why": "s1-L048-g1 same_as s0-L054-g1: the 7x24 grid does not fit inside the 8x23"
+  },
+  {
+   "page": "s1-L065",
+   "what": "repeat unchecked",
+   "why": "s1-L065-g1 same_as s0-L073-g1: the 6x6 grid's black squares on the 6x6's: 17 differ (at most 4)"
+  },
+  {
+   "page": "s0-L077",
+   "what": "repeat unchecked",
+   "why": "s0-L077-g3 same_as s1-L069-g1: the 7x15 grid does not fit inside the 15x14"
+  },
+  {
+   "page": "s0-L077",
+   "what": "repeat unchecked",
+   "why": "s0-L077-g2 same_as s1-L069-g1: the 9x15 grid does not fit inside the 15x14"
   }
  ],
  "notes": "s0 folios run leaf minus 9 (Answer Drawer pages 66=s0-L075, 68=s0-L077, 69=s0-L078, 70=s0-L079, 71=s0-L080, 72=s0-L081). s1 is the other scan of the same issue; its listed grids are marked same_as their s0 copies. Four crosswords with clue lists (Kiddie Lit, Boo!, Happy Haunting Ground, and the Ornery 25x25 with Hard and Easier sets) and two cryptics; the rest are variety puzzles, ads, boards and answer grids.",
  "counts": {
   "grids": 67,
   "gridless": 0,
-  "doubts": 2,
-  "links": 58,
-  "links_failed": 3,
-  "repeats": 29,
+  "doubts": 7,
+  "links": 116,
+  "links_failed": 8,
+  "repeats": 24,
+  "repeats_refused": 5,
   "by_kind": {
    "crossword": 8,
    "cryptic": 4,

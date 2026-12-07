@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1982-07-01",
  "publication": "games",
- "made": "2026-12-07T13:34:25Z",
+ "made": "2026-12-07T14:43:39Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 210147,
  "seconds": 144.0,
  "inputs": {
@@ -503,7 +503,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "62 of the grid's 67 clue numbers start OCR lines in the areas named (93%)"
+     "share_found": 0.925,
+     "share_valid": 1.0,
+     "says": "62 of the grid's 67 clue numbers start OCR lines in the areas named (93%, at least 40%); 62 of the 62 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -527,7 +529,19 @@
    "continuation": [],
    "notes": "same page as s0-L036 photographed with a subscription card over it",
    "same_as": "s0-L036-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x10 grid's black squares on the 15x15's: 0 differ (at most 12)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 31 and 31"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L034"
   },
   {
@@ -563,7 +577,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "57 of the grid's 58 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.983,
+     "share_valid": 1.0,
+     "says": "57 of the grid's 58 clue numbers start OCR lines in the areas named (98%, at least 40%); 57 of the 57 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -612,7 +628,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "112 of the grid's 116 clue numbers start OCR lines in the areas named (97%)"
+     "share_found": 0.966,
+     "share_valid": 1.0,
+     "says": "112 of the grid's 116 clue numbers start OCR lines in the areas named (97%, at least 40%); 112 of the 112 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -686,7 +704,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "25 of the grid's 26 clue numbers start OCR lines in the areas named (96%)"
+     "share_found": 0.962,
+     "share_valid": 1.0,
+     "says": "25 of the grid's 26 clue numbers start OCR lines in the areas named (96%, at least 40%); 25 of the 25 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -732,7 +752,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "1 of the grid's 5 clue numbers start OCR lines in the areas named (20%)"
+     "share_found": 0.2,
+     "share_valid": 1.0,
+     "says": "1 of the grid's 5 clue numbers start OCR lines in the areas named (20%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -779,7 +801,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 74 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 74 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -803,7 +827,19 @@
    "continuation": [],
    "notes": "same page as s0-L047 photographed with a business reply card over it",
    "same_as": "s0-L047-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x6 grid's black squares on the 10x23's: 0 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 42 and 42"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L049"
   },
   {
@@ -869,7 +905,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "159 of the grid's 160 clue numbers start OCR lines in the areas named (99%); 2 clue sets"
+     "share_found": 0.994,
+     "share_valid": 1.0,
+     "says": "159 of the grid's 160 clue numbers start OCR lines in the areas named (99%, at least 40%); 159 of the 159 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -1073,7 +1111,19 @@
    "continuation": [],
    "notes": "same page as s0-L071 with a reply card over it",
    "same_as": "s0-L071-g2",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x7 grid's black squares on the 7x7's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 64 and 64"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L073"
   },
   {
@@ -1084,7 +1134,19 @@
    "continuation": [],
    "notes": "same page as s0-L071 with a reply card over it; only the bottom rows visible",
    "same_as": "s0-L071-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 2x8 grid's black squares on the 8x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 64 and 64"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L073"
   },
   {
@@ -1100,7 +1162,19 @@
     "title": "Old Glory",
     "folio": 39
    },
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x20 grid's black squares on the 21x21's: 0 differ (at most 16)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 68 and 68"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L077"
   },
   {
@@ -1116,7 +1190,19 @@
     "title": "Old Glory",
     "folio": 39
    },
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 8x14 grid's black squares on the 21x21's: 0 differ (at most 9)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 68 and 68"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L077"
   },
   {
@@ -1132,7 +1218,19 @@
     "title": "Old Glory",
     "folio": 39
    },
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x16 grid's black squares on the 21x21's: 0 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 68 and 68"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L077"
   },
   {
@@ -1148,7 +1246,19 @@
     "title": "Old Glory",
     "folio": 39
    },
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x8 grid's black squares on the 21x21's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 68 and 68"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L077"
   },
   {
@@ -1249,7 +1359,19 @@
    "continuation": [],
    "notes": "other scan of the same page",
    "same_as": "s0-L008-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 16x17 grid's black squares on the 18x17's: 0 differ (at most 22)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [7], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L008"
   },
   {
@@ -1260,7 +1382,19 @@
    "continuation": [],
    "notes": "other scan of the same page",
    "same_as": "s0-L014-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 4x10 grid's black squares on the 4x10's: 11 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 11 and 11"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L012"
   },
   {
@@ -1271,7 +1405,19 @@
    "continuation": [],
    "notes": "other scan of the same page",
    "same_as": "s0-L020-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 13x7 grid's black squares on the 13x8's: 0 differ (at most 7)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 17 and 17"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L018"
   },
   {
@@ -1282,7 +1428,19 @@
    "continuation": [],
    "notes": "other scan of the same page",
    "same_as": "s0-L030-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x8 grid's black squares on the 7x10's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 27 and 27"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L028"
   },
   {
@@ -1308,7 +1466,19 @@
    "continuation": [],
    "notes": "other scan of the same page",
    "same_as": "s0-L079-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 7x8 grid's black squares on the 7x11's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 70 and 70"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L071"
   },
   {
@@ -1319,7 +1489,19 @@
    "continuation": [],
    "notes": "fragment (lower part) of the Anyone for Tennis answer grid",
    "same_as": "s0-L080-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 9x15 grid's black squares on the 15x15's: 0 differ (at most 11)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 71 and 71"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L072"
   },
   {
@@ -1330,7 +1512,19 @@
    "continuation": [],
    "notes": "fragment of the Breaking Away answer grid",
    "same_as": "s0-L080-g2",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x9 grid's black squares on the 15x15's: 0 differ (at most 11)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 71 and 71"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L072"
   },
   {
@@ -1341,7 +1535,19 @@
    "continuation": [],
    "notes": "fragment of the Breaking Away answer grid",
    "same_as": "s0-L080-g2",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 11x9 grid's black squares on the 15x15's: 0 differ (at most 8)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 71 and 71"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L072"
   },
   {
@@ -1352,7 +1558,19 @@
    "continuation": [],
    "notes": "fragment (upper part) of the Anyone for Tennis answer grid",
    "same_as": "s0-L080-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x15 grid's black squares on the 15x15's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 71 and 71"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L072"
   }
  ],
@@ -1367,16 +1585,22 @@
    "page": "s0-L079",
    "what": "grid missed",
    "why": "the Video Play answer grid (maze of letters, lower right, under the 'Video Play' heading) is not in the grid list"
+  },
+  {
+   "page": "s1-L012",
+   "what": "repeat unchecked",
+   "why": "s1-L012-g1 same_as s0-L014-g1: the 4x10 grid's black squares on the 4x10's: 11 differ (at most 4)"
   }
  ],
  "notes": "Two scans of GAMES July/August 1982 (s0, s1). Several s0 pages were photographed twice, once with a reply card over them (L034/L036, L047/L049, L048/L050, L071/L073, L033/L035). Answer Drawer pp. 68, 70-72. An advertisement word search ('The Creamery', s0-L016) has no grid listed; it is an ad contest, not mapped.",
  "counts": {
   "grids": 44,
   "gridless": 0,
-  "doubts": 2,
-  "links": 49,
-  "links_failed": 5,
-  "repeats": 17,
+  "doubts": 3,
+  "links": 83,
+  "links_failed": 6,
+  "repeats": 16,
+  "repeats_refused": 1,
   "by_kind": {
    "crossword": 5,
    "cryptic": 2,

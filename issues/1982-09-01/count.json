@@ -3,11 +3,11 @@
  "version": "count/1",
  "issue": "1982-09-01",
  "publication": "games",
- "made": "2026-12-07T13:46:36Z",
+ "made": "2026-12-07T14:43:44Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:6a8689c23247920aa8b37419109a42d4c8d572a214f4af76b24de0eb9ac27c8d",
-  "map.json": "sha256:ffc68393869574d443f6eb5c3382861401484aad08c5d5f209a455bb7c194fe2"
+  "map.json": "sha256:d1290a5957e1e89d842d4c65cac7d73d6bc7a00fc55d5f2bc2c51b9ca1ecaba0"
  },
  "puzzles": [
   {
@@ -26,7 +26,7 @@
    "state": "counted",
    "held": [],
    "doubts": [
-    "numbers-fit: 48 of the grid's 49 clue numbers start OCR lines in the areas named (98%); 46 numbers above its last, 49"
+    "numbers-fit: 48 of the grid's 49 clue numbers start OCR lines in the areas named (98%, at least 40%); 48 of the 96 numbers read are start squares of the grid (50%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 87",
@@ -73,7 +73,7 @@
    "held": [],
    "doubts": [
     "clues-text: 0 of 21 OCR lines start with a clue number",
-    "numbers-fit: 0 of the grid's 15 clue numbers start OCR lines in the areas named (0%)"
+    "numbers-fit: 0 of the grid's 15 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 90",
@@ -98,7 +98,7 @@
    "held": [],
    "doubts": [
     "clues-text: 0 of 28 OCR lines start with a clue number",
-    "numbers-fit: 0 of the grid's 15 clue numbers start OCR lines in the areas named (0%)"
+    "numbers-fit: 0 of the grid's 15 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 90",
@@ -233,7 +233,7 @@
    "held": [],
    "doubts": [
     "clues-text: 0 of 48 OCR lines start with a clue number",
-    "numbers-fit: 0 of the grid's 81 clue numbers start OCR lines in the areas named (0%)"
+    "numbers-fit: 0 of the grid's 81 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 86",
@@ -461,9 +461,7 @@
     "title": "Gridlock",
     "folio": 41
    },
-   "twins": [
-    "s1-L091-g2"
-   ]
+   "twins": []
   },
   {
    "id": "s0-L099-g4",
@@ -696,13 +694,8 @@
    "cols": 11,
    "filled": true,
    "title": "",
-   "answers": {
-    "quote": "41 Gridlock",
-    "title": "Gridlock",
-    "folio": 41
-   },
-   "twins": [],
-   "same_as": "s0-L099-g3"
+   "answers": {},
+   "twins": []
   },
   {
    "id": "s1-L091-g3",
@@ -896,6 +889,11 @@
    "page": "s0-L034",
    "what": "grid partly found",
    "why": "A Puzzler's Crossword is drawn in perspective on the walls and floor of a photo; s0-L034-g1 (and s1-L030-g1/g2) box only the upright wall sections, the left wall and floor squares (numbers up to 101) are outside every box."
+  },
+  {
+   "page": "s1-L091",
+   "what": "repeat unchecked",
+   "why": "s1-L091-g2 same_as s0-L099-g3: the 9x10 grid's black squares on the 10x11's: 23 differ (at most 7)"
   }
  ],
  "counts": {
@@ -915,6 +913,6 @@
   },
   "answer_grids": 21,
   "not_puzzles": 6,
-  "doubts": 2
+  "doubts": 3
  }
 }

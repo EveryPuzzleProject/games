@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1982-11-01",
  "publication": "games",
- "made": "2026-12-07T13:46:34Z",
+ "made": "2026-12-07T14:43:42Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 209537,
  "seconds": 177.0,
  "inputs": {
@@ -495,7 +495,19 @@
    "title": "",
    "same_as": "s0-L009-g1",
    "notes": "Page 8 photographed again with a reply card over it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x9 grid's black squares on the 4x10's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L011"
   },
   {
@@ -504,7 +516,19 @@
    "title": "",
    "same_as": "s0-L009-g2",
    "notes": "Page 8 photographed again with a reply card over it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 9x4 grid's black squares on the 9x4's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L011"
   },
   {
@@ -543,7 +567,19 @@
    "title": "Mental Blocks",
    "same_as": "s0-L038-g1",
    "notes": "Page 33 photographed again with a subscription card over most of it.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 3x11 grid's black squares on the 8x20's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [233], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L036"
   },
   {
@@ -632,7 +668,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "59 of the grid's 63 clue numbers start OCR lines in the areas named (94%)"
+     "share_found": 0.937,
+     "share_valid": 1.0,
+     "says": "59 of the grid's 63 clue numbers start OCR lines in the areas named (94%, at least 40%); 59 of the 59 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -654,7 +692,19 @@
    "title": "Phone Numbers",
    "same_as": "s0-L044-g1",
    "notes": "Page 37 photographed again with a subscription card over the clues.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x12 grid's black squares on the 15x15's: 0 differ (at most 15)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], [37]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L042"
   },
   {
@@ -691,7 +741,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "47 of the grid's 48 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.979,
+     "share_valid": 1.0,
+     "says": "47 of the grid's 48 clue numbers start OCR lines in the areas named (98%, at least 40%); 47 of the 47 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -728,7 +780,19 @@
    "title": "Riddle in the Middle",
    "same_as": "s0-L068-g1",
    "notes": "Page 57 photographed again with the Games 100 order-form flap over the left half.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 21x10 grid's black squares on the 21x21's: 0 differ (at most 17)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 57 and 57"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L066"
   },
   {
@@ -766,7 +830,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "111 of the grid's 115 clue numbers start OCR lines in the areas named (97%); 1 numbers above its last, 115"
+     "share_found": 0.965,
+     "share_valid": 0.974,
+     "says": "111 of the grid's 115 clue numbers start OCR lines in the areas named (97%, at least 40%); 111 of the 114 numbers read are start squares of the grid (97%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -813,7 +879,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "28 of the grid's 30 clue numbers start OCR lines in the areas named (93%)"
+     "share_found": 0.933,
+     "share_valid": 1.0,
+     "says": "28 of the grid's 30 clue numbers start OCR lines in the areas named (93%, at least 40%); 28 of the 28 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -859,7 +927,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "7 of the grid's 7 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "7 of the grid's 7 clue numbers start OCR lines in the areas named (100%, at least 40%); 7 of the 7 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -908,7 +978,19 @@
    "title": "Double Cross",
    "same_as": "s0-L073-g1",
    "notes": "Page 60 photographed again with a reply card over the right side; the finder caught only the left part of the grid.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x8 grid's black squares on the 10x27's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [1, 10, 16, 35, 43, 53, 60, 63, 79, 83, 93, 118, 130, 136, 151, 152, 173, 184, 188, 198], [10, 16, 35, 43, 53, 60, 63, 79, 83, 118, 130, 136, 151, 152, 173, 184, 188, 198]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L075"
   },
   {
@@ -975,7 +1057,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "175 of the grid's 178 clue numbers start OCR lines in the areas named (98%); 2 clue sets"
+     "share_found": 0.983,
+     "share_valid": 1.0,
+     "says": "175 of the grid's 178 clue numbers start OCR lines in the areas named (98%, at least 40%); 175 of the 175 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -1119,7 +1203,19 @@
    "title": "",
    "same_as": "s0-L009-g2",
    "notes": "Other scan's copy of page 8 (EYE-CUE ad).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 8x4 grid's black squares on the 9x4's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L009"
   },
   {
@@ -1128,7 +1224,19 @@
    "title": "",
    "same_as": "s0-L021-g1",
    "notes": "Other scan's copy of page 18 (LOGIC header illustration).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x6 grid's black squares on the 4x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L019"
   },
   {
@@ -1137,7 +1245,19 @@
    "title": "",
    "same_as": "s0-L021-g2",
    "notes": "Other scan's copy of page 18 (LOGIC header illustration).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 4x5 grid's black squares on the 4x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L019"
   },
   {
@@ -1146,7 +1266,19 @@
    "title": "Mental Blocks",
    "same_as": "s0-L038-g1",
    "notes": "Other scan's copy of page 33.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 8x20 grid's black squares on the 8x20's: 0 differ (at most 13)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L034"
   },
   {
@@ -1182,7 +1314,19 @@
    "title": "On the Rise",
    "same_as": "s0-L040-g1",
    "notes": "Other scan's copy of page 35.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 35 and 35"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L036"
   },
   {
@@ -1191,7 +1335,19 @@
    "title": "Phone Numbers",
    "same_as": "s0-L044-g1",
    "notes": "Other scan's copy of page 37.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 37 and 37"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L038"
   },
   {
@@ -1215,7 +1371,19 @@
    "title": "",
    "same_as": "s0-L063-g1",
    "notes": "Other scan's copy of the Reversi Challenger photo (box covers part of the board).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x8 grid's black squares on the 8x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L051"
   },
   {
@@ -1224,7 +1392,19 @@
    "title": "Riddle in the Middle",
    "same_as": "s0-L068-g1",
    "notes": "Other scan's copy of page 57.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 21x21 grid's black squares on the 21x21's: 0 differ (at most 36)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 57 and 57"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L054"
   },
   {
@@ -1233,7 +1413,19 @@
    "title": "The World's Most Ornery Crossword",
    "same_as": "s0-L078-g1",
    "notes": "Other scan's copy of page 63.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 25x25 grid's black squares on the 25x25's: 0 differ (at most 52)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 63], [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 63]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L060"
   },
   {
@@ -1242,7 +1434,19 @@
    "title": "",
    "same_as": "s0-L096-g1",
    "notes": "Other scan's copy of page 79 (Contest Results).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x10 grid's black squares on the 10x10's: 0 differ (at most 8)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L076"
   },
   {
@@ -1251,7 +1455,19 @@
    "title": "On the Rise",
    "same_as": "s0-L109-g2",
    "notes": "Other scan's copy of Answer Drawer page 90.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L087"
   },
   {
@@ -1260,7 +1476,19 @@
    "title": "Phone Numbers",
    "same_as": "s0-L113-g1",
    "notes": "Other scan's copy of Answer Drawer page 94.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [2, 3, 4, 5, 6, 7, 8, 9], [2, 3, 4, 5, 6, 7, 8, 9]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L091"
   }
  ],
@@ -1282,9 +1510,10 @@
   "grids": 43,
   "gridless": 0,
   "doubts": 2,
-  "links": 34,
+  "links": 70,
   "links_failed": 0,
   "repeats": 18,
+  "repeats_refused": 0,
   "by_kind": {
    "crossword": 10,
    "cryptic": 2,

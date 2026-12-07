@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1980-07-01",
  "publication": "games",
- "made": "2026-12-07T13:40:05Z",
+ "made": "2026-12-07T14:43:28Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 164775,
  "seconds": 116.0,
  "inputs": {
@@ -256,7 +256,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "56 of the grid's 57 clue numbers start OCR lines in the areas named (98%); 2 numbers above its last, 57"
+     "share_found": 0.982,
+     "share_valid": 0.933,
+     "says": "56 of the grid's 57 clue numbers start OCR lines in the areas named (98%, at least 40%); 56 of the 60 numbers read are start squares of the grid (93%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -376,7 +378,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "57 of the grid's 58 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.983,
+     "share_valid": 1.0,
+     "says": "57 of the grid's 58 clue numbers start OCR lines in the areas named (98%, at least 40%); 57 of the 57 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -424,7 +428,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "56 of the grid's 58 clue numbers start OCR lines in the areas named (97%)"
+     "share_found": 0.966,
+     "share_valid": 1.0,
+     "says": "56 of the grid's 58 clue numbers start OCR lines in the areas named (97%, at least 40%); 56 of the 56 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -468,7 +474,19 @@
     "where": "page"
    },
    "notes": "Same printed page 41 as s0-L046, photographed with the subscription reply card over it (grid partly covered).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x8 grid's black squares on the 15x15's: 0 differ (at most 10)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 41 and 41"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L044"
   },
   {
@@ -502,7 +520,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "56 of the grid's 61 clue numbers start OCR lines in the areas named (92%)"
+     "share_found": 0.918,
+     "share_valid": 1.0,
+     "says": "56 of the grid's 61 clue numbers start OCR lines in the areas named (92%, at least 40%); 56 of the 56 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -550,7 +570,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "2 of the grid's 20 clue numbers start OCR lines in the areas named (10%)"
+     "share_found": 0.1,
+     "share_valid": 1.0,
+     "says": "2 of the grid's 20 clue numbers start OCR lines in the areas named (10%, at least 40%); 2 of the 2 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -597,7 +619,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%, at least 40%); 5 of the 5 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -705,7 +729,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "162 of the grid's 163 clue numbers start OCR lines in the areas named (99%); 2 clue sets"
+     "share_found": 0.994,
+     "share_valid": 1.0,
+     "says": "162 of the grid's 163 clue numbers start OCR lines in the areas named (99%, at least 40%); 162 of the 162 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -913,7 +939,19 @@
     "where": "not said"
    },
    "notes": "Other scan's copy of page 18 (Aliens?): roller-coaster illustration, not a puzzle grid.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 3x9 grid's black squares on the 4x9's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 18 and 18"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L019"
   },
   {
@@ -924,7 +962,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 70; here the finder took the whole 25x25 answer grid (in s0 it was split into s0-L077-g1, g3, g4).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 25x18 grid's black squares on the 25x25's: 0 differ (at most 37)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 70 and 70"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L071"
   },
   {
@@ -935,7 +985,19 @@
    "clues": [],
    "continuation": [],
    "notes": "Other scan's copy of page 71; here the whole 7-11 answer grid (in s0 split into s0-L078-g1, g2, g3).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 6x9 grid's black squares on the 15x15's: 7 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 71 and 71"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L072"
   },
   {
@@ -960,16 +1022,22 @@
    "page": "s0-L031",
    "what": "grid missed",
    "why": "'The Value of a Dollar' word search (unruled letter grid in a dollar-sign shape, by Edith Rudy) fills the page; the finder listed no grid. A variety puzzle, not a crossword; its answer grid on s0-L075 ('28 The Value of a Dollar') was not listed either."
+  },
+  {
+   "page": "s1-L072",
+   "what": "repeat unchecked",
+   "why": "s1-L072-g1 same_as s0-L078-g2: the 6x9 grid's black squares on the 15x15's: 7 differ (at most 4)"
   }
  ],
  "notes": "GAMES July/August 1980, two scans (s0 and s1). Crosswords in this issue: Editor's Message 'Omphaloskepsis Is Easy' (p4), RSVP (p27), Live It Up (p29), Anything Goes (p41), The World's Most Ornery Crossword (p47, Hard clues p45/47, Easier p46); cryptics 7-11 and its Warm-Up (p43). Answer Drawer pages 66-72. s0-L044 is page 41 photographed with the subscription card over it. Answer grids on s0-L077 and s0-L078 were split by the finder into fragments; each fragment is mapped to its puzzle.",
  "counts": {
   "grids": 30,
   "gridless": 0,
-  "doubts": 1,
-  "links": 34,
-  "links_failed": 1,
-  "repeats": 4,
+  "doubts": 2,
+  "links": 42,
+  "links_failed": 2,
+  "repeats": 3,
+  "repeats_refused": 1,
   "by_kind": {
    "crossword": 6,
    "cryptic": 2,

@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1980-01-01",
  "publication": "games",
- "made": "2026-12-07T12:54:59Z",
+ "made": "2026-12-07T14:43:26Z",
  "tool": "blitz 0.1.0",
  "rules": "map/1 sha256:bee87f754bd5",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 162933,
  "seconds": 119.0,
  "inputs": {
@@ -264,7 +264,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "12 of the grid's 23 clue numbers start OCR lines in the areas named (52%)"
+     "share_found": 0.522,
+     "share_valid": 1.0,
+     "says": "12 of the grid's 23 clue numbers start OCR lines in the areas named (52%, at least 40%); 12 of the 12 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -342,7 +344,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "57 of the grid's 62 clue numbers start OCR lines in the areas named (92%)"
+     "share_found": 0.919,
+     "share_valid": 1.0,
+     "says": "57 of the grid's 62 clue numbers start OCR lines in the areas named (92%, at least 40%); 57 of the 57 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -389,7 +393,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "56 of the grid's 58 clue numbers start OCR lines in the areas named (97%)"
+     "share_found": 0.966,
+     "share_valid": 1.0,
+     "says": "56 of the grid's 58 clue numbers start OCR lines in the areas named (97%, at least 40%); 56 of the 56 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -436,7 +442,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "16 of the grid's 26 clue numbers start OCR lines in the areas named (62%)"
+     "share_found": 0.615,
+     "share_valid": 1.0,
+     "says": "16 of the grid's 26 clue numbers start OCR lines in the areas named (62%, at least 40%); 16 of the 16 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -544,7 +552,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "114 of the grid's 121 clue numbers start OCR lines in the areas named (94%)"
+     "share_found": 0.942,
+     "share_valid": 1.0,
+     "says": "114 of the grid's 121 clue numbers start OCR lines in the areas named (94%, at least 40%); 114 of the 114 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -590,7 +600,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 13 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 13 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -637,7 +649,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "0 of the grid's 13 clue numbers start OCR lines in the areas named (0%)"
+     "share_found": 0.0,
+     "share_valid": 0,
+     "says": "0 of the grid's 13 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -733,7 +747,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "160 of the grid's 160 clue numbers start OCR lines in the areas named (100%); 2 clue sets"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "160 of the grid's 160 clue numbers start OCR lines in the areas named (100%, at least 40%); 160 of the 160 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -1038,6 +1054,8 @@
   "doubts": 3,
   "links": 43,
   "links_failed": 5,
+  "repeats": 0,
+  "repeats_refused": 0,
   "by_kind": {
    "crossword": 5,
    "variety": 7,

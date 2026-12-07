@@ -59,8 +59,8 @@
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/1",
   "pages_json": "sha256:bf80123170b8c51b31a16a36b3fa49b0492b787ee0988928f2e75471ba3c5e86",
-  "map_json": "sha256:c4a564c1c8bda3adfdfcf0c28eb2b124993a0e2ed15bbc72e3c9404463a11f39",
-  "map_model": "claude-opus-5-5",
+  "map_json": "sha256:80baca966dd0de129864f8855988ed12b5277c0259d65829c5721e37d45f055b",
+  "map_model": "claude-opus-5-5\r",
   "map_rules": "map/1 sha256:bee87f754bd5",
   "solution_pointer": {
    "quote": "Answer next issue",
@@ -68,11 +68,6 @@
    "where": "later issue"
   },
   "doubts": [],
-  "pairing": {
-   "version": "pair/1",
-   "decision": "choose",
-   "pairing_json": "issues/1980-03-01/pairing.json"
-  },
   "solution_candidates": [
    {
     "issue": "1980-05-01",
@@ -90,7 +85,12 @@
     "pointer": false,
     "title_match": false
    }
-  ]
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1980-03-01/pairing.json"
+  }
  },
  "batches": [],
  "state": "located",
@@ -140,6 +140,19 @@
   },
   {
    "at": "2026-12-07T13:58:02Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-07T14:43:43Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T14:44:01Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: 2 level candidates; the readers choose (and record it)"

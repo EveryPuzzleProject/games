@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1982-01-01",
  "publication": "games",
- "made": "2026-12-07T13:40:12Z",
+ "made": "2026-12-07T14:43:36Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 200932,
  "seconds": 145.0,
  "inputs": {
@@ -399,7 +399,9 @@
     {
      "check": "numbers-fit",
      "ok": false,
-     "says": "31 of the grid's 35 clue numbers start OCR lines in the areas named (89%); 38 numbers above its last, 35"
+     "share_found": 0.886,
+     "share_valid": 0.437,
+     "says": "31 of the grid's 35 clue numbers start OCR lines in the areas named (89%, at least 40%); 31 of the 71 numbers read are start squares of the grid (44%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -436,7 +438,19 @@
    "title": "Cross-Fact Puzzle",
    "same_as": "s0-L032-g1",
    "notes": "Page 27 photographed with a GAMES gift-subscription card over the left side.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 9x5 grid's black squares on the 9x9's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 27 and 27"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L030"
   },
   {
@@ -470,7 +484,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "30 of the grid's 30 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "30 of the grid's 30 clue numbers start OCR lines in the areas named (100%, at least 40%); 30 of the 30 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -520,7 +536,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "69 of the grid's 73 clue numbers start OCR lines in the areas named (95%)"
+     "share_found": 0.945,
+     "share_valid": 1.0,
+     "says": "69 of the grid's 73 clue numbers start OCR lines in the areas named (95%, at least 40%); 69 of the 69 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -542,7 +560,19 @@
    "title": "A-Plus",
    "same_as": "s0-L038-g1",
    "notes": "Page 31 photographed with a GAMES holiday gift card over the left side.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x9 grid's black squares on the 15x15's: 0 differ (at most 11)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 31 and 31"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L036"
   },
   {
@@ -579,7 +609,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "63 of the grid's 67 clue numbers start OCR lines in the areas named (94%)"
+     "share_found": 0.94,
+     "share_valid": 1.0,
+     "says": "63 of the grid's 67 clue numbers start OCR lines in the areas named (94%, at least 40%); 63 of the 63 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -629,7 +661,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "111 of the grid's 114 clue numbers start OCR lines in the areas named (97%)"
+     "share_found": 0.974,
+     "share_valid": 1.0,
+     "says": "111 of the grid's 114 clue numbers start OCR lines in the areas named (97%, at least 40%); 111 of the 111 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -703,7 +737,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "27 of the grid's 27 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "27 of the grid's 27 clue numbers start OCR lines in the areas named (100%, at least 40%); 27 of the 27 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -749,7 +785,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "4 of the grid's 5 clue numbers start OCR lines in the areas named (80%)"
+     "share_found": 0.8,
+     "share_valid": 1.0,
+     "says": "4 of the grid's 5 clue numbers start OCR lines in the areas named (80%, at least 40%); 4 of the 4 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -798,7 +836,19 @@
    "title": "Double Cross",
    "same_as": "s0-L049-g1",
    "notes": "Page 42 photographed with a business reply card over most of it; only the left part of the grid shows.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x6 grid's black squares on the 10x25's: 0 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 42 and 42"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L051"
   },
   {
@@ -863,7 +913,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "163 of the grid's 164 clue numbers start OCR lines in the areas named (99%); 2 clue sets"
+     "share_found": 0.994,
+     "share_valid": 1.0,
+     "says": "163 of the grid's 164 clue numbers start OCR lines in the areas named (99%, at least 40%); 163 of the 163 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -912,7 +964,19 @@
    "title": "From Our Dirty Tricks Department",
    "same_as": "s0-L055-g1",
    "notes": "Page 46 photographed with a business reply card over the right side; grid partly covered.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x3 grid's black squares on the 6x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 46 and 46"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L057"
   },
   {
@@ -1074,7 +1138,19 @@
    "title": "",
    "same_as": "s0-L002-g1",
    "notes": "Other scan's copy of the QPB ad crossword.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 13x13 grid's black squares on the 13x13's: 8 differ (at most 14)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L002"
   },
   {
@@ -1083,7 +1159,19 @@
    "title": "",
    "same_as": "s0-L021-g1",
    "notes": "Other scan's copy (bow tie illustration).",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x6 grid's black squares on the 5x6's: 3 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L019"
   },
   {
@@ -1092,7 +1180,19 @@
    "title": "Cross-Fact Puzzle",
    "same_as": "s0-L032-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 9x9 grid's black squares on the 9x9's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 27 and 27"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L028"
   },
   {
@@ -1101,7 +1201,19 @@
    "title": "Black Magic",
    "same_as": "s0-L034-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 29 and 29"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L030"
   },
   {
@@ -1110,7 +1222,19 @@
    "title": "A-Plus",
    "same_as": "s0-L038-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 31 and 31"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L032"
   },
   {
@@ -1119,7 +1243,19 @@
    "title": "Good Show",
    "same_as": "s0-L046-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 21x21 grid's black squares on the 21x21's: 0 differ (at most 36)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 39 and 39"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L040"
   },
   {
@@ -1128,7 +1264,19 @@
    "title": "The Bottom Line",
    "same_as": "s0-L047-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 14x37 grid's black squares on the 14x37's: 429 differ (at most 43)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 40 and 40"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L041"
   },
   {
@@ -1137,7 +1285,19 @@
    "title": "Cryptic Crossword",
    "same_as": "s0-L048-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x15's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 41 and 41"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L042"
   },
   {
@@ -1146,7 +1306,19 @@
    "title": "Warm-Up Puzzle for New Solvers",
    "same_as": "s0-L048-g2",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x5 grid's black squares on the 5x5's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 41 and 41"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L042"
   },
   {
@@ -1155,7 +1327,19 @@
    "title": "Double Cross",
    "same_as": "s0-L049-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x25 grid's black squares on the 10x25's: 0 differ (at most 20)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 42 and 42"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L043"
   },
   {
@@ -1164,7 +1348,19 @@
    "title": "Twisted Logic",
    "same_as": "s0-L054-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 25x25 grid's black squares on the 25x25's: 0 differ (at most 52)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 45 and 45"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L046"
   },
   {
@@ -1173,7 +1369,19 @@
    "title": "From Our Dirty Tricks Department",
    "same_as": "s0-L055-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 6x6 grid's black squares on the 6x6's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 46 and 46"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L047"
   },
   {
@@ -1227,7 +1435,19 @@
    "title": "",
    "same_as": "s0-L073-g1",
    "notes": "Other scan's copy of the Pente ad board.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 16x16 grid's black squares on the 17x18's: 0 differ (at most 21)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L063"
   },
   {
@@ -1236,7 +1456,19 @@
    "title": "Black Magic",
    "same_as": "s0-L081-g1",
    "notes": "Other scan's copy.",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x15 grid's black squares on the 15x16's: 0 differ (at most 18)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 68 and 68"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L069"
   }
  ],
@@ -1246,16 +1478,22 @@
    "page": "s0-L035",
    "what": "grid missed",
    "why": "Potted Puzzle (page 30, Answer Drawer page 70): a plant-shaped letter grid (word search with spiralling words) in b2, printed without ruled lines; not in the grid list (also s0-L037 with a reply card over it, and s1-L031)."
+  },
+  {
+   "page": "s1-L041",
+   "what": "repeat unchecked",
+   "why": "s1-L041-g1 same_as s0-L047-g1: the 14x37 grid's black squares on the 14x37's: 429 differ (at most 43)"
   }
  ],
  "notes": "Two scans of the January/February 1982 issue (s0 and s1). s0 photographed several pages twice, once with a subscription or reply card bound in over them (s0-L030/L032, L036/L038, L049/L051, L055/L057). Crosswords: QPB ad crossword (p. 1), Cross-Fact Puzzle (27), Black Magic (29), A-Plus (31), Good Show (39), Cryptic Crossword and Warm-Up (41), The World's Most Ornery Crossword 'Twisted Logic' (43-45, Hard and Easier clue sets). Answer Drawer on pages 68, 70, 72; the Cryptic and Warm-Up answers are printed as text only, with no answer grid.",
  "counts": {
   "grids": 44,
   "gridless": 0,
-  "doubts": 1,
-  "links": 40,
-  "links_failed": 2,
-  "repeats": 18,
+  "doubts": 2,
+  "links": 76,
+  "links_failed": 3,
+  "repeats": 17,
+  "repeats_refused": 1,
   "by_kind": {
    "crossword": 14,
    "cryptic": 4,

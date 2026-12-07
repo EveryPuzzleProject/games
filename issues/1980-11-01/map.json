@@ -2,10 +2,10 @@
  "format": "issue-map/1",
  "issue": "1980-11-01",
  "publication": "games",
- "made": "2026-12-07T13:40:36Z",
+ "made": "2026-12-07T14:43:30Z",
  "tool": "blitz 0.1.0",
  "rules": "map/2 sha256:2325542989dd",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-5\r",
  "tokens": 204572,
  "seconds": 168.0,
  "inputs": {
@@ -412,7 +412,19 @@
    },
    "notes": "Same printed page 35 as s0-L038, photographed with the Four-Star Puzzler subscription card over it.",
    "same_as": "s0-L038-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 15x8 grid's black squares on the 15x15's: 0 differ (at most 10)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 35 and 35"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L036"
   },
   {
@@ -457,7 +469,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "56 of the grid's 63 clue numbers start OCR lines in the areas named (89%)"
+     "share_found": 0.889,
+     "share_valid": 1.0,
+     "says": "56 of the grid's 63 clue numbers start OCR lines in the areas named (89%, at least 40%); 56 of the 56 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -505,7 +519,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "29 of the grid's 29 clue numbers start OCR lines in the areas named (100%, at least 40%); 29 of the 29 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -552,7 +568,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%)"
+     "share_found": 1.0,
+     "share_valid": 1.0,
+     "says": "5 of the grid's 5 clue numbers start OCR lines in the areas named (100%, at least 40%); 5 of the 5 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -599,7 +617,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "63 of the grid's 64 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.984,
+     "share_valid": 1.0,
+     "says": "63 of the grid's 64 clue numbers start OCR lines in the areas named (98%, at least 40%); 63 of the 63 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -673,7 +693,19 @@
    },
    "notes": "Same printed page 59 as s0-L066, photographed with the GAMES subscription order card over most of the grid.",
    "same_as": "s0-L066-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 21x21 grid's black squares on the 21x21's: 59 differ (at most 36)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 59 and 59"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s0-L064"
   },
   {
@@ -689,7 +721,19 @@
    },
    "notes": "Same printed page 58 as s0-L063 (Ultimatum board photo), photographed with a business reply card over it.",
    "same_as": "s0-L063-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 11x14 grid's black squares on the 11x15's: 8 differ (at most 12)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 58 and 58"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s0-L065"
   },
   {
@@ -726,7 +770,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "118 of the grid's 121 clue numbers start OCR lines in the areas named (98%)"
+     "share_found": 0.975,
+     "share_valid": 1.0,
+     "says": "118 of the grid's 121 clue numbers start OCR lines in the areas named (98%, at least 40%); 118 of the 118 numbers read are start squares of the grid (100%, at least 90%)"
     },
     {
      "check": "solution-quote",
@@ -894,7 +940,9 @@
     {
      "check": "numbers-fit",
      "ok": true,
-     "says": "170 of the grid's 172 clue numbers start OCR lines in the areas named (99%); 2 clue sets"
+     "share_found": 0.988,
+     "share_valid": 1.0,
+     "says": "170 of the grid's 172 clue numbers start OCR lines in the areas named (99%, at least 40%); 170 of the 170 numbers read are start squares of the grid (100%, at least 90%); 2 clue sets"
     },
     {
      "check": "solution-quote",
@@ -1136,7 +1184,19 @@
    },
    "notes": "The other scan's copy of the Benson & Hedges sweepstakes prize chart.",
    "same_as": "s0-L002-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 10x7 grid's black squares on the 10x7's: 4 differ (at most 5)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [29, 30, 31, 32, 33, 34, 35, 100], [29, 30, 31, 32, 33, 34, 35, 100]): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L002"
   },
   {
@@ -1152,7 +1212,19 @@
    },
    "notes": "The other scan's copy of the Gamebits cartoon crossword drawing (one grid here, two on s0-L011).",
    "same_as": "s0-L011-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x7 grid's black squares on the 9x8's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 10 and 10"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L011"
   },
   {
@@ -1168,7 +1240,19 @@
    },
    "notes": "The other scan's copy of the Lexor advertisement keyboard.",
    "same_as": "s0-L054-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 3x9 grid's black squares on the 3x9's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L050"
   },
   {
@@ -1184,7 +1268,19 @@
    },
    "notes": "The other scan's copy of the decorative crossword drawing heading The World's Most Ornery Crossword (Continued).",
    "same_as": "s0-L071-g1",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": false,
+     "says": "the 6x9 grid's black squares on the 6x10's: 16 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 64 and 64"
+    }
+   ],
+   "repeat_ok": false,
    "page": "s1-L065"
   },
   {
@@ -1200,7 +1296,19 @@
    },
    "notes": "The other scan's copy of the upper sleigh crossword drawing in the gift-subscription ad.",
    "same_as": "s0-L092-g2",
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 5x5 grid's black squares on the 5x7's: 0 differ (at most 4)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": null,
+     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L084"
   },
   {
@@ -1220,7 +1328,19 @@
     "quote": "\"United\" States from July/August",
     "title": "\"United\" States"
    },
-   "checks": [],
+   "checks": [
+    {
+     "check": "repeat-pattern",
+     "ok": true,
+     "says": "the 9x8 grid's black squares on the 15x15's: 0 differ (at most 6)"
+    },
+    {
+     "check": "repeat-folio",
+     "ok": true,
+     "says": "folios printed 86 and 86"
+    }
+   ],
+   "repeat_ok": true,
    "page": "s1-L087"
   },
   {
@@ -1240,15 +1360,27 @@
   }
  ],
  "gridless": [],
- "doubts": [],
+ "doubts": [
+  {
+   "page": "s0-L064",
+   "what": "repeat unchecked",
+   "why": "s0-L064-g1 same_as s0-L066-g1: the 21x21 grid's black squares on the 21x21's: 59 differ (at most 36)"
+  },
+  {
+   "page": "s1-L065",
+   "what": "repeat unchecked",
+   "why": "s1-L065-g1 same_as s0-L071-g1: the 6x9 grid's black squares on the 6x10's: 16 differ (at most 4)"
+  }
+ ],
  "notes": "GAMES Nov/Dec 1980, two scans. Crosswords: Illustrated Crossword (p35), Cryptic Crossword and its Warm-Up (p39), Over the Rainbow (p42), Complementary Copies (p59), The World's Most Ornery Crossword (pp63-65, Hard and Easier clue sets). Several scan-0 pages were photographed twice, once with a reply card over them (L036/L038, L045/L047, L063/L065, L064/L066). Cryptic, Double Cross and other answers are text only. Other listed grids are ads, photos, drawings or contest entries.",
  "counts": {
   "grids": 39,
   "gridless": 0,
-  "doubts": 0,
-  "links": 30,
-  "links_failed": 0,
-  "repeats": 9,
+  "doubts": 2,
+  "links": 48,
+  "links_failed": 2,
+  "repeats": 7,
+  "repeats_refused": 2,
   "by_kind": {
    "crossword": 6,
    "cryptic": 2,

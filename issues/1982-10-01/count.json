@@ -3,11 +3,11 @@
  "version": "count/1",
  "issue": "1982-10-01",
  "publication": "games",
- "made": "2026-12-07T13:46:36Z",
+ "made": "2026-12-07T14:43:44Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:ce17681a7d99ec458be3a26a541e6d5a4e947c63b84e757eab99892d4abdd26e",
-  "map.json": "sha256:a0bf5ab3318d0d86ceffac5d8a1e72fcccd71f0f2b885cf45063e4e93c14507f"
+  "map.json": "sha256:4a4391d68ea90842e4b2e5fc06914ccda25b5aecb9b500df0d2c26fce1e80eef"
  },
  "puzzles": [
   {
@@ -217,9 +217,7 @@
    "title": "Cross Sets",
    "grid": "s0-L030-g1",
    "page": "s0-L030",
-   "twins": [
-    "s1-L028-g2"
-   ],
+   "twins": [],
    "size": "11x11",
    "state": "out",
    "held": [],
@@ -405,7 +403,7 @@
    "held": [],
    "doubts": [
     "clues-text: 0 of 50 OCR lines start with a clue number",
-    "numbers-fit: 0 of the grid's 76 clue numbers start OCR lines in the areas named (0%)"
+    "numbers-fit: 0 of the grid's 76 clue numbers start OCR lines in the areas named (0%, at least 40%); 0 of the 0 numbers read are start squares of the grid (0%, at least 90%)"
    ],
    "solution_pointer": {
     "quote": "Answer Drawer, page 68",
@@ -480,6 +478,25 @@
     "where": "page"
    },
    "notes": "the box is the decorative tile background of the page; the puzzles are eight separate 5x5 Color-Coded Crosswords (letter lists, no clues) inside it, not found as grids"
+  },
+  {
+   "pid": "games1982-10-01-L028-s1",
+   "kind": "variety",
+   "in_scope": false,
+   "scope_why": "not a crossword",
+   "title": "Cross Sets",
+   "grid": "s1-L028-g2",
+   "page": "s1-L028",
+   "twins": [],
+   "size": "9x10",
+   "state": "out",
+   "held": [],
+   "doubts": [
+    "repeat unchecked: the map says it repeats s0-L030-g1; counted on its own",
+    "repeat-pattern: the 9x10 grid's black squares on the 11x11's: 57 differ (at most 7)"
+   ],
+   "solution_pointer": {},
+   "notes": "other scan's copy (grid no. 7)"
   }
  ],
  "answer_grids": [
@@ -576,10 +593,7 @@
     "title": "Kiddie Lit",
     "folio": 29
    },
-   "twins": [
-    "s0-L077-g3",
-    "s0-L077-g2"
-   ]
+   "twins": []
   },
   {
    "id": "s0-L077-g3",
@@ -597,13 +611,8 @@
    "cols": 15,
    "filled": true,
    "title": "29 Kiddie Lit",
-   "answers": {
-    "quote": "29 Kiddie Lit",
-    "title": "Kiddie Lit",
-    "folio": 29
-   },
-   "twins": [],
-   "same_as": "s1-L069-g1"
+   "answers": {},
+   "twins": []
   },
   {
    "id": "s0-L077-g2",
@@ -621,13 +630,8 @@
    "cols": 15,
    "filled": true,
    "title": "29 Kiddie Lit",
-   "answers": {
-    "quote": "29 Kiddie Lit",
-    "title": "Kiddie Lit",
-    "folio": 29
-   },
-   "twins": [],
-   "same_as": "s1-L069-g1"
+   "answers": {},
+   "twins": []
   },
   {
    "id": "s0-L077-g1",
@@ -898,6 +902,20 @@
    "cols": 24
   },
   {
+   "id": "s1-L048-g1",
+   "page": "s1-L048",
+   "kind": "advertisement",
+   "notes": "other scan's copy",
+   "box": [
+    581,
+    743,
+    1481,
+    1034
+   ],
+   "rows": 8,
+   "cols": 23
+  },
+  {
    "id": "s0-L065-g1",
    "page": "s0-L065",
    "kind": "other",
@@ -935,6 +953,20 @@
     3989,
     1767,
     5675
+   ],
+   "rows": 6,
+   "cols": 6
+  },
+  {
+   "id": "s1-L065-g1",
+   "page": "s1-L065",
+   "kind": "other",
+   "notes": "other scan's copy",
+   "box": [
+    70,
+    1721,
+    809,
+    2444
    ],
    "rows": 6,
    "cols": 6
@@ -978,14 +1010,39 @@
    "page": "s0-L060",
    "what": "grid missed",
    "why": "the eight 5x5 Color-Coded Crossword grids (Cryptotiles 1-8) are not listed separately; the finder took the whole tile background as one 27x22 grid (also s0-L058, s1-L052)"
+  },
+  {
+   "page": "s1-L028",
+   "what": "repeat unchecked",
+   "why": "s1-L028-g2 same_as s0-L030-g1: the 9x10 grid's black squares on the 11x11's: 57 differ (at most 7)"
+  },
+  {
+   "page": "s1-L048",
+   "what": "repeat unchecked",
+   "why": "s1-L048-g1 same_as s0-L054-g1: the 7x24 grid does not fit inside the 8x23"
+  },
+  {
+   "page": "s1-L065",
+   "what": "repeat unchecked",
+   "why": "s1-L065-g1 same_as s0-L073-g1: the 6x6 grid's black squares on the 6x6's: 17 differ (at most 4)"
+  },
+  {
+   "page": "s0-L077",
+   "what": "repeat unchecked",
+   "why": "s0-L077-g3 same_as s1-L069-g1: the 7x15 grid does not fit inside the 15x14"
+  },
+  {
+   "page": "s0-L077",
+   "what": "repeat unchecked",
+   "why": "s0-L077-g2 same_as s1-L069-g1: the 9x15 grid does not fit inside the 15x14"
   }
  ],
  "counts": {
-  "printed": 21,
+  "printed": 22,
   "by_kind": {
    "crossword": 4,
    "cryptic": 2,
-   "variety": 15,
+   "variety": 16,
    "diagramless": 0
   },
   "in_scope": 4,
@@ -993,10 +1050,10 @@
    "located": 4,
    "counted": 0,
    "held": 0,
-   "out": 17
+   "out": 18
   },
   "answer_grids": 16,
-  "not_puzzles": 7,
-  "doubts": 2
+  "not_puzzles": 9,
+  "doubts": 7
  }
 }
