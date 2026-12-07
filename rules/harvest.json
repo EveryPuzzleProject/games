@@ -1,0 +1,53 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "games",
+ "note": "GAMES magazine's harvest rules (blitz formats/issue-folder.md, Rules). Scans: both archive.org uploads of each issue (sources.tsv), main first.",
+ "scans": {
+  "from": "sources.tsv"
+ },
+ "issue_list": "sources.tsv",
+ "pid": "{pub}{issue}-L{leaf:03d}",
+ "keys": [
+  {
+   "from": "1977-09-01",
+   "to": "1999-12-31",
+   "where": [
+    "same issue",
+    "later issue"
+   ],
+   "window": 1,
+   "note": "GAMES prints its answers in the back of the same issue (the Answer Drawer); a few keys ran in a later issue (one months later, in 1980-82: outside this window, so it is held)"
+  }
+ ],
+ "key_pitch": [
+  10,
+  70
+ ],
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "crosswords are imported (fixes/scope.json)"
+  },
+  "diagramless": {
+   "in": true,
+   "why": "a crossword printed with no grid: counted, held for shape"
+  },
+  "cryptic": {
+   "in": false,
+   "why": "cryptics are deferred (fixes/scope.json, the owner's decision)"
+  },
+  "variety": {
+   "in": false,
+   "why": "not a crossword"
+  }
+ },
+ "count_issues": [
+  "1980-01-01",
+  "1980-11-01",
+  "1982-01-01",
+  "1982-09-01"
+ ],
+ "count_issues_note": "drawn with seed 1207, one from each run of five issues (blitz design/rethink-slice3.md)",
+ "map_note": "GAMES is a puzzle magazine: most pages carry puzzles, many of them variety puzzles with grids (word searches, fill-ins, logic grids, picture puzzles) that are not crosswords. A crossword may print two clue sets, a Hard and an Easier set ('Hard Clues' / 'Easier Clues', the Easier set often on another page, upside down or in a box): name both, each with its set. Large crosswords (25x25, 21x21) often fold over two facing pages, with clue lists continued ('cont'd', 'continued on page N'). Answers are in the back ('Answer Drawer, page N'); answer pages head each key with its puzzle's title and page ('Armchair Safari (Page 25)'). Cryptic crosswords are kind cryptic.",
+ "pattern_fit": "named"
+}
