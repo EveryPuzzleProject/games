@@ -1,0 +1,127 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1982-05-01-L044",
+ "publication": "games",
+ "issue": "1982-05-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-May-June-1982-images",
+   "scan": "Games-Magazine-May-June-1982-images",
+   "leaf": 44,
+   "role": "grid",
+   "area": [
+    1760,
+    985,
+    4504,
+    3727
+   ],
+   "how": "the old run's proof packet run1-handsoff/games1982-05-01-L044: ocr.json stages.pages[page.jpg]",
+   "area_from": "the grid finder (extract stage extract/4 78e0c2ebf715): its quad, black squares 100% as recorded"
+  },
+  {
+   "source": "ia:Games-Magazine-May-June-1982-images",
+   "scan": "Games-Magazine-May-June-1982-images",
+   "leaf": 81,
+   "role": "solution",
+   "area": [
+    3210,
+    523,
+    4543,
+    1860
+   ],
+   "how": "the old run's proof packet run1-handsoff/games1982-05-01-L044: ocr.json answer_page",
+   "area_from": "the key finder's outline of the matched key (packet answer_page.key_outline, at full scan size)"
+  }
+ ],
+ "located_by": {
+  "how": "slice-1 locate from the old pipeline's records (blitz puzzle locate --packet)",
+  "packet": "run1-handsoff/games1982-05-01-L044",
+  "packet_ocr": "sha256:bcfcc41c986d03a970df4d4665201563b81c84e339cef27837cf1c9febdf679a"
+ },
+ "batches": [
+  "rethink-slice1"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-07T01:38:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "2 pages from the old run's packet"
+  },
+  {
+   "at": "2026-12-07T01:43:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-07T01:43:37Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-07T01:43:39Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-sonnet-5-5 (extra)"
+  },
+  {
+   "at": "2026-12-07T01:43:39Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "591 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-07T01:43:41Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 143, loose 0, page only 1; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T01:44:31Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 143, loose 0, page only 1; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T01:44:32Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-07T01:44:33Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-07T01:44:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/1",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 1 clue(s): D15"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "transcription": "sha256:f9d2d1f1780d922fb3f47a56b64c68538efd09b333d69aadd393ed6275cd8c27"
+ }
+}

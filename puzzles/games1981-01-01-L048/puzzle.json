@@ -1,0 +1,143 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1981-01-01-L048",
+ "publication": "games",
+ "issue": "1981-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 25,
+  "rows": 25
+ },
+ "pages": [
+  {
+   "source": "ia:games-21-1981-january",
+   "scan": "games-21-1981-january",
+   "leaf": 48,
+   "role": "grid",
+   "area": [
+    206,
+    241,
+    1816,
+    1809
+   ],
+   "how": "the old run's proof packet run1-handsoff/games1981-01-01-L048: ocr.json stages.pages[page.jpg]",
+   "area_from": "the grid finder (extract stage extract/4 005b003249ab): its quad, black squares 100% as recorded; the finder rejected it as a crossword (clues align for only 0% of slots)"
+  },
+  {
+   "source": "ia:games-21-1981-january",
+   "scan": "games-21-1981-january",
+   "leaf": 46,
+   "role": "clues",
+   "area": null,
+   "how": "the old run's proof packet run1-handsoff/games1981-01-01-L048: ocr.json stages.pages[clue_page.jpg]"
+  },
+  {
+   "source": "ia:games-21-1981-january",
+   "scan": "games-21-1981-january",
+   "leaf": 47,
+   "role": "clues",
+   "area": null,
+   "how": "the old run's proof packet run1-handsoff/games1981-01-01-L048: ocr.json stages.pages[candidate_page-2.jpg]"
+  },
+  {
+   "source": "ia:Games-Magazine-January-February-1981-images",
+   "scan": "Games-Magazine-January-February-1981-images",
+   "leaf": 70,
+   "role": "solution",
+   "area": [
+    296,
+    584,
+    1630,
+    1920
+   ],
+   "how": "the old run's proof packet run1-handsoff/games1981-01-01-L048: ocr.json answer_page",
+   "area_from": "the key finder's outline of the matched key (packet answer_page.key_outline, at full scan size)"
+  }
+ ],
+ "located_by": {
+  "how": "slice-1 locate from the old pipeline's records (blitz puzzle locate --packet)",
+  "packet": "run1-handsoff/games1981-01-01-L048",
+  "packet_ocr": "sha256:1bf46dfc1d5af9ee6d251adc055b1eb584005f6aa028368f3a46d4cccd1714e3"
+ },
+ "batches": [
+  "rethink-slice1"
+ ],
+ "state": "settled",
+ "log": [
+  {
+   "at": "2026-12-07T01:38:42Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "4 pages from the old run's packet"
+  },
+  {
+   "at": "2026-12-07T01:44:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-07T01:44:53Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-07T01:44:54Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-sonnet-5-5 (extra)"
+  },
+  {
+   "at": "2026-12-07T01:44:55Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1018 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-07T01:45:03Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 382, loose 6, page only 0; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T01:45:04Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-07T01:45:31Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-07T01:45:32Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-07T01:45:33Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  }
+ ],
+ "decision": {
+  "version": "decide/1",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "clue:D80"
+  ],
+  "transcription": "sha256:d54dc91addc77105cf72cef10e86dd53ae359415e30dbae10f1139a33b57a012"
+ }
+}
