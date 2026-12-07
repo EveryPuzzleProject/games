@@ -142,16 +142,52 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T02:23:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 76, loose 0, page only 0; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T02:24:18Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-07T02:24:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
-  "version": "decide/2",
+  "version": "decide/3",
   "decision": "ship",
   "grade": "clean",
   "held": [],
   "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "\"We'll have a blue ___ ...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"We'll have a blue ___...\"",
+    "why": "spacing between blank and spaced-dot ellipsis"
+   }
+  ],
   "transcription": "sha256:6f386cd4b4850fbaf91f0ec26d0cea98d96c1b2f7ebd61502b7bcae829603b68",
   "inputs": {
    "readings/1.xd": "sha256:6f386cd4b4850fbaf91f0ec26d0cea98d96c1b2f7ebd61502b7bcae829603b68",
@@ -159,8 +195,9 @@
    "readings/2.xd": "sha256:6f386cd4b4850fbaf91f0ec26d0cea98d96c1b2f7ebd61502b7bcae829603b68",
    "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
    "compare.json": "sha256:1fe886ff3b6b163f7190310db514a63472f9f5cc47de7a27c052d336654b77e3",
-   "trace.json": "sha256:4a884a7c7d3475afb7bf07256603445cda2f0100fb83cd57eb21ac00a19cd5dd",
-   "checks.json": "sha256:335ce50ec1c0dc7e1781fab5391c70edc95d271fe570a792d1b4408020ed6915"
+   "trace.json": "sha256:9b28804b78575d2a5f09aa2b501b88e2c7bfc4614194bf3cbd72d2d85130ddc9",
+   "checks.json": "sha256:f7690fc6eb3e6390b71b98972120cb9aac960c94588834d1bf0cee06d2e69b33",
+   "calls.jsonl": null
   }
  }
 }

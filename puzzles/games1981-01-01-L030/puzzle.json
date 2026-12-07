@@ -142,16 +142,62 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T02:23:59Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 80, loose 0, page only 0; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T02:24:20Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-07T02:24:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
-  "version": "decide/2",
+  "version": "decide/3",
   "decision": "ship",
   "grade": "clean",
   "held": [],
   "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Difficulty",
+    "reading": 1,
+    "where": "Difficulty",
+    "wrote": "★",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(omit)",
+    "why": "single small star after title; assumed to be the difficulty mark"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 2,
+    "where": "Difficulty",
+    "wrote": "★",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(none)",
+    "why": "small star after title; read as a difficulty mark"
+   }
+  ],
   "transcription": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
   "inputs": {
    "readings/1.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
@@ -159,8 +205,9 @@
    "readings/2.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
    "readings/2.doubts.tsv": "sha256:aae906abafc1d46e1b141aad44e451e94c72b675090edee25bbb37c1bb48c843",
    "compare.json": "sha256:f28567e4ff0961bc3a8a0bbd5727b709b9ee239e6f47a435cab7450015afe021",
-   "trace.json": "sha256:ca6bb77bd772f10773aa03db98d226a2c9d943f57976d157dcf29dbf3bee3a18",
-   "checks.json": "sha256:0bda5aa326b677dfa500c56c0758d079ca53357ba43c1abb33afbe7358967331"
+   "trace.json": "sha256:b6563afe802112ab6a472a8bc76ed162c84f25926ed98bee94e9a8ec03e1973c",
+   "checks.json": "sha256:b2d2b93938efb7f962447e44beed8ef60c04f3301d73c425a89dfef57fbc6724",
+   "calls.jsonl": null
   }
  }
 }
