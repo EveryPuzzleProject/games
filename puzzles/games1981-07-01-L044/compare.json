@@ -1,0 +1,124 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-07T22:14:17Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9584771d91bc70512bfce2aa618a21b6b8a58fd4c18da9eeab52441cc9601b76",
+  "readings/2.xd": "sha256:31141fcd5288478edac3eea094e2cce0b3c9c23386c820ba5ba13a9e8744c397"
+ },
+ "counts": {
+  "values": 1019,
+  "agreed": 1015,
+  "differ": 4,
+  "agreement": 0.9961,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 5
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 388,
+    "agreed": 384
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A83",
+   "kind": "clue",
+   "values": {
+    "1": "Part of Q.E.F",
+    "2": "Part of Q.E.F."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Part of Q.E.F",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:72e6cc122a5072c43ae38d6a7f020cf01d668c4f7cce50f94a12b02658e604ca"
+   }
+  },
+  {
+   "id": "clue:A90",
+   "kind": "clue",
+   "values": {
+    "1": "Half a phrase meaning \"timid'",
+    "2": "Half a phrase meaning \"timid\""
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Half a phrase meaning \"timid'",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:0d382332f62bef186576fc14dd883317a3453212cd148d8d3fa9e66ad8ceb3f0"
+   }
+  },
+  {
+   "id": "clue:D8^Easier",
+   "kind": "clue",
+   "values": {
+    "1": "Petticoat (NO \"J\" UP anag.)",
+    "2": "Petticoat (NO \"I\" UP anag.)"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Petticoat (NO \"I\" UP anag.)",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:3c96df45002c8a381aea1c4316e35c62911643c90ed0d8a4315e947fb741c69d"
+   }
+  },
+  {
+   "id": "clue:D127^Easier",
+   "kind": "clue",
+   "values": {
+    "1": "___nunc (here and now): 2 wds.",
+    "2": "___ nunc (here and now): 2 wds."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "___nunc (here and now): 2 wds.",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v004",
+    "crop": "sha256:06326eb51b48b71c3d4f102d5405b25c822553f405643b7548a36810fdc51778"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 71231,
+  "seconds": 21.7,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 4,
+  "waits": 0,
+  "unanswered": 0
+ }
+}
