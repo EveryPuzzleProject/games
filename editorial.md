@@ -1,7 +1,7 @@
 # GAMES: editorial notes
 
 How GAMES prints its crosswords, as found in review. The text step reads this file
-(xword-ocr textstep.instructions); reviewers can check a transcription against it; the
+(xword-ocr 0.x's textstep.instructions); reviewers can check a transcription against it; the
 gxd export will use it to convert to gxd's own conventions.
 
 Each note: what GAMES does, how we transcribe it, and where it was settled.
