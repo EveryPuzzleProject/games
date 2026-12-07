@@ -128,7 +128,7 @@
   }
  },
  "batches": [],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-07T13:10:58Z",
@@ -267,6 +267,13 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T23:06:28Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1981-07-01e (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82-rethink; edition made, manifest held (not-published: the edition of the batch games-1980-82-rethink has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -714,5 +721,54 @@
    "checks.json": "sha256:c7c84b4b12c96cbc2eb7af6e2b6a6d11d922dee23f1dd33d93463c2f272bb03f",
    "calls.jsonl": "sha256:3332f5be645689630e301764a049542520af86e191d2497f3fbaed76a7f1f00a"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-07T23:06:27Z",
+  "xdid": "games1981-07-01e",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1980-82-rethink",
+  "xd": "xd/games1981-07-01e.xd",
+  "xd_sha256": "sha256:2adeba1673b0bae0b36734612406b8f17970a5460a82523b46336375b904d637",
+  "xd_fp": "4ea75e0bc0df",
+  "transcription": "sha256:fb9b4b8b04b9e545aac09e219907da070996fa65baa2f79336a509242174f5b8",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1981-07-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-24-1981-July/page/n44/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-24-1981-July leaf 44)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-24-1981-July/page/n63/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-24-1981-July leaf 63)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1981-07-01e.xd",
+   "sha256": "2adeba1673b0bae0b36734612406b8f17970a5460a82523b46336375b904d637",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1980-82-rethink has not been published",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g06a17d8.dirty",
+   "ship": "ship/1",
+   "decide": "decide/3",
+   "trace": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+   "edition": "cc3137455a28c930"
+  },
+  "grade": "clean"
  }
 }

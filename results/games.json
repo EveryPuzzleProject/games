@@ -1,0 +1,407 @@
+{
+ "format": "run-results/1",
+ "publication": "games",
+ "made": "2026-12-07T23:08:12Z",
+ "tool": "blitz 0.1.0",
+ "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
+ "batches": [
+  {
+   "batch": "games-1980-82-rethink",
+   "puzzles": 8,
+   "missing": [],
+   "began": "2026-12-07",
+   "issues": [
+    {
+     "issue": "1980-11-01",
+     "printed": 10,
+     "in_scope": 5,
+     "out": 5,
+     "map_tokens": 204572,
+     "map_seconds": 168.0,
+     "counted": true
+    },
+    {
+     "issue": "1981-01-01",
+     "printed": 24,
+     "in_scope": 4,
+     "out": 20,
+     "map_tokens": 192564,
+     "map_seconds": 140.0,
+     "counted": true
+    },
+    {
+     "issue": "1981-07-01",
+     "printed": 10,
+     "in_scope": 4,
+     "out": 6,
+     "map_tokens": 156694,
+     "map_seconds": 99.0,
+     "counted": true
+    },
+    {
+     "issue": "1981-11-01",
+     "printed": 10,
+     "in_scope": 4,
+     "out": 6,
+     "map_tokens": 175999,
+     "map_seconds": 120.0,
+     "counted": true
+    },
+    {
+     "issue": "1982-05-01",
+     "printed": 15,
+     "in_scope": 4,
+     "out": 11,
+     "map_tokens": 151701,
+     "map_seconds": 100.0,
+     "counted": true
+    },
+    {
+     "issue": "1982-11-01",
+     "printed": 10,
+     "in_scope": 4,
+     "out": 6,
+     "map_tokens": 209537,
+     "map_seconds": 177.0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 6,
+    "printed": 79,
+    "in_scope": 25,
+    "out": 54
+   },
+   "states": {
+    "counted": 0,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 6,
+    "waiting": 1,
+    "held": 1,
+    "out": 0
+   },
+   "shipped_by_grade": {
+    "clean": 6
+   },
+   "held_by_reason": {
+    "shape": 1
+   },
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 2524882,
+     "seconds": 3313.5,
+     "readings": 22,
+     "adjudicator_tokens": 211671,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication"
+    },
+    "harvest_map": {
+     "tokens": 348604,
+     "seconds": 252.6,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "rows": [],
+     "from": "batches/games-1980-82-rethink.cost.tsv: no rows yet"
+    },
+    "tokens": 2873486,
+    "hours": 0.99,
+    "owner_messages": 0,
+    "dollars": 3.88,
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing)",
+    "per_shipped": {
+     "tokens": 478914.0,
+     "hours": 0.17,
+     "owner_messages": 0.0,
+     "dollars": 0.65
+    }
+   },
+   "waits": [
+    {
+     "pid": "games1981-11-01-L020",
+     "title": "Unorthodox Crossword",
+     "value": "",
+     "why": "held: shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words",
+     "link": "/review/puzzle/?p=games1981-11-01-L020"
+    },
+    {
+     "pid": "games1982-05-01-L044",
+     "title": "Going Places",
+     "value": "clue:D15",
+     "why": "no box on the page",
+     "link": "/review/puzzle/?p=games1982-05-01-L044&v=clue:D15"
+    }
+   ],
+   "rows": [
+    {
+     "pid": "games1980-11-01-L045",
+     "issue": "1980-11-01",
+     "title": "Over the Rainbow",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1980-11-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 3,
+      "tokens": 263932,
+      "seconds": 310.5,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1981-01-01-L030",
+     "issue": "1981-01-01",
+     "title": "Communing with the Spirits",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1981-01-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 3,
+      "tokens": 255632,
+      "seconds": 319.8,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1981-01-01-L048",
+     "issue": "1981-01-01",
+     "title": "Optical Allusions",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1981-01-01f",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 3,
+      "tokens": 422049,
+      "seconds": 662.0,
+      "adjudicator_tokens": 68074
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1981-11-01-L020",
+     "issue": "1981-11-01",
+     "title": "Unorthodox Crossword",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 3,
+      "tokens": 233756,
+      "seconds": 214.7,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1982-05-01-L044",
+     "issue": "1982-05-01",
+     "title": "Going Places",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D15",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): D15"
+     ],
+     "model": {
+      "readings": 3,
+      "tokens": 315655,
+      "seconds": 494.8,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1982-11-01-L040",
+     "issue": "1982-11-01",
+     "title": "On the Rise",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1982-11-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 3,
+      "tokens": 280360,
+      "seconds": 327.2,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1981-07-01-L044",
+     "issue": "1981-07-01",
+     "title": "Word for Word",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1981-07-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 2,
+      "tokens": 346213,
+      "seconds": 501.9,
+      "adjudicator_tokens": 71231
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    },
+    {
+     "pid": "games1982-05-01-L050",
+     "issue": "1982-05-01",
+     "title": "Featuring the Odd Letters",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1982-05-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "model": {
+      "readings": 2,
+      "tokens": 407285,
+      "seconds": 482.6,
+      "adjudicator_tokens": 72366
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     }
+    }
+   ],
+   "line": "8 puzzles: 6 shipped (6 clean), 1 waiting, 1 held, 0.65 $ and 478,914 tokens per shipped puzzle"
+  }
+ ],
+ "over_time": [
+  {
+   "batch": "games-1980-82-rethink",
+   "began": "2026-12-07",
+   "puzzles": 8,
+   "shipped": 6,
+   "waiting": 1,
+   "held": 1,
+   "tokens": 2873486,
+   "dollars": 3.88,
+   "dollars_per_shipped": 0.65,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
+  }
+ ],
+ "whole": {
+  "puzzles": 287,
+  "states": {
+   "counted": 10,
+   "located": 74,
+   "read": 0,
+   "settled": 0,
+   "shipped": 6,
+   "waiting": 1,
+   "held": 8,
+   "out": 188
+  },
+  "shipped_by_grade": {
+   "clean": 6
+  },
+  "held_by_reason": {
+   "shape": 1
+  },
+  "reopened": [],
+  "accuracy": {
+   "audited_values": 0,
+   "wrong": 0,
+   "puzzles": 0,
+   "says": "no audit yet"
+  },
+  "line": "287 puzzles: 6 shipped (6 clean), 1 waiting, 8 held, 3.29 $ and 2,440,954 tokens per shipped puzzle",
+  "cost": {
+   "tokens": 14645725,
+   "hours": 3.37,
+   "dollars": 19.77,
+   "per_shipped": {
+    "tokens": 2440954.0,
+    "hours": 0.56,
+    "owner_messages": 0.0,
+    "dollars": 3.29
+   }
+  }
+ }
+}

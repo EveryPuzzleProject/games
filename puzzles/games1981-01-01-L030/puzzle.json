@@ -46,7 +46,7 @@
  "batches": [
   "rethink-slice1"
  ],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-07T01:38:12Z",
@@ -168,6 +168,13 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T23:06:27Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "replaces the old pipeline's ship: games1981-01-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -290,5 +297,54 @@
    "checks.json": "sha256:b2d2b93938efb7f962447e44beed8ef60c04f3301d73c425a89dfef57fbc6724",
    "calls.jsonl": null
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-07T23:06:27Z",
+  "xdid": "games1981-01-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1980-82",
+  "xd": "xd/games1981-01-01.xd",
+  "xd_sha256": "sha256:0bb738fa0c8964330e0c4083de9bc3475d2ee6e97f8c8c85394885443348b6d3",
+  "xd_fp": "7d699d142ca2",
+  "transcription": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1981-01-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-21-1981-january/page/n30/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-21-1981-january leaf 30)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-21-1981-january/page/n71/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-21-1981-january leaf 71)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1981-01-01.xd",
+   "sha256": "0bb738fa0c8964330e0c4083de9bc3475d2ee6e97f8c8c85394885443348b6d3",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "published",
+   "why": "",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g06a17d8.dirty",
+   "ship": "ship/1",
+   "decide": "decide/3",
+   "trace": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+   "edition": "cc3137455a28c930"
+  },
+  "grade": "clean"
  }
 }

@@ -46,7 +46,7 @@
  "batches": [
   "rethink-slice1"
  ],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-07T01:38:09Z",
@@ -168,6 +168,13 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T23:06:27Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "replaces the old pipeline's ship: games1980-11-01c (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -273,5 +280,54 @@
    "checks.json": "sha256:f7690fc6eb3e6390b71b98972120cb9aac960c94588834d1bf0cee06d2e69b33",
    "calls.jsonl": null
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-07T23:06:27Z",
+  "xdid": "games1980-11-01c",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1980-82",
+  "xd": "xd/games1980-11-01c.xd",
+  "xd_sha256": "sha256:e34966f2d915d367b6ecf4a93bfcfb4f8a2e8c6d5249fbb8d245ace5cdb66153",
+  "xd_fp": "dcefa9110400",
+  "transcription": "sha256:6f386cd4b4850fbaf91f0ec26d0cea98d96c1b2f7ebd61502b7bcae829603b68",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1980-11-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-November-December-1980-images/page/n45/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-November-December-1980-images leaf 45)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-November-December-1980-images/page/n104/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-November-December-1980-images leaf 104)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1980-11-01c.xd",
+   "sha256": "e34966f2d915d367b6ecf4a93bfcfb4f8a2e8c6d5249fbb8d245ace5cdb66153",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "published",
+   "why": "",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g06a17d8.dirty",
+   "ship": "ship/1",
+   "decide": "decide/3",
+   "trace": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+   "edition": "cc3137455a28c930"
+  },
+  "grade": "clean"
  }
 }
