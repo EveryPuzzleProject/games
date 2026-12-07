@@ -1,0 +1,1697 @@
+{
+ "format": "harvest-results/1",
+ "publication": "games",
+ "title": "GAMES 1980-82: links against the old run",
+ "made": "2026-12-07T13:58:57Z",
+ "scope": "20 issues mapped; truth: the old run's links after xword-ocr #88 with design/rethink-slice3/games-truth-corrections.tsv applied (2 corrections)",
+ "summary": "Old puzzles found 118 of 119 (99.2%); clue pages differ on 0 of 74 (0.0%); solution page same on 65 of 71 (91.5%) (+4 for readers to choose). 11 puzzles in scope the old run did not have. Recall of what was printed: not counted yet (the count page).",
+ "stop_conditions": [
+  {
+   "rule": "puzzles found below 95%",
+   "value": "118 of 119 (99.2%)",
+   "threshold": "< 95%",
+   "met": false,
+   "on": "against the old run's puzzles; recall of the printed count: not counted yet"
+  },
+  {
+   "rule": "wrong clue page linked over 2%",
+   "value": "0 of 74 (0.0%)",
+   "threshold": "> 2%",
+   "met": false,
+   "on": "a difference from the corrected old links; each is in the list below"
+  },
+  {
+   "rule": "fewer Collegian keys right than the old matcher",
+   "value": "see the Collegian",
+   "threshold": "",
+   "met": null,
+   "on": ""
+  }
+ ],
+ "tables": [
+  {
+   "title": "Scores",
+   "columns": [
+    "measure",
+    "value"
+   ],
+   "rows": [
+    [
+     "old puzzles found",
+     "118 of 119 (99.2%)"
+    ],
+    [
+     "clue pages the same",
+     "74 of 74 (100.0%)"
+    ],
+    [
+     "solution page the same",
+     "65 of 71 (91.5%)"
+    ],
+    [
+     "solution for readers to choose (old one among them)",
+     4
+    ],
+    [
+     "solution differs",
+     0
+    ],
+    [
+     "no solution paired",
+     2
+    ],
+    [
+     "harvest puzzles in scope",
+     89
+    ],
+    [
+     "in scope, not in the old run",
+     11
+    ]
+   ]
+  },
+  {
+   "title": "Cost per issue, by tier",
+   "note": "tier one: the page tools (image, OCR, grid finder, answer layout) on every page, seconds on this PC (RTX 4080); tier two: the map agent (Opus 5.5), tokens and wall clock. dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (an agent's token total is not split by kind; this is an estimate). ",
+   "columns": [
+    "issue",
+    "pages",
+    "tier one s",
+    "tier two tokens",
+    "tier two s",
+    "tier two $"
+   ],
+   "rows": [
+    [
+     "1980-01-01",
+     136,
+     344,
+     162933,
+     119,
+     0.22
+    ],
+    [
+     "1980-03-01",
+     160,
+     449,
+     181414,
+     133,
+     0.24
+    ],
+    [
+     "1980-05-01",
+     140,
+     372,
+     145560,
+     111,
+     0.2
+    ],
+    [
+     "1980-07-01",
+     158,
+     420,
+     164775,
+     116,
+     0.22
+    ],
+    [
+     "1980-09-01",
+     156,
+     440,
+     132740,
+     81,
+     0.18
+    ],
+    [
+     "1980-11-01",
+     216,
+     605,
+     204572,
+     168,
+     0.28
+    ],
+    [
+     "1981-01-01",
+     152,
+     303,
+     192564,
+     140,
+     0.26
+    ],
+    [
+     "1981-03-01",
+     158,
+     506,
+     171324,
+     120,
+     0.23
+    ],
+    [
+     "1981-05-01",
+     150,
+     433,
+     178883,
+     122,
+     0.24
+    ],
+    [
+     "1981-07-01",
+     136,
+     373,
+     156694,
+     99,
+     0.21
+    ],
+    [
+     "1981-09-01",
+     167,
+     487,
+     191327,
+     145,
+     0.26
+    ],
+    [
+     "1981-11-01",
+     200,
+     680,
+     175999,
+     120,
+     0.24
+    ],
+    [
+     "1982-01-01",
+     164,
+     502,
+     200932,
+     145,
+     0.27
+    ],
+    [
+     "1982-03-01",
+     160,
+     471,
+     176159,
+     102,
+     0.24
+    ],
+    [
+     "1982-05-01",
+     160,
+     478,
+     151701,
+     100,
+     0.2
+    ],
+    [
+     "1982-07-01",
+     160,
+     454,
+     210147,
+     144,
+     0.28
+    ],
+    [
+     "1982-09-01",
+     204,
+     696,
+     192194,
+     158,
+     0.26
+    ],
+    [
+     "1982-10-01",
+     160,
+     458,
+     236588,
+     194,
+     0.32
+    ],
+    [
+     "1982-11-01",
+     214,
+     687,
+     209537,
+     177,
+     0.28
+    ],
+    [
+     "1982-12-01",
+     198,
+     645,
+     208471,
+     164,
+     0.28
+    ],
+    [
+     "all",
+     3349,
+     9802,
+     3644514,
+     2658,
+     4.92
+    ],
+    [
+     "per issue (mapped)",
+     167,
+     490,
+     182226,
+     133,
+     0.25
+    ]
+   ]
+  },
+  {
+   "title": "Per puzzle (old run)",
+   "columns": [
+    "old pid",
+    "title",
+    "old grade",
+    "harvest",
+    "clue pages",
+    "solution"
+   ],
+   "rows": [
+    [
+     "games1980-01-01-L024",
+     "New Year's Cheer *",
+     "clean",
+     {
+      "text": "games1980-01-01-L024",
+      "link": "/review/puzzle/?p=games1980-01-01-L024"
+     },
+     "same",
+     "to choose"
+    ],
+    [
+     "games1980-01-01-L028",
+     "The Top of the Crop",
+     "clean",
+     {
+      "text": "games1980-01-01-L028",
+      "link": "/review/puzzle/?p=games1980-01-01-L028"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-01-01-L038",
+     "Definitions?",
+     "clean",
+     {
+      "text": "games1980-01-01-L038",
+      "link": "/review/puzzle/?p=games1980-01-01-L038"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-01-01-L044",
+     "It's Your Move!",
+     "incomplete",
+     {
+      "text": "games1980-01-01-L044",
+      "link": "/review/puzzle/?p=games1980-01-01-L044"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-03-01-L030",
+     "Having a Wonderful Time . . .",
+     "reviewed",
+     {
+      "text": "games1980-03-01-L030",
+      "link": "/review/puzzle/?p=games1980-03-01-L030"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-03-01-L032",
+     "Power Play ★★",
+     "incomplete",
+     {
+      "text": "games1980-03-01-L032",
+      "link": "/review/puzzle/?p=games1980-03-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-03-01-L048",
+     "Secret Message",
+     "reviewed",
+     {
+      "text": "games1980-03-01-L048",
+      "link": "/review/puzzle/?p=games1980-03-01-L048"
+     },
+     "same",
+     "to choose"
+    ],
+    [
+     "games1980-03-01-L050",
+     "Warmup Puzzle for New Solvers",
+     "held",
+     {
+      "text": "games1980-03-01-L050",
+      "link": "/review/puzzle/?p=games1980-03-01-L050"
+     },
+     "",
+     "out of scope (not paired)"
+    ],
+    [
+     "games1980-03-01-L050b",
+     "",
+     "deferred",
+     {
+      "text": "games1980-03-01-L050b",
+      "link": "/review/puzzle/?p=games1980-03-01-L050b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-03-01-L054",
+     "Moving Day",
+     "doubts",
+     {
+      "text": "games1980-03-01-L054",
+      "link": "/review/puzzle/?p=games1980-03-01-L054"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-05-01-L026",
+     "Foreign Accent *",
+     "reviewed",
+     {
+      "text": "games1980-05-01-L026",
+      "link": "/review/puzzle/?p=games1980-05-01-L026"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-05-01-L028",
+     "Sign Language",
+     "reviewed",
+     {
+      "text": "games1980-05-01-L028",
+      "link": "/review/puzzle/?p=games1980-05-01-L028"
+     },
+     "same",
+     "to choose"
+    ],
+    [
+     "games1980-05-01-L028b",
+     "",
+     "held",
+     {
+      "text": "games1980-05-01-L028b",
+      "link": "/review/puzzle/?p=games1980-05-01-L028b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-05-01-L040",
+     "Gamesmanship ★★★",
+     "clean",
+     {
+      "text": "games1980-05-01-L040",
+      "link": "/review/puzzle/?p=games1980-05-01-L040"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-05-01-L042",
+     "Warmup Puzzle for New Solvers *",
+     "held",
+     {
+      "text": "games1980-05-01-L042",
+      "link": "/review/puzzle/?p=games1980-05-01-L042"
+     },
+     "",
+     "out of scope (not paired)"
+    ],
+    [
+     "games1980-05-01-L042b",
+     "",
+     "deferred",
+     {
+      "text": "games1980-05-01-L042b",
+      "link": "/review/puzzle/?p=games1980-05-01-L042b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-05-01-L046",
+     "Bloomers",
+     "doubts",
+     {
+      "text": "games1980-05-01-L046",
+      "link": "/review/puzzle/?p=games1980-05-01-L046"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-05-01-L048",
+     "Arts and Spirits Puzzle",
+     "incomplete",
+     {
+      "text": "games1980-05-01-L048",
+      "link": "/review/puzzle/?p=games1980-05-01-L048"
+     },
+     "same",
+     ""
+    ],
+    [
+     "games1980-07-01-L005",
+     "",
+     "held",
+     {
+      "text": "games1980-07-01-L005",
+      "link": "/review/puzzle/?p=games1980-07-01-L005"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-07-01-L030",
+     "RSVP ★",
+     "clean",
+     {
+      "text": "games1980-07-01-L030",
+      "link": "/review/puzzle/?p=games1980-07-01-L030"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-07-01-L032",
+     "Live It Up *",
+     "reviewed",
+     {
+      "text": "games1980-07-01-L032",
+      "link": "/review/puzzle/?p=games1980-07-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-07-01-L046",
+     "Anything Goes ★★★ Championship Round of the American Crossword Puzzle Tournament",
+     "deferred",
+     {
+      "text": "games1980-07-01-L046",
+      "link": "/review/puzzle/?p=games1980-07-01-L046"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-07-01-L048",
+     "Warm-Up Puzzle for New Solvers *",
+     "held",
+     {
+      "text": "games1980-07-01-L048",
+      "link": "/review/puzzle/?p=games1980-07-01-L048"
+     },
+     "",
+     "out of scope (not paired)"
+    ],
+    [
+     "games1980-07-01-L052",
+     "The World's Most Ornery Crossword",
+     "incomplete",
+     {
+      "text": "games1980-07-01-L052",
+      "link": "/review/puzzle/?p=games1980-07-01-L052"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-09-01-L030",
+     "Score: 3-0*",
+     "incomplete",
+     {
+      "text": "games1980-09-01-L030",
+      "link": "/review/puzzle/?p=games1980-09-01-L030"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-09-01-L032",
+     "Classical Illusions **",
+     "incomplete",
+     {
+      "text": "games1980-09-01-L032",
+      "link": "/review/puzzle/?p=games1980-09-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-09-01-L044",
+     "Gee Whiz ***",
+     "reviewed",
+     {
+      "text": "games1980-09-01-L044",
+      "link": "/review/puzzle/?p=games1980-09-01-L044"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-09-01-L046",
+     "Warm-Up Puzzle for New Solvers *",
+     "deferred",
+     {
+      "text": "games1980-09-01-L046",
+      "link": "/review/puzzle/?p=games1980-09-01-L046"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-09-01-L046b",
+     "Cryptic Crossword ***",
+     "deferred",
+     {
+      "text": "games1980-09-01-L046b",
+      "link": "/review/puzzle/?p=games1980-09-01-L046b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-11-01-L038",
+     "",
+     "incomplete",
+     {
+      "text": "games1980-11-01-L038",
+      "link": "/review/puzzle/?p=games1980-11-01-L038"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1980-11-01-L042",
+     "Warm-Up Puzzle for New Solvers *",
+     "deferred",
+     {
+      "text": "games1980-11-01-L042",
+      "link": "/review/puzzle/?p=games1980-11-01-L042"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-11-01-L042b",
+     "",
+     "deferred",
+     {
+      "text": "games1980-11-01-L042b",
+      "link": "/review/puzzle/?p=games1980-11-01-L042b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1980-11-01-L045",
+     "Over the Rainbow **",
+     "clean",
+     {
+      "text": "games1980-11-01-L045",
+      "link": "/review/puzzle/?p=games1980-11-01-L045"
+     },
+     "no clue link (located)",
+     "same"
+    ],
+    [
+     "games1980-11-01-L072",
+     "The World's Most Ornery Crossword Bits & Pieces",
+     "doubts",
+     {
+      "text": "games1980-11-01-L072",
+      "link": "/review/puzzle/?p=games1980-11-01-L072"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-01-01-L030",
+     "Communing with the Spirits *",
+     "doubts",
+     {
+      "text": "games1981-01-01-L030",
+      "link": "/review/puzzle/?p=games1981-01-01-L030"
+     },
+     "no clue link (located)",
+     "same"
+    ],
+    [
+     "games1981-01-01-L033",
+     "S.O.S.**",
+     "doubts",
+     {
+      "text": "games1981-01-01-L033",
+      "link": "/review/puzzle/?p=games1981-01-01-L033"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-01-01-L042",
+     "2-in-1 *** A Word Search/Crossword Puzzle",
+     "deferred",
+     {
+      "text": "games1981-01-01-L042",
+      "link": "/review/puzzle/?p=games1981-01-01-L042"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-01-01-L044",
+     "",
+     "deferred",
+     {
+      "text": "games1981-01-01-L044",
+      "link": "/review/puzzle/?p=games1981-01-01-L044"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-01-01-L044b",
+     "",
+     "deferred",
+     {
+      "text": "games1981-01-01-L044b",
+      "link": "/review/puzzle/?p=games1981-01-01-L044b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-01-01-L048",
+     "beneath your fold on page 46). Remember, to peek or not to peek is up to you.",
+     "incomplete",
+     {
+      "text": "games1981-01-01-L048",
+      "link": "/review/puzzle/?p=games1981-01-01-L048"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-03-01-L034",
+     "Out of Sight",
+     "incomplete",
+     {
+      "text": "games1981-03-01-L034",
+      "link": "/review/puzzle/?p=games1981-03-01-L034"
+     },
+     "same",
+     "to choose"
+    ],
+    [
+     "games1981-03-01-L048",
+     "Shady Dealings ★★★",
+     "incomplete",
+     {
+      "text": "games1981-03-01-L048",
+      "link": "/review/puzzle/?p=games1981-03-01-L048"
+     },
+     "same",
+     ""
+    ],
+    [
+     "games1981-03-01-L050",
+     "",
+     "deferred",
+     {
+      "text": "games1981-03-01-L050",
+      "link": "/review/puzzle/?p=games1981-03-01-L050"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-03-01-L050b",
+     "",
+     "deferred",
+     {
+      "text": "games1981-03-01-L050b",
+      "link": "/review/puzzle/?p=games1981-03-01-L050b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-03-01-L054",
+     "The World's Most Ornery Crossword Breaking Conventions",
+     "incomplete",
+     {
+      "text": "games1981-03-01-L054",
+      "link": "/review/puzzle/?p=games1981-03-01-L054"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-05-01-L028",
+     "Choice of Dessert *",
+     "clean",
+     {
+      "text": "games1981-05-01-L028",
+      "link": "/review/puzzle/?p=games1981-05-01-L028"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-05-01-L030",
+     "Bearing Fruit",
+     "reviewed",
+     {
+      "text": "games1981-05-01-L030",
+      "link": "/review/puzzle/?p=games1981-05-01-L030"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-05-01-L042",
+     "Big Game",
+     "incomplete",
+     {
+      "text": "games1981-05-01-L042",
+      "link": "/review/puzzle/?p=games1981-05-01-L042"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-05-01-L044",
+     "",
+     "deferred",
+     {
+      "text": "games1981-05-01-L044",
+      "link": "/review/puzzle/?p=games1981-05-01-L044"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-05-01-L044b",
+     "",
+     "deferred",
+     {
+      "text": "games1981-05-01-L044b",
+      "link": "/review/puzzle/?p=games1981-05-01-L044b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-05-01-L048",
+     "",
+     "incomplete",
+     {
+      "text": "games1981-05-01-L048",
+      "link": "/review/puzzle/?p=games1981-05-01-L048"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-07-01-L024",
+     "Musical Medley *",
+     "incomplete",
+     {
+      "text": "games1981-07-01-L024",
+      "link": "/review/puzzle/?p=games1981-07-01-L024"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-07-01-L026",
+     "Dollar Signs in Your Eyes",
+     "deferred",
+     {
+      "text": "games1981-07-01-L026",
+      "link": "/review/puzzle/?p=games1981-07-01-L026"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-07-01-L038",
+     "Inflation",
+     "reviewed",
+     {
+      "text": "games1981-07-01-L038",
+      "link": "/review/puzzle/?p=games1981-07-01-L038"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-07-01-L040",
+     "",
+     "deferred",
+     {
+      "text": "games1981-07-01-L040",
+      "link": "/review/puzzle/?p=games1981-07-01-L040"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-07-01-L040b",
+     "",
+     "deferred",
+     {
+      "text": "games1981-07-01-L040b",
+      "link": "/review/puzzle/?p=games1981-07-01-L040b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-07-01-L044",
+     "The World's Most Ornery Crossword Word for Word",
+     "held",
+     {
+      "text": "games1981-07-01-L044",
+      "link": "/review/puzzle/?p=games1981-07-01-L044"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-09-01-L032",
+     "Vicious Circle",
+     "reviewed",
+     {
+      "text": "games1981-09-01-L032",
+      "link": "/review/puzzle/?p=games1981-09-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-09-01-L034",
+     "Let the Chips Fall Where They May",
+     "clean",
+     {
+      "text": "games1981-09-01-L034",
+      "link": "/review/puzzle/?p=games1981-09-01-L034"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-09-01-L046",
+     "Double Play ★★★",
+     "deferred",
+     {
+      "text": "games1981-09-01-L046",
+      "link": "/review/puzzle/?p=games1981-09-01-L046"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-09-01-L048",
+     "",
+     "held",
+     {
+      "text": "games1981-09-01-L048",
+      "link": "/review/puzzle/?p=games1981-09-01-L048"
+     },
+     "",
+     "out of scope (not paired)"
+    ],
+    [
+     "games1981-09-01-L052",
+     "The World's Most Ornery Crossword Play Ball!",
+     "doubts",
+     {
+      "text": "games1981-09-01-L052",
+      "link": "/review/puzzle/?p=games1981-09-01-L052"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-11-01-L020",
+     "",
+     "held",
+     {
+      "text": "games1981-11-01-L020",
+      "link": "/review/puzzle/?p=games1981-11-01-L020"
+     },
+     "no clue link (located)",
+     "same"
+    ],
+    [
+     "games1981-11-01-L033",
+     "Triple Cross",
+     "held",
+     {
+      "text": "games1981-11-01-L033",
+      "link": "/review/puzzle/?p=games1981-11-01-L033"
+     },
+     "",
+     "out of scope (not paired)"
+    ],
+    [
+     "games1981-11-01-L038",
+     "Target Practice",
+     "reviewed",
+     {
+      "text": "games1981-11-01-L038",
+      "link": "/review/puzzle/?p=games1981-11-01-L038"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-11-01-L058",
+     "Numbers Racket ★★★",
+     "incomplete",
+     {
+      "text": "games1981-11-01-L058",
+      "link": "/review/puzzle/?p=games1981-11-01-L058"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1981-11-01-L060",
+     "",
+     "deferred",
+     {
+      "text": "games1981-11-01-L060",
+      "link": "/review/puzzle/?p=games1981-11-01-L060"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-11-01-L060b",
+     "",
+     "deferred",
+     {
+      "text": "games1981-11-01-L060b",
+      "link": "/review/puzzle/?p=games1981-11-01-L060b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1981-11-01-L064",
+     "The World's Most Ornery Crossword Across and Down",
+     "incomplete",
+     {
+      "text": "games1981-11-01-L064",
+      "link": "/review/puzzle/?p=games1981-11-01-L064"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-01-01-L032",
+     "Cross-Fact Puzzle ★★",
+     "deferred",
+     {
+      "text": "games1982-01-01-L032",
+      "link": "/review/puzzle/?p=games1982-01-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-01-01-L034",
+     "Black Magic *",
+     "incomplete",
+     {
+      "text": "games1982-01-01-L034",
+      "link": "/review/puzzle/?p=games1982-01-01-L034"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-01-01-L038",
+     "A-Plus ★★",
+     "reviewed",
+     {
+      "text": "games1982-01-01-L038",
+      "link": "/review/puzzle/?p=games1982-01-01-L038"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-01-01-L046",
+     "Good Show ★★★",
+     "incomplete",
+     {
+      "text": "games1982-01-01-L046",
+      "link": "/review/puzzle/?p=games1982-01-01-L046"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-01-01-L048",
+     "",
+     "held",
+     {
+      "text": "games1982-01-01-L048",
+      "link": "/review/puzzle/?p=games1982-01-01-L048"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-01-01-L048b",
+     "",
+     "deferred",
+     {
+      "text": "games1982-01-01-L048b",
+      "link": "/review/puzzle/?p=games1982-01-01-L048b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-01-01-L054",
+     "Twisted Logic",
+     "incomplete",
+     {
+      "text": "games1982-01-01-L054",
+      "link": "/review/puzzle/?p=games1982-01-01-L054"
+     },
+     "same",
+     ""
+    ],
+    [
+     "games1982-03-01-L032",
+     "Singles Bars *",
+     "reviewed",
+     {
+      "text": "games1982-03-01-L032",
+      "link": "/review/puzzle/?p=games1982-03-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-03-01-L036",
+     "Secret Message **",
+     "incomplete",
+     {
+      "text": "games1982-03-01-L036",
+      "link": "/review/puzzle/?p=games1982-03-01-L036"
+     },
+     "same",
+     ""
+    ],
+    [
+     "games1982-03-01-L050",
+     "",
+     "deferred",
+     {
+      "text": "games1982-03-01-L050",
+      "link": "/review/puzzle/?p=games1982-03-01-L050"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-03-01-L050b",
+     "Cryptic Crossword",
+     "deferred",
+     {
+      "text": "games1982-03-01-L050b",
+      "link": "/review/puzzle/?p=games1982-03-01-L050b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-03-01-L052",
+     "Qualifying Puzzle ★★★",
+     "incomplete",
+     {
+      "text": "games1982-03-01-L052",
+      "link": "/review/puzzle/?p=games1982-03-01-L052"
+     },
+     "same",
+     ""
+    ],
+    [
+     "games1982-05-01-L034",
+     "Body English *",
+     "incomplete",
+     {
+      "text": "games1982-05-01-L034",
+      "link": "/review/puzzle/?p=games1982-05-01-L034"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-05-01-L036",
+     "Mathematricks",
+     "reviewed",
+     {
+      "text": "games1982-05-01-L036",
+      "link": "/review/puzzle/?p=games1982-05-01-L036"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-05-01-L044",
+     "Going Places",
+     "doubts",
+     {
+      "text": "games1982-05-01-L044",
+      "link": "/review/puzzle/?p=games1982-05-01-L044"
+     },
+     "no clue link (located)",
+     "same"
+    ],
+    [
+     "games1982-05-01-L046",
+     "",
+     "deferred",
+     {
+      "text": "games1982-05-01-L046",
+      "link": "/review/puzzle/?p=games1982-05-01-L046"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-05-01-L046b",
+     "",
+     "deferred",
+     {
+      "text": "games1982-05-01-L046b",
+      "link": "/review/puzzle/?p=games1982-05-01-L046b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-05-01-L046c",
+     "The World's Most Ornery Crossword Featuring the Odd Letters",
+     "doubts",
+     {
+      "text": "games1982-05-01-L050",
+      "link": "/review/puzzle/?p=games1982-05-01-L050"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-07-01-L032",
+     "Breaking Away",
+     "reviewed",
+     {
+      "text": "games1982-07-01-L032",
+      "link": "/review/puzzle/?p=games1982-07-01-L032"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-07-01-L036",
+     "Anyone for Tennis? **",
+     "reviewed",
+     {
+      "text": "games1982-07-01-L036",
+      "link": "/review/puzzle/?p=games1982-07-01-L036"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-07-01-L044",
+     "Old Glory",
+     "incomplete",
+     {
+      "text": "games1982-07-01-L044",
+      "link": "/review/puzzle/?p=games1982-07-01-L044"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-07-01-L046",
+     "Warm-Up Puzzle for New Solvers *",
+     "deferred",
+     {
+      "text": "games1982-07-01-L046b",
+      "link": "/review/puzzle/?p=games1982-07-01-L046b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-07-01-L046b",
+     "",
+     "held",
+     {
+      "text": "games1982-07-01-L046",
+      "link": "/review/puzzle/?p=games1982-07-01-L046"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-07-01-L052",
+     "Geometry Lesson",
+     "incomplete",
+     {
+      "text": "games1982-07-01-L052",
+      "link": "/review/puzzle/?p=games1982-07-01-L052"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-09-01-L045",
+     "",
+     "deferred",
+     {
+      "text": "games1982-09-01-L045",
+      "link": "/review/puzzle/?p=games1982-09-01-L045"
+     },
+     "same",
+     ""
+    ],
+    [
+     "games1982-09-01-L048",
+     "Mixing with Royalty",
+     "clean",
+     {
+      "text": "games1982-09-01-L048",
+      "link": "/review/puzzle/?p=games1982-09-01-L048"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-09-01-L050",
+     "Gridlock",
+     "doubts",
+     {
+      "text": "games1982-09-01-L050",
+      "link": "/review/puzzle/?p=games1982-09-01-L050"
+     },
+     "same",
+     "none"
+    ],
+    [
+     "games1982-09-01-L058",
+     "In a Hurry?",
+     "reviewed",
+     {
+      "text": "games1982-09-01-L058",
+      "link": "/review/puzzle/?p=games1982-09-01-L058"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-09-01-L060",
+     "",
+     "deferred",
+     {
+      "text": "games1982-09-01-L060",
+      "link": "/review/puzzle/?p=games1982-09-01-L060"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-09-01-L060b",
+     "",
+     "deferred",
+     {
+      "text": "games1982-09-01-L060b",
+      "link": "/review/puzzle/?p=games1982-09-01-L060b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-09-01-L064",
+     "Matchwit \"A\" ★★★",
+     "held",
+     {
+      "text": "games1982-09-01-L064",
+      "link": "/review/puzzle/?p=games1982-09-01-L064"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-10-01-L030",
+     "Cross Sets ★☆",
+     "held",
+     {
+      "text": "games1982-10-01-L030",
+      "link": "/review/puzzle/?p=games1982-10-01-L030"
+     },
+     "",
+     "out of scope (not paired)"
+    ],
+    [
+     "games1982-10-01-L030b",
+     "Kiddie Lit",
+     "reviewed",
+     {
+      "text": "games1982-10-01-L032",
+      "link": "/review/puzzle/?p=games1982-10-01-L032"
+     },
+     "same",
+     "none"
+    ],
+    [
+     "games1982-10-01-L036",
+     "Boo! ★★",
+     "clean",
+     {
+      "text": "games1982-10-01-L036",
+      "link": "/review/puzzle/?p=games1982-10-01-L036"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-10-01-L044",
+     "Happy Haunting Ground",
+     "incomplete",
+     {
+      "text": "games1982-10-01-L044",
+      "link": "/review/puzzle/?p=games1982-10-01-L044"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-10-01-L046",
+     "Warm-Up Puzzle for New Solvers ★",
+     "deferred",
+     {
+      "text": "games1982-10-01-L046",
+      "link": "/review/puzzle/?p=games1982-10-01-L046"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-10-01-L046b",
+     "",
+     "deferred",
+     {
+      "text": "games1982-10-01-L046b",
+      "link": "/review/puzzle/?p=games1982-10-01-L046b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-11-01-L040",
+     "On the Rise",
+     "held",
+     {
+      "text": "games1982-11-01-L040",
+      "link": "/review/puzzle/?p=games1982-11-01-L040"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-11-01-L044",
+     "Phone Numbers",
+     "deferred",
+     {
+      "text": "games1982-11-01-L044",
+      "link": "/review/puzzle/?p=games1982-11-01-L044"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-11-01-L068",
+     "Riddle in the Middle",
+     "held",
+     {
+      "text": "games1982-11-01-L068",
+      "link": "/review/puzzle/?p=games1982-11-01-L068"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-11-01-L072",
+     "",
+     "deferred",
+     {
+      "text": "games1982-11-01-L072",
+      "link": "/review/puzzle/?p=games1982-11-01-L072"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-11-01-L072b",
+     "",
+     "deferred",
+     {
+      "text": "games1982-11-01-L072b",
+      "link": "/review/puzzle/?p=games1982-11-01-L072b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-11-01-L078",
+     "Hail to the Chiefs",
+     "incomplete",
+     {
+      "text": "games1982-11-01-L078",
+      "link": "/review/puzzle/?p=games1982-11-01-L078"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-11-01-L114",
+     "",
+     "held",
+     "MISSED",
+     "",
+     ""
+    ],
+    [
+     "games1982-12-01-L038",
+     "A \"Hard\" Puzzle",
+     "reviewed",
+     {
+      "text": "games1982-12-01-L038",
+      "link": "/review/puzzle/?p=games1982-12-01-L038"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-12-01-L064",
+     "",
+     "deferred",
+     {
+      "text": "games1982-12-01-L064",
+      "link": "/review/puzzle/?p=games1982-12-01-L064"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-12-01-L064b",
+     "",
+     "deferred",
+     {
+      "text": "games1982-12-01-L064b",
+      "link": "/review/puzzle/?p=games1982-12-01-L064b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-12-01-L066",
+     "by N.M. Meyer Hit or Miss ★★",
+     "held",
+     {
+      "text": "games1982-12-01-L068b",
+      "link": "/review/puzzle/?p=games1982-12-01-L068b"
+     },
+     "",
+     ""
+    ],
+    [
+     "games1982-12-01-L069",
+     "Booze and Hisses ★★★",
+     "incomplete",
+     {
+      "text": "games1982-12-01-L069",
+      "link": "/review/puzzle/?p=games1982-12-01-L069"
+     },
+     "same",
+     "same"
+    ],
+    [
+     "games1982-12-01-L070",
+     "For the Championship ★",
+     "incomplete",
+     {
+      "text": "games1982-12-01-L070",
+      "link": "/review/puzzle/?p=games1982-12-01-L070"
+     },
+     "same",
+     ""
+    ]
+   ]
+  }
+ ],
+ "lists": [
+  {
+   "title": "Old puzzles not found",
+   "items": [
+    {
+     "text": "games1982-11-01-L114 '' (held) not found",
+     "link": "/review/count/?pub=games&issue=1982-11-01"
+    }
+   ]
+  },
+  {
+   "title": "The old run's not-a-crossword items (not counted as puzzles to find)",
+   "items": [
+    {
+     "text": "games1980-03-01-L028 7x7: the map called the grids on its page variety 'The Spiral'"
+    },
+    {
+     "text": "games1980-05-01-L024 8x8: the map called the grids on its page variety 'Helter-Skelter 1'; variety 'Helter-Skelter 2'"
+    },
+    {
+     "text": "games1980-11-01-L105 8x8: the map called the grids on its page answer grid 'Bits & Pieces'; answer grid 'Anagram Crossword'; other"
+    },
+    {
+     "text": "games1981-03-01-L075 9x8: the map called the grids on its page answer grid \"The World's Most Ornery Crossword\"; answer grid 'Domino Madness'; answer grid 'Domino Madness'"
+    },
+    {
+     "text": "games1982-05-01-L048 5x5: the map called the grids on its page variety 'Help Wanted'"
+    },
+    {
+     "text": "games1982-12-01-L039 7x11: the map called the grids on its page variety 'Link Acrostic'"
+    }
+   ]
+  },
+  {
+   "title": "Clue pages that differ",
+   "items": []
+  },
+  {
+   "title": "Solutions that differ or are missing",
+   "items": [
+    {
+     "text": "games1982-09-01-L050: old ('1982-09-01', 43), harvest none ()",
+     "link": "/review/puzzle/?p=games1982-09-01-L050"
+    },
+    {
+     "text": "games1982-10-01-L030b: old ('1982-10-01', 68), harvest none ()",
+     "link": "/review/puzzle/?p=games1982-10-01-L032"
+    }
+   ]
+  },
+  {
+   "title": "In scope, not in the old run",
+   "items": [
+    {
+     "text": "games1980-01-01-L022 'Picturegram' (crossword, located)",
+     "link": "/review/puzzle/?p=games1980-01-01-L022"
+    },
+    {
+     "text": "games1980-03-01-L046 'Secret Message' (crossword, located)",
+     "link": "/review/puzzle/?p=games1980-03-01-L046"
+    },
+    {
+     "text": "games1980-09-01-L050 \"The World's Most Ornery Crossword\" (crossword, located)",
+     "link": "/review/puzzle/?p=games1980-09-01-L050"
+    },
+    {
+     "text": "games1980-11-01-L066 'Complementary Copies' (crossword, located)",
+     "link": "/review/puzzle/?p=games1980-11-01-L066"
+    },
+    {
+     "text": "games1981-03-01-L032 'Mirror, Mirror' (crossword, counted)",
+     "link": "/review/puzzle/?p=games1981-03-01-L032"
+    },
+    {
+     "text": "games1982-01-01-L002 '' (crossword, counted)",
+     "link": "/review/puzzle/?p=games1982-01-01-L002"
+    },
+    {
+     "text": "games1982-03-01-L044 'Amazement' (crossword, located)",
+     "link": "/review/puzzle/?p=games1982-03-01-L044"
+    },
+    {
+     "text": "games1982-09-01-L034 \"A Puzzler's Crossword\" (crossword, counted)",
+     "link": "/review/puzzle/?p=games1982-09-01-L034"
+    },
+    {
+     "text": "games1982-09-01-L063 'Matchwit \"B\"' (crossword, located)",
+     "link": "/review/puzzle/?p=games1982-09-01-L063"
+    },
+    {
+     "text": "games1982-10-01-L052 \"The World's Most Ornery Crossword\" (crossword, located)",
+     "link": "/review/puzzle/?p=games1982-10-01-L052"
+    },
+    {
+     "text": "games1982-12-01-L062 'Ristisanatehtävä' (crossword, counted)",
+     "link": "/review/puzzle/?p=games1982-12-01-L062"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "truth": 119,
+  "found": 118,
+  "clue_compared": 74,
+  "clue_wrong": 0,
+  "sol_truth": 71,
+  "sol_right": 65,
+  "sol_choose": 4,
+  "sol_wrong": 0,
+  "sol_none": 2,
+  "new_in_scope": 89,
+  "new_not_in_old": 11
+ },
+ "recorded": "2026-12-07T14:01:38Z"
+}

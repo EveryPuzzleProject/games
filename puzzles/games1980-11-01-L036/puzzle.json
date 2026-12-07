@@ -1,0 +1,105 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1980-11-01-L036",
+ "publication": "games",
+ "issue": "1980-11-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 8,
+  "rows": 15
+ },
+ "title_printed": "Illustrated Crossword",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-November-December-1980-images",
+   "scan": "Games-Magazine-November-December-1980-images",
+   "leaf": 36,
+   "role": "grid",
+   "folio": 35,
+   "area": [
+    3286,
+    2764,
+    4494,
+    5043
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:262b7da59509): its quad's bounding box, grid s0-L036-g1 15x8",
+   "grid": "s0-L036-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-November-December-1980-images",
+   "scan": "Games-Magazine-November-December-1980-images",
+   "leaf": 36,
+   "role": "clues",
+   "folio": 35,
+   "area": [
+    3949,
+    5320,
+    4411,
+    6012
+   ],
+   "area_from": "OCR text blocks b15 of s0-L036 (issue-pages/2)",
+   "blocks": [
+    "b15"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/1",
+  "pages_json": "sha256:7f32fb44d8ce433ab5f6ccf2e46c3c80ac2d8a11aa47e07b92a0073d305fcfe2",
+  "map_json": "sha256:000a43f43a591934a26073d7ab6fa3ed9f7598d52aa099b21dcace442bee25f2",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/1 sha256:bee87f754bd5",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 92",
+   "page": "s0-L101",
+   "where": "page"
+  },
+  "doubts": [
+   "numbers-fit: 0 of the grid's 36 clue numbers start OCR lines in the areas named (0%); 4 numbers above its last, 36"
+  ],
+  "solution_candidates": [
+   {
+    "issue": "1980-11-01",
+    "scan": "Games-Magazine-November-December-1980-images",
+    "leaf": 101,
+    "box": [
+     3242,
+     2613,
+     4579,
+     3958
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1980-11-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-07T13:06:11Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 0 of the grid's 36 clue numbers start OCR lines in the areas named (0%); 4 numbers above its last, 36); 2 page(s)"
+  },
+  {
+   "at": "2026-12-07T13:34:51Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  }
+ ]
+}
