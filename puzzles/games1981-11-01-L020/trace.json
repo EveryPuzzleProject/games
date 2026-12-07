@@ -1,12 +1,16 @@
 {
  "format": "trace/1",
  "tool": "blitz 0.1.0",
- "version": "trace/1 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05)",
- "made": "2026-12-07T01:44:22Z",
+ "version": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+ "made": "2026-12-07T02:07:23Z",
  "readings": [
   1,
   2
  ],
+ "inputs": {
+  "readings/1.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
+  "readings/2.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e"
+ },
  "pages": {
   "games-26-1981-november/20": "ocr record ocr/1 58a1bba37d60"
  },
@@ -26,7 +30,7 @@
    "solution": "tight"
   }
  },
- "seconds": 0.1,
+ "seconds": 0.06,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -246,7 +250,8 @@
     "scan": "games-26-1981-november",
     "leaf": 20
    },
-   "from": "the grid finder (extract stage extract/4 e90c0acded76): puzzle grid 4x4, black squares 100.0% as the readings have them",
+   "black_mismatches": 0,
+   "from": "the grid finder (extract stage extract/4 e90c0acded76): puzzle grid 4x4, every black square where the readings have one",
    "cells": {
     "r1c1": [
      1150,
@@ -352,7 +357,8 @@
     "scan": "games-26-1981-november",
     "leaf": 91
    },
-   "from": "the grid finder (extract stage extract/4 5fcf2cd6f997): solution grid 4x4, black squares 100.0% as the readings have them",
+   "black_mismatches": 0,
+   "from": "the grid finder (extract stage extract/4 5fcf2cd6f997): solution grid 4x4, every black square where the readings have one",
    "cells": {
     "r1c1": [
      1116,

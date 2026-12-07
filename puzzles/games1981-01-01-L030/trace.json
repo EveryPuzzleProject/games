@@ -1,12 +1,16 @@
 {
  "format": "trace/1",
  "tool": "blitz 0.1.0",
- "version": "trace/1 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05)",
- "made": "2026-12-07T01:44:18Z",
+ "version": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+ "made": "2026-12-07T02:07:15Z",
  "readings": [
   1,
   2
  ],
+ "inputs": {
+  "readings/1.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+  "readings/2.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3"
+ },
  "pages": {
   "games-21-1981-january/30": "ocr record ocr/1 2734e2161f14"
  },
@@ -26,7 +30,7 @@
    "solution": "tight"
   }
  },
- "seconds": 0.34,
+ "seconds": 0.23,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -1778,7 +1782,8 @@
     "scan": "games-21-1981-january",
     "leaf": 30
    },
-   "from": "the grid finder (extract stage extract/4 1c8700baaaf9): puzzle grid 15x15, black squares 100.0% as the readings have them",
+   "black_mismatches": 0,
+   "from": "the grid finder (extract stage extract/4 1c8700baaaf9): puzzle grid 15x15, every black square where the readings have one",
    "cells": {
     "r1c1": [
      1092,
@@ -3138,7 +3143,8 @@
     "scan": "games-21-1981-january",
     "leaf": 71
    },
-   "from": "the grid finder (extract stage extract/4 920186f6157b): solution grid 15x15, black squares 100.0% as the readings have them",
+   "black_mismatches": 0,
+   "from": "the grid finder (extract stage extract/4 920186f6157b): solution grid 15x15, every black square where the readings have one",
    "cells": {
     "r1c1": [
      1490,

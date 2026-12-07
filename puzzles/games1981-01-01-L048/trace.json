@@ -1,12 +1,16 @@
 {
  "format": "trace/1",
  "tool": "blitz 0.1.0",
- "version": "trace/1 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05)",
- "made": "2026-12-07T01:45:03Z",
+ "version": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+ "made": "2026-12-07T02:07:21Z",
  "readings": [
   1,
   2
  ],
+ "inputs": {
+  "readings/1.xd": "sha256:b8ff85c88fa49f4a96ec395cd62f9ae8f6964ece4777e3939550e9cb770bab70",
+  "readings/2.xd": "sha256:924d3cf06e3a2668bf2962bae23569dc50833feeae8cfcce8a4026545ff951fd"
+ },
  "pages": {
   "games-21-1981-january/48": "ocr record ocr/1 3d2807df1a1a",
   "games-21-1981-january/46": "ocr record ocr/1 1752dcefdfd2",
@@ -28,7 +32,7 @@
    "solution": "tight"
   }
  },
- "seconds": 6.7,
+ "seconds": 3.5,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -8284,7 +8288,8 @@
     "scan": "games-21-1981-january",
     "leaf": 48
    },
-   "from": "the grid finder (extract stage extract/4 005b003249ab): rejected grid 25x25, black squares 100.0% as the readings have them (rejected as a crossword: clues align for only 0% of slots)",
+   "black_mismatches": 0,
+   "from": "the grid finder (extract stage extract/4 005b003249ab): rejected grid 25x25, every black square where the readings have one (rejected as a crossword: clues align for only 0% of slots)",
    "cells": {
     "r1c1": [
      213,
@@ -12044,7 +12049,8 @@
     "scan": "Games-Magazine-January-February-1981-images",
     "leaf": 70
    },
-   "from": "the grid finder (extract stage extract/4 91384b115854): solution grid 25x25, black squares 100.0% as the readings have them",
+   "black_mismatches": 0,
+   "from": "the grid finder (extract stage extract/4 91384b115854): solution grid 25x25, every black square where the readings have one",
    "cells": {
     "r1c1": [
      298,

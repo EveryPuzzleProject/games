@@ -117,16 +117,50 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T02:07:14Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "310 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-07T02:07:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 80, loose 0, page only 0; squares grid tight, solution tight"
+  },
+  {
+   "at": "2026-12-07T02:07:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-07T02:07:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
-  "version": "decide/1",
+  "version": "decide/2",
   "decision": "ship",
   "grade": "clean",
   "held": [],
   "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
-  "transcription": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3"
+  "transcription": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+  "inputs": {
+   "readings/1.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+   "readings/1.doubts.tsv": "sha256:d7360bcc64d0c6a23155df1c83466dd637d629a67f31d3e8157593fe5c6334a8",
+   "readings/2.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+   "readings/2.doubts.tsv": "sha256:aae906abafc1d46e1b141aad44e451e94c72b675090edee25bbb37c1bb48c843",
+   "compare.json": "sha256:f28567e4ff0961bc3a8a0bbd5727b709b9ee239e6f47a435cab7450015afe021",
+   "trace.json": "sha256:ca6bb77bd772f10773aa03db98d226a2c9d943f57976d157dcf29dbf3bee3a18",
+   "checks.json": "sha256:0bda5aa326b677dfa500c56c0758d079ca53357ba43c1abb33afbe7358967331"
+  }
  }
 }

@@ -1,8 +1,13 @@
 {
  "format": "checks/1",
  "tool": "blitz 0.1.0",
- "version": "checks/1",
- "made": "2026-12-07T01:44:20Z",
+ "version": "checks/2",
+ "made": "2026-12-07T02:07:16Z",
+ "inputs": {
+  "readings/1.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+  "readings/2.xd": "sha256:f60adcb85de273bcf29eae6f70b9f1e5fa2cb61eda6a61cb7e55f7fb305d61d3",
+  "compare.json": "sha256:f28567e4ff0961bc3a8a0bbd5727b709b9ee239e6f47a435cab7450015afe021"
+ },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
  "failed": 0,
@@ -29,11 +34,6 @@
    "says": "80 clues for 80 slots"
   },
   {
-   "code": "answers-fit",
-   "ok": true,
-   "says": "every clue's answer is its slot's letters"
-  },
-  {
    "code": "no-text-twice",
    "ok": true,
    "says": "no clue text twice in a set"
@@ -47,6 +47,11 @@
    "code": "headers-present",
    "ok": true,
    "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   }
  ],
  "readings_fail": {
