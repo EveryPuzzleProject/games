@@ -25,7 +25,7 @@ basis = "Shortz edited the Pencilwise puzzle pages (GAMES, May/June 1981: 'Will 
 # ---------------------------------------------------------------------------
 # OCR hints for GAMES's layout. Each puzzle's heading is a block of display type in its
 # panel, often beside the grid ("Illustrated Crossword / Armchair Safari"), with the series
-# label ("Crossword Puzzle #1") above the grid: read the block (xword-ocr docs/fixing.md).
+# label ("Crossword Puzzle #1") above the grid: read the block (xword-ocr docs/fixing.md, branch 0.x).
 # ---------------------------------------------------------------------------
 [ocr]
 heading_blocks = true
@@ -348,7 +348,7 @@ skip = "cross-number / logic puzzle: numbers, not words (labelled by hand)"
 note = "Meta: 'First solve this crossword puzzle. Then rearrange the letters in the six shaded squares to spell a word, which is your final answer. (Any rearrangement of the letters that spells a familiar word is acceptable.)' Shaded squares not yet marked in the grid."
 
 # ---------------------------------------------------------------------------
-# Harvest checkpoint decisions (xword-ocr checkpoint --out harvests/games).
+# Harvest checkpoint decisions (xword-ocr 0.x checkpoint --out harvests/games).
 # ---------------------------------------------------------------------------
 [checkpoint."no-puzzle:games-magazine-book-of-wacky-wordies"]
 answer = "no crossword"
