@@ -46,7 +46,7 @@
  "batches": [
   "rethink-slice1"
  ],
- "state": "held",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-07T01:38:13Z",
@@ -189,24 +189,52 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words",
    "state": "held"
+  },
+  {
+   "at": "2026-12-08T12:18:45Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with the PM session, 2026-12-08: grid reading by oops6498 (person)"
+  },
+  {
+   "at": "2026-12-08T12:18:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T12:18:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/4",
-  "decision": "hold",
+  "version": "decide/5",
+  "decision": "wait",
   "grade": null,
-  "held": [
-   "shape: reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words"
-  ],
+  "held": [],
   "waits": [
    "check headers-present: no Author"
   ],
+  "shape_overruled": {
+   "doubts": [
+    "reading 2: gimmick: each across answer is a single letter-sound (M, O, L, E) repeated; across slots do not hold words"
+   ],
+   "by": "oops6498",
+   "at": "2026-12-08T12:18:45Z",
+   "why": "a valid puzzle, just odd. the across clues should be written as plurals: 'Ms', 'Owes' (Os), 'Ells' (Ls), 'Ease' (Es)."
+  },
   "solved_not_read": [],
   "settled_by_model": [],
-  "called_by_person": [],
+  "called_by_person": [
+   "grid"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
+  "misprints_waiting": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -271,7 +299,7 @@
    "r3c1": 6,
    "r4c1": 7
   },
-  "transcription": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
+  "transcription": "sha256:1eb35492a7c5aa7d7290cb8963d266833e54701c605edbcdf40468a0c3acff23",
   "inputs": {
    "readings/1.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
    "readings/1.doubts.tsv": "sha256:a1403ff1129d16a1f6343305eef245355286484dbe38b8b55f03fff941b64c9e",
@@ -279,8 +307,8 @@
    "readings/2.doubts.tsv": "sha256:3425b8bcd1519986f9c7a70cbc2d580d1bfb677e85092a3b7473c6951a65a509",
    "compare.json": "sha256:55f0fceeac2c7fb0086b44bddae8cbd9772ee8abc865a9c594d00a25157b2c6c",
    "trace.json": "sha256:88e77fbbe0440493b3f2c38444319b04650fd3e8c5c52c503533436a70996919",
-   "checks.json": "sha256:d6bc4aace69dfcd0298b85b13ab897b3b2ed5470a5b69660cf1c6ce4241854ad",
-   "calls.jsonl": null
+   "checks.json": "sha256:c0154d5fbe93ba438daf3f305687ed40d3c3e136cabe837229f6e6ff35f5a962",
+   "calls.jsonl": "sha256:a1eba1593f2baa479d28b591ab76f324b0c91f1f9895c2988bba3bf82abd7d2c"
   }
  }
 }

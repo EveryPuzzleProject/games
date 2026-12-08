@@ -46,7 +46,7 @@
  "batches": [
   "rethink-slice1"
  ],
- "state": "waiting",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-07T01:38:11Z",
@@ -208,31 +208,53 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-08T12:18:45Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with the PM session, 2026-12-08: D15 reading by oops6498 (person)"
+  },
+  {
+   "at": "2026-12-08T12:18:45Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T12:18:45Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T12:18:55Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "replaces the old pipeline's ship: games1982-05-01c (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/4",
-  "decision": "wait",
-  "grade": null,
+  "version": "decide/5",
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "no box on the page for 1 clue(s): D15"
-  ],
+  "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
-  "called_by_person": [],
+  "called_by_person": [
+   "clue:D15"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
+  "misprints_waiting": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [],
-  "waits_on": [
-   {
-    "value": "clue:D15",
-    "why": "no box on the page"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -356,7 +378,7 @@
    "r21c9": 120,
    "r21c16": 121
   },
-  "transcription": "sha256:60e6f01047422fb7cdb9f2abeacd8895b77adbe0a67dd4b9c55ec430205b3cd7",
+  "transcription": "sha256:3350595758b303082f81e93c9a2c09f4ce51c3fe72d6400c0c50c99b0e3f71cd",
   "inputs": {
    "readings/1.xd": "sha256:60e6f01047422fb7cdb9f2abeacd8895b77adbe0a67dd4b9c55ec430205b3cd7",
    "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
@@ -364,8 +386,57 @@
    "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
    "compare.json": "sha256:1da38c4e0f750b4b15b16b0b21183a2e395301931478f6fc4fc1a3c461d0b45c",
    "trace.json": "sha256:fa8738fffe0dbcab292d36f7a7918fcdf87d5da5ecdbbf0b2cb63631f6388bac",
-   "checks.json": "sha256:775348b7ec0090b93b5f4102d92474164f7155c6c9ee7f97d29b8302a9fa5ce6",
-   "calls.jsonl": "sha256:e74714a94cdfb429b3687bbc72d8eb30d042c75a4f2b7bdd7ec9bd65dba8cc2d"
+   "checks.json": "sha256:4ee66273078b90031dd01f2597e1b28c2dfb791695c0d98bf673134bd61c34ca",
+   "calls.jsonl": "sha256:d6b6644fdf5217f774899304636f98be1fd6f04ba9a14ea33e1f2ec16694826a"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-08T12:18:53Z",
+  "xdid": "games1982-05-01c",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1980-82",
+  "xd": "xd/games1982-05-01c.xd",
+  "xd_sha256": "sha256:ff37eed7959ccf1b4d8e9befae8c86534baa780d295a34ce24c5fb8e46370104",
+  "xd_fp": "91b728ea3ee0",
+  "transcription": "sha256:3350595758b303082f81e93c9a2c09f4ce51c3fe72d6400c0c50c99b0e3f71cd",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1982-05-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-May-June-1982-images/page/n44/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-May-June-1982-images leaf 44)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-May-June-1982-images/page/n81/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-May-June-1982-images leaf 81)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1982-05-01c.xd",
+   "sha256": "ff37eed7959ccf1b4d8e9befae8c86534baa780d295a34ce24c5fb8e46370104",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "published",
+   "why": "",
+   "updated_at": "2026-12-08"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gddb959c",
+   "ship": "ship/1",
+   "decide": "decide/5",
+   "trace": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
  }
 }
