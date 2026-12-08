@@ -87,7 +87,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-08T04:03:33Z",
@@ -101,6 +101,307 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-September-1983-images leaf 78"
+  },
+  {
+   "at": "2026-12-08T04:34:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:34:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:34:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:34:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:34:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:34:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: six squares hold a printed box symbol (standing for SQUARE) in the key, not a letter; written as S; reading 2: six squares print a box symbol meaning the word SQUARE (rebus); xd grid holds one letter per square",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: six squares hold a printed box symbol (standing for SQUARE) in the key, not a letter; written as S; reading 2: six squares print a box symbol meaning the word SQUARE (rebus); xd grid holds one letter per square"
+  ],
+  "waits": [],
+  "solved_not_read": [
+   "cell:r12c14",
+   "cell:r14c1",
+   "cell:r4c15",
+   "cell:r4c8",
+   "cell:r6c1",
+   "cell:r6c8"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol (SQUARE)",
+    "why": "six squares hold a printed box symbol (standing for SQUARE) in the key, not a letter; written as S"
+   },
+   {
+    "value": "cell:r4c8",
+    "reading": 1,
+    "where": "cell r4c8",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol",
+    "why": "box symbol in key; FAIR AND SQUARE / RED SQUARE"
+   },
+   {
+    "value": "cell:r4c15",
+    "reading": 1,
+    "where": "cell r4c15",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol",
+    "why": "box symbol in key; TIMES SQUARE / TEE SQUARE"
+   },
+   {
+    "value": "cell:r6c1",
+    "reading": 1,
+    "where": "cell r6c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol",
+    "why": "box symbol in key; SQUARE DANCE / SQUARE MEAL"
+   },
+   {
+    "value": "cell:r6c8",
+    "reading": 1,
+    "where": "cell r6c8",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol",
+    "why": "box symbol in key; SQUARE SHOOTER / SQUARE PEGS"
+   },
+   {
+    "value": "cell:r12c14",
+    "reading": 1,
+    "where": "cell r12c14",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol",
+    "why": "box symbol in key; GRANNY SQUARES / SQUARE OF X"
+   },
+   {
+    "value": "cell:r14c1",
+    "reading": 1,
+    "where": "cell r14c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "box symbol",
+    "why": "box symbol in key; SQUARE RIG / MC SQUARED"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 1,
+    "where": "A56",
+    "wrote": "Grand amount",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer IOOO in key reads as 1000 (letters I and O per crossings DOMINION, YORE, SQUARE OF X, SOFT)"
+   },
+   {
+    "value": "cell:r4c8",
+    "reading": 2,
+    "where": "cell r4c8",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "□ (box symbol standing for SQUARE)",
+    "why": "key prints an empty box symbol, not a letter; S is first letter of SQUARE per the theme"
+   },
+   {
+    "value": "cell:r4c15",
+    "reading": 2,
+    "where": "cell r4c15",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "□ (box symbol standing for SQUARE)",
+    "why": "key prints an empty box symbol, not a letter; S is first letter of SQUARE per the theme"
+   },
+   {
+    "value": "cell:r6c1",
+    "reading": 2,
+    "where": "cell r6c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "□ (box symbol standing for SQUARE)",
+    "why": "key prints an empty box symbol, not a letter; S is first letter of SQUARE per the theme"
+   },
+   {
+    "value": "cell:r6c8",
+    "reading": 2,
+    "where": "cell r6c8",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "□ (box symbol standing for SQUARE)",
+    "why": "key prints an empty box symbol, not a letter; S is first letter of SQUARE per the theme"
+   },
+   {
+    "value": "cell:r12c14",
+    "reading": 2,
+    "where": "cell r12c14",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "□ (box symbol standing for SQUARE)",
+    "why": "key prints an empty box symbol, not a letter; S is first letter of SQUARE per the theme"
+   },
+   {
+    "value": "cell:r14c1",
+    "reading": 2,
+    "where": "cell r14c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "□ (box symbol standing for SQUARE)",
+    "why": "key prints an empty box symbol, not a letter; S is first letter of SQUARE per the theme"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "S in 6 squares",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "six squares print a box symbol meaning the word SQUARE (rebus); xd grid holds one letter per square"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 2,
+    "where": "A56",
+    "wrote": "IOOO",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1000",
+    "why": "Grand amount; key prints I O O O in round letters, may be meant as digits 1000; first square crosses DOMINION"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c12": 15,
+   "r3c1": 16,
+   "r3c6": 17,
+   "r3c12": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c10": 21,
+   "r4c11": 22,
+   "r5c4": 23,
+   "r5c9": 24,
+   "r6c1": 25,
+   "r6c2": 26,
+   "r6c3": 27,
+   "r6c8": 28,
+   "r6c13": 29,
+   "r6c14": 30,
+   "r6c15": 31,
+   "r7c1": 32,
+   "r7c7": 33,
+   "r7c13": 34,
+   "r8c1": 35,
+   "r8c6": 36,
+   "r8c12": 37,
+   "r9c1": 38,
+   "r9c5": 39,
+   "r9c11": 40,
+   "r10c1": 41,
+   "r10c4": 42,
+   "r10c10": 43,
+   "r11c4": 44,
+   "r11c9": 45,
+   "r12c1": 46,
+   "r12c2": 47,
+   "r12c3": 48,
+   "r12c8": 49,
+   "r12c13": 50,
+   "r12c14": 51,
+   "r12c15": 52,
+   "r13c1": 53,
+   "r13c6": 54,
+   "r13c7": 55,
+   "r13c12": 56,
+   "r14c1": 57,
+   "r14c6": 58,
+   "r14c12": 59,
+   "r15c1": 60,
+   "r15c6": 61,
+   "r15c12": 62
+  },
+  "transcription": "sha256:5747e972caecf2de354fc01b0134ad48c4f80db3e45907c3dc8c54a076954d49",
+  "inputs": {
+   "readings/1.xd": "sha256:19c087fb14708863f154111f8b2c082a594d2cb53c65fe14f24ad1bc173a068a",
+   "readings/1.doubts.tsv": "sha256:8723195f1e94a4a71559612c88282c514d276061657f288c61e73ef40cec9af9",
+   "readings/2.xd": "sha256:19c087fb14708863f154111f8b2c082a594d2cb53c65fe14f24ad1bc173a068a",
+   "readings/2.doubts.tsv": "sha256:d121c17add7909a195bbe00f7ff997b35464dceb8645aba4c57138d3d99d5e51",
+   "compare.json": "sha256:f3ee97dbdb1417756676fab95b25a7c520fef14a410fd2ac452f1b2293143154",
+   "trace.json": "sha256:fa042158e5dc043fef8017bbc511a467fffbae8e0bc16815f792fa01cc06e8f8",
+   "checks.json": "sha256:71b4dffebeb214fd953218b50e7210ed13d959843e8b1c63d88e63945ae0eb44",
+   "calls.jsonl": null
+  }
+ }
 }

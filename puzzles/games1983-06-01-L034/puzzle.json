@@ -85,7 +85,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-08T03:52:11Z",
@@ -99,6 +99,204 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-June-1983-images leaf 73"
+  },
+  {
+   "at": "2026-12-08T04:28:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:28:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:28:12Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:28:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 2, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:28:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:28:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T04:45:43Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1983-06-01b (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1983; edition made, manifest held (not-published: the edition of the batch games-1983 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-08T04:46:50Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1983 (seed 19830101): 15 clue line(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c7": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c7": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c6": 21,
+   "r4c11": 22,
+   "r5c5": 23,
+   "r5c10": 24,
+   "r6c1": 25,
+   "r6c2": 26,
+   "r6c3": 27,
+   "r6c4": 28,
+   "r6c8": 29,
+   "r6c9": 30,
+   "r6c13": 31,
+   "r7c1": 32,
+   "r7c8": 33,
+   "r7c13": 34,
+   "r7c14": 35,
+   "r7c15": 36,
+   "r8c1": 37,
+   "r8c6": 38,
+   "r8c7": 39,
+   "r8c12": 40,
+   "r9c1": 41,
+   "r9c5": 42,
+   "r9c11": 43,
+   "r10c3": 44,
+   "r10c4": 45,
+   "r10c9": 46,
+   "r10c10": 47,
+   "r11c4": 48,
+   "r11c9": 49,
+   "r12c1": 50,
+   "r12c2": 51,
+   "r12c3": 52,
+   "r12c7": 53,
+   "r12c8": 54,
+   "r12c12": 55,
+   "r12c13": 56,
+   "r12c14": 57,
+   "r12c15": 58,
+   "r13c1": 59,
+   "r13c6": 60,
+   "r13c11": 61,
+   "r14c1": 62,
+   "r14c6": 63,
+   "r14c11": 64,
+   "r15c1": 65,
+   "r15c6": 66,
+   "r15c11": 67
+  },
+  "transcription": "sha256:7e7d42b623c108461200fb48b17af5fdf37e79b59761581c74a370e97dab9104",
+  "inputs": {
+   "readings/1.xd": "sha256:7e7d42b623c108461200fb48b17af5fdf37e79b59761581c74a370e97dab9104",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:7e7d42b623c108461200fb48b17af5fdf37e79b59761581c74a370e97dab9104",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:7e583c56682f4e64a5f1f488c7e272a818c0c9389a09f0a64014af23546737e8",
+   "trace.json": "sha256:bd42ad813a49bd02c57c7dd9a8ac50b28f1b1a41aa9ebcbb46b5ae2bb9705868",
+   "checks.json": "sha256:1020cee674fff8c1e0670e42765da826cbe5868beb2f7bd53aeea6844e6e7c01",
+   "calls.jsonl": null
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-08T04:45:42Z",
+  "xdid": "games1983-06-01b",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1983",
+  "xd": "xd/games1983-06-01b.xd",
+  "xd_sha256": "sha256:bfdc4b795c36c9b891f5df04f283d648bc79b96607b83cc6edcb797c580d9332",
+  "xd_fp": "9247ed4ef296",
+  "transcription": "sha256:7e7d42b623c108461200fb48b17af5fdf37e79b59761581c74a370e97dab9104",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1983-06-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-June-1983-images/page/n34/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-June-1983-images leaf 34)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-June-1983-images/page/n73/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-June-1983-images leaf 73)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1983-06-01b.xd",
+   "sha256": "bfdc4b795c36c9b891f5df04f283d648bc79b96607b83cc6edcb797c580d9332",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1983 has not been published",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g48acb80",
+   "ship": "ship/1",
+   "decide": "decide/5",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

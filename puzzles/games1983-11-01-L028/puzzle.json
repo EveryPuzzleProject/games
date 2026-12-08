@@ -87,7 +87,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-08T04:08:13Z",
@@ -101,6 +101,229 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-November-1983-images leaf 73"
+  },
+  {
+   "at": "2026-12-08T04:36:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:36:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:36:18Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "310 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:36:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 79, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:36:22Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:36:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T04:45:46Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1983-11-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1983; edition made, manifest held (not-published: the edition of the batch games-1983 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-08T04:46:50Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1983 (seed 19830101): 12 clue line(s) and the grid"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A60",
+    "reading": 1,
+    "where": "A60",
+    "wrote": "About 186,000 m.p.h.: 4 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? (speed of light is ~186,000 miles per second); written as printed"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 1,
+    "where": "A34",
+    "wrote": "Capital of Latvia",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "speck on the o of \"of\""
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c7": 14,
+   "r2c10": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r5c1": 23,
+   "r5c6": 24,
+   "r5c8": 25,
+   "r5c9": 26,
+   "r5c13": 27,
+   "r5c14": 28,
+   "r5c15": 29,
+   "r6c3": 30,
+   "r6c4": 31,
+   "r6c5": 32,
+   "r6c7": 33,
+   "r6c12": 34,
+   "r7c1": 35,
+   "r7c2": 36,
+   "r7c6": 37,
+   "r7c8": 38,
+   "r7c10": 39,
+   "r7c11": 40,
+   "r8c1": 41,
+   "r8c7": 42,
+   "r9c1": 43,
+   "r9c10": 44,
+   "r10c1": 45,
+   "r10c7": 46,
+   "r10c9": 47,
+   "r10c11": 48,
+   "r11c1": 49,
+   "r11c5": 50,
+   "r11c6": 51,
+   "r11c10": 52,
+   "r11c13": 53,
+   "r11c14": 54,
+   "r11c15": 55,
+   "r12c4": 56,
+   "r12c9": 57,
+   "r12c11": 58,
+   "r12c13": 59,
+   "r13c1": 60,
+   "r13c2": 61,
+   "r13c3": 62,
+   "r13c7": 63,
+   "r13c8": 64,
+   "r13c12": 65,
+   "r14c1": 66,
+   "r14c6": 67,
+   "r14c11": 68,
+   "r15c1": 69,
+   "r15c7": 70,
+   "r15c11": 71
+  },
+  "transcription": "sha256:79a3c6a64304a42c20bd88ffa9980ff5c412f6d7d456e234db8b8f2443ccce29",
+  "inputs": {
+   "readings/1.xd": "sha256:79a3c6a64304a42c20bd88ffa9980ff5c412f6d7d456e234db8b8f2443ccce29",
+   "readings/1.doubts.tsv": "sha256:a944a69c066391168745270868e1139d7a7c1d3c9898a17cf4961f322f1145e1",
+   "readings/2.xd": "sha256:79a3c6a64304a42c20bd88ffa9980ff5c412f6d7d456e234db8b8f2443ccce29",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:85c484dff2a8c028152f36b738c4ce7ec401bb094bb081e35e95bf4a196eb2ee",
+   "trace.json": "sha256:c9610a00b6e097217e8a8f71b8dce47462f0f63f231786c967b8ee0495df436a",
+   "checks.json": "sha256:44435071f691d4a239270e92aeb7f17dd5f01a45cd1ea6fecdd74e513faa6727",
+   "calls.jsonl": null
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-08T04:45:46Z",
+  "xdid": "games1983-11-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1983",
+  "xd": "xd/games1983-11-01.xd",
+  "xd_sha256": "sha256:81d97c6d0eda659229156c554b15980061f7d3bacd03c573a6765f56cab9c676",
+  "xd_fp": "8f64e1822854",
+  "transcription": "sha256:79a3c6a64304a42c20bd88ffa9980ff5c412f6d7d456e234db8b8f2443ccce29",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1983-11-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-November-1983-images/page/n28/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-November-1983-images leaf 28)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-November-1983-images/page/n73/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-November-1983-images leaf 73)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1983-11-01.xd",
+   "sha256": "81d97c6d0eda659229156c554b15980061f7d3bacd03c573a6765f56cab9c676",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1983 has not been published",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g48acb80",
+   "ship": "ship/1",
+   "decide": "decide/5",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

@@ -1,0 +1,17 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/2 sha256:9f3ce6a1ddd7",
+ "pages": {
+  "leaf0042": "sha256:cda5b449e80987ac1bb631d5f5981fefbcfee66e1e8ff0807493b5798bc13124",
+  "leaf0070": "sha256:e97bdfe8e755a41042632727dd1dad0a3881214b2e981f1f25c20813692e0307"
+ },
+ "tokens": 115687,
+ "seconds": 270.0,
+ "made": "2026-12-08T04:30:28Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ecafae43c7d7c56341104389783f1ad0d587d4e8a8638b90472f24b2d4f919a2",
+ "doubts": "sha256:1a8b35c716babc8320480955b6434927e18ba19a37a26d2646baf08d8b8c5016",
+ "notes": "GRID: 21x21\n\n- Solution used: \"41 Winding Down\" on leaf0070 (Answer Drawer, page 69), the grid outlined in red; its title and number match the puzzle's (\"Answer Drawer, page 69\" in the instructions), and its black-square pattern matches the puzzle grid on leaf0042 cell for cell. The key is cleanly printed; all letters legible.\n- Grid on leaf0042 carries a solver's pencil fill-in; ignored. Handwritten \"(Olga, Mark, Ante, Jelica\" beside the title is not printed and was not transcribed.\n- Special squares: two shaded bands of letters (pink in the key, gray in the puzzle grid), \"beginning at 12- and 19-Across and winding through the grid\". Shading cannot be held in xd; letters written plainly.\n  - Shaded cells (row,col, 1-based): band from 12A: r1c17-20, r2-5c20, r5c13-19, r6-10c13, r10c14-18, r11-15c18, r15c14-17, r16-19c14, r19c15-21. Band from 19A: r3c1-8, r4-7c8, r7c4-7, r8-12c4, r12c5-9, r13-17c9, r17c2-8, r18-21c2, r21c3-5.\n- Printed numbering skips band runs: these white runs lie entirely in a band and have no number or clue (only 12A PYTH and 19A BOACONST are clued, \"SEE INSTRUCTIONS\"). Unclued across: RBOCGNIK (r5c13), CSROT (r7c4), PSCOTT (r10c13), RHEADS (r12c4), VSHTU (r15c14), RSABMAMK (r17c2), RSADDERS (r19c14), LERS (r21c2). Unclued down: HONSK (r1c20), TRICT (r3c8), RASASP (r5c13), COPPER (r7c4), TONMOU (r10c18), SBLACK (r12c9), VIPER (r15c14), RATTL (r17c2).\n- With those runs skipped, the computed numbering matches the printed clue numbers exactly.\nSELF-CHECK: script over out.xd grid: 59 across and 65 down clues, numbers match the grid's numbering (band-only runs excluded) and every answer is the slot's letters, so lengths match; all rows 21 wide.\n"
+}

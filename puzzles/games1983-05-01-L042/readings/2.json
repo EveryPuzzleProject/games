@@ -1,0 +1,17 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/2 sha256:9f3ce6a1ddd7",
+ "pages": {
+  "leaf0042": "sha256:cda5b449e80987ac1bb631d5f5981fefbcfee66e1e8ff0807493b5798bc13124",
+  "leaf0070": "sha256:e97bdfe8e755a41042632727dd1dad0a3881214b2e981f1f25c20813692e0307"
+ },
+ "tokens": 108301,
+ "seconds": 229.0,
+ "made": "2026-12-08T04:30:29Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:82a7f1548609b5086fa63ab0794c187dcdcc852e339e5d7cc79bd8701803bc56",
+ "doubts": "sha256:1abcefbe76325a571e188a5baf27a2aaf3d4b5098fdfa3317ce6eded7e994e7e",
+ "notes": "GRID: 21x21\n\n- Solution used: \"41 Winding Down\" on leaf0070 (Answer Drawer, page 69), bottom right, outlined red; title matches the puzzle page and its 21x21 black pattern matches the printed grid. Letters taken from this key; the pencil letters a solver wrote in the puzzle grid were ignored.\n- Special squares: two shaded bands (pink in the key) wind through the grid. Band 1 starts at 12-Across (PYTH) and runs down column 20 and on: PYTH-HONSK-RBOCGNIK-RASASP-PSCOTT-TONMOU-VSHTU-VIPER-RSADDERS. Band 2 starts at 19-Across (BOACONST), then TRICT-CSROT-COPPER-RHEADS-SBLACK-RSABMAMK-RATTL-LERS. Shading is not recorded in out.xd.\n- Unclued, unnumbered runs (band runs only): across RBOCGNIK, CSROT, PSCOTT, RHEADS, VSHTU, RSABMAMK, RSADDERS, LERS; down HONSK, TRICT, RASASP, COPPER, SBLACK, TONMOU, VIPER, RATTL. Squares that start only these runs have no printed number. 12-Across and 19-Across are clued \"SEE INSTRUCTIONS\"; their answers here are only the horizontal start of each band (PYTH, BOACONST).\n- Instructions printed under the title (not in the xd): the two shaded bands, starting at 12- and 19-Across and winding through the grid, spell out appropriate series of words.\n- The byline is \"by Charles Deber\", the whole name printed. Pencil notes next to the title are a reader's, not print.\n- D54: the key prints SHIH.\n\nSELF-CHECK: script over out.xd/grid: 21 rows of 21; numbering that skips the band-only runs gives exactly the printed numbers (59 across, 65 down; every printed label maps to a slot, none left over); every answer is taken from its slot, so the lengths match. Standard xd numbering (every run numbered) would give 117 numbers and NOT match, because the printed grid leaves the band runs unnumbered (see shape doubt).\n"
+}

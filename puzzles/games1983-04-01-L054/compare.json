@@ -1,0 +1,67 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-08T04:27:50Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:3b8c1434ff17d607ee657892c1cae96c1988106067a940b98c1bc16251b491fd",
+  "readings/2.xd": "sha256:5bec98e73175fd3fc0165a135c87b1da76e4980aaa15302c3e07faef9f7cd38f"
+ },
+ "counts": {
+  "values": 999,
+  "agreed": 998,
+  "differ": 1,
+  "agreement": 0.999,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 5
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 368,
+    "agreed": 367
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D149^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "Pee, ___, ar...",
+    "2": "Pee, ___, ar ..."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Pee, ___, ar ...",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:d0bc44bfb04c4e77e4377e84fd5ec18b958bb73af422063eab6b2886c444335d"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 71922,
+  "seconds": 32.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0
+ }
+}

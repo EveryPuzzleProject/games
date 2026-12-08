@@ -1,0 +1,124 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-08T04:23:29Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:737f0d16bd7ca5a38fc27d81d88425e4fbeec68cfbe55c039ed4d04f2b69bc95",
+  "readings/2.xd": "sha256:90d853cbb82a163588a8926a18b23b2d32acf05b136964967a777d3b102f0fff"
+ },
+ "counts": {
+  "values": 582,
+  "agreed": 578,
+  "differ": 4,
+  "agreement": 0.9931,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 437
+   },
+   "clue": {
+    "values": 136,
+    "agreed": 136
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r9c20",
+   "kind": "cell",
+   "values": {
+    "1": "1",
+    "2": "?"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "1",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "cell",
+    "id": "v001",
+    "crop": "sha256:266a726c8b876eb6c35d5dc49f6ae5bd2f523725a6fa839961dc3710248dfb6c"
+   }
+  },
+  {
+   "id": "cell:r9c21",
+   "kind": "cell",
+   "values": {
+    "1": "4",
+    "2": "?"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "4",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "cell",
+    "id": "v002",
+    "crop": "sha256:8af09261a0d115232b6ec7dd225c6505dedf541e6fd2a154dcf2d58c2be9154a"
+   }
+  },
+  {
+   "id": "cell:r13c1",
+   "kind": "cell",
+   "values": {
+    "1": "3",
+    "2": "?"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "3",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "cell",
+    "id": "v003",
+    "crop": "sha256:5ec936e5b2651e5429d4982c86c408a53a185ae315071a567f77d2d89a1d1d05"
+   }
+  },
+  {
+   "id": "cell:r13c2",
+   "kind": "cell",
+   "values": {
+    "1": "6",
+    "2": "?"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "6",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "cell",
+    "id": "v004",
+    "crop": "sha256:dad25273f9f62c22dd08fa36d4b61791de9d21281569b0a7d32d23ac905bb088"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 71939,
+  "seconds": 31.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 4,
+  "waits": 0,
+  "unanswered": 0
+ }
+}

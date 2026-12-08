@@ -85,7 +85,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-08T03:44:27Z",
@@ -99,6 +99,203 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-April-1983-images leaf 82"
+  },
+  {
+   "at": "2026-12-08T04:22:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:22:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:22:06Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "302 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:22:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 70, loose 2, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:22:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:22:10Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D26: reading 1 proposes '' be corrected to '___' (a blank): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D26",
+    "printed": "",
+    "meant": "___",
+    "by": "reading 1",
+    "why": "misprint? no fill-in blank printed after Walking",
+    "class": "a blank",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A32",
+    "reading": 1,
+    "where": "A32",
+    "wrote": "\"It's ___!\" (new father's words): 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"It's !\" with a plain gap",
+    "why": "blank rule not printed or faded; only a gap between It's and !"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 1,
+    "where": "D26",
+    "wrote": "Walking (very happy): 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Walking ___ (very happy): 2 wds.",
+    "why": "misprint? no fill-in blank printed after Walking"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 2,
+    "where": "D26",
+    "wrote": "Walking (very happy): 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Walking ___ (very happy): 2 wds.",
+    "why": "misprint? no fill-in blank printed after Walking"
+   },
+   {
+    "value": "clue:D53",
+    "reading": 2,
+    "where": "D53",
+    "wrote": "\"Constrictor\" snake",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"Constrictor.\" snake",
+    "why": "speck after r before closing quote, read as dirt"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 2,
+    "where": "A56",
+    "wrote": "Peddle goods",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "clue number 56 printed smudged, taken as 56"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D26",
+    "why": "reading 1 proposes '' be corrected to '___' (a blank): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c12": 15,
+   "r3c1": 16,
+   "r3c5": 17,
+   "r3c11": 18,
+   "r4c1": 19,
+   "r4c10": 20,
+   "r5c4": 21,
+   "r5c9": 22,
+   "r6c2": 23,
+   "r6c3": 24,
+   "r6c8": 25,
+   "r6c13": 26,
+   "r6c14": 27,
+   "r7c1": 28,
+   "r7c8": 29,
+   "r7c13": 30,
+   "r7c15": 31,
+   "r8c1": 32,
+   "r8c6": 33,
+   "r8c7": 34,
+   "r8c12": 35,
+   "r9c1": 36,
+   "r9c5": 37,
+   "r9c11": 38,
+   "r10c2": 39,
+   "r10c4": 40,
+   "r10c9": 41,
+   "r10c10": 42,
+   "r11c4": 43,
+   "r11c9": 44,
+   "r12c1": 45,
+   "r12c2": 46,
+   "r12c3": 47,
+   "r12c8": 48,
+   "r12c13": 49,
+   "r12c14": 50,
+   "r12c15": 51,
+   "r13c1": 52,
+   "r13c7": 53,
+   "r14c1": 54,
+   "r14c6": 55,
+   "r14c12": 56,
+   "r15c1": 57,
+   "r15c6": 58,
+   "r15c12": 59
+  },
+  "transcription": "sha256:2f2887044e20fc896eb11ab0faaf34ad47d12974c7211216dd31136f5cc4ae38",
+  "inputs": {
+   "readings/1.xd": "sha256:2f2887044e20fc896eb11ab0faaf34ad47d12974c7211216dd31136f5cc4ae38",
+   "readings/1.doubts.tsv": "sha256:2404cf4218014e62989317c110c0aad80e8924776f209402f8ee448411edc4cc",
+   "readings/2.xd": "sha256:2f2887044e20fc896eb11ab0faaf34ad47d12974c7211216dd31136f5cc4ae38",
+   "readings/2.doubts.tsv": "sha256:ef5fb5d3606e0c169ac69dd9cc5b722ec82313f439e9fa6e20002295ec04a4c4",
+   "compare.json": "sha256:e5602a6aba51525a4c617336a365bb86bcc2c290a1a4f33b451c214e9d40897a",
+   "trace.json": "sha256:bdf9cd55e9b8f5316b268b9f1acc9234e7d9d2740598c4697e08bb2da68c5bc2",
+   "checks.json": "sha256:a56079b7712fa2d83dccc51641285fd3c6ef7d62e538c30b3bf6ef66d201ffb5",
+   "calls.jsonl": null
+  }
+ }
 }

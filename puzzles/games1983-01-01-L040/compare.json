@@ -1,0 +1,67 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-08T04:20:05Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:5fa54ac93ebce6a277553d41e6c1bc5f3aeb1b3d26940042994f0ef42683ea03",
+  "readings/2.xd": "sha256:5464d9382f2b59cbf378166edd4954717a537c1374442c4abfb5c345ca8fa9f6"
+ },
+ "counts": {
+  "values": 584,
+  "agreed": 583,
+  "differ": 1,
+  "agreement": 0.9983,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 138,
+    "agreed": 137
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A83",
+   "kind": "clue",
+   "values": {
+    "1": "\"'Oly cow!\"",
+    "2": "\" 'Oly cow!\""
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\" 'Oly cow!\"",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:ea59adba2b635916a5e227096a4f1a00e7ea9e79395ad9027d63aa863e86686e"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 71770,
+  "seconds": 32.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0
+ }
+}

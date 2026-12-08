@@ -85,7 +85,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-08T04:08:04Z",
@@ -99,6 +99,315 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: games-44-1983-october leaf 84"
+  },
+  {
+   "at": "2026-12-08T04:36:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:36:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:36:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "483 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:36:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 115, loose 3, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:36:14Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:36:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-08T04:41:50Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-08T04:43:24Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-08T04:43:25Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:43:26Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T04:45:46Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1983-10-01e (its date's next free letter (pinned in fixes/xdids.tsv)), batch games-1983; edition made, manifest held (not-published: the edition of the batch games-1983 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-08T04:46:50Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1983 (seed 19830101): 15 clue line(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Author"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Stephen King/Mike Shenk",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Stephen King and Mike Shenk",
+    "why": "two credits (clues by / grid by) in one printed line; how to list both is a choice"
+   },
+   {
+    "value": "clue:A47",
+    "reading": 1,
+    "where": "A47",
+    "wrote": "\"May I introduce ___ ...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"May I introduce ___ . . .\"",
+    "why": "printed as spaced dots after the blank"
+   },
+   {
+    "value": "clue:D66",
+    "reading": 2,
+    "where": "D66",
+    "wrote": "___ majeste",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "___ majesté",
+    "why": "no accent visible in italic type"
+   },
+   {
+    "value": "clue:D31",
+    "reading": 2,
+    "where": "D31",
+    "wrote": "Helen Gahagan in 1934, Ursula Andress in 1964",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Úrsula",
+    "why": "speck above U looks like dirt, not an accent"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Stephen King / Mike Shenk",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mike Shenk",
+    "why": "credit split: clues by King, grid by Shenk"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c15": 10,
+   "r1c16": 11,
+   "r1c17": 12,
+   "r1c18": 13,
+   "r1c19": 14,
+   "r2c1": 15,
+   "r2c6": 16,
+   "r2c8": 17,
+   "r2c15": 18,
+   "r3c1": 19,
+   "r3c7": 20,
+   "r3c13": 21,
+   "r3c15": 22,
+   "r4c1": 23,
+   "r4c5": 24,
+   "r4c12": 25,
+   "r4c14": 26,
+   "r4c17": 27,
+   "r5c1": 28,
+   "r5c4": 29,
+   "r5c6": 30,
+   "r5c11": 31,
+   "r5c16": 32,
+   "r6c3": 33,
+   "r6c5": 34,
+   "r6c10": 35,
+   "r6c18": 36,
+   "r6c19": 37,
+   "r7c1": 38,
+   "r7c2": 39,
+   "r7c9": 40,
+   "r7c14": 41,
+   "r8c1": 42,
+   "r8c8": 43,
+   "r8c12": 44,
+   "r8c13": 45,
+   "r8c16": 46,
+   "r9c1": 47,
+   "r9c7": 48,
+   "r9c11": 49,
+   "r9c15": 50,
+   "r9c17": 51,
+   "r10c4": 52,
+   "r10c6": 53,
+   "r10c11": 54,
+   "r10c16": 55,
+   "r11c1": 56,
+   "r11c2": 57,
+   "r11c3": 58,
+   "r11c5": 59,
+   "r11c10": 60,
+   "r11c15": 61,
+   "r11c17": 62,
+   "r11c18": 63,
+   "r11c19": 64,
+   "r12c1": 65,
+   "r12c4": 66,
+   "r12c6": 67,
+   "r12c10": 68,
+   "r12c14": 69,
+   "r13c1": 70,
+   "r13c5": 71,
+   "r13c9": 72,
+   "r13c13": 73,
+   "r14c1": 74,
+   "r14c7": 75,
+   "r14c8": 76,
+   "r14c12": 77,
+   "r15c3": 78,
+   "r15c12": 79,
+   "r15c16": 80,
+   "r15c18": 81,
+   "r15c19": 82,
+   "r16c1": 83,
+   "r16c2": 84,
+   "r16c5": 85,
+   "r16c10": 86,
+   "r16c11": 87,
+   "r16c15": 88,
+   "r16c17": 89,
+   "r17c1": 90,
+   "r17c4": 91,
+   "r17c7": 92,
+   "r17c9": 93,
+   "r17c16": 94,
+   "r18c1": 95,
+   "r18c8": 96,
+   "r18c14": 97,
+   "r19c1": 98,
+   "r19c8": 99,
+   "r19c15": 100
+  },
+  "transcription": "sha256:dc1df3f3997d33db1dc6d74507f52e4087da1caaebd373428f784455469fb08e",
+  "inputs": {
+   "readings/1.xd": "sha256:d0a72d22c5647a104ebb630d338058f3a0f0c7d2570c546db18f0505c0bc0bd5",
+   "readings/1.doubts.tsv": "sha256:f4871a4764a01a340fec7501e3e40cf17d5e16cbbb61aa17ce83a62913162e8e",
+   "readings/2.xd": "sha256:adef34ae51d8617a69a84a2dc2ed62a4c68096203b7ae78242e8b7fc9876ca6d",
+   "readings/2.doubts.tsv": "sha256:ff6b08dfd0e7d64f4cee26dc6637ada8a918f6dc726cc7d8a6188d33b56c23b3",
+   "compare.json": "sha256:aa510e3c8d9494f678b30c8013fb7fba49d743f1feafa2d6cb6498a847faf34e",
+   "trace.json": "sha256:a4b43a48d136bc81fdd02e07ca9ccf899975e3294e8530320dada71585e770b5",
+   "checks.json": "sha256:bfa3d1b8111e30b6555a51664a04507029cb5090553467d1eaede00e1b1e8540",
+   "calls.jsonl": "sha256:e3a08fa1e36beff3bbd1a86f9c525bf8ef9448ea0c20dbf040a472bd39d6cfd4"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-08T04:45:45Z",
+  "xdid": "games1983-10-01e",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "games-1983",
+  "xd": "xd/games1983-10-01e.xd",
+  "xd_sha256": "sha256:cd21cebd05f0d36288906721ac480bd327166d599a614c4b9e5c62d9430e3913",
+  "xd_fp": "9033f5884436",
+  "transcription": "sha256:dc1df3f3997d33db1dc6d74507f52e4087da1caaebd373428f784455469fb08e",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1983-10-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-44-1983-october/page/n44/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-44-1983-october leaf 44)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-44-1983-october/page/n84/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-44-1983-october leaf 84)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1983-10-01e.xd",
+   "sha256": "cd21cebd05f0d36288906721ac480bd327166d599a614c4b9e5c62d9430e3913",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1983 has not been published",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g48acb80",
+   "ship": "ship/1",
+   "decide": "decide/5",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

@@ -102,7 +102,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-08T03:52:20Z",
@@ -116,6 +116,147 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-08T04:28:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:28:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:28:03Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "230 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:28:06Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 52, loose 4, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:28:07Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:28:08Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Siamese Twins: each number prints two clues in random order for two grids; the form cannot hold which clue goes with which grid, so each was assigned by fit to this grid's printed answers; reading 2: Siamese Twins: two diagrams, each clue number has two clues in random order; I kept for each slot the clue that fits this grid's printed answer key; the other clue of each pair is for the twin grid",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: Siamese Twins: each number prints two clues in random order for two grids; the form cannot hold which clue goes with which grid, so each was assigned by fit to this grid's printed answers; reading 2: Siamese Twins: two diagrams, each clue number has two clues in random order; I kept for each slot the clue that fits this grid's printed answer key; the other clue of each pair is for the twin grid"
+  ],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "one clue per slot, chosen from the printed pair",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "the other clue of each pair (belongs to the twin grid)",
+    "why": "Siamese Twins: each number prints two clues in random order for two grids; the form cannot hold which clue goes with which grid, so each was assigned by fit to this grid's printed answers"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "two identical grids sharing one clue list",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "the other clue of each numbered pair (belongs to the STRAWS grid)",
+    "why": "Siamese Twins: two diagrams, each clue number has two clues in random order; I kept for each slot the clue that fits this grid's printed answer key; the other clue of each pair is for the twin grid"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c13": 12,
+   "r2c1": 13,
+   "r2c8": 14,
+   "r3c1": 15,
+   "r3c7": 16,
+   "r4c1": 17,
+   "r4c5": 18,
+   "r4c11": 19,
+   "r5c1": 20,
+   "r5c4": 21,
+   "r5c6": 22,
+   "r5c10": 23,
+   "r6c1": 24,
+   "r6c5": 25,
+   "r6c9": 26,
+   "r7c4": 27,
+   "r7c8": 28,
+   "r8c1": 29,
+   "r8c2": 30,
+   "r8c3": 31,
+   "r8c7": 32,
+   "r8c11": 33,
+   "r8c12": 34,
+   "r8c13": 35,
+   "r9c1": 36,
+   "r9c6": 37,
+   "r9c10": 38,
+   "r10c1": 39,
+   "r10c5": 40,
+   "r10c9": 41,
+   "r10c11": 42,
+   "r11c1": 43,
+   "r11c4": 44,
+   "r11c10": 45,
+   "r12c1": 46,
+   "r12c8": 47,
+   "r13c1": 48,
+   "r13c8": 49
+  },
+  "transcription": "sha256:db81d548316f0652e9abe5a06dd5726dd201ecb50c393985fa6dee7b2d7dcb6e",
+  "inputs": {
+   "readings/1.xd": "sha256:db81d548316f0652e9abe5a06dd5726dd201ecb50c393985fa6dee7b2d7dcb6e",
+   "readings/1.doubts.tsv": "sha256:e40d38afa80efa200dd383fe16a4ccddbe193768e482c9ccba2a5f625165441b",
+   "readings/2.xd": "sha256:db81d548316f0652e9abe5a06dd5726dd201ecb50c393985fa6dee7b2d7dcb6e",
+   "readings/2.doubts.tsv": "sha256:711f3020e177db9d458eae7d13f213afca7619a56b4ba73e37a884bbdbb0221d",
+   "compare.json": "sha256:2e324967dd2c0d59fc501211806b9a28922ad72c02b8766fae7d5446f8f6e708",
+   "trace.json": "sha256:0f64a2966be0893bd1472f4370a10cab165e117b6ce7642d60ab1f6648b2e735",
+   "checks.json": "sha256:cca2017e42234798601f2ba9184658fa160b23a80cc06581aab49013a6061b4b",
+   "calls.jsonl": null
+  }
+ }
 }

@@ -90,7 +90,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-08T03:44:27Z",
@@ -104,6 +104,295 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-08T04:26:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:26:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:26:02Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "581 values agreed, 7 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:26:06Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 135, loose 7, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:26:07Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:26:07Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: seven squares print the digit 2 (standing for TWO) in the answer key: r4c10 r5c4 r9c18 r11c11 r13c4 r17c18 r18c12; written as T, the first letter of TWO; reading 2: the key prints the digit 2 in 9 squares (r4c10, r5c4, r9c18, r11c11, r13c4, r17c18, r18c12 and their crossings); each stands for the letters TWO (rebus); the grid character set has no digit or multi-letter square, written as the printed 2",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-08T04:41:45Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 7 wait for a person"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: seven squares print the digit 2 (standing for TWO) in the answer key: r4c10 r5c4 r9c18 r11c11 r13c4 r17c18 r18c12; written as T, the first letter of TWO; reading 2: the key prints the digit 2 in 9 squares (r4c10, r5c4, r9c18, r11c11, r13c4, r17c18, r18c12 and their crossings); each stands for the letters TWO (rebus); the grid character set has no digit or multi-letter square, written as the printed 2"
+  ],
+  "waits": [
+   "cell:r4c10: the readings differ (not adjudicated)",
+   "cell:r5c4: the readings differ (not adjudicated)",
+   "cell:r9c18: the readings differ (not adjudicated)",
+   "cell:r11c11: the readings differ (not adjudicated)",
+   "cell:r13c4: the readings differ (not adjudicated)",
+   "cell:r17c18: the readings differ (not adjudicated)",
+   "cell:r18c12: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r4c10",
+   "cell:r5c4",
+   "cell:r9c18",
+   "cell:r11c11",
+   "cell:r13c4",
+   "cell:r17c18",
+   "cell:r18c12"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2",
+    "why": "seven squares print the digit 2 (standing for TWO) in the answer key: r4c10 r5c4 r9c18 r11c11 r13c4 r17c18 r18c12; written as T, the first letter of TWO"
+   },
+   {
+    "value": "clue:D63",
+    "reading": 1,
+    "where": "D63",
+    "wrote": "Ropes for round-ups",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ropes for roundups",
+    "why": "hyphen falls at a line end (round-/ups); kept as part of the word"
+   },
+   {
+    "value": "clue:A70",
+    "reading": 1,
+    "where": "A70",
+    "wrote": "Love, Italian-style",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Love, Italianstyle",
+    "why": "hyphen falls at a line end; kept as part of the word"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "TWO",
+    "why": "the key prints the digit 2 in 9 squares (r4c10, r5c4, r9c18, r11c11, r13c4, r17c18, r18c12 and their crossings); each stands for the letters TWO (rebus); the grid character set has no digit or multi-letter square, written as the printed 2"
+   },
+   {
+    "value": "clue:D63",
+    "reading": 2,
+    "where": "D63",
+    "wrote": "Ropes for round-ups",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ropes for roundups",
+    "why": "hyphen at a line end (\"round-\" / \"ups\"); kept as a word hyphen"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r4c10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r11c11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r13c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r17c18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r18c12",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r1c14": 10,
+   "r1c16": 11,
+   "r1c17": 12,
+   "r1c18": 13,
+   "r1c19": 14,
+   "r1c20": 15,
+   "r1c21": 16,
+   "r2c1": 17,
+   "r2c4": 18,
+   "r2c6": 19,
+   "r2c10": 20,
+   "r2c16": 21,
+   "r3c1": 22,
+   "r3c5": 23,
+   "r3c10": 24,
+   "r3c16": 25,
+   "r4c1": 26,
+   "r4c9": 27,
+   "r4c15": 28,
+   "r5c1": 29,
+   "r5c8": 30,
+   "r5c14": 31,
+   "r6c3": 32,
+   "r6c7": 33,
+   "r6c13": 34,
+   "r6c19": 35,
+   "r6c20": 36,
+   "r6c21": 37,
+   "r7c1": 38,
+   "r7c2": 39,
+   "r7c6": 40,
+   "r7c12": 41,
+   "r7c18": 42,
+   "r8c1": 43,
+   "r8c5": 44,
+   "r8c11": 45,
+   "r8c17": 46,
+   "r9c1": 47,
+   "r9c5": 48,
+   "r9c9": 49,
+   "r9c10": 50,
+   "r9c15": 51,
+   "r9c16": 52,
+   "r10c1": 53,
+   "r10c5": 54,
+   "r10c8": 55,
+   "r10c10": 56,
+   "r10c14": 57,
+   "r10c16": 58,
+   "r11c1": 59,
+   "r11c4": 60,
+   "r11c6": 61,
+   "r11c9": 62,
+   "r11c15": 63,
+   "r11c18": 64,
+   "r11c19": 65,
+   "r11c20": 66,
+   "r11c21": 67,
+   "r12c4": 68,
+   "r12c5": 69,
+   "r12c8": 70,
+   "r12c14": 71,
+   "r12c17": 72,
+   "r12c19": 73,
+   "r13c1": 74,
+   "r13c2": 75,
+   "r13c3": 76,
+   "r13c7": 77,
+   "r13c9": 78,
+   "r13c13": 79,
+   "r13c15": 80,
+   "r13c19": 81,
+   "r14c1": 82,
+   "r14c7": 83,
+   "r14c8": 84,
+   "r14c13": 85,
+   "r14c14": 86,
+   "r14c19": 87,
+   "r15c1": 88,
+   "r15c6": 89,
+   "r15c12": 90,
+   "r15c18": 91,
+   "r16c1": 92,
+   "r16c5": 93,
+   "r16c11": 94,
+   "r16c17": 95,
+   "r17c4": 96,
+   "r17c10": 97,
+   "r17c16": 98,
+   "r17c20": 99,
+   "r17c21": 100,
+   "r18c1": 101,
+   "r18c2": 102,
+   "r18c3": 103,
+   "r18c9": 104,
+   "r18c15": 105,
+   "r19c1": 106,
+   "r19c8": 107,
+   "r19c14": 108,
+   "r20c1": 109,
+   "r20c8": 110,
+   "r20c14": 111,
+   "r20c18": 112,
+   "r21c1": 113,
+   "r21c8": 114,
+   "r21c14": 115,
+   "r21c19": 116
+  },
+  "transcription": "sha256:92a15e164b1e03b7237f2bcd8ed15200f77bf8746dc71f85c083c4542e3c3535",
+  "inputs": {
+   "readings/1.xd": "sha256:92a15e164b1e03b7237f2bcd8ed15200f77bf8746dc71f85c083c4542e3c3535",
+   "readings/1.doubts.tsv": "sha256:735614bddb42dcd99333ceb55b4faf90181500af0e4c02bd9ce25f24d5eac8ab",
+   "readings/2.xd": "sha256:9c6e7ee726588e15f94950787e97036d179e76cbb615f21455bea1dd66875e88",
+   "readings/2.doubts.tsv": "sha256:5a419541a200255652d59cd5071f55be606e3b61e831f9b504eca64db1434966",
+   "compare.json": "sha256:8f318150f47b216a8adfe92722559a92e07b891189bd451b4e91da5a73e44c25",
+   "trace.json": "sha256:8249f4976c77fd223456fd5a2da89c97ce7d76157a44ef1a8a4111f9a05dd4a9",
+   "checks.json": "sha256:0c70ebae5a05a8ef4a59238ade32976023b7cf394459cc9d2e39794997aa857f",
+   "calls.jsonl": null
+  }
+ }
 }
