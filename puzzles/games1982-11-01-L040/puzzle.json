@@ -54,7 +54,7 @@
  "batches": [
   "rethink-slice1"
  ],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-07T01:38:14Z",
@@ -176,10 +176,52 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-07T23:06:28Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1982-11-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82-rethink; edition made, manifest held (not-published: the edition of the batch games-1980-82-rethink has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-08T01:54:19Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "withdrawn before merge: the 1 ship(s) on branch claude/rethink-slice5 were undone after the slice 5 review (proof link, provenance notes, misprint proposals, stamp); shipped again with the fixed ship",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:54:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:55:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:56:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:56:22Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1982-11-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82-rethink; edition made, manifest held (not-published: the edition of the batch games-1980-82-rethink has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/3",
+  "version": "decide/4",
   "decision": "ship",
   "grade": "clean",
   "held": [],
@@ -189,6 +231,7 @@
   "called_by_person": [],
   "typed": [],
   "misprints": [],
+  "misprints_proposed": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [],
@@ -269,5 +312,54 @@
    "checks.json": "sha256:eb9ec4cdb5dd6855c8cb7f87d834b599b191fa6a45b4944cdc842fbefd409cf1",
    "calls.jsonl": null
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-08T01:56:21Z",
+  "xdid": "games1982-11-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1980-82-rethink",
+  "xd": "xd/games1982-11-01.xd",
+  "xd_sha256": "sha256:b95b34ec25da49a7d966d6db9f78d3c549a695acd92139f0c9862d67f88d5b91",
+  "xd_fp": "e0ea8d811642",
+  "transcription": "sha256:479b5a2b95f1fc2fc80c93cf2011de482b5719945343ae810705649929ac9aad",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1982-11-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-November-1982-images/page/n40/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-November-1982-images leaf 40)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-November-1982-images/page/n109/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-November-1982-images leaf 109)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1982-11-01.xd",
+   "sha256": "b95b34ec25da49a7d966d6db9f78d3c549a695acd92139f0c9862d67f88d5b91",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1980-82-rethink has not been published",
+   "updated_at": "2026-12-07"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g80d1ba0",
+   "ship": "ship/1",
+   "decide": "decide/4",
+   "trace": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
+   "edition": "cc3137455a28c930"
+  },
+  "grade": "clean"
  }
 }
