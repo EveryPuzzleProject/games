@@ -1,0 +1,265 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1983-05-01-L034",
+ "publication": "games",
+ "issue": "1983-05-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Siamese Twins",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-May-1983-images",
+   "scan": "Games-Magazine-May-1983-images",
+   "leaf": 34,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    2490,
+    1251,
+    4633,
+    3414
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:44cda1cb8b0a): its quad's bounding box, grid s0-L034-g1 13x13",
+   "grid": "s0-L034-g1",
+   "twins": [
+    "s1-L036-g1",
+    "s1-L036-g2"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-May-1983-images",
+   "scan": "Games-Magazine-May-1983-images",
+   "leaf": 34,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    369,
+    349,
+    4506,
+    5685
+   ],
+   "area_from": "OCR text blocks b1, b3, b4 of s0-L034 (issue-pages/2)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b4"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:003ad49032c8c53f28909fc04a84c938250be667f97771636ab149447f79db47",
+  "map_json": "sha256:08224e3d7cd48df642527f7b16a5f44fb3e8fac9c3a3d2ec6e03c5a7d1ec30ba",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 68",
+   "page": "s0-L069",
+   "where": "page"
+  },
+  "doubts": [],
+  "solution_candidates": [
+   {
+    "issue": "1983-05-01",
+    "scan": "Games-Magazine-May-1983-images",
+    "leaf": 69,
+    "box": [
+     3232,
+     3256,
+     4503,
+     4540
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   },
+   {
+    "issue": "1983-05-01",
+    "scan": "Games-Magazine-May-1983-images",
+    "leaf": 69,
+    "box": [
+     3234,
+     4710,
+     4507,
+     5993
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1983-05-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-08T03:52:20Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-08T04:09:39Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-08T04:26:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:26:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:26:11Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "230 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:26:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 55, loose 1, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:26:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:26:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Siamese Twins: two identical grids share one clue list, two clues per number in random order; each clue was assigned to this grid by matching it to this grid's answer in the key; reading 2: Siamese Twins: each number has two clues in random order shared with a twin grid; the clue for this grid was chosen by matching the answer in the printed key",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: Siamese Twins: two identical grids share one clue list, two clues per number in random order; each clue was assigned to this grid by matching it to this grid's answer in the key; reading 2: Siamese Twins: each number has two clues in random order shared with a twin grid; the clue for this grid was chosen by matching the answer in the printed key"
+  ],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "one grid, one clue of each printed pair",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "the other clue of the pair",
+    "why": "Siamese Twins: two identical grids share one clue list, two clues per number in random order; each clue was assigned to this grid by matching it to this grid's answer in the key"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "one clue per slot",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "the other clue of each printed pair",
+    "why": "Siamese Twins: each number has two clues in random order shared with a twin grid; the clue for this grid was chosen by matching the answer in the printed key"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c13": 12,
+   "r2c1": 13,
+   "r2c8": 14,
+   "r3c1": 15,
+   "r3c7": 16,
+   "r4c1": 17,
+   "r4c5": 18,
+   "r4c11": 19,
+   "r5c1": 20,
+   "r5c4": 21,
+   "r5c6": 22,
+   "r5c10": 23,
+   "r6c1": 24,
+   "r6c5": 25,
+   "r6c9": 26,
+   "r7c4": 27,
+   "r7c8": 28,
+   "r8c1": 29,
+   "r8c2": 30,
+   "r8c3": 31,
+   "r8c7": 32,
+   "r8c11": 33,
+   "r8c12": 34,
+   "r8c13": 35,
+   "r9c1": 36,
+   "r9c6": 37,
+   "r9c10": 38,
+   "r10c1": 39,
+   "r10c5": 40,
+   "r10c9": 41,
+   "r10c11": 42,
+   "r11c1": 43,
+   "r11c4": 44,
+   "r11c10": 45,
+   "r12c1": 46,
+   "r12c8": 47,
+   "r13c1": 48,
+   "r13c8": 49
+  },
+  "transcription": "sha256:7d29b0118ef442f81acdc09cd275dc385bec499580c884c1a6726cb7807c959a",
+  "inputs": {
+   "readings/1.xd": "sha256:7d29b0118ef442f81acdc09cd275dc385bec499580c884c1a6726cb7807c959a",
+   "readings/1.doubts.tsv": "sha256:52f5115eff455d0504f233e8efe6fc8ca18e61780fe84153b6a2c4d5bf398766",
+   "readings/2.xd": "sha256:7d29b0118ef442f81acdc09cd275dc385bec499580c884c1a6726cb7807c959a",
+   "readings/2.doubts.tsv": "sha256:12afa60563e8b2fe2505e70ae1a532887d9aa439ecc87a14abc6ace5aced9121",
+   "compare.json": "sha256:ad0959e797f601efe79936eda1bda959489cf81de74bcbb1ee346054281e1339",
+   "trace.json": "sha256:ec66e33683bedcbbb6ceedb6e3489d649312ed96e8246306e64419f354932bd9",
+   "checks.json": "sha256:d8c9e008a3b644c48cd796e7cd5e48d3a0dd407c6e48c90f8c51cb2a186b9773",
+   "calls.jsonl": null
+  }
+ }
+}

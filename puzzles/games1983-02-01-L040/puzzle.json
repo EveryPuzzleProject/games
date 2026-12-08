@@ -1,0 +1,397 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1983-02-01-L040",
+ "publication": "games",
+ "issue": "1983-02-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Money Talks",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-February-1983-images",
+   "scan": "Games-Magazine-February-1983-images",
+   "leaf": 40,
+   "role": "grid",
+   "folio": 37,
+   "area": [
+    2527,
+    768,
+    4656,
+    2918
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:73037f1dc256): its quad's bounding box, grid s0-L040-g1 15x15",
+   "grid": "s0-L040-g1",
+   "twins": [
+    "s1-L038-g1",
+    "s0-L038-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1983-images",
+   "scan": "Games-Magazine-February-1983-images",
+   "leaf": 40,
+   "role": "clues",
+   "folio": 37,
+   "area": [
+    407,
+    437,
+    4530,
+    4246
+   ],
+   "area_from": "OCR text blocks b1, b10, b9 of s0-L040 (issue-pages/2)",
+   "blocks": [
+    "b1",
+    "b10",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1983-images",
+   "scan": "Games-Magazine-February-1983-images",
+   "leaf": 90,
+   "role": "solution",
+   "area": [
+    1784,
+    4273,
+    3084,
+    5580
+   ],
+   "area_from": "the grid finder (s0-L090-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:998123dc10156ced16cc1eeb5cbcaadd1be80695305ce7da707818412fbd5594",
+  "map_json": "sha256:f9da291445e4637abaf67ccb3c433e106f5a1ae164fd5ee2f8b29e53d15c7a8f",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 85",
+   "page": "s0-L090",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1983-02-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-08T03:41:28Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-08T04:09:39Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-February-1983-images leaf 90"
+  },
+  {
+   "at": "2026-12-08T04:20:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:20:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:20:20Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:20:23Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 77, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:20:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:20:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: six squares print a money symbol (¢ = CENT, £ = POUND) in the key; xd grid holds one letter, written as first letter of the rebus word; reading 2: six squares print a currency symbol (£ or ¢) standing for a word; written as first letter",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: six squares print a money symbol (¢ = CENT, £ = POUND) in the key; xd grid holds one letter, written as first letter of the rebus word; reading 2: six squares print a currency symbol (£ or ¢) standing for a word; written as first letter"
+  ],
+  "waits": [
+   "check no-clue-inside-clue: a later clue's number inside: D25"
+  ],
+  "solved_not_read": [
+   "cell:r12c8",
+   "cell:r15c13",
+   "cell:r1c15",
+   "cell:r4c4",
+   "cell:r4c8",
+   "cell:r8c7"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "C/P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "¢ / £ symbols",
+    "why": "six squares print a money symbol (¢ = CENT, £ = POUND) in the key; xd grid holds one letter, written as first letter of the rebus word"
+   },
+   {
+    "value": "cell:r1c15",
+    "reading": 1,
+    "where": "cell r1c15",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "£",
+    "why": "key prints £ (POUND rebus)"
+   },
+   {
+    "value": "cell:r4c4",
+    "reading": 1,
+    "where": "cell r4c4",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "¢",
+    "why": "key prints ¢ (CENT rebus)"
+   },
+   {
+    "value": "cell:r4c8",
+    "reading": 1,
+    "where": "cell r4c8",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "¢",
+    "why": "key prints ¢ (CENT rebus)"
+   },
+   {
+    "value": "cell:r8c7",
+    "reading": 1,
+    "where": "cell r8c7",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "£",
+    "why": "key prints £ (POUND rebus)"
+   },
+   {
+    "value": "cell:r12c8",
+    "reading": 1,
+    "where": "cell r12c8",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "¢",
+    "why": "key prints ¢ (CENT rebus)"
+   },
+   {
+    "value": "cell:r15c13",
+    "reading": 1,
+    "where": "cell r15c13",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "£",
+    "why": "key prints £ (POUND rebus)"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "P/C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "£=POUND, ¢=CENT",
+    "why": "six squares print a currency symbol (£ or ¢) standing for a word; written as first letter"
+   },
+   {
+    "value": "cell:r1c15",
+    "reading": 2,
+    "where": "cell r1c15",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "POUND",
+    "why": "key prints £ (POUND)"
+   },
+   {
+    "value": "cell:r4c4",
+    "reading": 2,
+    "where": "cell r4c4",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CENT",
+    "why": "key prints ¢ (CENT)"
+   },
+   {
+    "value": "cell:r4c8",
+    "reading": 2,
+    "where": "cell r4c8",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CENT",
+    "why": "key prints ¢ (CENT)"
+   },
+   {
+    "value": "cell:r8c7",
+    "reading": 2,
+    "where": "cell r8c7",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "POUND",
+    "why": "key prints £ (POUND)"
+   },
+   {
+    "value": "cell:r12c8",
+    "reading": 2,
+    "where": "cell r12c8",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CENT",
+    "why": "key prints ¢ (CENT)"
+   },
+   {
+    "value": "cell:r15c12",
+    "reading": 2,
+    "where": "cell r15c12",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "POUND",
+    "why": "key prints £ (POUND)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c8": 15,
+   "r2c13": 16,
+   "r3c1": 17,
+   "r3c8": 18,
+   "r3c13": 19,
+   "r4c1": 20,
+   "r4c8": 21,
+   "r4c12": 22,
+   "r5c1": 23,
+   "r5c5": 24,
+   "r5c6": 25,
+   "r5c7": 26,
+   "r5c9": 27,
+   "r6c4": 28,
+   "r6c8": 29,
+   "r6c10": 30,
+   "r6c13": 31,
+   "r6c14": 32,
+   "r6c15": 33,
+   "r7c1": 34,
+   "r7c2": 35,
+   "r7c3": 36,
+   "r7c5": 37,
+   "r7c9": 38,
+   "r7c12": 39,
+   "r8c1": 40,
+   "r8c4": 41,
+   "r8c10": 42,
+   "r8c11": 43,
+   "r9c1": 44,
+   "r9c7": 45,
+   "r9c13": 46,
+   "r10c1": 47,
+   "r10c5": 48,
+   "r10c6": 49,
+   "r10c8": 50,
+   "r10c12": 51,
+   "r11c4": 52,
+   "r11c7": 53,
+   "r11c9": 54,
+   "r11c13": 55,
+   "r11c14": 56,
+   "r11c15": 57,
+   "r12c1": 58,
+   "r12c2": 59,
+   "r12c3": 60,
+   "r12c8": 61,
+   "r12c12": 62,
+   "r13c1": 63,
+   "r13c5": 64,
+   "r13c10": 65,
+   "r13c11": 66,
+   "r14c1": 67,
+   "r14c5": 68,
+   "r14c10": 69,
+   "r15c1": 70,
+   "r15c5": 71,
+   "r15c10": 72
+  },
+  "transcription": "sha256:67e0349c111035e65d30a707774d39ac74814046622748da3aea18110bd32518",
+  "inputs": {
+   "readings/1.xd": "sha256:99cfa291c66548c5aaba9f32fea72843374b835d5b9d9446dd6802f94b125e63",
+   "readings/1.doubts.tsv": "sha256:99d3ad15b5cc4704ea4463991d6a35278f8306f35175aff64ab997288516cde7",
+   "readings/2.xd": "sha256:99cfa291c66548c5aaba9f32fea72843374b835d5b9d9446dd6802f94b125e63",
+   "readings/2.doubts.tsv": "sha256:4105fcdf11415f8637bbe8bb18b435377d0b8f73c99cdd7561f01b2584dfc6d6",
+   "compare.json": "sha256:851fae28723f05c28195c3376fe52cab275fa60a9732b1d20a9e46def0d56e99",
+   "trace.json": "sha256:abb363d923263a14e25db3c7f72d21044c5d23a29e61e476fd8c01e6f06aa909",
+   "checks.json": "sha256:2b8bd7e537ba430cf5d0ca9f80b01e1d8e7990e8282428566c452c2a8dd76bbe",
+   "calls.jsonl": null
+  }
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1983-08-01-L044",
+ "publication": "games",
+ "issue": "1983-08-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "Henny-Pecked",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-August-1983-images",
+   "scan": "Games-Magazine-August-1983-images",
+   "leaf": 44,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1051,
+    701,
+    4420,
+    4086
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:63d091773e15): its quad's bounding box, grid s0-L044-g1 21x21",
+   "grid": "s0-L044-g1",
+   "twins": [
+    "s1-L040-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-August-1983-images",
+   "scan": "Games-Magazine-August-1983-images",
+   "leaf": 44,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    312,
+    359,
+    4436,
+    6060
+   ],
+   "area_from": "OCR text blocks b1, b3, b5, b4, b7, b9 of s0-L044 (issue-pages/2)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b5",
+    "b4",
+    "b7",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-August-1983-images",
+   "scan": "Games-Magazine-August-1983-images",
+   "leaf": 77,
+   "role": "solution",
+   "area": [
+    3162,
+    4732,
+    4452,
+    6022
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:e1ef33296728): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:cb4524c7d00845ea11f0d796ae228869bc1d813e7105ecbf143649b9cc381291",
+  "map_json": "sha256:a742ef1d1cf37e2bce583e9aa6049a2b9f5d9142f568bc63bdf18fbbcfa9757c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 68",
+   "page": "s0-L077",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1983-08-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-08T04:01:32Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-08T04:09:40Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-August-1983-images leaf 77"
+  },
+  {
+   "at": "2026-12-08T04:32:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-08T04:32:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-08T04:32:20Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "584 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-08T04:32:23Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 137, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-08T04:32:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-08T04:32:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/5",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A64: reading 1 proposes 'Grey's Casa ___ Orchestra' be corrected to 'Gray's' (a blank, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A68: reading 1 proposes '...' be corrected to '...\"' (other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A64",
+    "printed": "Grey's Casa ___ Orchestra",
+    "meant": "Gray's",
+    "by": "reading 1",
+    "why": "misprint? bandleader usually spelled Gray; written as printed",
+    "class": "a blank, a space removed",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A68",
+    "printed": "...",
+    "meant": "...\"",
+    "by": "reading 1",
+    "why": "no closing quote printed after the ellipsis; misprint?",
+    "class": "other: '\"'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A68",
+    "reading": 1,
+    "where": "A68",
+    "wrote": "\"___ Yankee ...",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"___ Yankee ...\"",
+    "why": "no closing quote printed after the ellipsis; misprint?"
+   },
+   {
+    "value": "clue:D95",
+    "reading": 1,
+    "where": "D95",
+    "wrote": "Word repeated around \"'s\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Word repeated around \" 's\"",
+    "why": "quote marks around an apostrophe; printed spacing between them dropped"
+   },
+   {
+    "value": "clue:A64",
+    "reading": 1,
+    "where": "A64",
+    "wrote": "Glen Grey's Casa ___ Orchestra",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Glen Gray's",
+    "why": "misprint? bandleader usually spelled Gray; written as printed"
+   },
+   {
+    "value": "clue:D95",
+    "reading": 2,
+    "where": "D95",
+    "wrote": "Word repeated around \"'s\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Word repeated around \" 's\"",
+    "why": "printed with a space between the opening double quote and the apostrophe"
+   },
+   {
+    "value": "clue:A68",
+    "reading": 2,
+    "where": "A68",
+    "wrote": "\"___ Yankee ...",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"___ Yankee ...\"",
+    "why": "no closing quote printed; misprint?"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A64",
+    "why": "reading 1 proposes 'Grey's Casa ___ Orchestra' be corrected to 'Gray's' (a blank, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A68",
+    "why": "reading 1 proposes '...' be corrected to '...\"' (other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c18": 14,
+   "r1c19": 15,
+   "r1c20": 16,
+   "r1c21": 17,
+   "r2c1": 18,
+   "r2c7": 19,
+   "r2c13": 20,
+   "r2c16": 21,
+   "r2c18": 22,
+   "r3c1": 23,
+   "r3c7": 24,
+   "r3c13": 25,
+   "r3c17": 26,
+   "r4c1": 27,
+   "r4c6": 28,
+   "r4c12": 29,
+   "r5c4": 30,
+   "r5c11": 31,
+   "r5c19": 32,
+   "r5c20": 33,
+   "r5c21": 34,
+   "r6c1": 35,
+   "r6c2": 36,
+   "r6c3": 37,
+   "r6c6": 38,
+   "r6c11": 39,
+   "r6c17": 40,
+   "r6c18": 41,
+   "r7c1": 42,
+   "r7c5": 43,
+   "r7c9": 44,
+   "r7c10": 45,
+   "r7c12": 46,
+   "r7c16": 47,
+   "r8c1": 48,
+   "r8c4": 49,
+   "r8c9": 50,
+   "r8c11": 51,
+   "r8c15": 52,
+   "r9c1": 53,
+   "r9c8": 54,
+   "r9c14": 55,
+   "r9c19": 56,
+   "r9c20": 57,
+   "r9c21": 58,
+   "r10c1": 59,
+   "r10c7": 60,
+   "r10c12": 61,
+   "r10c14": 62,
+   "r10c19": 63,
+   "r11c1": 64,
+   "r11c6": 65,
+   "r11c13": 66,
+   "r11c18": 67,
+   "r12c1": 68,
+   "r12c6": 69,
+   "r12c10": 70,
+   "r12c17": 71,
+   "r13c1": 72,
+   "r13c4": 73,
+   "r13c5": 74,
+   "r13c11": 75,
+   "r13c16": 76,
+   "r14c4": 77,
+   "r14c9": 78,
+   "r14c10": 79,
+   "r14c15": 80,
+   "r15c1": 81,
+   "r15c2": 82,
+   "r15c3": 83,
+   "r15c8": 84,
+   "r15c12": 85,
+   "r15c14": 86,
+   "r15c19": 87,
+   "r16c1": 88,
+   "r16c7": 89,
+   "r16c11": 90,
+   "r16c14": 91,
+   "r16c18": 92,
+   "r17c1": 93,
+   "r17c5": 94,
+   "r17c6": 95,
+   "r17c13": 96,
+   "r17c17": 97,
+   "r18c3": 98,
+   "r18c4": 99,
+   "r18c12": 100,
+   "r18c19": 101,
+   "r18c20": 102,
+   "r18c21": 103,
+   "r19c1": 104,
+   "r19c2": 105,
+   "r19c11": 106,
+   "r19c17": 107,
+   "r20c1": 108,
+   "r20c6": 109,
+   "r20c11": 110,
+   "r20c17": 111,
+   "r21c1": 112,
+   "r21c7": 113,
+   "r21c11": 114,
+   "r21c17": 115
+  },
+  "transcription": "sha256:357d2aef54708416785af799994345f95fa6ec713f6e3a5ff3579112047aea45",
+  "inputs": {
+   "readings/1.xd": "sha256:357d2aef54708416785af799994345f95fa6ec713f6e3a5ff3579112047aea45",
+   "readings/1.doubts.tsv": "sha256:644d2ad555ffa37f34f3cd83fc825cab05d57eaa12f5be659e106f9cbf8e3499",
+   "readings/2.xd": "sha256:357d2aef54708416785af799994345f95fa6ec713f6e3a5ff3579112047aea45",
+   "readings/2.doubts.tsv": "sha256:9cf2d2b24525abc1cee0a134d5d4fee154a0897f396464259b42ef77b3f32bb8",
+   "compare.json": "sha256:057f0ec23feb953ef064ed0851cf28845f3c01875618b8584f808dd875978481",
+   "trace.json": "sha256:e581f938a94cc4db0d3be1bb7d9ba3d163d88f5313b62c3d542edebf54585070",
+   "checks.json": "sha256:775a506bd73a639ae40db09f8a79b5a40ba7c811add7a332e82386579abff4f5",
+   "calls.jsonl": null
+  }
+ }
+}

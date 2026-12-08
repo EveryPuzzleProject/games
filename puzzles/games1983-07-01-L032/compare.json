@@ -1,0 +1,67 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-08T04:29:35Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9332a325623ff717f6c635cb15e50be4f99ae91491353cc189e399129db46b87",
+  "readings/2.xd": "sha256:129604b0ce0eeb43ed254d2fda115f3dd8952614a5e9a24569e283cc8a2642b4"
+ },
+ "counts": {
+  "values": 308,
+  "agreed": 307,
+  "differ": 1,
+  "agreement": 0.9968,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 78,
+    "agreed": 77
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A64",
+   "kind": "clue",
+   "values": {
+    "1": "\"___ are the times. . .\"",
+    "2": "\"___ are the times...\""
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"___ are the times...\"",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:05c981c0d074cb50aeab5abbb42d88ed990ba146cb0eafce9f8e270e07d97d02"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 71751,
+  "seconds": 31.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0
+ }
+}
