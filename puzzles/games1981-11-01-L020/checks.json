@@ -1,18 +1,19 @@
 {
  "format": "checks/1",
  "tool": "blitz 0.1.0",
- "version": "checks/3",
- "made": "2026-12-07T02:24:24Z",
+ "version": "checks/4",
+ "made": "2026-12-08T12:18:45Z",
  "inputs": {
   "readings/1.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
   "readings/2.xd": "sha256:641dc626aacda9f8e8b2bc33ccc404661a1a0a149a7695e6eb5359e6d1cb663e",
   "compare.json": "sha256:55f0fceeac2c7fb0086b44bddae8cbd9772ee8abc865a9c594d00a25157b2c6c",
-  "calls.jsonl": null
+  "calls.jsonl": "sha256:a1eba1593f2baa479d28b591ab76f324b0c91f1f9895c2988bba3bf82abd7d2c",
+  "puzzle.json#pages": "sha256:0a3a66a4b67813ce64d694ecc2695bf4963316935cff80fcb3c8cf701fb8e9a3"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 7,
  "failed": 1,
- "skipped": 0,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -53,6 +54,11 @@
    "code": "answers-fit",
    "ok": true,
    "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
   }
  ],
  "readings_fail": {
