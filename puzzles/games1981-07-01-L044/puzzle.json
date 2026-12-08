@@ -274,10 +274,45 @@
    "tool": "blitz 0.1.0",
    "says": "shipped: games1981-07-01e (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82-rethink; edition made, manifest held (not-published: the edition of the batch games-1980-82-rethink has not been published)",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-08T01:54:19Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "withdrawn before merge: the 1 ship(s) on branch claude/rethink-slice5 were undone after the slice 5 review (proof link, provenance notes, misprint proposals, stamp); shipped again with the fixed ship",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:54:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:55:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:56:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:56:21Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1981-07-01e (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1980-82-rethink; edition made, manifest held (not-published: the edition of the batch games-1980-82-rethink has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/3",
+  "version": "decide/4",
   "decision": "ship",
   "grade": "clean",
   "held": [],
@@ -294,6 +329,29 @@
   "called_by_person": [],
   "typed": [],
   "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A131",
+    "printed": "Chèvalier",
+    "meant": "Chevalier",
+    "by": "reading 2",
+    "why": "misprint? grave accent printed on the first e"
+   },
+   {
+    "value": "clue:A90",
+    "printed": "\"timid'",
+    "meant": "\"timid\"",
+    "by": "reading 1",
+    "why": "closing quote printed single; misprint?"
+   },
+   {
+    "value": "clue:D127^Easier",
+    "printed": "___nunc",
+    "meant": "___ nunc",
+    "by": "reading 1",
+    "why": "no space visible between blank and nunc"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -725,13 +783,13 @@
  "ships": [],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-07T23:06:27Z",
+  "at": "2026-12-08T01:56:21Z",
   "xdid": "games1981-07-01e",
   "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
   "batch": "games-1980-82-rethink",
   "xd": "xd/games1981-07-01e.xd",
-  "xd_sha256": "sha256:2adeba1673b0bae0b36734612406b8f17970a5460a82523b46336375b904d637",
-  "xd_fp": "4ea75e0bc0df",
+  "xd_sha256": "sha256:8879e3e0924541bb5d74574a183ace16902a07f05f2fcbec0b183e3b8a8064d6",
+  "xd_fp": "ac689007f781",
   "transcription": "sha256:fb9b4b8b04b9e545aac09e219907da070996fa65baa2f79336a509242174f5b8",
   "headers": [
    {
@@ -753,9 +811,11 @@
   "edition": {
    "status": "made",
    "path": "edition/games1981-07-01e.xd",
-   "sha256": "2adeba1673b0bae0b36734612406b8f17970a5460a82523b46336375b904d637",
+   "sha256": "2cb855c13f6bf45a42645bcbd13ec9b6a8a485a6db96c80a3645cce93970da11",
    "held": [],
-   "kinds": []
+   "kinds": [
+    "misprint"
+   ]
   },
   "manifest": {
    "status": "held",
@@ -763,9 +823,9 @@
    "updated_at": "2026-12-07"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+g06a17d8.dirty",
+   "blitz": "blitz 0.1.0+g80d1ba0",
    "ship": "ship/1",
-   "decide": "decide/3",
+   "decide": "decide/4",
    "trace": "trace/2 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern)",
    "edition": "cc3137455a28c930"
   },

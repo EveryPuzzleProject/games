@@ -251,10 +251,45 @@
    "tool": "blitz 0.1.0",
    "says": "replaces the old pipeline's ship: games1982-05-01d (pinned for its place: games-29-1982-may leaf 46, 25x25 (the issue's other scan)), batch games-1980-82; edition made, manifest published",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-08T01:54:19Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "withdrawn before merge: the 1 ship(s) on branch claude/rethink-slice5 were undone after the slice 5 review (proof link, provenance notes, misprint proposals, stamp); shipped again with the fixed ship",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:54:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:55:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:56:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-08T01:56:21Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "replaces the old pipeline's ship: games1982-05-01d (pinned for its place: games-29-1982-may leaf 46, 25x25 (the issue's other scan)), batch games-1980-82; edition made, manifest published",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/3",
+  "version": "decide/4",
   "decision": "ship",
   "grade": "clean",
   "held": [],
@@ -268,6 +303,15 @@
   "called_by_person": [],
   "typed": [],
   "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A73",
+    "printed": "Ètre,",
+    "meant": "Être,",
+    "by": "reading 1",
+    "why": "misprint? grave accent printed on the E (circumflex expected)"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -513,13 +557,13 @@
  "ships": [],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-07T23:08:10Z",
+  "at": "2026-12-08T01:56:21Z",
   "xdid": "games1982-05-01d",
   "xdid_from": "pinned for its place: games-29-1982-may leaf 46, 25x25 (the issue's other scan)",
   "batch": "games-1980-82",
   "xd": "xd/games1982-05-01d.xd",
-  "xd_sha256": "sha256:5b24a75ec9e0bb4a569413392bf898ae3194eed300f4c669060dc6ffd64dfe39",
-  "xd_fp": "290bf465dedd",
+  "xd_sha256": "sha256:c76c580a2ce4a0f9c0a1af64cd07f677be4d1617314c9bff1bd8634667401ae8",
+  "xd_fp": "5cfa2a57845f",
   "transcription": "sha256:ceb848ee441d18be09e7e047c06ecb1843cedf61dce5df831697637acbdf6638",
   "headers": [
    {
@@ -541,9 +585,11 @@
   "edition": {
    "status": "made",
    "path": "edition/games1982-05-01d.xd",
-   "sha256": "5b24a75ec9e0bb4a569413392bf898ae3194eed300f4c669060dc6ffd64dfe39",
+   "sha256": "b0bc1b0333d76344bb410d7e938212fcaf50cfdf398d939db76d93b54a61d6ee",
    "held": [],
-   "kinds": []
+   "kinds": [
+    "misprint"
+   ]
   },
   "manifest": {
    "status": "published",
@@ -551,9 +597,9 @@
    "updated_at": "2026-12-07"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+g06a17d8.dirty",
+   "blitz": "blitz 0.1.0+g80d1ba0",
    "ship": "ship/1",
-   "decide": "decide/3",
+   "decide": "decide/4",
    "trace": "xword-ocr==1.0.1+gd82f708",
    "edition": "cc3137455a28c930"
   },

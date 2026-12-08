@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-08T01:33:54Z",
+ "made": "2026-12-08T01:56:54Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -102,22 +102,34 @@
      "readings": 22,
      "adjudicator_tokens": 211671,
      "dollars": 3.41,
+     "hours": 0.92,
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication"
     },
     "harvest_map": {
      "tokens": 348604,
      "seconds": 252.6,
+     "hours": 0.07,
      "dollars": 0.47,
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "rows": [],
+     "dollars": 0,
+     "from": "batches/games-1980-82-rethink.cost.tsv: no rows yet"
+    },
+    "development": {
      "tokens": 81509996,
      "hours": 2.7,
      "owner_messages": 0,
+     "dollars": 28.6,
      "rows": [
       {
        "at": "2026-12-07",
-       "what": "rethink slice 5: ship from the folder, the L050 run, the results page, the site plumbing (this operating session)",
+       "kind": "development",
+       "what": "rethink slice 5: ship from the folder, the L050 run, the results page, the site plumbing (the development session that built them)",
        "tokens": "81509996",
        "hours": "2.7",
        "owner_messages": "0",
@@ -126,19 +138,18 @@
        "note": "79.85M cache read, 1.37M cache write, 0.29M output, 722 input, from the session transcript, 22:52Z to 01:33Z; the readers and adjudicator are counted in their folders, not here"
       }
      ],
-     "dollars": 28.6,
-     "from": "batches/games-1980-82-rethink.cost.tsv"
+     "from": "batches/games-1980-82-rethink.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
-    "tokens": 84383482,
-    "hours": 3.69,
+    "tokens": 2873486,
+    "hours": 0.99,
     "owner_messages": 0,
-    "dollars": 32.48,
+    "dollars": 3.88,
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 14063914.0,
-     "hours": 0.62,
+     "tokens": 478914.0,
+     "hours": 0.17,
      "owner_messages": 0.0,
-     "dollars": 5.41
+     "dollars": 0.65
     }
    },
    "waits": [
@@ -362,7 +373,7 @@
      }
     }
    ],
-   "line": "8 puzzles: 6 shipped (6 clean), 1 waiting, 1 held, $5.41 and 14,063,914 tokens per shipped puzzle",
+   "line": "8 puzzles: 6 shipped (6 clean), 1 waiting, 1 held, $0.65 and 478,914 tokens per shipped puzzle",
    "editions": {
     "published": null,
     "rows": {
@@ -391,9 +402,9 @@
    "shipped": 6,
    "waiting": 1,
    "held": 1,
-   "tokens": 84383482,
-   "dollars": 32.48,
-   "dollars_per_shipped": 5.41,
+   "tokens": 2873486,
+   "dollars": 3.88,
+   "dollars_per_shipped": 0.65,
    "owner_messages": 0,
    "accuracy": "no audit yet"
   }
