@@ -1,0 +1,245 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1984-12-01-L021",
+ "publication": "games",
+ "issue": "1984-12-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 4,
+  "rows": 4
+ },
+ "title_printed": "Escape from the Dungeon",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-December-1984-images",
+   "scan": "Games-Magazine-December-1984-images",
+   "leaf": 21,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    555,
+    2460,
+    1521,
+    3452
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:368d3639c61b): its quad's bounding box, grid s0-L021-g1 4x4",
+   "grid": "s0-L021-g1",
+   "twins": [
+    "s1-L019-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-December-1984-images",
+   "scan": "Games-Magazine-December-1984-images",
+   "leaf": 21,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1610,
+    2254,
+    2021,
+    3696
+   ],
+   "area_from": "OCR text blocks b5 of s0-L021 (issue-pages/2)",
+   "blocks": [
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:90b0c426196ab174d123197e3d8ee34b4e7f4002064d80705d930ca17b665c1a",
+  "map_json": "sha256:cb1ce4b663601570c9e52cd89df337a9f1b0cff00b925c942db747d96aec9c62",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 72",
+   "page": "s0-L081",
+   "where": "page"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L021 (best 0.423)"
+  ],
+  "solution_candidates": [
+   {
+    "issue": "1984-12-01",
+    "scan": "Games-Magazine-December-1984-images",
+    "leaf": 81,
+    "box": [
+     3375,
+     3107,
+     4225,
+     3952
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   },
+   {
+    "issue": "1984-12-01",
+    "scan": "Games-Magazine-December-1984-images",
+    "leaf": 81,
+    "box": [
+     0,
+     0,
+     40,
+     40
+    ],
+    "by": "key finder pattern fit",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   },
+   {
+    "issue": "1984-12-01",
+    "scan": "Games-Magazine-December-1984-images",
+    "leaf": 81,
+    "box": [
+     3334,
+     1177,
+     4235,
+     2088
+    ],
+    "by": "grid finder",
+    "mismatches": 4,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   }
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1984-12-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T16:22:07Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L021 (best 0.423)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T16:22:50Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 3 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-10T16:38:19Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 0, loose 0, page only 0; squares grid none, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:42:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T16:42:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T16:42:20Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "25 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T16:42:22Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 8, loose 0, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:42:23Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T16:42:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "check headers-present: no Title and no Author"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r2c4",
+    "reading": 1,
+    "where": "cell r2c4",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter printed faint and broken (only a broken vertical stroke)"
+   },
+   {
+    "value": "cell:r2c4",
+    "reading": 2,
+    "where": "cell r2c4",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter printed as a broken faint vertical stroke"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r2c1": 5,
+   "r3c1": 6,
+   "r4c1": 7
+  },
+  "transcription": "sha256:f8be1f18e05c2c967cb2a762f7a62b5aa6bbbdf6fc85e436da08a468156c05df",
+  "inputs": {
+   "readings/1.xd": "sha256:c37333e69e572ef8f2d465c37bfb59611e9cd407019d28463bc33afd99cc2bfe",
+   "readings/1.doubts.tsv": "sha256:f63ed4b45cca9f7a6aa1b54fc4eaf598c32ecfbd581c78b46b52515e3dc0ecbb",
+   "readings/2.xd": "sha256:c37333e69e572ef8f2d465c37bfb59611e9cd407019d28463bc33afd99cc2bfe",
+   "readings/2.doubts.tsv": "sha256:2aded6ba23e12aaaf11378e8cbba306040dde2a718135f402b9686449553e79d",
+   "compare.json": "sha256:b782bc7be011c2dec11c2d7ac1fbb2219851a8f4c8544c1d9df6e82ccd4e0dd5",
+   "trace.json": "sha256:1663659f0ebfdf286ab12d032ffeec40887abe8d1dba1d285106f3dbcd1797e7",
+   "checks.json": "sha256:4a8afb7ccf538edd9418fb22a8490b1fa8b0ee93da413119dc411f30799eb8b3",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

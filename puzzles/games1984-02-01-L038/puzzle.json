@@ -1,0 +1,480 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1984-02-01-L038",
+ "publication": "games",
+ "issue": "1984-02-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "Dig This!",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-February-1984-images",
+   "scan": "Games-Magazine-February-1984-images",
+   "leaf": 38,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1164,
+    686,
+    4447,
+    4003
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:0d92807ecbce): its quad's bounding box, grid s0-L038-g1 21x21",
+   "grid": "s0-L038-g1",
+   "twins": [
+    "s1-L040-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1984-images",
+   "scan": "Games-Magazine-February-1984-images",
+   "leaf": 38,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    336,
+    349,
+    4462,
+    6060
+   ],
+   "area_from": "OCR text blocks b1, b3, b5, b4, b6, b9 of s0-L038 (issue-pages/2)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b5",
+    "b4",
+    "b6",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1984-images",
+   "scan": "Games-Magazine-February-1984-images",
+   "leaf": 71,
+   "role": "solution",
+   "area": [
+    3215,
+    554,
+    4505,
+    1844
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:666b746f7d74): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:c6c21cca19569a89b97a968e61a20b063cb4e0fa228f648f786451d15a72a30e",
+  "map_json": "sha256:19744a8267331b76ec4ed496c2f38bea0a4506dc26298f79957ab49327954eb0",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 66",
+   "page": "s0-L071",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1984-02-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-10T16:22:06Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T16:22:49Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-February-1984-images leaf 71"
+  },
+  {
+   "at": "2026-12-10T16:34:06Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T16:34:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T16:34:08Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "586 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T16:34:11Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 140, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:34:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T16:34:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: seven squares hold a printed dot (a hole) in the answer key instead of a letter; theme answers read with HOLE there; the form cannot hold a symbol/multi-letter square; reading 2: seven squares print a solid dot (a 'hole', standing for the letters HOLE) in the answer key; the form cannot hold a multi-letter/symbol square, written as ?",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: seven squares hold a printed dot (a hole) in the answer key instead of a letter; theme answers read with HOLE there; the form cannot hold a symbol/multi-letter square; reading 2: seven squares print a solid dot (a 'hole', standing for the letters HOLE) in the answer key; the form cannot hold a multi-letter/symbol square, written as ?"
+  ],
+  "waits": [
+   "check squares-known: 7 square(s) not read ('?')"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE in one square (rebus)",
+    "why": "seven squares hold a printed dot (a hole) in the answer key instead of a letter; theme answers read with HOLE there; the form cannot hold a symbol/multi-letter square"
+   },
+   {
+    "value": "cell:r4c9",
+    "reading": 1,
+    "where": "cell r4c9",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "cell:r5c21",
+    "reading": 1,
+    "where": "cell r5c21",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "cell:r9c1",
+    "reading": 1,
+    "where": "cell r9c1",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "cell:r11c9",
+    "reading": 1,
+    "where": "cell r11c9",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "cell:r14c16",
+    "reading": 1,
+    "where": "cell r14c16",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "cell:r18c18",
+    "reading": 1,
+    "where": "cell r18c18",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "cell:r20c11",
+    "reading": 1,
+    "where": "cell r20c11",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE (rebus) or H",
+    "why": "answer key prints a solid dot, no letter; puzzle grid shows a plain white square"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 1,
+    "where": "A34",
+    "wrote": "Cock-a-doodle-dooed",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cock-a-doodledooed",
+    "why": "line-end hyphen after doodle kept as part of the word"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "Old ___ (out-of-date)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Old ___ (out-ofdate)",
+    "why": "line-end hyphen after of kept as part of the word"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "seven squares print a solid dot (a 'hole', standing for the letters HOLE) in the answer key; the form cannot hold a multi-letter/symbol square, written as ?"
+   },
+   {
+    "value": "cell:r4c9",
+    "reading": 2,
+    "where": "cell r4c9",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   },
+   {
+    "value": "cell:r5c21",
+    "reading": 2,
+    "where": "cell r5c21",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   },
+   {
+    "value": "cell:r9c1",
+    "reading": 2,
+    "where": "cell r9c1",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   },
+   {
+    "value": "cell:r11c9",
+    "reading": 2,
+    "where": "cell r11c9",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   },
+   {
+    "value": "cell:r14c16",
+    "reading": 2,
+    "where": "cell r14c16",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   },
+   {
+    "value": "cell:r18c18",
+    "reading": 2,
+    "where": "cell r18c18",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   },
+   {
+    "value": "cell:r20c11",
+    "reading": 2,
+    "where": "cell r20c11",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "HOLE",
+    "why": "key prints a dot symbol, not letters; theme reads it as HOLE"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c18": 15,
+   "r1c19": 16,
+   "r1c20": 17,
+   "r1c21": 18,
+   "r2c1": 19,
+   "r2c6": 20,
+   "r2c11": 21,
+   "r2c18": 22,
+   "r3c1": 23,
+   "r3c6": 24,
+   "r3c11": 25,
+   "r3c18": 26,
+   "r4c4": 27,
+   "r4c5": 28,
+   "r4c10": 29,
+   "r4c17": 30,
+   "r5c1": 31,
+   "r5c2": 32,
+   "r5c3": 33,
+   "r5c9": 34,
+   "r5c17": 35,
+   "r6c1": 36,
+   "r6c8": 37,
+   "r6c13": 38,
+   "r6c14": 39,
+   "r6c15": 40,
+   "r6c16": 41,
+   "r7c1": 42,
+   "r7c7": 43,
+   "r7c12": 44,
+   "r7c18": 45,
+   "r7c19": 46,
+   "r7c20": 47,
+   "r7c21": 48,
+   "r8c1": 49,
+   "r8c5": 50,
+   "r8c6": 51,
+   "r8c12": 52,
+   "r8c18": 53,
+   "r9c1": 54,
+   "r9c5": 55,
+   "r9c11": 56,
+   "r9c17": 57,
+   "r9c19": 58,
+   "r10c3": 59,
+   "r10c4": 60,
+   "r10c10": 61,
+   "r10c16": 62,
+   "r10c18": 63,
+   "r11c1": 64,
+   "r11c2": 65,
+   "r11c9": 66,
+   "r11c14": 67,
+   "r11c15": 68,
+   "r12c1": 69,
+   "r12c9": 70,
+   "r12c14": 71,
+   "r13c1": 72,
+   "r13c5": 73,
+   "r13c7": 74,
+   "r13c8": 75,
+   "r13c13": 76,
+   "r13c19": 77,
+   "r13c20": 78,
+   "r13c21": 79,
+   "r14c1": 80,
+   "r14c4": 81,
+   "r14c6": 82,
+   "r14c12": 83,
+   "r14c19": 84,
+   "r15c1": 85,
+   "r15c6": 86,
+   "r15c12": 87,
+   "r15c18": 88,
+   "r16c4": 89,
+   "r16c5": 90,
+   "r16c11": 91,
+   "r16c16": 92,
+   "r16c17": 93,
+   "r17c1": 94,
+   "r17c2": 95,
+   "r17c3": 96,
+   "r17c10": 97,
+   "r17c15": 98,
+   "r18c1": 99,
+   "r18c6": 100,
+   "r18c7": 101,
+   "r18c8": 102,
+   "r18c9": 103,
+   "r18c14": 104,
+   "r19c1": 105,
+   "r19c6": 106,
+   "r19c13": 107,
+   "r19c18": 108,
+   "r19c19": 109,
+   "r19c20": 110,
+   "r19c21": 111,
+   "r20c1": 112,
+   "r20c6": 113,
+   "r20c13": 114,
+   "r20c18": 115,
+   "r21c1": 116,
+   "r21c6": 117,
+   "r21c13": 118,
+   "r21c18": 119
+  },
+  "transcription": "sha256:e80bcae914d2ce9a206328405ffa5dcfbee404cc5a60c792475df99a4aa5ef82",
+  "inputs": {
+   "readings/1.xd": "sha256:e80bcae914d2ce9a206328405ffa5dcfbee404cc5a60c792475df99a4aa5ef82",
+   "readings/1.doubts.tsv": "sha256:e6326c3fb562f930dddd2232e433fb31977e8479a9f82f9cbfc5a81ab759934a",
+   "readings/2.xd": "sha256:e80bcae914d2ce9a206328405ffa5dcfbee404cc5a60c792475df99a4aa5ef82",
+   "readings/2.doubts.tsv": "sha256:3ee64626b76d0838d5bd74462a35a6430b0627b5103618619f31ffc0e732d89b",
+   "compare.json": "sha256:28901010259f896a8abfb09b3713d6cc6805b92f4d3141a38b4d21229c8899ca",
+   "trace.json": "sha256:27b5356b2bb597cabf3e3a8786ac28860d6164785de1e8ecffb8722cf864fc18",
+   "checks.json": "sha256:0736ae41fccdbbdb72ac9379f82d220e6edf1dcd464c71d8ae4a674a519c0f8f",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

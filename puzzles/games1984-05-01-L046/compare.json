@@ -1,0 +1,118 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-10T16:37:05Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:6b81a0f411ed6b578f1d7c185d8c711f22485f1ac517af6095b0e1f24024de93",
+  "readings/2.xd": "sha256:0b539fa77499c6d8fc020ba040b3dd66e80c934fa9b6664dc2f126d0066dd21b"
+ },
+ "counts": {
+  "values": 987,
+  "agreed": 983,
+  "differ": 4,
+  "agreement": 0.9959,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 5
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 356,
+    "agreed": 352
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A120^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "\". . . to market, to buy a ___\": 2 wds.",
+    "2": "\"... to market, to buy a ___\": 2 wds."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D32",
+   "kind": "clue",
+   "values": {
+    "1": "\"___ know . . .\"",
+    "2": "\"___ know ...\""
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"___ know ...\"",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:3aec75cf2c19114cd446ccac695e1175c408aac42cd5bbf41068459153dce438"
+   }
+  },
+  {
+   "id": "clue:D32^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "\"___ can figure . . .\": 4 wds.",
+    "2": "\"___ can figure ...\": 4 wds."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"___ can figure ...\": 4 wds.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:0c32575ddfa182c89f13948cfdba47986a0371c6f756f5c215a1ee042dc8f3ee"
+   }
+  },
+  {
+   "id": "clue:D77^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "\"___ the loneliest number . . .\": 2 wds.",
+    "2": "\"___ the loneliest number ...\": 2 wds."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"___ the loneliest number ...\": 2 wds.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v004",
+    "crop": "sha256:ac68f1b71c699a6c264f9ea53435e97572eb8da984a8e36e7e4345ee6e617c35"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 74844,
+  "seconds": 13.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 3,
+  "waits": 0,
+  "unanswered": 0
+ }
+}

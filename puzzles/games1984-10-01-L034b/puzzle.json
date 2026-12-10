@@ -1,0 +1,660 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1984-10-01-L034b",
+ "publication": "games",
+ "issue": "1984-10-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Siamese Twins",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-October-1984-images",
+   "scan": "Games-Magazine-October-1984-images",
+   "leaf": 34,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    234,
+    3618,
+    2386,
+    5778
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:a52abb7f006b): its quad's bounding box, grid s0-L034-g1 13x13",
+   "grid": "s0-L034-g1",
+   "twins": [
+    "s1-L032-g1",
+    "s1-L032-g2"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-October-1984-images",
+   "scan": "Games-Magazine-October-1984-images",
+   "leaf": 34,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    387,
+    1391,
+    4520,
+    5840
+   ],
+   "area_from": "OCR text blocks b2, b3, b4, b6, b7 of s0-L034 (issue-pages/2)",
+   "blocks": [
+    "b2",
+    "b3",
+    "b4",
+    "b6",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:d5fcb6283f21b1666da1c2185df6e7db53c26fbbf1870649ab49787c23a49557",
+  "map_json": "sha256:35466dfdb1379b162f99dc818e1ae51f90cfcbc558ae47132e6212b7293cc33d",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 58",
+   "page": "s0-L067",
+   "where": "page"
+  },
+  "doubts": [],
+  "solution_candidates": [
+   {
+    "issue": "1984-10-01",
+    "scan": "Games-Magazine-October-1984-images",
+    "leaf": 67,
+    "box": [
+     384,
+     2050,
+     1705,
+     4758
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": true
+   }
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1984-10-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-10T16:22:06Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T16:22:50Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-10T16:39:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T16:39:37Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T16:39:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "356 values agreed, 54 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T16:39:40Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 7, page only 0; squares grid loose, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:39:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T16:39:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: two diagrams sharing one clue list; each number has two clues in random order, assigned to a grid by the key answers; standard numbering of the stacked grid does not give the printed numbers for the lower grid; reading 2: two diagrams sharing one clue list; each number has two clues in random order, one per grid; xd cannot hold two grids or unassigned clue pairs",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: two diagrams sharing one clue list; each number has two clues in random order, assigned to a grid by the key answers; standard numbering of the stacked grid does not give the printed numbers for the lower grid; reading 2: two diagrams sharing one clue list; each number has two clues in random order, one per grid; xd cannot hold two grids or unassigned clue pairs"
+  ],
+  "waits": [
+   "clue:A1: the readings differ (not adjudicated)",
+   "clue:A7: the readings differ (not adjudicated)",
+   "clue:A13: the readings differ (not adjudicated)",
+   "clue:A14: the readings differ (not adjudicated)",
+   "clue:A15: the readings differ (not adjudicated)",
+   "clue:A16: the readings differ (not adjudicated)",
+   "clue:A17: the readings differ (not adjudicated)",
+   "clue:A19: the readings differ (not adjudicated)",
+   "clue:A20: the readings differ (not adjudicated)",
+   "clue:A21: the readings differ (not adjudicated)",
+   "clue:A23: the readings differ (not adjudicated)",
+   "clue:A24: the readings differ (not adjudicated)",
+   "clue:A25: the readings differ (not adjudicated)",
+   "clue:A27: the readings differ (not adjudicated)",
+   "clue:A28: the readings differ (not adjudicated)",
+   "clue:A31: the readings differ (not adjudicated)",
+   "clue:A34: the readings differ (not adjudicated)",
+   "clue:A35: the readings differ (not adjudicated)",
+   "clue:A36: the readings differ (not adjudicated)",
+   "clue:A37: the readings differ (not adjudicated)",
+   "clue:A39: the readings differ (not adjudicated)",
+   "clue:A41: the readings differ (not adjudicated)",
+   "clue:A43: the readings differ (not adjudicated)",
+   "clue:A44: the readings differ (not adjudicated)",
+   "clue:A45: the readings differ (not adjudicated)",
+   "clue:A46: the readings differ (not adjudicated)",
+   "clue:A47: the readings differ (not adjudicated)",
+   "clue:D1: the readings differ (not adjudicated)",
+   "clue:D2: the readings differ (not adjudicated)",
+   "clue:D3: the readings differ (not adjudicated)",
+   "clue:D4: the readings differ (not adjudicated)",
+   "clue:D5: the readings differ (not adjudicated)",
+   "clue:D6: the readings differ (not adjudicated)",
+   "clue:D7: the readings differ (not adjudicated)",
+   "clue:D8: the readings differ (not adjudicated)",
+   "clue:D9: the readings differ (not adjudicated)",
+   "clue:D10: the readings differ (not adjudicated)",
+   "clue:D11: the readings differ (not adjudicated)",
+   "clue:D12: the readings differ (not adjudicated)",
+   "clue:D18: the readings differ (not adjudicated)",
+   "clue:D22: the readings differ (not adjudicated)",
+   "clue:D25: the readings differ (not adjudicated)",
+   "clue:D26: the readings differ (not adjudicated)",
+   "clue:D27: the readings differ (not adjudicated)",
+   "clue:D28: the readings differ (not adjudicated)",
+   "clue:D29: the readings differ (not adjudicated)",
+   "clue:D30: the readings differ (not adjudicated)",
+   "clue:D31: the readings differ (not adjudicated)",
+   "clue:D32: the readings differ (not adjudicated)",
+   "clue:D33: the readings differ (not adjudicated)",
+   "clue:D36: the readings differ (not adjudicated)",
+   "clue:D38: the readings differ (not adjudicated)",
+   "clue:D40: the readings differ (not adjudicated)",
+   "clue:D42: the readings differ (not adjudicated)",
+   "clue:A1: reading 1 guessed “One of the Gemini twins ... (CASTOR); ... and the other (POLLUX)” (both clues fit either twin; I put the first printed clue with the top grid)",
+   "check labels-match: 54 clues for 108 slots; no clue for A48, A54, A60, A61, A62, A63, A64, A66, A67, A68, A70, A71"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A1",
+   "clue:A7",
+   "clue:A13",
+   "clue:A14",
+   "clue:A15",
+   "clue:A16",
+   "clue:A17",
+   "clue:A19",
+   "clue:A20",
+   "clue:A21",
+   "clue:A23",
+   "clue:A24",
+   "clue:A25",
+   "clue:A27",
+   "clue:A28",
+   "clue:A31",
+   "clue:A34",
+   "clue:A35",
+   "clue:A36",
+   "clue:A37",
+   "clue:A39",
+   "clue:A41",
+   "clue:A43",
+   "clue:A44",
+   "clue:A45",
+   "clue:A46",
+   "clue:A47",
+   "clue:D1",
+   "clue:D2",
+   "clue:D3",
+   "clue:D4",
+   "clue:D5",
+   "clue:D6",
+   "clue:D7",
+   "clue:D8",
+   "clue:D9",
+   "clue:D10",
+   "clue:D11",
+   "clue:D12",
+   "clue:D18",
+   "clue:D22",
+   "clue:D25",
+   "clue:D26",
+   "clue:D27",
+   "clue:D28",
+   "clue:D29",
+   "clue:D30",
+   "clue:D31",
+   "clue:D32",
+   "clue:D33",
+   "clue:D36",
+   "clue:D38",
+   "clue:D40",
+   "clue:D42"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "two 13x13 grids stacked with a row of _ between; each printed clue number listed twice (top grid first)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "one grid per file",
+    "why": "two diagrams sharing one clue list; each number has two clues in random order, assigned to a grid by the key answers; standard numbering of the stacked grid does not give the printed numbers for the lower grid"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "One of the Gemini twins ... (CASTOR); ... and the other (POLLUX)",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "the two clues swapped between CASTOR and POLLUX",
+    "why": "both clues fit either twin; I put the first printed clue with the top grid"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 1,
+    "where": "D26",
+    "wrote": "M.D.'s co-workers",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "M.D.'s coworkers",
+    "why": "hyphen falls at a line end (co- / workers)"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "two 13x13 grids stacked (rows 1-13 = key upper grid, row 14 = _ spacer, rows 15-27 = key lower grid); each clue line holds both printed clues of its number joined by \" / \", answer from upper grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "one grid only, or clues assigned to grids by meaning",
+    "why": "two diagrams sharing one clue list; each number has two clues in random order, one per grid; xd cannot hold two grids or unassigned clue pairs"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "stacked 27x13 with spacer row",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "upper grid only (13x13)",
+    "why": "lower grid numbers 48-94 by usual numbering = printed number + 47; its slots have no clue lines of their own"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A28",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A34",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A35",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A36",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A37",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A39",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A41",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A43",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A44",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A45",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A46",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A47",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D9",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D26",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D28",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D29",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D30",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D32",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D36",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D38",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D40",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D42",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A1",
+    "why": "reading 1 guessed “One of the Gemini twins ... (CASTOR); ... and the other (POLLUX)” (both clues fit either twin; I put the first printed clue with the top grid)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c13": 12,
+   "r2c1": 13,
+   "r2c8": 14,
+   "r3c1": 15,
+   "r3c8": 16,
+   "r4c1": 17,
+   "r4c7": 18,
+   "r4c9": 19,
+   "r5c1": 20,
+   "r5c6": 21,
+   "r5c8": 22,
+   "r5c10": 23,
+   "r6c1": 24,
+   "r6c5": 25,
+   "r6c9": 26,
+   "r7c4": 27,
+   "r8c1": 28,
+   "r8c2": 29,
+   "r8c3": 30,
+   "r8c11": 31,
+   "r8c12": 32,
+   "r8c13": 33,
+   "r9c1": 34,
+   "r9c6": 35,
+   "r9c10": 36,
+   "r10c1": 37,
+   "r10c5": 38,
+   "r10c7": 39,
+   "r10c9": 40,
+   "r11c1": 41,
+   "r11c6": 42,
+   "r11c8": 43,
+   "r12c1": 44,
+   "r12c8": 45,
+   "r13c1": 46,
+   "r13c8": 47,
+   "r15c1": 48,
+   "r15c2": 49,
+   "r15c3": 50,
+   "r15c4": 51,
+   "r15c5": 52,
+   "r15c6": 53,
+   "r15c8": 54,
+   "r15c9": 55,
+   "r15c10": 56,
+   "r15c11": 57,
+   "r15c12": 58,
+   "r15c13": 59,
+   "r16c1": 60,
+   "r16c8": 61,
+   "r17c1": 62,
+   "r17c8": 63,
+   "r18c1": 64,
+   "r18c7": 65,
+   "r18c9": 66,
+   "r19c1": 67,
+   "r19c6": 68,
+   "r19c8": 69,
+   "r19c10": 70,
+   "r20c1": 71,
+   "r20c5": 72,
+   "r20c9": 73,
+   "r21c4": 74,
+   "r22c1": 75,
+   "r22c2": 76,
+   "r22c3": 77,
+   "r22c11": 78,
+   "r22c12": 79,
+   "r22c13": 80,
+   "r23c1": 81,
+   "r23c6": 82,
+   "r23c10": 83,
+   "r24c1": 84,
+   "r24c5": 85,
+   "r24c7": 86,
+   "r24c9": 87,
+   "r25c1": 88,
+   "r25c6": 89,
+   "r25c8": 90,
+   "r26c1": 91,
+   "r26c8": 92,
+   "r27c1": 93,
+   "r27c8": 94
+  },
+  "transcription": "sha256:f2185164d0be02839bf9d7fb2550ad8954e33014829a2dcd251ac483630af194",
+  "inputs": {
+   "readings/1.xd": "sha256:366c2d2eda4cddbbc5567c8750156858a97b1a9120c5f154144d2f38fc81505f",
+   "readings/1.doubts.tsv": "sha256:64f6bd5aa41b0d06f34f8346509469043ebaf5f073bd924f53472d4d58bad669",
+   "readings/2.xd": "sha256:5b9a970edf413d765945ed2f2d6cddc2ee9eb932a46bdbf9829c63f61c54be0c",
+   "readings/2.doubts.tsv": "sha256:f642c4ab0d35484b6382ad47407ba94bc9c24055a7dc8dae226565b3144ffe39",
+   "compare.json": "sha256:d21a40fb0e5783390b9c165ac42f4dc81e4a7e962476d6be9230a20ea7c2afc4",
+   "trace.json": "sha256:f4509b20a3c81ffe5a4bc3ff9d5c1a42e02f535a60fb8570a7dce3253dab49ce",
+   "checks.json": "sha256:d35dff7740cb33acd4fc3b5605ba79ad88202f5a8a4830ba9bb02ef299d0b98d",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

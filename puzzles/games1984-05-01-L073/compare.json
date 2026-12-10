@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-10T16:35:38Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:19dd9160743adf82fdfdeee3c7e20590c314cca09c77629f49775bc9f41a2b12",
+  "readings/2.xd": "sha256:199ee6c1ce7af4762f110362d929aa601a1d1dfacc5541ee6a1214d887471b1e"
+ },
+ "counts": {
+  "values": 50,
+  "agreed": 49,
+  "differ": 1,
+  "agreement": 0.98,
+  "by_kind": {
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 36,
+    "agreed": 36
+   },
+   "clue": {
+    "values": 12,
+    "agreed": 12
+   },
+   "header": {
+    "values": 1,
+    "agreed": 0
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "Mr. T. Cover"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  }
+ ]
+}

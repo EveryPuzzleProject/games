@@ -1,0 +1,80 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-10T16:43:41Z",
+ "inputs": {
+  "readings/1.xd": "sha256:380b332736f727ba598cfd4f828b7840a749711f9ddd831270ea79a833eb23b7",
+  "readings/2.xd": "sha256:03b32d1157c67c1c7da19973d542df1ae4ea1f6ba255ca5697847fcd3cd6c3b8",
+  "compare.json": "sha256:1043afe4956a45792eaf74ff11e11f2c7375852a75b0c96a8c64aaa889df5336",
+  "calls.jsonl": "sha256:acf9eedaf6a58fc05143f9769aa8cc282397b21970239cc98e74f403f1fc4c27",
+  "puzzle.json#pages": "sha256:c2f8c6d78b63af078ad676e3429e89c1f53fa2404231f85ccb26882bb42172df"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "17x17"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "90 clues for 90 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “PICTURE: Who is this?”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “PICTURE: Who is this?”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “PICTURE: Who is this?”"
+   }
+  ]
+ }
+}

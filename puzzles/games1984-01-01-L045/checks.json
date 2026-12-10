@@ -1,0 +1,80 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-10T16:30:22Z",
+ "inputs": {
+  "readings/1.xd": "sha256:de1ba12c5cf5da08f832285d6b02f3e91e24add736f7cf9d7c65ef1a4ee397b9",
+  "readings/2.xd": "sha256:f51d0d3c06276b740ff5eb68fcd248a2ecb7d9b64cba4765cd46e30dde3a1f61",
+  "compare.json": "sha256:e01bd623f3b09e30776f68d818e4aae7035e95825c78f2f14ecd7792da689d1a",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:def3c57ea13d89681db9f1eee0e749b710fe980caced55705cd86dee58ec719f"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (5 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "64 clues for 68 slots; no clue for A16, A48, D4, D36"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 2: answer not the slot's: ; no answer: A16, A48, D4, D36"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "64 clues for 68 slots; no clue for A16, A48, D4, D36"
+   }
+  ],
+  "2": [
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: ; no answer: A16, A48, D4, D36"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0046": "sha256:f2ba7eec7e83df0e16b4e00221c00ab01c25c6443919e9bac52b878615883905",
+  "leaf0044": "sha256:8f12c16e154faf992f86e36573b53f98a089c5cf951a030656f91039743218b1",
+  "leaf0045": "sha256:84374c3301d813a1234b0cda1ad2b1445a0a80cd2ecd38356502c23a139139b7",
+  "leaf0072": "sha256:8fe4e2bf0fbdc83eb930c1d6c69779f7449f320c3cea6457baf7906b3fbf37c6"
+ },
+ "tokens": 137049,
+ "seconds": 276.0,
+ "made": "2026-12-10T16:34:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6f4ebbabd3e55ce7486d54e2bc583b7936c27e44a7ecc30f36f5bc417e806e0d",
+ "doubts": "sha256:b787aa56f896c1123ae2fe20d49b0db830fa257e1906881656973cd2a10ca4a2",
+ "notes": "GRID: 25x25 (counted on the puzzle grid, leaf0046; black-square pattern checked cell by cell against the key).\n\n- Solution used: \"41 Lady Bugs\" on leaf0072 (Answer Drawer, page 67), the grid outlined in leaf0072_where. Its title matches the puzzle (\"Lady Bugs\", grid on page 41) and its black squares match the puzzle grid exactly.\n- Headers: printed as \"The World's Most Ornery Crossword\" (feature) / \"Lady Bugs\" (title) / \"by Merl Reagle\"; \"Hard Clues ★★★\" and \"Easy Clues ★\".\n- Two clue sets: Hard (leaf0044 across, leaf0046 down under the grid) are the main lines; Easy (leaf0045) are the `^Easy` lines.\n- Anagram hints in the Easy clues are printed in small capitals; written in upper case.\n- No circled or shaded squares in the puzzle grid.\n- Key square r23c16 (BICYCLE) prints as \"!\" (broken I); written I, listed in doubts.\n- Easy A114 \"Welles\" has a broken first l that looks like \"Weiles\"; written Welles, listed in doubts.\n- All words in the grid have printed clues in both sets.\n\nSELF-CHECK: script over out.xd: grid 25x25, all rows equal length; 95 across + 95 down slots = 190, 190 main clues and 190 ^Easy lines, numbers match the grid's numbering, every answer equals its slot's letters (0 mismatches).\n"
+}
