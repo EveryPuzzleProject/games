@@ -3,14 +3,15 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "made": "2026-12-08T04:30:33Z",
+ "request": "trace/3",
+ "made": "2026-12-10T15:37:09Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
-  "readings/1.xd": "sha256:ecafae43c7d7c56341104389783f1ad0d587d4e8a8638b90472f24b2d4f919a2",
-  "readings/2.xd": "sha256:82a7f1548609b5086fa63ab0794c187dcdcc852e339e5d7cc79bd8701803bc56",
+  "readings/3.xd": "sha256:0cb506296b187f2d4042a22da38ef5d8c8ee8715e31c20bc561be7309a31c25d",
+  "readings/4.xd": "sha256:d746426af561f0403bf2959aae07954bc6230dbb0e95cab06ca5217052d7097a",
   "puzzle.json#pages": "sha256:6482e8ecb046f0fffe7b45233bf92fc2289ae16be84357b6cef023449065a403"
  },
  "pages": {
@@ -24,7 +25,7 @@
   },
   "headers": {
    "tight": 2,
-   "loose": 1,
+   "loose": 2,
    "page": 0
   },
   "squares": {
@@ -32,7 +33,7 @@
    "solution": "loose"
   }
  },
- "seconds": 2.49,
+ "seconds": 2.54,
  "values": {
   "clue:A1": {
    "status": "none",
@@ -676,7 +677,7 @@
     }
    ],
    "ocr": "57 God, to Roman | Catholics",
-   "aligned_text": "57 God; to Roman Catholics",
+   "aligned_text": "57 God, to Roman Catholics",
    "tightness": "tight"
   },
   "clue:A59": {
@@ -2652,6 +2653,27 @@
    "ocr": "Winding | Down",
    "aligned_text": "Winding Down",
    "tightness": "loose"
+  },
+  "header:Difficulty": {
+   "status": "none",
+   "score": 1.0,
+   "boxes": [
+    {
+     "page": "Games-Magazine-May-1983-images/42",
+     "box": [
+      372,
+      362,
+      1585,
+      553
+     ],
+     "scan": "Games-Magazine-May-1983-images",
+     "leaf": 42
+    }
+   ],
+   "ocr": "Winding | Down",
+   "tightness": "loose",
+   "within": "header:Title",
+   "from": "the Title's box: the marks are printed on the title line, but its OCR did not read them"
   },
   "header:Author": {
    "status": "none",

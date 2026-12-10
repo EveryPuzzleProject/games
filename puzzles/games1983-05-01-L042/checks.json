@@ -1,17 +1,17 @@
 {
  "format": "checks/1",
  "tool": "blitz 0.1.0",
- "version": "checks/4",
- "made": "2026-12-08T04:43:29Z",
+ "version": "checks/5",
+ "made": "2026-12-10T15:37:10Z",
  "inputs": {
-  "readings/1.xd": "sha256:ecafae43c7d7c56341104389783f1ad0d587d4e8a8638b90472f24b2d4f919a2",
-  "readings/2.xd": "sha256:82a7f1548609b5086fa63ab0794c187dcdcc852e339e5d7cc79bd8701803bc56",
-  "compare.json": "sha256:ef457c2140eea0958817eda3842e9305a87a847fc1eac0eb9230fb69ec78d9a7",
+  "readings/3.xd": "sha256:0cb506296b187f2d4042a22da38ef5d8c8ee8715e31c20bc561be7309a31c25d",
+  "readings/4.xd": "sha256:d746426af561f0403bf2959aae07954bc6230dbb0e95cab06ca5217052d7097a",
+  "compare.json": "sha256:4640f5e768282ed06428754569f6ce7f8ea4b68fd77e9b59aef8ab8be43e91ee",
   "calls.jsonl": "sha256:24b92ff0d91565b30abf4e57040064439e32935eb51d654acb6847af6338ce7a",
   "puzzle.json#pages": "sha256:6482e8ecb046f0fffe7b45233bf92fc2289ae16be84357b6cef023449065a403"
  },
- "of": "the merge of readings 1 and 2 with the calls",
- "passed": 5,
+ "of": "the merge of readings 3 and 4 with the calls (1 differences unsettled: reading 3's value stands in)",
+ "passed": 6,
  "failed": 3,
  "skipped": 1,
  "checks": [
@@ -19,6 +19,11 @@
    "code": "grid-rectangular",
    "ok": true,
    "says": "21x21"
+  },
+  {
+   "code": "special",
+   "ok": true,
+   "says": "90 shaded square(s), lower case"
   },
   {
    "code": "squares-letters",
@@ -53,7 +58,7 @@
   {
    "code": "answers-fit",
    "ok": false,
-   "says": "reading 1: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36; reading 2: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36"
+   "says": "reading 3: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36; reading 4: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36"
   },
   {
    "code": "sets-named",
@@ -62,7 +67,7 @@
   }
  ],
  "readings_fail": {
-  "1": [
+  "3": [
    {
     "code": "labels-match",
     "ok": false,
@@ -79,7 +84,7 @@
     "says": "text twice: “SEE INSTRUCTIONS”"
    }
   ],
-  "2": [
+  "4": [
    {
     "code": "labels-match",
     "ok": false,

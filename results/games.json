@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-10T14:59:51Z",
+ "made": "2026-12-10T15:37:18Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -149,6 +149,40 @@
      "owner_messages": 0.0,
      "dollars": 0.55
     }
+   },
+   "boxes": {
+    "puzzles": 8,
+    "values": {
+     "clues": {
+      "tight": 1515,
+      "loose": 22,
+      "page": 1
+     },
+     "headers": {
+      "tight": 25,
+      "loose": 1,
+      "page": 0
+     }
+    },
+    "tight": 1540,
+    "of": 1564,
+    "share": 0.9847,
+    "squares": {
+     "grid": {
+      "tight": 8
+     },
+     "solution": {
+      "tight": 7,
+      "loose": 1
+     }
+    },
+    "difficulty": {
+     "tight": 0,
+     "loose": 0,
+     "page": 0,
+     "not traced": 8
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
    },
    "waits": [
     {
@@ -612,16 +646,16 @@
     "located": 0,
     "read": 0,
     "settled": 0,
-    "shipped": 28,
+    "shipped": 29,
     "waiting": 9,
-    "held": 11,
+    "held": 10,
     "out": 0
    },
    "shipped_by_grade": {
-    "clean": 28
+    "clean": 29
    },
    "held_by_reason": {
-    "shape": 9
+    "shape": 8
    },
    "reopened": [],
    "accuracy": {
@@ -632,12 +666,12 @@
    },
    "cost": {
     "model": {
-     "tokens": 10765097,
-     "seconds": 14955.0,
-     "readings": 92,
-     "adjudicator_tokens": 798025,
-     "dollars": 14.53,
-     "hours": 4.15,
+     "tokens": 11506607,
+     "seconds": 15897.8,
+     "readings": 98,
+     "adjudicator_tokens": 798100,
+     "dollars": 15.53,
+     "hours": 4.42,
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication"
     },
     "harvest_map": {
@@ -709,17 +743,53 @@
      ],
      "from": "batches/games-1983.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
-    "tokens": 63856212,
-    "hours": 5.93,
+    "tokens": 64597722,
+    "hours": 6.19,
     "owner_messages": 2,
-    "dollars": 31.26,
+    "dollars": 32.27,
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 2280579.0,
+     "tokens": 2227508.0,
      "hours": 0.21,
      "owner_messages": 0.07,
-     "dollars": 1.12
+     "dollars": 1.11
     }
+   },
+   "boxes": {
+    "puzzles": 46,
+    "values": {
+     "clues": {
+      "tight": 6450,
+      "loose": 178,
+      "page": 4
+     },
+     "headers": {
+      "tight": 156,
+      "loose": 21,
+      "page": 2
+     }
+    },
+    "tight": 6606,
+    "of": 6811,
+    "share": 0.9699,
+    "squares": {
+     "grid": {
+      "tight": 45,
+      "loose": 1
+     },
+     "solution": {
+      "tight": 34,
+      "loose": 9,
+      "none": 3
+     }
+    },
+    "difficulty": {
+     "tight": 16,
+     "loose": 15,
+     "page": 0,
+     "not traced": 15
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
    },
    "waits": [
     {
@@ -979,7 +1049,7 @@
      "pid": "games1983-05-01-L042",
      "title": "Winding Down",
      "value": "",
-     "why": "held: shape: reading 1: puzzle has two shaded bands (themed, winding from 12- and 19-Across) that xd cannot mark; band segments outside 12A/19A are unclued slots; see notes; reading 2: two shaded bands winding through the grid (from 12- and 19-Across) are part of the puzzle; their across/down runs (e.g. RBOCGNIK, HONSK, VIPER) are unnumbered and unclued, so standard xd numbering does not match the printed numbers",
+     "why": "held: shape: reading 3: two winding shaded bands (from 12- and 19-Across) run through the grid as theme words with no numbers of their own; only their first across runs (PYTH, BOACONST) are clued, and all-shaded runs elsewhere are unnumbered, so standard numbering does not give the printed numbers; reading 4: the two shaded bands wind through the grid; their across/down runs (e.g. HONSK, TRICT, RBOCGNIK, CSROT, COPPER, PSCOTT, RHEADS, VSHTU, RSABMAMK, RSADDERS, LERS) have no printed number or clue, so standard numbering does not give the printed numbers",
      "link": "/review/puzzle/?p=games1983-05-01-L042",
      "thumb": {
       "scan": "Games-Magazine-May-1983-images",
@@ -1207,7 +1277,7 @@
      "pid": "games1983-09-01-L052",
      "title": "Quiet, Please!",
      "value": "",
-     "why": "held: shape: reading 1: 47 shaded squares carry small key letters A-K that send their answer letters to a boxed fact below the grid (crossfact); the xd grid cannot hold the shading, the key letters, or the fact boxes; listed in notes.md; reading 2: 47 shaded squares carry printed key letters A-K (Crossfact transfer squares) and a fill-in answer box block below the grid; the xd cannot hold them (listed in notes.md)",
+     "why": "held: shape: reading 3: each shaded square also carries a small printed key letter (A-K) linking it to answer boxes below the grid (crossfact quote); the format cannot hold those letters or the quote boxes; reading 4: each shaded square also carries a printed key letter A-K (upper right corner) mapping it to boxes of a hidden-fact message below the grid; xd cannot hold those labels or the message boxes",
      "link": "/review/puzzle/?p=games1983-09-01-L052",
      "thumb": {
       "scan": "Games-Magazine-September-1983-images",
@@ -1341,25 +1411,6 @@
       "from": "grid page, the grid finder (layout stage, record sha256:056667d8d0db): its quad's bounding box, grid s0-L055-g1 11x6"
      },
      "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
-    },
-    {
-     "pid": "games1983-12-01-L058",
-     "title": "Circles in the Squares",
-     "value": "",
-     "why": "held: shape: reading 1: circled (shaded) squares carry the quotation; xd cannot mark them; reading 2: 77 circled squares (shaded in the key) spell the rest of the quotation; xd grid cannot mark circles; listed in notes.md",
-     "link": "/review/puzzle/?p=games1983-12-01-L058",
-     "thumb": {
-      "scan": "Games-Magazine-December-1983-images",
-      "leaf": 58,
-      "area": [
-       290,
-       1214,
-       4385,
-       5327
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:f1042ee9fa9a): its quad's bounding box, grid s0-L058-g1 25x25"
-     },
-     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
     }
    ],
    "rows": [
@@ -2216,17 +2267,17 @@
       "shape"
      ],
      "held_why": [
-      "shape: reading 1: puzzle has two shaded bands (themed, winding from 12- and 19-Across) that xd cannot mark; band segments outside 12A/19A are unclued slots; see notes; reading 2: two shaded bands winding through the grid (from 12- and 19-Across) are part of the puzzle; their across/down runs (e.g. RBOCGNIK, HONSK, VIPER) are unnumbered and unclued, so standard xd numbering does not match the printed numbers"
+      "shape: reading 3: two winding shaded bands (from 12- and 19-Across) run through the grid as theme words with no numbers of their own; only their first across runs (PYTH, BOACONST) are clued, and all-shaded runs elsewhere are unnumbered, so standard numbering does not give the printed numbers; reading 4: the two shaded bands wind through the grid; their across/down runs (e.g. HONSK, TRICT, RBOCGNIK, CSROT, COPPER, PSCOTT, RHEADS, VSHTU, RSABMAMK, RSADDERS, LERS) have no printed number or clue, so standard numbering does not give the printed numbers"
      ],
      "out": null,
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
      "model": {
-      "readings": 2,
-      "tokens": 296612,
-      "seconds": 538.0,
-      "adjudicator_tokens": 72624
+      "readings": 4,
+      "tokens": 457162,
+      "seconds": 916.8,
+      "adjudicator_tokens": 0
      },
      "audit": {
       "values": 0,
@@ -2935,16 +2986,16 @@
       "shape"
      ],
      "held_why": [
-      "shape: reading 1: 47 shaded squares carry small key letters A-K that send their answer letters to a boxed fact below the grid (crossfact); the xd grid cannot hold the shading, the key letters, or the fact boxes; listed in notes.md; reading 2: 47 shaded squares carry printed key letters A-K (Crossfact transfer squares) and a fill-in answer box block below the grid; the xd cannot hold them (listed in notes.md)"
+      "shape: reading 3: each shaded square also carries a small printed key letter (A-K) linking it to answer boxes below the grid (crossfact quote); the format cannot hold those letters or the quote boxes; reading 4: each shaded square also carries a printed key letter A-K (upper right corner) mapping it to boxes of a hidden-fact message below the grid; xd cannot hold those labels or the message boxes"
      ],
      "out": null,
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
      "model": {
-      "readings": 2,
-      "tokens": 230972,
-      "seconds": 392.0,
+      "readings": 4,
+      "tokens": 474149,
+      "seconds": 648.9,
       "adjudicator_tokens": 0
      },
      "audit": {
@@ -3435,25 +3486,21 @@
      "pid": "games1983-12-01-L058",
      "issue": "1983-12-01",
      "title": "Circles in the Squares",
-     "state": "held",
-     "grade": null,
-     "xdid": "",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1983-12-01d",
      "shipped_before": false,
-     "held": [
-      "shape"
-     ],
-     "held_why": [
-      "shape: reading 1: circled (shaded) squares carry the quotation; xd cannot mark them; reading 2: 77 circled squares (shaded in the key) spell the rest of the quotation; xd grid cannot mark circles; listed in notes.md"
-     ],
+     "held": [],
+     "held_why": [],
      "out": null,
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
      "model": {
-      "readings": 2,
-      "tokens": 234656,
-      "seconds": 408.0,
-      "adjudicator_tokens": 0
+      "readings": 4,
+      "tokens": 572439,
+      "seconds": 715.1,
+      "adjudicator_tokens": 72699
      },
      "audit": {
       "values": 0,
@@ -3472,7 +3519,7 @@
      }
     }
    ],
-   "line": "53 puzzles: 28 shipped (28 clean), 9 waiting, 11 held, $1.12 and 2,280,579 tokens per shipped puzzle",
+   "line": "53 puzzles: 29 shipped (29 clean), 9 waiting, 10 held, $1.11 and 2,227,508 tokens per shipped puzzle",
    "repeats_out": [],
    "audit": {
     "task": {
@@ -6309,7 +6356,7 @@
    "editions": {
     "published": null,
     "rows": {
-     "held": 28
+     "held": 29
     },
     "shipped_in": [
      "games-1983"
@@ -6338,12 +6385,12 @@
    "batch": "games-1983",
    "began": "2026-12-08",
    "puzzles": 53,
-   "shipped": 28,
+   "shipped": 29,
    "waiting": 9,
-   "held": 11,
-   "tokens": 63856212,
-   "dollars": 31.26,
-   "dollars_per_shipped": 1.12,
+   "held": 10,
+   "tokens": 64597722,
+   "dollars": 32.27,
+   "dollars_per_shipped": 1.11,
    "owner_messages": 2,
    "accuracy": "1 wrong of 726 values audited"
   }
@@ -6355,16 +6402,16 @@
    "located": 74,
    "read": 0,
    "settled": 0,
-   "shipped": 35,
+   "shipped": 36,
    "waiting": 10,
-   "held": 18,
+   "held": 17,
    "out": 285
   },
   "shipped_by_grade": {
-   "clean": 35
+   "clean": 36
   },
   "held_by_reason": {
-   "shape": 9
+   "shape": 8
   },
   "reopened": [],
   "accuracy": {
@@ -6373,13 +6420,13 @@
    "puzzles": 28,
    "says": "1 wrong of 726 values audited"
   },
-  "line": "437 puzzles: 35 shipped (35 clean), 10 waiting, 18 held, $1.22 and 906,837 tokens per shipped puzzle",
+  "line": "437 puzzles: 36 shipped (36 clean), 10 waiting, 17 held, $1.22 and 902,245 tokens per shipped puzzle",
   "cost": {
-   "tokens": 31739293,
-   "hours": 9.06,
-   "dollars": 42.85,
+   "tokens": 32480803,
+   "hours": 9.32,
+   "dollars": 43.85,
    "per_shipped": {
-    "tokens": 906837.0,
+    "tokens": 902245.0,
     "hours": 0.26,
     "owner_messages": 0.0,
     "dollars": 1.22

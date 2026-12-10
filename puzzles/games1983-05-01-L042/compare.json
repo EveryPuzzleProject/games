@@ -1,24 +1,26 @@
 {
  "format": "compare/1",
  "tool": "blitz 0.1.0",
- "made": "2026-12-08T04:30:30Z",
+ "made": "2026-12-10T15:37:06Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
   "readings/1.xd": "sha256:ecafae43c7d7c56341104389783f1ad0d587d4e8a8638b90472f24b2d4f919a2",
-  "readings/2.xd": "sha256:82a7f1548609b5086fa63ab0794c187dcdcc852e339e5d7cc79bd8701803bc56"
+  "readings/2.xd": "sha256:82a7f1548609b5086fa63ab0794c187dcdcc852e339e5d7cc79bd8701803bc56",
+  "readings/3.xd": "sha256:0cb506296b187f2d4042a22da38ef5d8c8ee8715e31c20bc561be7309a31c25d",
+  "readings/4.xd": "sha256:d746426af561f0403bf2959aae07954bc6230dbb0e95cab06ca5217052d7097a"
  },
  "counts": {
-  "values": 570,
-  "agreed": 569,
+  "values": 571,
+  "agreed": 570,
   "differ": 1,
   "agreement": 0.9982,
   "by_kind": {
    "header": {
-    "values": 4,
-    "agreed": 4
+    "values": 5,
+    "agreed": 5
    },
    "grid": {
     "values": 1,
@@ -36,32 +38,456 @@
  },
  "differ": [
   {
-   "id": "clue:A57",
+   "id": "clue:D39",
    "kind": "clue",
    "values": {
-    "1": "God; to Roman Catholics",
-    "2": "God, to Roman Catholics"
+    "3": "Miss Piggy's chateau?",
+    "4": "Miss Piggy's chÃ¢teau?"
    },
-   "settled": {
-    "by": "adjudicator",
-    "value": "God, to Roman Catholics",
-    "reading": "2"
-   },
-   "route": {
-    "to": "adjudicate",
-    "why": "tight",
-    "id": "v001",
-    "crop": "sha256:55d42a4233a0e7321ffbe849465bade6c90ba59d87eae27dc16aa410e0d4de9c"
-   }
+   "settled": null
   }
  ],
- "adjudication": {
-  "model": "claude-opus-5-5",
-  "tokens": 72624,
-  "seconds": 39.0,
-  "rules": "adjudicate/1 sha256:57ca95460ca8",
-  "settled": 1,
-  "waits": 0,
-  "unanswered": 0
+ "extra": {
+  "1": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.8389,
+   "agrees with 4": 0.8371,
+   "on the pair's agreed values": {
+    "values": 570,
+    "differs": 92,
+    "differs_by_kind": {
+     "header": 1,
+     "cell": 90,
+     "clue": 1
+    },
+    "first": [
+     {
+      "id": "header:Special",
+      "extra": null,
+      "pair": "shaded"
+     },
+     {
+      "id": "cell:r1c17",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r1c18",
+      "extra": "Y",
+      "pair": "y"
+     },
+     {
+      "id": "cell:r1c19",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r1c20",
+      "extra": "H",
+      "pair": "h"
+     },
+     {
+      "id": "cell:r2c20",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r3c1",
+      "extra": "B",
+      "pair": "b"
+     },
+     {
+      "id": "cell:r3c2",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r3c3",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r3c4",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r3c6",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r3c7",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r3c8",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r3c20",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r4c8",
+      "extra": "R",
+      "pair": "r"
+     },
+     {
+      "id": "cell:r4c20",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r5c8",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r5c13",
+      "extra": "R",
+      "pair": "r"
+     },
+     {
+      "id": "cell:r5c14",
+      "extra": "B",
+      "pair": "b"
+     },
+     {
+      "id": "cell:r5c15",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r5c16",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r5c17",
+      "extra": "G",
+      "pair": "g"
+     },
+     {
+      "id": "cell:r5c18",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r5c19",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r5c20",
+      "extra": "K",
+      "pair": "k"
+     },
+     {
+      "id": "cell:r6c8",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r6c13",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r7c4",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r7c5",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r7c6",
+      "extra": "R",
+      "pair": "r"
+     },
+     {
+      "id": "cell:r7c7",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r7c8",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r7c13",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r8c4",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r8c13",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r9c4",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r9c13",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r10c4",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r10c13",
+      "extra": "P",
+      "pair": "p"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 1,
+    "took 2": 0,
+    "neither": 0
+   }
+  },
+  "2": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.8406,
+   "agrees with 4": 0.8389,
+   "on the pair's agreed values": {
+    "values": 570,
+    "differs": 91,
+    "differs_by_kind": {
+     "header": 1,
+     "cell": 90
+    },
+    "first": [
+     {
+      "id": "header:Special",
+      "extra": null,
+      "pair": "shaded"
+     },
+     {
+      "id": "cell:r1c17",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r1c18",
+      "extra": "Y",
+      "pair": "y"
+     },
+     {
+      "id": "cell:r1c19",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r1c20",
+      "extra": "H",
+      "pair": "h"
+     },
+     {
+      "id": "cell:r2c20",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r3c1",
+      "extra": "B",
+      "pair": "b"
+     },
+     {
+      "id": "cell:r3c2",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r3c3",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r3c4",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r3c6",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r3c7",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r3c8",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r3c20",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r4c8",
+      "extra": "R",
+      "pair": "r"
+     },
+     {
+      "id": "cell:r4c20",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r5c8",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r5c13",
+      "extra": "R",
+      "pair": "r"
+     },
+     {
+      "id": "cell:r5c14",
+      "extra": "B",
+      "pair": "b"
+     },
+     {
+      "id": "cell:r5c15",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r5c16",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r5c17",
+      "extra": "G",
+      "pair": "g"
+     },
+     {
+      "id": "cell:r5c18",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r5c19",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r5c20",
+      "extra": "K",
+      "pair": "k"
+     },
+     {
+      "id": "cell:r6c8",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r6c13",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r7c4",
+      "extra": "C",
+      "pair": "c"
+     },
+     {
+      "id": "cell:r7c5",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r7c6",
+      "extra": "R",
+      "pair": "r"
+     },
+     {
+      "id": "cell:r7c7",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r7c8",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r7c13",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r8c4",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r8c13",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r9c4",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r9c13",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r10c4",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r10c13",
+      "extra": "P",
+      "pair": "p"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 1,
+    "took 2": 0,
+    "neither": 0
+   }
+  }
  }
 }

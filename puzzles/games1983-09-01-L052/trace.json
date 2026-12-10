@@ -3,14 +3,15 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "made": "2026-12-08T04:36:05Z",
+ "request": "trace/3",
+ "made": "2026-12-10T15:35:37Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
-  "readings/1.xd": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
-  "readings/2.xd": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
+  "readings/3.xd": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
+  "readings/4.xd": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
   "puzzle.json#pages": "sha256:d6b7cefdc4640b9f3d631d24b33bc0ac8c07d62f7c7b90507e50446577b375a6"
  },
  "pages": {
@@ -24,7 +25,7 @@
    "page": 0
   },
   "headers": {
-   "tight": 3,
+   "tight": 4,
    "loose": 1,
    "page": 0
   },
@@ -33,7 +34,7 @@
    "solution": "loose"
   }
  },
- "seconds": 1.9,
+ "seconds": 2.02,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -2680,6 +2681,27 @@
    "ocr": "A Crossfact Puzzle",
    "aligned_text": "A Crossfact Puzzle",
    "tightness": "loose"
+  },
+  "header:Difficulty": {
+   "status": "none",
+   "score": 1.0,
+   "boxes": [
+    {
+     "page": "Games-Magazine-September-1983-images/51",
+     "box": [
+      352,
+      294,
+      1824,
+      511
+     ],
+     "scan": "Games-Magazine-September-1983-images",
+     "leaf": 51
+    }
+   ],
+   "ocr": "Quiet, Please! **★",
+   "tightness": "tight",
+   "within": "header:Title",
+   "from": "the Title's box: its OCR line has the marks “**★” after the title"
   },
   "header:Author": {
    "status": "none",

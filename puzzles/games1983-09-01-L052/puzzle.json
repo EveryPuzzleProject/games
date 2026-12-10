@@ -137,14 +137,51 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: 47 shaded squares carry small key letters A-K that send their answer letters to a boxed fact below the grid (crossfact); the xd grid cannot hold the shading, the key letters, or the fact boxes; listed in notes.md; reading 2: 47 shaded squares carry printed key letters A-K (Crossfact transfer squares) and a fill-in answer box block below the grid; the xd cannot hold them (listed in notes.md)",
    "state": "held"
+  },
+  {
+   "at": "2026-12-10T15:35:32Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1"
+  },
+  {
+   "at": "2026-12-10T15:35:33Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-10T15:35:34Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "492 values agreed, 0 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-10T15:35:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 124, loose 0, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T15:35:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:35:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 3: each shaded square also carries a small printed key letter (A-K) linking it to answer boxes below the grid (crossfact quote); the format cannot hold those letters or the quote boxes; reading 4: each shaded square also carries a printed key letter A-K (upper right corner) mapping it to boxes of a hidden-fact message below the grid; xd cannot hold those labels or the message boxes",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/5",
+  "version": "decide/6",
   "decision": "hold",
   "grade": null,
   "held": [
-   "shape: reading 1: 47 shaded squares carry small key letters A-K that send their answer letters to a boxed fact below the grid (crossfact); the xd grid cannot hold the shading, the key letters, or the fact boxes; listed in notes.md; reading 2: 47 shaded squares carry printed key letters A-K (Crossfact transfer squares) and a fill-in answer box block below the grid; the xd cannot hold them (listed in notes.md)"
+   "shape: reading 3: each shaded square also carries a small printed key letter (A-K) linking it to answer boxes below the grid (crossfact quote); the format cannot hold those letters or the quote boxes; reading 4: each shaded square also carries a printed key letter A-K (upper right corner) mapping it to boxes of a hidden-fact message below the grid; xd cannot hold those labels or the message boxes"
   ],
   "waits": [],
   "solved_not_read": [],
@@ -158,54 +195,44 @@
   "unsettled": [],
   "doubts": [
    {
-    "value": "shape",
-    "reading": 1,
-    "where": "shape",
-    "wrote": "shaded squares written as their letters",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "47 shaded squares carry small key letters A-K that send their answer letters to a boxed fact below the grid (crossfact); the xd grid cannot hold the shading, the key letters, or the fact boxes; listed in notes.md"
-   },
-   {
     "value": "header:Feature",
-    "reading": 1,
+    "reading": 3,
     "where": "Feature",
     "wrote": "A Crossfact Puzzle",
     "confidence": "likely",
     "how": "sight",
     "alternative": "(no Feature line)",
-    "why": "printed as a subtitle under the title; may describe the puzzle type rather than a recurring feature"
-   },
-   {
-    "value": "clue:A18",
-    "reading": 1,
-    "where": "A18",
-    "wrote": "Iago's wife",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "lago's wife",
-    "why": "sans-serif capital I looks like lower-case l"
+    "why": "printed as a subtitle under the title; may be a genre label rather than a recurring feature"
    },
    {
     "value": "shape",
-    "reading": 2,
+    "reading": 3,
     "where": "shape",
-    "wrote": "shaded squares as plain letters",
+    "wrote": "shaded squares in lower case",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "47 shaded squares carry printed key letters A-K (Crossfact transfer squares) and a fill-in answer box block below the grid; the xd cannot hold them (listed in notes.md)"
+    "why": "each shaded square also carries a small printed key letter (A-K) linking it to answer boxes below the grid (crossfact quote); the format cannot hold those letters or the quote boxes"
    },
    {
     "value": "header:Feature",
-    "reading": 2,
+    "reading": 4,
     "where": "Feature",
     "wrote": "A Crossfact Puzzle",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "(none: subtitle only)",
-    "why": "printed as a subtitle under the title; may be a description rather than a series name"
+    "alternative": "(omit: it may be a subtitle naming the puzzle type rather than a recurring feature)",
+    "why": "subtitle under the title; unsure it counts as a feature/series name"
+   },
+   {
+    "value": "shape",
+    "reading": 4,
+    "where": "shape",
+    "wrote": "shaded squares written lower case",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "each shaded square also carries a printed key letter A-K (upper right corner) mapping it to boxes of a hidden-fact message below the grid; xd cannot hold those labels or the message boxes"
    }
   ],
   "waits_on": [],
@@ -322,16 +349,21 @@
    "r19c8": 110,
    "r19c15": 111
   },
-  "transcription": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
+  "transcription": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
   "inputs": {
-   "readings/1.xd": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
-   "readings/1.doubts.tsv": "sha256:9e71c97194372834073c1bb428631637d8d431cfc3f2ea0b63e67990f3b6aec4",
-   "readings/2.xd": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
-   "readings/2.doubts.tsv": "sha256:77755cac0f586e1e52e982e670812dcffb9eda7d1a3e0ff5a6caac264edc01f8",
-   "compare.json": "sha256:9f2f901fa824dadbd1040c6a86d8258c0b7d34d188da97526bf6aa86c397f67d",
-   "trace.json": "sha256:96fe1ee38301a416d861015334dc8a3906603ff4ae1831f1ad265a487144508e",
-   "checks.json": "sha256:0d15f8abdcc1b9c11052e3a6bae11ac0d9c2fd93bc690544d1b075ac0ae946a5",
-   "calls.jsonl": null
+   "readings/3.xd": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
+   "readings/3.doubts.tsv": "sha256:1c767c687ad0433abb38fbe47a38acdf3d8142071f0d09ce8608d88ab3daa369",
+   "readings/4.xd": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
+   "readings/4.doubts.tsv": "sha256:d636593ec6b7e6c278151a48a16fb939acda796e1a5054cc1325d8b4b85f3787",
+   "compare.json": "sha256:0a6c8cc06648f2115c2dac60f9daad7767616806156a5a0156c90c75c259f2fb",
+   "trace.json": "sha256:794487348c225a378e2b145fd705fd9f9405088c6da72197dd75c6d02381ed91",
+   "checks.json": "sha256:628176567fa339a221c08b451fa4a5f0269a9bfffb49d015b41a7653c0e9d487",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
- }
+ },
+ "voting": [
+  3,
+  4
+ ]
 }
