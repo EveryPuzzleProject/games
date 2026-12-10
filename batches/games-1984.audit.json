@@ -1,0 +1,1277 @@
+{
+ "format": "audit-sample/2",
+ "batch": "games-1984",
+ "made": "2026-12-10T16:50:40Z",
+ "tool": "blitz 0.1.0",
+ "seed": 1595297494,
+ "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
+ "auditor": "oops6498",
+ "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
+ "asked": {
+  "lines": 150,
+  "grids": 0
+ },
+ "population": {
+  "sha": "sha256:5a1535c42695fde8c2526efafa95bdb8f7e860524d0cdb856d7d124280bc415b",
+  "puzzles": 23,
+  "lines": 2876,
+  "headers": 95,
+  "puzzles_with_grid": 23,
+  "transcriptions": {
+   "games1984-01-01-L034": "sha256:565e6eb05e91d913f3617da2d3ef94abe1a376668fcf0c76b4247b0d1028503e",
+   "games1984-01-01-L046": "sha256:bd92a6b424c33f969769f705986ff307fa8e02aaa857d2aff31e207acbed1c98",
+   "games1984-02-01-L034": "sha256:fc492b2691b15098287fc8d063d649e8670e79e11c00ddd82851ac37dd831b91",
+   "games1984-02-01-L046": "sha256:feefc68edd18625618ff5576e5ca1f0e8b9b78b3040a75605a307f88e9733fb4",
+   "games1984-03-01-L034": "sha256:103d2e8ded63490772f8a8d74f159c948d53f409b11a99e668146e00f26ad3e9",
+   "games1984-03-01-L038": "sha256:514e07951b2d2e44b48d67a2391152ab3357853a6f16e64d6b3d824a867173b2",
+   "games1984-04-01-L032": "sha256:f29657ae10685e74932c80a5817a7278eda9013814ea6ffc215a556138f81aba",
+   "games1984-04-01-L036": "sha256:ac3cb3f1d57fb3f7fe0406b5946ef758dfe2bc0fc1e658005edb4f00a7e87651",
+   "games1984-04-01-L052": "sha256:e9278c15005bc64aa9c08ede35022fecb49078df80d9c19009a20f70ad5ef0ca",
+   "games1984-05-01-L030": "sha256:c0c7f772f30fa656d8b371423976906101da75c6c410e4169cbc2d3314b53a86",
+   "games1984-05-01-L034": "sha256:c9c7373e9460a2012b1e4d077ceb7a2ed53dabc41ffb8def14dfa7798f85db68",
+   "games1984-06-01-L030": "sha256:59e5a40c9796f65645326c68a4f901e9ee9136934b8346023a74904294d7d829",
+   "games1984-06-01-L046": "sha256:1fc7c21fa2f380f969de1bbe4f0bfbee8e8acb52a6afd229756073f8305e8d68",
+   "games1984-07-01-L040": "sha256:c792b642703574cd5325b8c7ce47a108fbe36faf38ed305827afc8e8c740e7f5",
+   "games1984-08-01-L030": "sha256:1e0e5e7d21a6046d0a14b9bf7c0558e77a4a01771590a14b195883efc32a5fdd",
+   "games1984-08-01-L034": "sha256:5dbd9727a48c87c81183e63d7db354aa99c5f240cedcea8e533998c8af468cd9",
+   "games1984-09-01-L034": "sha256:53f461f0b10577b47661deb7281181fbcc4cec758f71ebb9b78b844f9472a202",
+   "games1984-09-01-L046": "sha256:4b3feb2b9ea463e8303a292522f39eb7c3a0e9fa21ae1b2c8ef88f81c89f1b64",
+   "games1984-10-01-L030": "sha256:e92d2af9f6ba99b8046cd91ccce6d4edbf505e34d896d38111734bbfe1ceaf81",
+   "games1984-10-01-L036": "sha256:1370840c6a9bfc57d1c5a1e3ce2a7647336c78abae8e193c7432830fe82272f3",
+   "games1984-11-01-L026-s1": "sha256:e38e480b608f82150e27ddf5c69a26dae8c6f382042c058dbe7a70268f76c14f",
+   "games1984-11-01-L050-s1": "sha256:2ed0a46f90c69b2c2fc9d16875d0b8d58a70bbaaa2f8bc67a04618da72f2ebba",
+   "games1984-12-01-L034": "sha256:d9cf75724539fa1935e710802941fedfcee17ea5f7fcb3108f39be9c461f2e75"
+  }
+ },
+ "drawn": {
+  "lines": 150,
+  "headers": 91,
+  "items": 241,
+  "grids": 0,
+  "adjudicated_lines": 2
+ },
+ "replaces": {
+  "seed": 3549497975,
+  "made": "2026-12-10T16:45:11Z",
+  "format": "audit-sample/2",
+  "sha256": "sha256:786e0e7baa1eaad6f46cd002b25b1d1b4bd55fb99db8a6bd08284dd5ec99b8ab",
+  "why": "before any mark: games1984-03-01-L048 left the shipped set (a reader's whole-word deletion now waits for a person, blitz decide fix)"
+ },
+ "lines": [
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:A1",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:A17",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:A33",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:A46",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:D21",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:D26",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "clue:D43",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "clue:A24",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "clue:A66",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "clue:D5",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "clue:D33",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "clue:D8",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "clue:D9",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "clue:D26",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A11",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A23",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A25",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A29",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A32",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A53",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A53^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A57^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A59^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A87",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A98",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A112^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A120^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A161",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:A165^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D14",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D43^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D47",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D51",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D59^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D65",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D67^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D101",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D105",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D105^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "clue:D122",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "clue:A21",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "clue:A58",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "clue:D4",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "clue:A52",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "clue:D9",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "clue:D31",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "clue:D35",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "clue:A9",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "clue:A22",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "clue:A66",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "clue:D18",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "clue:D31",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "clue:D33",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "clue:A25",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "clue:A52",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "clue:A85",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "clue:D14",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "clue:D35",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "clue:D67",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A11",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A24",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A25",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A40^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A48",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A48^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A68",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A86",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A87",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A100^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A110",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:A142",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D1^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D23",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D56^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D69",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D73^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D101^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D111^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "clue:D140^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "clue:A19",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "clue:A58",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "clue:D38",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:A14",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:A41",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:D3",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:D6",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:D21",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:D42",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:D45",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "clue:D59",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "clue:A21",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "clue:D3",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "clue:D9",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "clue:A18",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "clue:A67",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "clue:D8",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "clue:D10",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "clue:D27",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "clue:A26",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "clue:A102",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "clue:D123",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "clue:A69",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "clue:D1",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "clue:D53",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "clue:A20",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "clue:A57",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "clue:D24",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "clue:D27",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "clue:D30",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "clue:D45",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L034",
+   "value": "clue:A65",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A31^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A33^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A39",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A42^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A122",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A131^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A153^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A158",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:A160^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D14",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D15",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D36",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D64",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D74",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D99^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D100",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D123",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "clue:D142^Easy",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "clue:A29",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "clue:A33",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "clue:A66",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "clue:A109",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "clue:D2",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "clue:D74",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "clue:A15",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "clue:A44",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "clue:D31",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "clue:D41",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:A72",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:D1",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:D16",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:D24",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:D66",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:D82",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "clue:D83",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "clue:A42",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "clue:D10",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "clue:D11",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "clue:D34",
+   "adjudicated": false
+  }
+ ],
+ "headers": [
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-01-01-L046",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "header:Feature",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-02-01-L046",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "header:Author",
+   "adjudicated": true
+  },
+  {
+   "pid": "games1984-03-01-L038",
+   "value": "header:Byline",
+   "adjudicated": true
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L032",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L036",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "header:Feature",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-04-01-L052",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L030",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-05-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L030",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-06-01-L046",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-07-01-L040",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L030",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-08-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "header:Feature",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-09-01-L046",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-10-01-L036",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L026-s1",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-11-01-L050-s1",
+   "value": "header:Byline",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "header:Title",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "header:Difficulty",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "header:Author",
+   "adjudicated": false
+  },
+  {
+   "pid": "games1984-12-01-L034",
+   "value": "header:Byline",
+   "adjudicated": false
+  }
+ ],
+ "grids": [],
+ "names": [
+  {
+   "name": "alex",
+   "source": "the owner, via the PM session's task (2026-12-10): auditor oops6498, alias alex",
+   "at": "2026-12-10T16:50:49Z"
+  }
+ ]
+}

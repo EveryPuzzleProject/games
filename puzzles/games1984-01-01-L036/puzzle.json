@@ -1,0 +1,280 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1984-01-01-L036",
+ "publication": "games",
+ "issue": "1984-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Musical Play",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-January-1984-images",
+   "scan": "Games-Magazine-January-1984-images",
+   "leaf": 36,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    2498,
+    672,
+    4645,
+    2827
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:6ebc4b19c9e8): its quad's bounding box, grid s0-L036-g1 15x15",
+   "grid": "s0-L036-g1",
+   "twins": [
+    "s1-L034-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1984-images",
+   "scan": "Games-Magazine-January-1984-images",
+   "leaf": 36,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    382,
+    352,
+    4538,
+    6067
+   ],
+   "area_from": "OCR text blocks b1, b4, b7, b3 of s0-L036 (issue-pages/2)",
+   "blocks": [
+    "b1",
+    "b4",
+    "b7",
+    "b3"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1984-images",
+   "scan": "Games-Magazine-January-1984-images",
+   "leaf": 80,
+   "role": "solution",
+   "area": [
+    327,
+    3070,
+    1628,
+    4380
+   ],
+   "area_from": "the grid finder (s0-L080-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:ccc650bec29664b28e7579c0e4fa64bb5a21f4b87d4babe5d18914f39af9ad5d",
+  "map_json": "sha256:5384e7fa23e32263e1f8934145bd0fb0bb358b0bf73e5a588753d453753d9daa",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 71",
+   "page": "s0-L080",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1984-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T16:22:06Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T16:22:49Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1984-images leaf 80"
+  },
+  {
+   "at": "2026-12-10T16:30:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T16:30:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T16:30:11Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T16:30:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 75, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:30:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T16:30:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A16: reading 1 proposes 'players?.' be corrected to 'players?:' (a period, other: ':'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A16",
+    "printed": "players?.",
+    "meant": "players?:",
+    "by": "reading 1",
+    "why": "misprint? \"?.\" where the other clues print \"?:\"",
+    "class": "a period, other: ':'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "How-to book for horn players?. 4 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "How-to book for horn players?: 4 wds.",
+    "why": "misprint? \"?.\" where the other clues print \"?:\""
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "How-to book for horn players?. 4 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "How-to book for horn players?: 4 wds.",
+    "why": "misprint? printed \"?.\" where other clues use \"?:\""
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A16",
+    "why": "reading 1 proposes 'players?.' be corrected to 'players?:' (a period, other: ':'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r2c1": 11,
+   "r2c6": 12,
+   "r2c13": 13,
+   "r2c14": 14,
+   "r2c15": 15,
+   "r3c1": 16,
+   "r3c5": 17,
+   "r3c13": 18,
+   "r4c1": 19,
+   "r4c7": 20,
+   "r4c12": 21,
+   "r5c4": 22,
+   "r5c6": 23,
+   "r5c11": 24,
+   "r6c1": 25,
+   "r6c2": 26,
+   "r6c3": 27,
+   "r6c5": 28,
+   "r6c9": 29,
+   "r6c10": 30,
+   "r7c1": 31,
+   "r7c4": 32,
+   "r7c6": 33,
+   "r7c8": 34,
+   "r7c10": 35,
+   "r7c14": 36,
+   "r7c15": 37,
+   "r8c1": 38,
+   "r8c5": 39,
+   "r8c9": 40,
+   "r9c1": 41,
+   "r9c8": 42,
+   "r9c12": 43,
+   "r10c3": 44,
+   "r10c7": 45,
+   "r10c9": 46,
+   "r10c11": 47,
+   "r10c13": 48,
+   "r11c1": 49,
+   "r11c2": 50,
+   "r11c7": 51,
+   "r11c8": 52,
+   "r11c12": 53,
+   "r12c1": 54,
+   "r12c6": 55,
+   "r12c11": 56,
+   "r12c13": 57,
+   "r12c14": 58,
+   "r12c15": 59,
+   "r13c1": 60,
+   "r13c5": 61,
+   "r13c10": 62,
+   "r14c1": 63,
+   "r14c5": 64,
+   "r14c12": 65,
+   "r15c5": 66,
+   "r15c12": 67
+  },
+  "transcription": "sha256:646878308cd9dbffab7cc630deb86bfd6720ac5f803b641777ec3628ac57f83f",
+  "inputs": {
+   "readings/1.xd": "sha256:646878308cd9dbffab7cc630deb86bfd6720ac5f803b641777ec3628ac57f83f",
+   "readings/1.doubts.tsv": "sha256:1b9cfb27331bd6f1c1b71673aef3fa98bf86554bf25cf09d4f945ed672fcf4dc",
+   "readings/2.xd": "sha256:646878308cd9dbffab7cc630deb86bfd6720ac5f803b641777ec3628ac57f83f",
+   "readings/2.doubts.tsv": "sha256:728ecdccf2ead4b565f4532a78152d46b38b69b42b7d2804d5136565d26b0296",
+   "compare.json": "sha256:29db60c70b7b7ed62660d203867d5c6b32906efba0252d3c4f5c8e10de80397f",
+   "trace.json": "sha256:fe0181fc7fa345ff7e1a955623725b7e12e157bb6d095956f4e0085966dfddcf",
+   "checks.json": "sha256:6a0e8fb43967338637c2ea703299313fd3fe2a3c63e766a2baeb3e32d55374a4",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

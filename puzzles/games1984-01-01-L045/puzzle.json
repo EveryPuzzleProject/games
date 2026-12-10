@@ -1,0 +1,347 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1984-01-01-L045",
+ "publication": "games",
+ "issue": "1984-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Figure This!",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-January-1984-images",
+   "scan": "Games-Magazine-January-1984-images",
+   "leaf": 45,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1795,
+    2805,
+    4538,
+    5565
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:bd86ccbbe736): its quad's bounding box, grid s0-L045-g1 15x15",
+   "grid": "s0-L045-g1",
+   "twins": [
+    "s1-L047-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1984-images",
+   "scan": "Games-Magazine-January-1984-images",
+   "leaf": 45,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    360,
+    346,
+    4560,
+    6083
+   ],
+   "area_from": "OCR text blocks b1, b7, b8, b10 of s0-L045 (issue-pages/2)",
+   "blocks": [
+    "b1",
+    "b7",
+    "b8",
+    "b10"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1984-images",
+   "scan": "Games-Magazine-January-1984-images",
+   "leaf": 77,
+   "role": "solution",
+   "area": [
+    496,
+    3171,
+    1767,
+    4459
+   ],
+   "area_from": "the grid finder (s0-L077-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:ccc650bec29664b28e7579c0e4fa64bb5a21f4b87d4babe5d18914f39af9ad5d",
+  "map_json": "sha256:5384e7fa23e32263e1f8934145bd0fb0bb358b0bf73e5a588753d453753d9daa",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 68",
+   "page": "s0-L077",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1984-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-10T16:22:06Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T16:22:49Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1984-images leaf 77"
+  },
+  {
+   "at": "2026-12-10T16:30:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T16:30:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T16:30:18Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "294 values agreed, 5 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T16:30:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 64, loose 0, page only 4; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:30:22Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T16:30:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: these four numbers are printed in the clue lists with no clue text (the number itself is the clue: FOURXFOUR, EIGHTXSIX, TWOXTWO, SIXXSIX); the file has no way to hold a number-only clue",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: these four numbers are printed in the clue lists with no clue text (the number itself is the clue: FOURXFOUR, EIGHTXSIX, TWOXTWO, SIXXSIX); the file has no way to hold a number-only clue"
+  ],
+  "waits": [
+   "header:Feature: the readings differ (not adjudicated)",
+   "clue:A16: the readings differ (not adjudicated)",
+   "clue:A48: the readings differ (not adjudicated)",
+   "clue:D4: the readings differ (not adjudicated)",
+   "clue:D36: the readings differ (not adjudicated)",
+   "check labels-match: 64 clues for 68 slots; no clue for A16, A48, D4, D36",
+   "check answers-fit: reading 2: answer not the slot's: ; no answer: A16, A48, D4, D36"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Feature",
+   "clue:A16",
+   "clue:A48",
+   "clue:D4",
+   "clue:D36"
+  ],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Figure This!",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Feature: Figure This!",
+    "why": "printed as the puzzle heading; could be a recurring feature name rather than a title"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(no lines for A16, A48, D4, D36)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "lines with empty clue text",
+    "why": "these four numbers are printed in the clue lists with no clue text (the number itself is the clue: FOURXFOUR, EIGHTXSIX, TWOXTWO, SIXXSIX); the file has no way to hold a number-only clue"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "U.S. Crossword Open",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "(no Feature line)",
+    "why": "puzzle sits inside the U.S. Crossword Open article (diagonal banner), not under its own series name"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "(empty clue text)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "number printed with no clue text; intro mentions 'missing' definitions as a hurdle, so blank looks intentional"
+   },
+   {
+    "value": "clue:A48",
+    "reading": 2,
+    "where": "A48",
+    "wrote": "(empty clue text)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "number printed with no clue text (intentional missing definition?)"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "(empty clue text)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "number printed with no clue text (intentional missing definition?)"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 2,
+    "where": "D36",
+    "wrote": "(empty clue text)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "number printed with no clue text (intentional missing definition?)"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 2,
+    "where": "D35",
+    "wrote": "\"___ is endless\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"'___' is endless\"",
+    "why": "a small dot/tick prints above the blank; read as a speck, not an apostrophe"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A48",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D36",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r2c1": 12,
+   "r2c7": 13,
+   "r2c14": 14,
+   "r3c1": 15,
+   "r3c7": 16,
+   "r3c15": 17,
+   "r4c1": 18,
+   "r4c7": 19,
+   "r4c13": 20,
+   "r5c1": 21,
+   "r5c6": 22,
+   "r5c12": 23,
+   "r6c1": 24,
+   "r6c5": 25,
+   "r6c12": 26,
+   "r7c2": 27,
+   "r7c10": 28,
+   "r7c11": 29,
+   "r8c5": 30,
+   "r8c9": 31,
+   "r9c2": 32,
+   "r9c3": 33,
+   "r9c4": 34,
+   "r9c8": 35,
+   "r9c12": 36,
+   "r9c13": 37,
+   "r9c14": 38,
+   "r10c1": 39,
+   "r10c7": 40,
+   "r10c15": 41,
+   "r11c1": 42,
+   "r11c6": 43,
+   "r11c12": 44,
+   "r12c1": 45,
+   "r12c6": 46,
+   "r12c11": 47,
+   "r13c1": 48,
+   "r13c4": 49,
+   "r13c5": 50,
+   "r13c11": 51,
+   "r14c2": 52,
+   "r14c11": 53,
+   "r15c3": 54,
+   "r15c11": 55
+  },
+  "transcription": "sha256:de1ba12c5cf5da08f832285d6b02f3e91e24add736f7cf9d7c65ef1a4ee397b9",
+  "inputs": {
+   "readings/1.xd": "sha256:de1ba12c5cf5da08f832285d6b02f3e91e24add736f7cf9d7c65ef1a4ee397b9",
+   "readings/1.doubts.tsv": "sha256:05f53199039806b944126d119c81cb1b08f2fa78b4bc07ebe5e47dc7d01ef2e3",
+   "readings/2.xd": "sha256:f51d0d3c06276b740ff5eb68fcd248a2ecb7d9b64cba4765cd46e30dde3a1f61",
+   "readings/2.doubts.tsv": "sha256:68a61e9398394a0b577a403d8d43c4a284141b289a80ad039964d60f70785f73",
+   "compare.json": "sha256:e01bd623f3b09e30776f68d818e4aae7035e95825c78f2f14ecd7792da689d1a",
+   "trace.json": "sha256:8dab4b5c577a355f1a721cf7472af943e842709f4400d022d4d6b50dce3ce307",
+   "checks.json": "sha256:8a2d11fe1de3133294d0062dc19957b0a8036eee775aef7677931e30b2efd6ee",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

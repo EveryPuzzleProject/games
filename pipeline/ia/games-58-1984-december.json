@@ -1,4 +1,44 @@
 {
+ "ia:games-58-1984-december/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:29+00:00",
+   "output": "sha256:690bd6d4c57cd10096426c0ddb6bcfbef437640c3ed4bed2fa8f28ad1566cd0b",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:690bd6d4c57cd10096426c0ddb6bcfbef437640c3ed4bed2fa8f28ad1566cd0b"
+   },
+   "made": "2026-12-10T16:12:29+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:690bd6d4c57cd10096426c0ddb6bcfbef437640c3ed4bed2fa8f28ad1566cd0b"
+   },
+   "made": "2026-12-10T16:12:29+00:00",
+   "output": "sha256:7a01362670c1517591db8af4a32654d69ae7d0b3e3564ebc89ea5532d6210bca",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:games-58-1984-december/0001": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -24,6 +64,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2f4147b574142061c789be6f8988e4f6c788f3ac857942099a699ab7c9d666f9"
+   },
+   "made": "2026-12-10T16:12:30+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2f4147b574142061c789be6f8988e4f6c788f3ac857942099a699ab7c9d666f9"
+   },
+   "made": "2026-12-10T16:12:30+00:00",
+   "output": "sha256:7f273b5975a7d261de9c0f0fe3eced5dcb730ead16b23fcfc8901a4316d0bee7",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0002": {
@@ -51,6 +118,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fd7b6333d127b7686632332493011afbbb6d0a4a94d91881df4bdc179482af7d"
+   },
+   "made": "2026-12-10T16:12:30+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fd7b6333d127b7686632332493011afbbb6d0a4a94d91881df4bdc179482af7d"
+   },
+   "made": "2026-12-10T16:12:31+00:00",
+   "output": "sha256:8b84517bba503bffd84817039c7503554a332a780b791da49062af19319e22fb",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0003": {
@@ -78,6 +172,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:95bad282e688d8c0f19e487acab2889a3533d755c11a8d79c12a89f65fcd7528"
+   },
+   "made": "2026-12-10T16:12:31+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:95bad282e688d8c0f19e487acab2889a3533d755c11a8d79c12a89f65fcd7528"
+   },
+   "made": "2026-12-10T16:12:34+00:00",
+   "output": "sha256:ed00c7f665b01e24ad2004cbf2658226d0e823d0cd7d0d9dca0de73ea3e3d79f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0003#key-1e4c73bc73cc": {
@@ -144,6 +265,286 @@
    "version": "keysearch/2"
   }
  },
+ "ia:games-58-1984-december/0004": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:34+00:00",
+   "output": "sha256:7a10b4f95d18e5cd30dbe6fba111216339078dceab007db813fb9077d3e9dfbd",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7a10b4f95d18e5cd30dbe6fba111216339078dceab007db813fb9077d3e9dfbd"
+   },
+   "made": "2026-12-10T16:12:34+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7a10b4f95d18e5cd30dbe6fba111216339078dceab007db813fb9077d3e9dfbd"
+   },
+   "made": "2026-12-10T16:12:34+00:00",
+   "output": "sha256:f74d9697e4d6c9d1bcb9fcd5a917e9c649d7a8c68557bf53a9161862c32b4bdb",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0005": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:34+00:00",
+   "output": "sha256:7b0b42f41e954fdd16aaa9b83beb0851a2c7edf9848d62b31bb17f160dda944b",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7b0b42f41e954fdd16aaa9b83beb0851a2c7edf9848d62b31bb17f160dda944b"
+   },
+   "made": "2026-12-10T16:12:34+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7b0b42f41e954fdd16aaa9b83beb0851a2c7edf9848d62b31bb17f160dda944b"
+   },
+   "made": "2026-12-10T16:12:35+00:00",
+   "output": "sha256:0de2a0908e82936c50c0ac31d93d35a051ba0215449b8d966db161ba6a13b727",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0006": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:35+00:00",
+   "output": "sha256:4822552ada18a71bf9cd2bef5f1e565e66055d59e51001256879c6aeaf70b944",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4822552ada18a71bf9cd2bef5f1e565e66055d59e51001256879c6aeaf70b944"
+   },
+   "made": "2026-12-10T16:12:36+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4822552ada18a71bf9cd2bef5f1e565e66055d59e51001256879c6aeaf70b944"
+   },
+   "made": "2026-12-10T16:12:36+00:00",
+   "output": "sha256:cf05f4548b90e1b4e7aaec93b38ca2720a6559b676582628a5ab9e3f4c50d2e7",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0007": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:36+00:00",
+   "output": "sha256:41a317b925abfcf17b24e6d918019ddc9b63f27989a7a4915acbc50f408fd783",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:41a317b925abfcf17b24e6d918019ddc9b63f27989a7a4915acbc50f408fd783"
+   },
+   "made": "2026-12-10T16:12:37+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:41a317b925abfcf17b24e6d918019ddc9b63f27989a7a4915acbc50f408fd783"
+   },
+   "made": "2026-12-10T16:12:37+00:00",
+   "output": "sha256:fc09d415f57f9c48bd7b9a41441f2e85e7c32489ebd711d72db9577a02336e13",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0008": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:37+00:00",
+   "output": "sha256:d744545b98ada11bccca76384a4e7aae82534df0310c13d9d781e87c40408df1",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d744545b98ada11bccca76384a4e7aae82534df0310c13d9d781e87c40408df1"
+   },
+   "made": "2026-12-10T16:12:37+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d744545b98ada11bccca76384a4e7aae82534df0310c13d9d781e87c40408df1"
+   },
+   "made": "2026-12-10T16:12:39+00:00",
+   "output": "sha256:7dc62b5022b76fff90380aeb887795a17988cbe81308fa53079dbd7688c1d9fb",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0009": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:39+00:00",
+   "output": "sha256:d0ae874ee95e31eba762d1f957fe55dc7f21158b983b13fc10bfc7f153132067",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d0ae874ee95e31eba762d1f957fe55dc7f21158b983b13fc10bfc7f153132067"
+   },
+   "made": "2026-12-10T16:12:39+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d0ae874ee95e31eba762d1f957fe55dc7f21158b983b13fc10bfc7f153132067"
+   },
+   "made": "2026-12-10T16:12:41+00:00",
+   "output": "sha256:30afb292a97f53b029b28234e7ae1f468c7dc288f219af0b249b51b2d2c5889f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0010": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:41+00:00",
+   "output": "sha256:290d3803754d3cd2c653db3f7d09dc74902b6351588bab3366e4a07479e4bcfb",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:290d3803754d3cd2c653db3f7d09dc74902b6351588bab3366e4a07479e4bcfb"
+   },
+   "made": "2026-12-10T16:12:41+00:00",
+   "output": "sha256:596e3160e9a92b4a0bcc0f87abb7381d62402c2d3847fedfb1eadae1bd99b0b9",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:290d3803754d3cd2c653db3f7d09dc74902b6351588bab3366e4a07479e4bcfb"
+   },
+   "made": "2026-12-10T16:12:42+00:00",
+   "output": "sha256:455ba80e0c074fb5c17f7b6a2c0035da2f309bfa1d872fdc2e92f2b76f74b76e",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:games-58-1984-december/0011": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -169,6 +570,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1a3ff1486b2662cd63346ea5d030bb7699924e3f1afac3d19cdfd5006ebcc0f1"
+   },
+   "made": "2026-12-10T16:12:43+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1a3ff1486b2662cd63346ea5d030bb7699924e3f1afac3d19cdfd5006ebcc0f1"
+   },
+   "made": "2026-12-10T16:12:44+00:00",
+   "output": "sha256:a723d368c70e754d2f5c6a7c586940fe9de626ea6a6278529877e4aba2666625",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0012": {
@@ -196,6 +624,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:658f01f420d541faa82838532a98606c96f5f56ca64a2018417a23eb63e3b939"
+   },
+   "made": "2026-12-10T16:12:44+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:658f01f420d541faa82838532a98606c96f5f56ca64a2018417a23eb63e3b939"
+   },
+   "made": "2026-12-10T16:12:45+00:00",
+   "output": "sha256:0d13ffe29ce966071b15eb1f73dabb159936c3150977390fdbb29a1acc4ee7cb",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0013": {
@@ -223,6 +678,153 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e236c4d711364dee0264084712aa4d717adf570d40698948ab052a1a3665f000"
+   },
+   "made": "2026-12-10T16:12:46+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e236c4d711364dee0264084712aa4d717adf570d40698948ab052a1a3665f000"
+   },
+   "made": "2026-12-10T16:12:47+00:00",
+   "output": "sha256:7b5efc9b1d3cbd1c36a3f74ec00a275101527b86538869097f0bf512f01a7f6d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0014": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:47+00:00",
+   "output": "sha256:dc4456e23f5f80e3806d051eabe722a0207568ca01b875468004c0ae1f75fb8b",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dc4456e23f5f80e3806d051eabe722a0207568ca01b875468004c0ae1f75fb8b"
+   },
+   "made": "2026-12-10T16:12:47+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dc4456e23f5f80e3806d051eabe722a0207568ca01b875468004c0ae1f75fb8b"
+   },
+   "made": "2026-12-10T16:12:48+00:00",
+   "output": "sha256:324080da1bb312612e058fb25cbefa2b1923cd2ef982aa0a0a9477cfc1e39712",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0015": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:48+00:00",
+   "output": "sha256:fdb722580c0c33f1e619d6e34fe370664b7c43b22bd2c941ccb2a1e7a6b797c6",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fdb722580c0c33f1e619d6e34fe370664b7c43b22bd2c941ccb2a1e7a6b797c6"
+   },
+   "made": "2026-12-10T16:12:48+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fdb722580c0c33f1e619d6e34fe370664b7c43b22bd2c941ccb2a1e7a6b797c6"
+   },
+   "made": "2026-12-10T16:12:48+00:00",
+   "output": "sha256:38a4044ee991b47eb4c4200d3fc0965053f71b10b3af95d16d038ebcef202c0e",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0016": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:48+00:00",
+   "output": "sha256:bc32850eeee9838537e9daccbb26331adebf6e247c9007c4af6b49aba3823a1c",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:bc32850eeee9838537e9daccbb26331adebf6e247c9007c4af6b49aba3823a1c"
+   },
+   "made": "2026-12-10T16:12:49+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:bc32850eeee9838537e9daccbb26331adebf6e247c9007c4af6b49aba3823a1c"
+   },
+   "made": "2026-12-10T16:12:49+00:00",
+   "output": "sha256:f2f5bd2b635a5c45fd8b47e4558a2051e0d601bc5fcf2d2296d1b968a775a739",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0017": {
@@ -250,6 +852,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:631e421b44741870a51873bdcddc2c62bfece361f4c73c62c2791e62c8a7e06c"
+   },
+   "made": "2026-12-10T16:12:49+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:631e421b44741870a51873bdcddc2c62bfece361f4c73c62c2791e62c8a7e06c"
+   },
+   "made": "2026-12-10T16:12:50+00:00",
+   "output": "sha256:ef39896e3ef57181cd52bcf8bc01b332474adf306f5ebeea6825aa4184ea486d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0018": {
@@ -277,6 +906,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64217d0bf03255d7823ea7f053cc85ba6621e53d163c4d409cc68f860f30d375"
+   },
+   "made": "2026-12-10T16:12:50+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64217d0bf03255d7823ea7f053cc85ba6621e53d163c4d409cc68f860f30d375"
+   },
+   "made": "2026-12-10T16:12:51+00:00",
+   "output": "sha256:2f004049aaf39380975b20cacf318e4b369f6eeca6dd82d1ba8c9ee4faef75dd",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0019": {
@@ -305,6 +961,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a49fd8c112d981253be427ee410b896456d62fea24cb8e7add1cc061ba8ab7ea"
+   },
+   "made": "2026-12-10T16:12:51+00:00",
+   "output": "sha256:690cbf594b4cfec63cec8e66293119de77026062244675016bf5239119232012",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -411,6 +1080,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8f6c43ab63c25f4cee7b9dabaeff4e6aba02599aed12758a4aa625b4f45f080e"
+   },
+   "made": "2026-12-10T16:12:52+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8f6c43ab63c25f4cee7b9dabaeff4e6aba02599aed12758a4aa625b4f45f080e"
+   },
+   "made": "2026-12-10T16:12:52+00:00",
+   "output": "sha256:9dedb048c5a5b579a5d9b5a873f6adb2f9c63cb36ffd145f8ab3e12e9610272f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0021": {
@@ -438,6 +1134,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7407ae954c9f706debdb950a0ef16ffb5493ea857e75f8556d3a1855e76176c0"
+   },
+   "made": "2026-12-10T16:12:53+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7407ae954c9f706debdb950a0ef16ffb5493ea857e75f8556d3a1855e76176c0"
+   },
+   "made": "2026-12-10T16:12:53+00:00",
+   "output": "sha256:f2cbc0ec99b6b2e287006d57a17acb34972862fefc06cb1709f56e25fc6b724d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0022": {
@@ -465,6 +1188,73 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:abf3002ea17b121712056007536f864ed900dc17b9a21d00a0e19fd698479333"
+   },
+   "made": "2026-12-10T16:12:53+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:abf3002ea17b121712056007536f864ed900dc17b9a21d00a0e19fd698479333"
+   },
+   "made": "2026-12-10T16:12:54+00:00",
+   "output": "sha256:26c4405dbfbb5e6b669266fd8ff2ffe76637b0ed9cf32fc1324971d8e08389bd",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0023": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:12:54+00:00",
+   "output": "sha256:0fa2205725a4fe8d10d3dd6542f4a999cc2f719619861597b1053874f0bf8183",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0fa2205725a4fe8d10d3dd6542f4a999cc2f719619861597b1053874f0bf8183"
+   },
+   "made": "2026-12-10T16:12:54+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0fa2205725a4fe8d10d3dd6542f4a999cc2f719619861597b1053874f0bf8183"
+   },
+   "made": "2026-12-10T16:12:55+00:00",
+   "output": "sha256:8775f706b57719e82739021f674fb64a12d80fd05d6f01ac19088608d5497c1d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0024": {
@@ -492,6 +1282,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2303097bb657a93cb0d272ee418ee1ca464ccf84c6b7523efe864401aff133e9"
+   },
+   "made": "2026-12-10T16:12:55+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2303097bb657a93cb0d272ee418ee1ca464ccf84c6b7523efe864401aff133e9"
+   },
+   "made": "2026-12-10T16:12:56+00:00",
+   "output": "sha256:0ea63e013df6b1e8def53e169ed5b582ffaba3e67d1c8e0956e3f8d1914af0fd",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0025": {
@@ -519,6 +1336,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d1b8e62288ac3886d5695c0449d1a49d30a515d9cf47a7238a72ba548339c8fd"
+   },
+   "made": "2026-12-10T16:12:56+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d1b8e62288ac3886d5695c0449d1a49d30a515d9cf47a7238a72ba548339c8fd"
+   },
+   "made": "2026-12-10T16:12:57+00:00",
+   "output": "sha256:641e57d632f1e4816f4d573dd8f9b3588dbec582a4071d70c623bae488b8314c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0026": {
@@ -546,6 +1390,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:06d1da519d718e95a74a8b16f51415fe394e50cd09e868b19696f324b64004d4"
+   },
+   "made": "2026-12-10T16:12:58+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:06d1da519d718e95a74a8b16f51415fe394e50cd09e868b19696f324b64004d4"
+   },
+   "made": "2026-12-10T16:12:59+00:00",
+   "output": "sha256:2d0c79384be9f04d9428bf8827b65577d0ea90dd5d1306a489d0e624bff397c9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0027": {
@@ -573,6 +1444,73 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c775f54c878c4b5d84b04efaab119f9badc1e2e449e9501d7e27278f00217f4a"
+   },
+   "made": "2026-12-10T16:12:59+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c775f54c878c4b5d84b04efaab119f9badc1e2e449e9501d7e27278f00217f4a"
+   },
+   "made": "2026-12-10T16:13:00+00:00",
+   "output": "sha256:5b16a65ff7586f3ca2c298eb38eadaac94ffb3e2a986d040a39eea409ec2c39c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0028": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:00+00:00",
+   "output": "sha256:ae53d9a6c3fa87f4caeb07aaa33bb0ed9a3fbe82e2ed3188d1c2a7b5deef4a39",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ae53d9a6c3fa87f4caeb07aaa33bb0ed9a3fbe82e2ed3188d1c2a7b5deef4a39"
+   },
+   "made": "2026-12-10T16:13:00+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ae53d9a6c3fa87f4caeb07aaa33bb0ed9a3fbe82e2ed3188d1c2a7b5deef4a39"
+   },
+   "made": "2026-12-10T16:13:00+00:00",
+   "output": "sha256:b84f7d432c6f9f2086a6890bd3b6a72b5493b90023aeca5a3b5aac86de9328c6",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0029": {
@@ -600,6 +1538,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:9ec17cd82a609975b0f51a618d78b2a748d345f74aa5970b851c666c89e84af0"
+   },
+   "made": "2026-12-10T16:13:01+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:9ec17cd82a609975b0f51a618d78b2a748d345f74aa5970b851c666c89e84af0"
+   },
+   "made": "2026-12-10T16:13:01+00:00",
+   "output": "sha256:7ba9c12990fd5ad5f513c37368e2a5064f31d6ba4478a354c17b25550814e9b4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0030": {
@@ -627,6 +1592,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:31076a6014a6eb1c0a8f04f7db4f5f04a65f7f60f12d7764865340fd309dda4b"
+   },
+   "made": "2026-12-10T16:13:01+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:31076a6014a6eb1c0a8f04f7db4f5f04a65f7f60f12d7764865340fd309dda4b"
+   },
+   "made": "2026-12-10T16:13:02+00:00",
+   "output": "sha256:9e1ab3f8dce6045019a394d2888bcc3f15969ab2ea55cdf22db1a723d61072ab",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0031": {
@@ -654,6 +1646,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:35016593cd38cd474a6f8fda6c49cd934dc08264cda86f58cc8426312b7f6701"
+   },
+   "made": "2026-12-10T16:13:02+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:35016593cd38cd474a6f8fda6c49cd934dc08264cda86f58cc8426312b7f6701"
+   },
+   "made": "2026-12-10T16:13:03+00:00",
+   "output": "sha256:ab1b2ddd0052a286a7673702ce47fefeace5bdba526a8f3b5527f30d14c671d4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0032": {
@@ -682,6 +1701,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a32d81515f0a0a5be82feda5491b9d94ccb69461cf29c9fc783bb4c6f51d315a"
+   },
+   "made": "2026-12-10T16:13:04+00:00",
+   "output": "sha256:68891659f4f226bdc9ebd681d382db05ef6f3e5edceca3ca4c9ece24ab354d08",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -788,6 +1820,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dcce4004797f957d46e6b0366d0114ea2d6832a0439b98a4e047bb5e686015a4"
+   },
+   "made": "2026-12-10T16:13:04+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dcce4004797f957d46e6b0366d0114ea2d6832a0439b98a4e047bb5e686015a4"
+   },
+   "made": "2026-12-10T16:13:04+00:00",
+   "note": "adopted leaf0033.ocr.json",
+   "output": "sha256:c5200fdf273caa1e1260fd7a95c2a571cdf1954d1251372381e086e9eee300a4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0034": {
@@ -816,6 +1876,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:17a47e759038cb5e04935e11b13ab1cc8cecfdd45ca439e7f284f20856926a3d"
+   },
+   "made": "2026-12-10T16:13:04+00:00",
+   "output": "sha256:7e4461fae675b99f2d0a049186a6e69edf8982263a2d03799c07a3716b5238e4",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -922,6 +1995,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fbb5067e516c280654863d96271cb6d75922e080cd7479400015ab9eebeb9be4"
+   },
+   "made": "2026-12-10T16:13:05+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fbb5067e516c280654863d96271cb6d75922e080cd7479400015ab9eebeb9be4"
+   },
+   "made": "2026-12-10T16:13:05+00:00",
+   "note": "adopted leaf0035.ocr.json",
+   "output": "sha256:64b5af91856a74ea87ccae19a841db194c0feb084fc4cd830e5b1102b8704268",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0036": {
@@ -949,6 +2050,234 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:15eb5183e2ed24e1d66d614686ea15df9cb53518dc24dd325027ac307deffa43"
+   },
+   "made": "2026-12-10T16:13:05+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:15eb5183e2ed24e1d66d614686ea15df9cb53518dc24dd325027ac307deffa43"
+   },
+   "made": "2026-12-10T16:13:05+00:00",
+   "note": "adopted leaf0036.ocr.json",
+   "output": "sha256:54d33a843189f3b82b8394ea5f8a9f7dfe64de9f588c446aea79167560539a74",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0037": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:05+00:00",
+   "output": "sha256:dbb14d47f313f123b9698e04ea3bbb244889f8733b258aaa4df64ff78030ed6a",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dbb14d47f313f123b9698e04ea3bbb244889f8733b258aaa4df64ff78030ed6a"
+   },
+   "made": "2026-12-10T16:13:05+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dbb14d47f313f123b9698e04ea3bbb244889f8733b258aaa4df64ff78030ed6a"
+   },
+   "made": "2026-12-10T16:13:06+00:00",
+   "output": "sha256:2916934f174d20177e14c296d146d273d222152f25e22dcad33d69c5e6bfcf20",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0038": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:06+00:00",
+   "output": "sha256:6fd405706a6946b900afedfa34a22465ea1b4d71c2da325b8d6336c0459a7257",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6fd405706a6946b900afedfa34a22465ea1b4d71c2da325b8d6336c0459a7257"
+   },
+   "made": "2026-12-10T16:13:06+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6fd405706a6946b900afedfa34a22465ea1b4d71c2da325b8d6336c0459a7257"
+   },
+   "made": "2026-12-10T16:13:07+00:00",
+   "output": "sha256:aab823b2c6db1d3818c1d2894bdfc27d2f7a604046c4129d33e633cb93bf43d3",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0039": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:07+00:00",
+   "output": "sha256:cea5180667940b21b7f6bf7386afc44e9d888c3d968c78e2fe2d1f49ca18959f",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cea5180667940b21b7f6bf7386afc44e9d888c3d968c78e2fe2d1f49ca18959f"
+   },
+   "made": "2026-12-10T16:13:07+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cea5180667940b21b7f6bf7386afc44e9d888c3d968c78e2fe2d1f49ca18959f"
+   },
+   "made": "2026-12-10T16:13:07+00:00",
+   "output": "sha256:24eeee5d735f34118c8cf0e36fa6c42d6b28286146badced7b9fb43ae47f6c21",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0040": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:07+00:00",
+   "output": "sha256:f53741ac08059ba3501fe8041af03012b6efa436305e4aa9834117d2fb23ca44",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f53741ac08059ba3501fe8041af03012b6efa436305e4aa9834117d2fb23ca44"
+   },
+   "made": "2026-12-10T16:13:08+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f53741ac08059ba3501fe8041af03012b6efa436305e4aa9834117d2fb23ca44"
+   },
+   "made": "2026-12-10T16:13:08+00:00",
+   "output": "sha256:fb86f4b27358b72a45c71255f9a15361a86f034cc54103fb7286834f8445bc1c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0041": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:08+00:00",
+   "output": "sha256:5f1eda6e02bd836584b2ac1ca8bc3d84cf3692238acfe0368e246d4f0a641121",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5f1eda6e02bd836584b2ac1ca8bc3d84cf3692238acfe0368e246d4f0a641121"
+   },
+   "made": "2026-12-10T16:13:08+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5f1eda6e02bd836584b2ac1ca8bc3d84cf3692238acfe0368e246d4f0a641121"
+   },
+   "made": "2026-12-10T16:13:09+00:00",
+   "output": "sha256:9c561768f328d5cff716bf81669a26c5d4d573a35ad5f65a2f4dfbfd9ab2ade7",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0042": {
@@ -977,6 +2306,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5ac0f48e014cd420914b5c7748f47cede6ff7de1671716680f42e2efe3219b7d"
+   },
+   "made": "2026-12-10T16:13:09+00:00",
+   "output": "sha256:072e1780132e1dd6e58e36aafe5f7bea8c00482ecf48757f7b0586f3454b225f",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1085,6 +2427,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f7f81b8221317cdd336733f34b2232c94030a5eb7bd7f982809b4eb55d0e8055"
+   },
+   "made": "2026-12-10T16:13:10+00:00",
+   "output": "sha256:4ef071812a871833f743a90a3d43c5944c41e8d91a55c463826d574d2490952a",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1192,6 +2547,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d8be01e4cfbd8808d1a2ec3a28a5df26ad2964aee3289c253314323ba2c0102b"
+   },
+   "made": "2026-12-10T16:13:10+00:00",
+   "output": "sha256:288ced67512131fcc2ad024ee83c102c7c9cea622ed9e7e9b18ae9f4b2b30955",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1272,6 +2640,126 @@
    "version": "keysearch/2"
   }
  },
+ "ia:games-58-1984-december/0045": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:10+00:00",
+   "output": "sha256:65ef61868b879ace616bae983e2e85e84efa10783dceb709d4d441470a08e403",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:65ef61868b879ace616bae983e2e85e84efa10783dceb709d4d441470a08e403"
+   },
+   "made": "2026-12-10T16:13:10+00:00",
+   "output": "sha256:a473a948dcef7f4e4a58ee9805359b62c25e3490cca09b3835e0435d90492c42",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:65ef61868b879ace616bae983e2e85e84efa10783dceb709d4d441470a08e403"
+   },
+   "made": "2026-12-10T16:13:12+00:00",
+   "output": "sha256:709f6f4ab74fa30076c501c053fc0cf0325e3381eb95024c50568654c35e9f4c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0046": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:12+00:00",
+   "output": "sha256:75264216a552130a2f886cdd6f643bdd4af083c20c04df0b53a2c544f8faabba",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:75264216a552130a2f886cdd6f643bdd4af083c20c04df0b53a2c544f8faabba"
+   },
+   "made": "2026-12-10T16:13:12+00:00",
+   "output": "sha256:0e0936caca33c2df48b9a5bc94487d089bf9ce124d41a7ab5a9dde3a005800e8",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:75264216a552130a2f886cdd6f643bdd4af083c20c04df0b53a2c544f8faabba"
+   },
+   "made": "2026-12-10T16:13:13+00:00",
+   "output": "sha256:fa137fcadf3e2eeaae0ddf163e7337bcc722ed6e51eb51e2cf4f6f9087b544de",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0047": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:13+00:00",
+   "output": "sha256:20432e93f44d107d2bed0828ce3ccba39feb3bc6a4bb36534c17fe50be43e779",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:20432e93f44d107d2bed0828ce3ccba39feb3bc6a4bb36534c17fe50be43e779"
+   },
+   "made": "2026-12-10T16:13:13+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:20432e93f44d107d2bed0828ce3ccba39feb3bc6a4bb36534c17fe50be43e779"
+   },
+   "made": "2026-12-10T16:13:14+00:00",
+   "output": "sha256:11ee2a83d70d1ef4c73f4874b7d091b1ffbe25071526a6fcf9a4c3861f7751bb",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:games-58-1984-december/0048": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -1298,6 +2786,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1e873386502822a71e339502f0436e7a6fcf84a2681e6bffc4adbb2777659193"
+   },
+   "made": "2026-12-10T16:13:14+00:00",
+   "output": "sha256:5c3ebb82d334e73ebbbd33a59bb5144ab49bd4eed50dd8c9a878cd3df9b4f1aa",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1379,6 +2880,646 @@
    "version": "keysearch/2"
   }
  },
+ "ia:games-58-1984-december/0049": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:14+00:00",
+   "output": "sha256:0f9ac5273839abf95f3abfbc4c19721f1114436692e59fae0e069c8e356932e6",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f9ac5273839abf95f3abfbc4c19721f1114436692e59fae0e069c8e356932e6"
+   },
+   "made": "2026-12-10T16:13:14+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f9ac5273839abf95f3abfbc4c19721f1114436692e59fae0e069c8e356932e6"
+   },
+   "made": "2026-12-10T16:13:15+00:00",
+   "output": "sha256:bb6fac14bfbc082dfe3ae95433b222952545bdfc0645c29fb6b803a8050f0257",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0050": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:15+00:00",
+   "output": "sha256:c429aa20076b02e35b20e16b4860817a1d3638578e299bcee239c9f520df5abb",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c429aa20076b02e35b20e16b4860817a1d3638578e299bcee239c9f520df5abb"
+   },
+   "made": "2026-12-10T16:13:15+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c429aa20076b02e35b20e16b4860817a1d3638578e299bcee239c9f520df5abb"
+   },
+   "made": "2026-12-10T16:13:16+00:00",
+   "output": "sha256:911ad298f1372b3edc310aef17c2e0dc0439f64e7b257f9262bf05e60fe19b8c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0051": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:16+00:00",
+   "output": "sha256:5139a0381e10dc4ecd03d9b1efc1f10772278a81cd263e070754036424bbf4c7",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5139a0381e10dc4ecd03d9b1efc1f10772278a81cd263e070754036424bbf4c7"
+   },
+   "made": "2026-12-10T16:13:17+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5139a0381e10dc4ecd03d9b1efc1f10772278a81cd263e070754036424bbf4c7"
+   },
+   "made": "2026-12-10T16:13:18+00:00",
+   "output": "sha256:cf52b2458487b4dac580e9415d10164016ee575098d5bfb689d2da8356cb9a80",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0052": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:18+00:00",
+   "output": "sha256:7224d79a10574cdecce670695a4e7ec7599e1690ff6d6af89183f83c1c1767d7",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7224d79a10574cdecce670695a4e7ec7599e1690ff6d6af89183f83c1c1767d7"
+   },
+   "made": "2026-12-10T16:13:18+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7224d79a10574cdecce670695a4e7ec7599e1690ff6d6af89183f83c1c1767d7"
+   },
+   "made": "2026-12-10T16:13:20+00:00",
+   "output": "sha256:effae808a7a8e62cfd42c80e6cc384e909f2c8dc31994520f62830736affea3d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0053": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:20+00:00",
+   "output": "sha256:e6d59f21ef172f0ebd6c1c9f80e8d3c8a9328661abc4767eebeffc01cfa4ff40",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e6d59f21ef172f0ebd6c1c9f80e8d3c8a9328661abc4767eebeffc01cfa4ff40"
+   },
+   "made": "2026-12-10T16:13:21+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e6d59f21ef172f0ebd6c1c9f80e8d3c8a9328661abc4767eebeffc01cfa4ff40"
+   },
+   "made": "2026-12-10T16:13:23+00:00",
+   "output": "sha256:ad8ab4719b43b616679931ea80a6bf29c6ff4ef0579bff626492cb1102f282ea",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0054": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:23+00:00",
+   "output": "sha256:dabbda48d8a7f5e460e5bedc75c0ebcd084ad71ee4b11cd9e0443c678afc5451",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dabbda48d8a7f5e460e5bedc75c0ebcd084ad71ee4b11cd9e0443c678afc5451"
+   },
+   "made": "2026-12-10T16:13:23+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:dabbda48d8a7f5e460e5bedc75c0ebcd084ad71ee4b11cd9e0443c678afc5451"
+   },
+   "made": "2026-12-10T16:13:25+00:00",
+   "output": "sha256:7feafda596c595ba462bbcc6b788ec7210e362fa584a494cc240a50c0f1ee8b9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0055": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:25+00:00",
+   "output": "sha256:f858d11e6a4e767c32e26f23ef43b3b3b69b8c5f6183d87c0d387aa763af6376",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f858d11e6a4e767c32e26f23ef43b3b3b69b8c5f6183d87c0d387aa763af6376"
+   },
+   "made": "2026-12-10T16:13:25+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f858d11e6a4e767c32e26f23ef43b3b3b69b8c5f6183d87c0d387aa763af6376"
+   },
+   "made": "2026-12-10T16:13:27+00:00",
+   "output": "sha256:be5fb2044758c5f8fc1f9ae2bfce06bb9d7299892b13336df2c1c190941accc6",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0056": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:27+00:00",
+   "output": "sha256:545c1dd6accabfb73b2386b3591bd54e6a8b1cdc9ec7e3003f5914745fbe4e13",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:545c1dd6accabfb73b2386b3591bd54e6a8b1cdc9ec7e3003f5914745fbe4e13"
+   },
+   "made": "2026-12-10T16:13:27+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:545c1dd6accabfb73b2386b3591bd54e6a8b1cdc9ec7e3003f5914745fbe4e13"
+   },
+   "made": "2026-12-10T16:13:29+00:00",
+   "output": "sha256:7efcf6cc04fa437bac9935602cfb9cc7995a6f30dad2ced868f13795a03832ec",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0057": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:29+00:00",
+   "output": "sha256:59399adc21e4cb49e7389858e94954b18e388ca9514d71ca0b96e5897d9bd8ab",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:59399adc21e4cb49e7389858e94954b18e388ca9514d71ca0b96e5897d9bd8ab"
+   },
+   "made": "2026-12-10T16:13:29+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:59399adc21e4cb49e7389858e94954b18e388ca9514d71ca0b96e5897d9bd8ab"
+   },
+   "made": "2026-12-10T16:13:31+00:00",
+   "output": "sha256:f9eb7082154e74c3d7b1fef097f75ca391d66f5aeb9507bb393a9176e59ab67c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0058": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:31+00:00",
+   "output": "sha256:15f2c4bf3c889d4bfc86bb91e55f73bf135a0ac3a91519863eedd0d7bd57ac13",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:15f2c4bf3c889d4bfc86bb91e55f73bf135a0ac3a91519863eedd0d7bd57ac13"
+   },
+   "made": "2026-12-10T16:13:31+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:15f2c4bf3c889d4bfc86bb91e55f73bf135a0ac3a91519863eedd0d7bd57ac13"
+   },
+   "made": "2026-12-10T16:13:34+00:00",
+   "output": "sha256:a2026d5cc6397c7a1d00b07eb6ab2403029efef8a197a96fca5d23002f2eb6b4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0059": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:34+00:00",
+   "output": "sha256:b80e7ac8d846dd69b5442fac6bb2ccd2d0d6d3b1347bc6673305068cd23ae35c",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b80e7ac8d846dd69b5442fac6bb2ccd2d0d6d3b1347bc6673305068cd23ae35c"
+   },
+   "made": "2026-12-10T16:13:34+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b80e7ac8d846dd69b5442fac6bb2ccd2d0d6d3b1347bc6673305068cd23ae35c"
+   },
+   "made": "2026-12-10T16:13:36+00:00",
+   "output": "sha256:d5f9fff96ebee6fcbda3507de37abbb580302509a2324e1d16682cb1bfec20e4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0060": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:36+00:00",
+   "output": "sha256:fdc25c418a7dff10b99e4449f86c77162105f3151a00542c2534f4031de657ff",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fdc25c418a7dff10b99e4449f86c77162105f3151a00542c2534f4031de657ff"
+   },
+   "made": "2026-12-10T16:13:37+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fdc25c418a7dff10b99e4449f86c77162105f3151a00542c2534f4031de657ff"
+   },
+   "made": "2026-12-10T16:13:40+00:00",
+   "output": "sha256:1586b3c340ef767533f5760d8c259c9cdf85527546614fce0e88aa0edd23b61d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0061": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:40+00:00",
+   "output": "sha256:64e0830ab6c19aca47e9fe870d3f90c18470965dac82b52789d70da29ea2d7e2",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64e0830ab6c19aca47e9fe870d3f90c18470965dac82b52789d70da29ea2d7e2"
+   },
+   "made": "2026-12-10T16:13:40+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64e0830ab6c19aca47e9fe870d3f90c18470965dac82b52789d70da29ea2d7e2"
+   },
+   "made": "2026-12-10T16:13:41+00:00",
+   "output": "sha256:9d240c7396430b335254f300e6c1ba390c1b94d199d960d1e2fa9fdb96595b3b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0062": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:41+00:00",
+   "output": "sha256:b48b2d0b7dbe8afb8870bb77fc0f48d7701be9b38d6a9535d3c826143e45fc54",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b48b2d0b7dbe8afb8870bb77fc0f48d7701be9b38d6a9535d3c826143e45fc54"
+   },
+   "made": "2026-12-10T16:13:42+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b48b2d0b7dbe8afb8870bb77fc0f48d7701be9b38d6a9535d3c826143e45fc54"
+   },
+   "made": "2026-12-10T16:13:43+00:00",
+   "output": "sha256:318780cbc311a148359d13bef2b70ec8006d99b0695e0b5c32380cfbfe475e8b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0063": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:43+00:00",
+   "output": "sha256:7af2fc6ed5d05718b41077ac36c6f0a9812cac35d7384481d56d1b8bd4df8b62",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7af2fc6ed5d05718b41077ac36c6f0a9812cac35d7384481d56d1b8bd4df8b62"
+   },
+   "made": "2026-12-10T16:13:43+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7af2fc6ed5d05718b41077ac36c6f0a9812cac35d7384481d56d1b8bd4df8b62"
+   },
+   "made": "2026-12-10T16:13:43+00:00",
+   "output": "sha256:1a5266a7b2bcca98b70a455668f2126834b5dd746f76a051bd1d854e0af24938",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0064": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:43+00:00",
+   "output": "sha256:43a332808ebcb713104ba777433cc7f265f4a23bd9d872809163c991bfecd93a",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:43a332808ebcb713104ba777433cc7f265f4a23bd9d872809163c991bfecd93a"
+   },
+   "made": "2026-12-10T16:13:44+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:43a332808ebcb713104ba777433cc7f265f4a23bd9d872809163c991bfecd93a"
+   },
+   "made": "2026-12-10T16:13:44+00:00",
+   "output": "sha256:bb1028df009430fe94084273e972bf55584d49d8756e020e3a12ac1b2874c2e1",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:games-58-1984-december/0065": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -1405,6 +3546,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e4771b5c8565b7468eec21d096e26bd270e81dd08b62f7acd148b085eeba8ba7"
+   },
+   "made": "2026-12-10T16:13:45+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1448,6 +3602,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:263e84b0d72142d09963331798a51961d4dcec177b82fc8bb954c01425a54156"
+   },
+   "made": "2026-12-10T16:13:45+00:00",
+   "output": "sha256:9a8b2e51038eba7bb8360af2ab5f9c1a10e0e087c715b1302cd251cc8fb29be3",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1530,6 +3697,19 @@
   }
  },
  "ia:games-58-1984-december/0067": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fefe23cbc4779f63265aa293be65f0c17a74e058579c925050d5b4f5b416ad85"
+   },
+   "made": "2026-12-10T16:13:46+00:00",
+   "output": "sha256:0000eb75408dc4cacffc994b1550de84ca8ec89c903771c84bc3f135cb09ea53",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1555,6 +3735,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fefe23cbc4779f63265aa293be65f0c17a74e058579c925050d5b4f5b416ad85"
+   },
+   "made": "2026-12-10T16:13:45+00:00",
+   "output": "sha256:0000eb75408dc4cacffc994b1550de84ca8ec89c903771c84bc3f135cb09ea53",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1661,6 +3854,74 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f50f96a85cf9bbca8cd2f9f7cdad9f93095edb99321d25fc5b86f85461fef8c"
+   },
+   "made": "2026-12-10T16:13:46+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f50f96a85cf9bbca8cd2f9f7cdad9f93095edb99321d25fc5b86f85461fef8c"
+   },
+   "made": "2026-12-10T16:13:46+00:00",
+   "note": "adopted leaf0068.ocr.json",
+   "output": "sha256:69d09063d71c07b92fb063d6eca13ee10488234fb2679e3e70ba82e9f33b2f1f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0069": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:46+00:00",
+   "output": "sha256:4a8bb3a49fd6c714686781cf8c63c356870dbf5afc1a1838ca7c31a696f53ba0",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4a8bb3a49fd6c714686781cf8c63c356870dbf5afc1a1838ca7c31a696f53ba0"
+   },
+   "made": "2026-12-10T16:13:46+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4a8bb3a49fd6c714686781cf8c63c356870dbf5afc1a1838ca7c31a696f53ba0"
+   },
+   "made": "2026-12-10T16:13:47+00:00",
+   "output": "sha256:9904b87d39a4bfa2dfc7f66343c7cb2911eec81d180d14dd985ca1097a2fa6c6",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0070": {
@@ -1688,9 +3949,49 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fb451f92c19c82233e44b024de012a862ec813f08bf1be1e170d82bc9a99fb5b"
+   },
+   "made": "2026-12-10T16:13:48+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fb451f92c19c82233e44b024de012a862ec813f08bf1be1e170d82bc9a99fb5b"
+   },
+   "made": "2026-12-10T16:13:49+00:00",
+   "output": "sha256:64c2a69d0dc1f5e3406e4d812e35be10e9793b394abe8cc4673d49bff89b60df",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0071": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:18dbf61bdd30e939460d55b0e37863ef3f9ac6d0c8569345762b067417b8f83e"
+   },
+   "made": "2026-12-10T16:13:49+00:00",
+   "output": "sha256:66878caea3cff9e53627f9e42f487cda2254635bdb2e888746f419ef1fa7b86c",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1715,6 +4016,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:18dbf61bdd30e939460d55b0e37863ef3f9ac6d0c8569345762b067417b8f83e"
+   },
+   "made": "2026-12-10T16:13:49+00:00",
+   "output": "sha256:66878caea3cff9e53627f9e42f487cda2254635bdb2e888746f419ef1fa7b86c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:18dbf61bdd30e939460d55b0e37863ef3f9ac6d0c8569345762b067417b8f83e"
+   },
+   "made": "2026-12-10T16:13:49+00:00",
+   "note": "adopted leaf0071.ocr.json",
+   "output": "sha256:305f9e33f345f401190a23f8af205d3a0f629f0a9914592e1794e421474817a5",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0071#key-1e4c73bc73cc": {
@@ -1806,9 +4135,50 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5993e63a34753ae0dbba86e155336dc492d58bfd0ee7f5c8e160f4dece74c50a"
+   },
+   "made": "2026-12-10T16:13:49+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5993e63a34753ae0dbba86e155336dc492d58bfd0ee7f5c8e160f4dece74c50a"
+   },
+   "made": "2026-12-10T16:13:49+00:00",
+   "note": "adopted leaf0072.ocr.json",
+   "output": "sha256:4f3332ac197019d75126c0d5b41f2cbfa679b5d98d3cfd9e4f41679cb0269b42",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0073": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2901a4ee8516e676c7da764a0127e16a74f5e0a5bdaaf0c6c7ac831ddb62e9b6"
+   },
+   "made": "2026-12-10T16:13:50+00:00",
+   "output": "sha256:b7e39b20189d3f615935d65fda13d99ac3de9ddb91771ea14c26eae1fe32a1ac",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1834,6 +4204,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2901a4ee8516e676c7da764a0127e16a74f5e0a5bdaaf0c6c7ac831ddb62e9b6"
+   },
+   "made": "2026-12-10T16:13:50+00:00",
+   "output": "sha256:b7e39b20189d3f615935d65fda13d99ac3de9ddb91771ea14c26eae1fe32a1ac",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1942,6 +4325,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d59d550820969107093cb5ba698e7b08371dfb38f11f75ec4aa869446766ae0e"
+   },
+   "made": "2026-12-10T16:13:50+00:00",
+   "output": "sha256:54cab52c0b9c1faabb48df362863f785e03b46a884b49424a927ff340e32bda9",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -2047,9 +4443,50 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fc0c28d62a2f0df6a308c148242bc56f70086204be09027ea0c272171367f211"
+   },
+   "made": "2026-12-10T16:13:50+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fc0c28d62a2f0df6a308c148242bc56f70086204be09027ea0c272171367f211"
+   },
+   "made": "2026-12-10T16:13:50+00:00",
+   "note": "adopted leaf0075.ocr.json",
+   "output": "sha256:3640e7465807b290f062ca8411a6b0c1787bf199388155fe1a18ba8d9568b087",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0076": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f7c255568e3b66c13e60cd03d7b04216ec92d68e1f2a66676727e638fb27237"
+   },
+   "made": "2026-12-10T16:13:51+00:00",
+   "output": "sha256:19217cc78a97a181bcd071bb4addbb3e96d35826de5952f5a5f07c53fc7e26e0",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -2074,6 +4511,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f7c255568e3b66c13e60cd03d7b04216ec92d68e1f2a66676727e638fb27237"
+   },
+   "made": "2026-12-10T16:13:51+00:00",
+   "output": "sha256:19217cc78a97a181bcd071bb4addbb3e96d35826de5952f5a5f07c53fc7e26e0",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0f7c255568e3b66c13e60cd03d7b04216ec92d68e1f2a66676727e638fb27237"
+   },
+   "made": "2026-12-10T16:13:51+00:00",
+   "note": "adopted leaf0076.ocr.json",
+   "output": "sha256:6a2fdc946a5c8678481590a79e09bd81ce027c1e851109b0516b2ac22fc53f5c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:games-58-1984-december/0076#key-1e4c73bc73cc": {
@@ -2138,6 +4603,139 @@
    },
    "stage": "keysearch",
    "version": "keysearch/2"
+  }
+ },
+ "ia:games-58-1984-december/0077": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:68f7dfd3b614617d67df48ef04719402fb0601ef376f0438469a159a8f38d579"
+   },
+   "made": "2026-12-10T16:13:52+00:00",
+   "output": "sha256:8b81f5aea1182b698e47fa0c659dc07162dbce17518c198ca8ee1f6a96145b1f",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:51+00:00",
+   "output": "sha256:68f7dfd3b614617d67df48ef04719402fb0601ef376f0438469a159a8f38d579",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:68f7dfd3b614617d67df48ef04719402fb0601ef376f0438469a159a8f38d579"
+   },
+   "made": "2026-12-10T16:13:51+00:00",
+   "output": "sha256:8b81f5aea1182b698e47fa0c659dc07162dbce17518c198ca8ee1f6a96145b1f",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:68f7dfd3b614617d67df48ef04719402fb0601ef376f0438469a159a8f38d579"
+   },
+   "made": "2026-12-10T16:13:53+00:00",
+   "output": "sha256:552483c4afae0c76d5c8506b3643876de8f5e33798f503611a50295ddd6bd333",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0078": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:53+00:00",
+   "output": "sha256:27f8e0855463e55165b3e10739c2e0c6e21ad64c59f732a8621a652a13189d0c",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:27f8e0855463e55165b3e10739c2e0c6e21ad64c59f732a8621a652a13189d0c"
+   },
+   "made": "2026-12-10T16:13:53+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:27f8e0855463e55165b3e10739c2e0c6e21ad64c59f732a8621a652a13189d0c"
+   },
+   "made": "2026-12-10T16:13:54+00:00",
+   "output": "sha256:1018d3d09ff2a298dc9e23489dd6b66b715372dd13b1b80aac922652a6c564ea",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:games-58-1984-december/0079": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T16:13:54+00:00",
+   "output": "sha256:6aa72eccb1a1516ea35f462ab05473cd87ae3357f90d113965c94ab53f8ebc7a",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6aa72eccb1a1516ea35f462ab05473cd87ae3357f90d113965c94ab53f8ebc7a"
+   },
+   "made": "2026-12-10T16:13:54+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6aa72eccb1a1516ea35f462ab05473cd87ae3357f90d113965c94ab53f8ebc7a"
+   },
+   "made": "2026-12-10T16:13:55+00:00",
+   "output": "sha256:e7f14477ccd55714157abeda5aaf08bd1786fbb3c01ecf08a68fbf3391eef260",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  }
 }

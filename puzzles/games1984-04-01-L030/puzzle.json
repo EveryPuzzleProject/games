@@ -1,0 +1,300 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1984-04-01-L030",
+ "publication": "games",
+ "issue": "1984-04-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "The Question Mark",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-April-1984-images",
+   "scan": "Games-Magazine-April-1984-images",
+   "leaf": 30,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    2477,
+    2457,
+    4613,
+    4612
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:f6c01e64bc3f): its quad's bounding box, grid s0-L030-g1 15x15",
+   "grid": "s0-L030-g1",
+   "twins": [
+    "s1-L028-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-April-1984-images",
+   "scan": "Games-Magazine-April-1984-images",
+   "leaf": 30,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    270,
+    3599,
+    4468,
+    6115
+   ],
+   "area_from": "OCR text blocks b2, b4, b8, b9 of s0-L030 (issue-pages/2)",
+   "blocks": [
+    "b2",
+    "b4",
+    "b8",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:d7406e5bdaf29516d2e0d9431502631150f5c0014f39c4ba1ac4071ceff5dd3b",
+  "map_json": "sha256:df6a48540bf16abe48d3d331cbe94c4e01b0545a533a5946a32adccd39d836d1",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 72",
+   "page": "s0-L081",
+   "where": "page"
+  },
+  "doubts": [],
+  "solution_candidates": [
+   {
+    "issue": "1984-04-01",
+    "scan": "Games-Magazine-April-1984-images",
+    "leaf": 78,
+    "box": [
+     1758,
+     515,
+     3032,
+     1796
+    ],
+    "by": "grid finder",
+    "mismatches": 28,
+    "relation": "same issue",
+    "pointer": false,
+    "title_match": false
+   },
+   {
+    "issue": "1984-05-01",
+    "scan": "Games-Magazine-May-1984-images",
+    "leaf": 70,
+    "box": [
+     3193,
+     2934,
+     4469,
+     4222
+    ],
+    "by": "grid finder",
+    "mismatches": 24,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1984-04-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T16:22:06Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T16:22:50Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-10T16:34:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T16:34:44Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T16:34:45Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T16:34:48Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 77, loose 1, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T16:34:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 0 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-10T16:34:49Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T16:42:47Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Feature: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "Pencilwise",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(omit)",
+    "why": "section banner PENCILWISE over the page; unsure it counts as the feature, and printed in display caps"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c9": 22,
+   "r4c11": 23,
+   "r5c4": 24,
+   "r5c8": 25,
+   "r5c10": 26,
+   "r6c1": 27,
+   "r6c2": 28,
+   "r6c3": 29,
+   "r6c8": 30,
+   "r6c9": 31,
+   "r6c13": 32,
+   "r6c14": 33,
+   "r6c15": 34,
+   "r7c1": 35,
+   "r7c7": 36,
+   "r7c12": 37,
+   "r8c1": 38,
+   "r8c5": 39,
+   "r8c6": 40,
+   "r8c11": 41,
+   "r8c13": 42,
+   "r9c1": 43,
+   "r9c4": 44,
+   "r9c6": 45,
+   "r9c11": 46,
+   "r9c12": 47,
+   "r10c1": 48,
+   "r10c5": 49,
+   "r10c10": 50,
+   "r11c4": 51,
+   "r11c8": 52,
+   "r11c9": 53,
+   "r12c1": 54,
+   "r12c2": 55,
+   "r12c3": 56,
+   "r12c7": 57,
+   "r12c9": 58,
+   "r12c13": 59,
+   "r12c14": 60,
+   "r12c15": 61,
+   "r13c1": 62,
+   "r13c6": 63,
+   "r13c8": 64,
+   "r13c12": 65,
+   "r14c1": 66,
+   "r14c6": 67,
+   "r14c12": 68,
+   "r15c1": 69,
+   "r15c6": 70,
+   "r15c12": 71
+  },
+  "rule_applied": [
+   {
+    "rule": "not_features",
+    "said": "Pencilwise",
+    "name": "Pencilwise",
+    "why": "Pencilwise is the name of the GAMES section that the pencil puzzles run under, not a feature of this puzzle",
+    "source": "the owner's audit mark on games1983-11-01-L050 and his decision \"Fix L050, then publish\", 2026-12-10, relayed by the PM session"
+   }
+  ],
+  "transcription": "sha256:591e4d585d2851a1c7c9ea1f410201133db1360b67e3a12b4069a9195f8f9146",
+  "inputs": {
+   "readings/1.xd": "sha256:1b2c769f5b21ba9017c8d037363f0d47fc80357535640f828126ccc03e29809c",
+   "readings/1.doubts.tsv": "sha256:97af6129326d75cfcb9f2945b5dc60afc91b268267ee496c6f5e5c7fa4b2b0f8",
+   "readings/2.xd": "sha256:6a51013b8f72efa498f73745da7dfd677fc451704a33ea3ff7af1646c96d7a95",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:434d88cac0186b2f83025675237213464321608e586a0d8b51b500b35bd9a259",
+   "trace.json": "sha256:eb2f18dc3b23e9ed422c5e215834954a719af95bba1f98bbec12c1f970cad34c",
+   "checks.json": "sha256:74fca8e3c2e56b95f4349b9829bafef605a96f48a8c21548b16ee23f38cfa873",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

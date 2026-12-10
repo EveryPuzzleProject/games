@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-10T16:34:04Z",
+ "inputs": {
+  "readings/1.xd": "sha256:93e045c865a0b199eabea68cfc0b7a16a59cf24d5c05d2cf7b3c5baea5886db4",
+  "readings/2.xd": "sha256:821d613228260a6540b3e8eacd96961f1061578f737ba684491cdfab40b31fb6",
+  "compare.json": "sha256:fcf81b6fc2b0305bebcbec600dac9bc6a4990f77383aff394b7efbdd41f951b0",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:0854175c744e85d3b4b75b75fba28b0adaa8280b370360ffa8ebcb871a5951e4"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 2,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "197 clues for 198 slots; no clue for D4"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": false,
+   "says": "^Easy 197 clues for 198 slots; no ^Easy clue for D4"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "197 clues for 198 slots; no clue for D4"
+   },
+   {
+    "code": "labels-match^Easy",
+    "ok": false,
+    "says": "^Easy 197 clues for 198 slots; no ^Easy clue for D4"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "197 clues for 198 slots; no clue for D4"
+   },
+   {
+    "code": "labels-match^Easy",
+    "ok": false,
+    "says": "^Easy 197 clues for 198 slots; no ^Easy clue for D4"
+   }
+  ]
+ }
+}

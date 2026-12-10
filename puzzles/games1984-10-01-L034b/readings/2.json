@@ -1,0 +1,17 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:a2e151b95c98cc440668757e0f09b0474f2a3219b04c9653bfc402f8ba6e71c6",
+  "leaf0067": "sha256:5f49cb917271c689f550c1a49846611752d8f7f732b8e39a1f8d5fc14b452342"
+ },
+ "tokens": 112070,
+ "seconds": 112.0,
+ "made": "2026-12-10T16:39:37Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5b9a970edf413d765945ed2f2d6cddc2ee9eb932a46bdbf9829c63f61c54be0c",
+ "doubts": "sha256:f642c4ab0d35484b6382ad47407ba94bc9c24055a7dc8dae226565b3144ffe39",
+ "notes": "GRID: 13x13 (across by down), printed twice on the page (upper right and lower left, identical black-square patterns, numbered 1-47 each). Siamese Twins format: one clue list, each number followed by two clues in random order, one for each grid.\n\nKey used: leaf0067.jpg: heading \"29 Siamese Twins\" over the outlined key (Answer Drawer, page 58), matching the puzzle's title, page 29 and its \"Answer Drawer, page 58\" pointer; the key has two 13x13 solution grids, black squares match the printed diagram.\n\nLayout in out.xd: rows 1-13 are the key's upper grid (CASTOR...), row 14 is a spacer of `_`, rows 15-27 are the key's lower grid (POLLUX...). Which key grid goes with which printed diagram is not stated (the intro says it doesn't matter). Each A/D line holds the two printed clues of that number in printed order, joined with \" / \"; the ~ answer is the upper grid's slot. The lower grid's slots (usual numbering 48-94, = printed number + 47) carry the same printed numbers and the same clue pairs; they have no lines of their own. The clue lines do not say which of the two clues goes with which grid.\n\nSpecial squares: none. Italics (Lonely ___ Brave, Mame, Deathtrap, Zapata) not marked. Ellipses in 1-Across printed spaced (\". . .\") written as \"...\".\n\nNothing unreadable. No `?` squares.\n\nSELF-CHECK: script over out.xd: upper grid numbering gives 27 across and 27 down slots numbered 1-47; 27 A and 27 D clue lines with exactly those numbers; every answer equals its slot in the upper grid (lengths match). Lower grid slots (48-94) have no clue lines by design (see shape doubt).\n"
+}
