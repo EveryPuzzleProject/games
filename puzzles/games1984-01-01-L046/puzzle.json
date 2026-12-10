@@ -169,6 +169,32 @@
    "step": "audit",
    "tool": "blitz 0.1.0",
    "says": "name alex recorded as the auditor's (the owner, via the PM session's task (2026-12-10): auditor oops6498, alias alex)"
+  },
+  {
+   "at": "2026-12-10T17:48:33Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from relayed:owner, in chat with the PM session (local_4068b7e5), relayed 2026-12-10: D1 reading by oops6498 (person)"
+  },
+  {
+   "at": "2026-12-10T17:48:33Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T17:48:33Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-10T17:48:39Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: games1984-01-01d (the id it shipped with), batch games-1984; edition made, manifest held (not-published: the edition of the batch games-1984 has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -181,21 +207,12 @@
    "header:Title"
   ],
   "settled_by_model": [],
-  "called_by_person": [],
+  "called_by_person": [
+   "clue:D1"
+  ],
   "typed": [],
   "misprints": [],
-  "misprints_proposed": [
-   {
-    "value": "clue:D1",
-    "printed": "Berkhampshire",
-    "meant": "Berkhamsted",
-    "by": "reading 1",
-    "why": "misprint? read clearly as printed; the place is usually spelled Berkhamsted",
-    "class": "letters",
-    "applies": true,
-    "unconfirmed": true
-   }
-  ],
+  "misprints_proposed": [],
   "misprints_waiting": [],
   "marked_wrong": [],
   "unsettled": [],
@@ -300,7 +317,7 @@
    "r15c1": 65,
    "r15c7": 66
   },
-  "transcription": "sha256:bd92a6b424c33f969769f705986ff307fa8e02aaa857d2aff31e207acbed1c98",
+  "transcription": "sha256:c8404fe737c72992b55f56c187e1657ef8ee9650f4afe4fd6d911a39cedc1f4a",
   "inputs": {
    "readings/1.xd": "sha256:1af9e55c0f8c26cf2085552294393547d95082586fb25cc682b2bc3d6877bda0",
    "readings/1.doubts.tsv": "sha256:76e39422de7d4d7299401b37ad47c27857ab470c9ece05c5facc0ae179a01dad",
@@ -308,22 +325,73 @@
    "readings/2.doubts.tsv": "sha256:daf067122ee1f4b6bca97c137c91e3cfe4feca63e70f6bd01a2d4c2d5681dc7a",
    "compare.json": "sha256:178022162ac3d79d6dd2f538110de0119cd91de10bf06467bff84d4f5795ab05",
    "trace.json": "sha256:1dda0200c174f83224327338ac3bfab8c078a12713c3c7927ea578c0516c65a5",
-   "checks.json": "sha256:86f54f1aff5188939564bc98379cea43d67eadc9905077bd76f5c06008d1de5b",
-   "calls.jsonl": null,
+   "checks.json": "sha256:d8f0c2a993f5d0338ee71b933d5d228464908e1f8403319f48b696b3f1919eff",
+   "calls.jsonl": "sha256:5bf52564789d7cab1852ca1fb1322a0ab62196547452dcb0f5d3825c5734fe4c",
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-10T16:44:15Z",
+   "xdid": "games1984-01-01d",
+   "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+   "batch": "games-1984",
+   "xd": "xd/games1984-01-01d.xd",
+   "xd_sha256": "sha256:9d57bbd9ef0261825f7926561d647ae7c6acc382eb361017a3fe02b0b9e99369",
+   "xd_fp": "28498616230b",
+   "transcription": "sha256:bd92a6b424c33f969769f705986ff307fa8e02aaa857d2aff31e207acbed1c98",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1984-01-01",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    },
+    {
+     "header": "Source",
+     "value": "https://archive.org/details/Games-Magazine-January-1984-images/page/n46/mode/2up",
+     "from": "puzzle.json pages: the grid page (Games-Magazine-January-1984-images leaf 46)"
+    },
+    {
+     "header": "Solution-Source",
+     "value": "https://archive.org/details/games-47-1984-january/page/n77/mode/2up",
+     "from": "puzzle.json pages: the solution page (games-47-1984-january leaf 77)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/games1984-01-01d.xd",
+    "sha256": "ff198627fa0f3ac4636c8dab5ed3060a7672305e7d568c2a767c3c179a0e8fe8",
+    "held": [],
+    "kinds": [
+     "misprint"
+    ]
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch games-1984 has not been published",
+    "updated_at": "2026-12-10"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+g6966a29",
+    "ship": "ship/1",
+    "decide": "decide/6",
+    "trace": "xword-ocr==1.0.1",
+    "edition": "8d820ad0b83aec4b"
+   },
+   "grade": "clean"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-10T16:44:15Z",
+  "at": "2026-12-10T17:48:39Z",
   "xdid": "games1984-01-01d",
-  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "xdid_from": "the id it shipped with",
   "batch": "games-1984",
   "xd": "xd/games1984-01-01d.xd",
   "xd_sha256": "sha256:9d57bbd9ef0261825f7926561d647ae7c6acc382eb361017a3fe02b0b9e99369",
   "xd_fp": "28498616230b",
-  "transcription": "sha256:bd92a6b424c33f969769f705986ff307fa8e02aaa857d2aff31e207acbed1c98",
+  "transcription": "sha256:c8404fe737c72992b55f56c187e1657ef8ee9650f4afe4fd6d911a39cedc1f4a",
   "headers": [
    {
     "header": "Date",
@@ -344,11 +412,9 @@
   "edition": {
    "status": "made",
    "path": "edition/games1984-01-01d.xd",
-   "sha256": "ff198627fa0f3ac4636c8dab5ed3060a7672305e7d568c2a767c3c179a0e8fe8",
+   "sha256": "9d57bbd9ef0261825f7926561d647ae7c6acc382eb361017a3fe02b0b9e99369",
    "held": [],
-   "kinds": [
-    "misprint"
-   ]
+   "kinds": []
   },
   "manifest": {
    "status": "held",
@@ -356,7 +422,7 @@
    "updated_at": "2026-12-10"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+g6966a29",
+   "blitz": "blitz 0.1.0+gc658700",
    "ship": "ship/1",
    "decide": "decide/6",
    "trace": "xword-ocr==1.0.1",
