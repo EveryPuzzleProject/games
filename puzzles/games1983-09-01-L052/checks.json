@@ -1,17 +1,17 @@
 {
  "format": "checks/1",
  "tool": "blitz 0.1.0",
- "version": "checks/4",
- "made": "2026-12-08T04:36:05Z",
+ "version": "checks/5",
+ "made": "2026-12-10T15:35:38Z",
  "inputs": {
-  "readings/1.xd": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
-  "readings/2.xd": "sha256:7008bfb48b1c0e2264fccef590c9cc73bd43fc56141fba1ff68637f34c9ec948",
-  "compare.json": "sha256:9f2f901fa824dadbd1040c6a86d8258c0b7d34d188da97526bf6aa86c397f67d",
+  "readings/3.xd": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
+  "readings/4.xd": "sha256:c0a213b4aac1403a7b6e745958c33da47405ddf4fc10a49a9654d211ba179531",
+  "compare.json": "sha256:0a6c8cc06648f2115c2dac60f9daad7767616806156a5a0156c90c75c259f2fb",
   "calls.jsonl": null,
   "puzzle.json#pages": "sha256:d6b7cefdc4640b9f3d631d24b33bc0ac8c07d62f7c7b90507e50446577b375a6"
  },
- "of": "the merge of readings 1 and 2 with the calls",
- "passed": 8,
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 9,
  "failed": 0,
  "skipped": 1,
  "checks": [
@@ -19,6 +19,11 @@
    "code": "grid-rectangular",
    "ok": true,
    "says": "19x19"
+  },
+  {
+   "code": "special",
+   "ok": true,
+   "says": "47 shaded square(s), lower case"
   },
   {
    "code": "squares-letters",
@@ -62,7 +67,7 @@
   }
  ],
  "readings_fail": {
-  "1": [],
-  "2": []
+  "3": [],
+  "4": []
  }
 }

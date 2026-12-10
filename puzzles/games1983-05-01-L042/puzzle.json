@@ -162,85 +162,117 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: puzzle has two shaded bands (themed, winding from 12- and 19-Across) that xd cannot mark; band segments outside 12A/19A are unclued slots; see notes; reading 2: two shaded bands winding through the grid (from 12- and 19-Across) are part of the puzzle; their across/down runs (e.g. RBOCGNIK, HONSK, VIPER) are unnumbered and unclued, so standard xd numbering does not match the printed numbers",
    "state": "held"
+  },
+  {
+   "at": "2026-12-10T15:37:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1"
+  },
+  {
+   "at": "2026-12-10T15:37:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-10T15:37:06Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "570 values agreed, 1 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-10T15:37:09Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 122, loose 1, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T15:37:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:37:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 3: two winding shaded bands (from 12- and 19-Across) run through the grid as theme words with no numbers of their own; only their first across runs (PYTH, BOACONST) are clued, and all-shaded runs elsewhere are unnumbered, so standard numbering does not give the printed numbers; reading 4: the two shaded bands wind through the grid; their across/down runs (e.g. HONSK, TRICT, RBOCGNIK, CSROT, COPPER, PSCOTT, RHEADS, VSHTU, RSABMAMK, RSADDERS, LERS) have no printed number or clue, so standard numbering does not give the printed numbers",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/5",
+  "version": "decide/6",
   "decision": "hold",
   "grade": null,
   "held": [
-   "shape: reading 1: puzzle has two shaded bands (themed, winding from 12- and 19-Across) that xd cannot mark; band segments outside 12A/19A are unclued slots; see notes; reading 2: two shaded bands winding through the grid (from 12- and 19-Across) are part of the puzzle; their across/down runs (e.g. RBOCGNIK, HONSK, VIPER) are unnumbered and unclued, so standard xd numbering does not match the printed numbers"
+   "shape: reading 3: two winding shaded bands (from 12- and 19-Across) run through the grid as theme words with no numbers of their own; only their first across runs (PYTH, BOACONST) are clued, and all-shaded runs elsewhere are unnumbered, so standard numbering does not give the printed numbers; reading 4: the two shaded bands wind through the grid; their across/down runs (e.g. HONSK, TRICT, RBOCGNIK, CSROT, COPPER, PSCOTT, RHEADS, VSHTU, RSABMAMK, RSADDERS, LERS) have no printed number or clue, so standard numbering does not give the printed numbers"
   ],
   "waits": [
+   "clue:D39: the readings differ (not adjudicated)",
    "check labels-match: 124 clues for 140 slots; no clue for A18, A24, A29, A38, A39, A41, A44, A49, A54, A56, A58, A61; no slot for A15, A19, A21, A28, A37, A43, A45, A46, A48, A57, A59, A66",
    "check no-text-twice: text twice: “SEE INSTRUCTIONS”",
-   "check answers-fit: reading 1: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36; reading 2: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36",
+   "check answers-fit: reading 3: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36; reading 4: answer not the slot's: A16, A17, A20, A22, A23, A25, A27, A30, A32, A33, A35, A36",
    "no box on the page for 1 clue(s): A1"
   ],
   "solved_not_read": [],
-  "settled_by_model": [
-   "clue:A57"
-  ],
+  "settled_by_model": [],
   "called_by_person": [],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
   "marked_wrong": [],
-  "unsettled": [],
+  "unsettled": [
+   "clue:D39"
+  ],
   "doubts": [
    {
     "value": "shape",
-    "reading": 1,
+    "reading": 3,
     "where": "shape",
-    "wrote": "shaded squares written as plain letters",
+    "wrote": "shaded bands as lower case",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "puzzle has two shaded bands (themed, winding from 12- and 19-Across) that xd cannot mark; band segments outside 12A/19A are unclued slots; see notes"
-   },
-   {
-    "value": "clue:A57",
-    "reading": 1,
-    "where": "A57",
-    "wrote": "God; to Roman Catholics",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "God, to Roman Catholics",
-    "why": "semicolon as printed, possibly a speck over the comma; misprint?"
+    "why": "two winding shaded bands (from 12- and 19-Across) run through the grid as theme words with no numbers of their own; only their first across runs (PYTH, BOACONST) are clued, and all-shaded runs elsewhere are unnumbered, so standard numbering does not give the printed numbers"
    },
    {
     "value": "clue:D39",
-    "reading": 1,
+    "reading": 3,
     "where": "D39",
     "wrote": "Miss Piggy's chateau?",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "Miss Piggy's château?",
-    "why": "speck or accent over the a of chateau"
+    "alternative": "château?",
+    "why": "a small mark over the c/h; no clear circumflex on the a"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 4,
+    "where": "D39",
+    "wrote": "Miss Piggy's château?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Miss Piggy's chateau?",
+    "why": "accent mark over the a is faint and misplaced (looks like a stray tick between c and h)"
    },
    {
     "value": "shape",
-    "reading": 2,
+    "reading": 4,
     "where": "shape",
-    "wrote": "band letters as plain letters",
+    "wrote": "shaded bands",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "two shaded bands winding through the grid (from 12- and 19-Across) are part of the puzzle; their across/down runs (e.g. RBOCGNIK, HONSK, VIPER) are unnumbered and unclued, so standard xd numbering does not match the printed numbers"
-   },
-   {
-    "value": "clue:D36",
-    "reading": 2,
-    "where": "D36",
-    "wrote": "Counterattacks",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Counterattack's",
-    "why": "a mark between k and s looks like an apostrophe but is probably a print speck"
+    "why": "the two shaded bands wind through the grid; their across/down runs (e.g. HONSK, TRICT, RBOCGNIK, CSROT, COPPER, PSCOTT, RHEADS, VSHTU, RSABMAMK, RSADDERS, LERS) have no printed number or clue, so standard numbering does not give the printed numbers"
    }
   ],
   "waits_on": [
+   {
+    "value": "clue:D39",
+    "why": "the readings differ (not adjudicated)"
+   },
    {
     "value": "clue:A1",
     "why": "no box on the page"
@@ -365,16 +397,21 @@
    "r21c8": 116,
    "r21c15": 117
   },
-  "transcription": "sha256:c59d8799fea7c8f4d875128e61606ebdac7e6f397308d19b761afecc01fefbc9",
+  "transcription": "sha256:e42987647cabfc8f33be050b191f1344b726339021a073c53a7fe8086254a8a8",
   "inputs": {
-   "readings/1.xd": "sha256:ecafae43c7d7c56341104389783f1ad0d587d4e8a8638b90472f24b2d4f919a2",
-   "readings/1.doubts.tsv": "sha256:1a8b35c716babc8320480955b6434927e18ba19a37a26d2646baf08d8b8c5016",
-   "readings/2.xd": "sha256:82a7f1548609b5086fa63ab0794c187dcdcc852e339e5d7cc79bd8701803bc56",
-   "readings/2.doubts.tsv": "sha256:1abcefbe76325a571e188a5baf27a2aaf3d4b5098fdfa3317ce6eded7e994e7e",
-   "compare.json": "sha256:ef457c2140eea0958817eda3842e9305a87a847fc1eac0eb9230fb69ec78d9a7",
-   "trace.json": "sha256:af1e48eec1770fac32d4ca6f71adce1bafdce67c1f0868beb0cb97e5d13cd6e8",
-   "checks.json": "sha256:7e297b306f5799eee0414b3d1b0742024e827680522324dbb84568ef9bc6033b",
-   "calls.jsonl": "sha256:24b92ff0d91565b30abf4e57040064439e32935eb51d654acb6847af6338ce7a"
+   "readings/3.xd": "sha256:0cb506296b187f2d4042a22da38ef5d8c8ee8715e31c20bc561be7309a31c25d",
+   "readings/3.doubts.tsv": "sha256:042a4550c39d82c949a28e5f8038c563d6ed78919f6cef398cc3e98799eebeff",
+   "readings/4.xd": "sha256:d746426af561f0403bf2959aae07954bc6230dbb0e95cab06ca5217052d7097a",
+   "readings/4.doubts.tsv": "sha256:bb815e008dad8ab42ff0e1018b49e0d0112086afcdc96e68767ba017c674ef06",
+   "compare.json": "sha256:4640f5e768282ed06428754569f6ce7f8ea4b68fd77e9b59aef8ab8be43e91ee",
+   "trace.json": "sha256:f1bac44f7d9d450de4a7a60cee27a580701e8ff5d2acdce92118cc6280b78760",
+   "checks.json": "sha256:b4674efb7479aff9b1b3966c046d58f5d67ea28f07e1e8c891fed73fae6fc246",
+   "calls.jsonl": "sha256:24b92ff0d91565b30abf4e57040064439e32935eb51d654acb6847af6338ce7a",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
- }
+ },
+ "voting": [
+  3,
+  4
+ ]
 }

@@ -106,7 +106,7 @@
   }
  },
  "batches": [],
- "state": "held",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-08T04:12:06Z",
@@ -158,18 +158,120 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: circled (shaded) squares carry the quotation; xd cannot mark them; reading 2: 77 circled squares (shaded in the key) spell the rest of the quotation; xd grid cannot mark circles; listed in notes.md",
    "state": "held"
+  },
+  {
+   "at": "2026-12-10T15:35:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1"
+  },
+  {
+   "at": "2026-12-10T15:35:23Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-10T15:35:23Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "826 values agreed, 1 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-10T15:35:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 196, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T15:35:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:35:30Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T15:35:44Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-10T15:36:03Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-10T15:36:04Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:36:05Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-10T15:36:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:36:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-10T15:36:20Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1983-12-01d (its date's next free letter (pinned in fixes/xdids.tsv)), batch games-1983; edition made, manifest held (not-published: the edition of the batch games-1983 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-10T15:41:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:41:49Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-10T15:41:50Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "unchanged: games1983-12-01d is this transcription, shipped 2026-12-10",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/5",
-  "decision": "hold",
-  "grade": null,
-  "held": [
-   "shape: reading 1: circled (shaded) squares carry the quotation; xd cannot mark them; reading 2: 77 circled squares (shaded in the key) spell the rest of the quotation; xd grid cannot mark circles; listed in notes.md"
-  ],
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
   "waits": [],
   "solved_not_read": [],
-  "settled_by_model": [],
+  "settled_by_model": [
+   "clue:A70"
+  ],
   "called_by_person": [],
   "typed": [],
   "misprints": [],
@@ -179,64 +281,44 @@
   "unsettled": [],
   "doubts": [
    {
-    "value": "shape",
-    "reading": 1,
-    "where": "shape",
-    "wrote": "circled squares written as plain letters",
+    "value": "clue:A40",
+    "reading": 3,
+    "where": "A40",
+    "wrote": "\"... man ___ mouse?\"",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "",
-    "why": "circled (shaded) squares carry the quotation; xd cannot mark them"
+    "alternative": "\"...man ___ mouse?\"",
+    "why": "printed spaced dots \". . . man\"; spacing after ellipsis uncertain"
    },
    {
     "value": "clue:A70",
-    "reading": 1,
+    "reading": 3,
+    "where": "A70",
+    "wrote": "\"___ pin, pick it up...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"___ pin, pick it up ...\"",
+    "why": "ellipsis wrapped onto its own line; whether a space precedes it is unclear"
+   },
+   {
+    "value": "clue:A98",
+    "reading": 3,
+    "where": "A98",
+    "wrote": "SPEAKER OF THE QUOTATION (inventor of 45-Down)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Speaker of the Quotation (inventor of 45-Down)",
+    "why": "first words printed in small capitals"
+   },
+   {
+    "value": "clue:A70",
+    "reading": 4,
     "where": "A70",
     "wrote": "\"___ pin, pick it up ...\"",
     "confidence": "likely",
     "how": "sight",
     "alternative": "\"___ pin, pick it up...\"",
-    "why": "closing quote printed above an ellipsis on the next line; spacing unclear"
-   },
-   {
-    "value": "clue:D172",
-    "reading": 1,
-    "where": "D172",
-    "wrote": "Solo radioer",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "misprint? unusual word, printed so"
-   },
-   {
-    "value": "shape",
-    "reading": 2,
-    "where": "shape",
-    "wrote": "circled squares written as plain letters",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "77 circled squares (shaded in the key) spell the rest of the quotation; xd grid cannot mark circles; listed in notes.md"
-   },
-   {
-    "value": "clue:A70",
-    "reading": 2,
-    "where": "A70",
-    "wrote": "\"___ pin, pick it up ...\"",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "\"___ pin, pick it up\" ...\"",
-    "why": "closing quote printed oddly placed above the ellipsis on the continuation line"
-   },
-   {
-    "value": "clue:D172",
-    "reading": 2,
-    "where": "D172",
-    "wrote": "Solo radioer",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "unusual word, printed as is"
+    "why": "ellipsis wraps to its own line; unclear whether a space precedes it"
    }
   ],
   "waits_on": [],
@@ -422,16 +504,70 @@
    "r25c9": 179,
    "r25c18": 180
   },
-  "transcription": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
+  "transcription": "sha256:bc6a14a33eceee9d69a6474382b84e8f65490cdb9e03291362a05119dee0806d",
   "inputs": {
-   "readings/1.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
-   "readings/1.doubts.tsv": "sha256:8845f185c529d7483da1997fe7a08277dd8518a668b40917a753bb23453252b6",
-   "readings/2.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
-   "readings/2.doubts.tsv": "sha256:d729f2da203463a40e1f5c8170cf350a55e2f4d4715d03ef9edf78a3b2408727",
-   "compare.json": "sha256:7be7338172cd394233b5c0ef97326603da5249a9738c2677f1b79e6d032431d4",
-   "trace.json": "sha256:1d965833a2cb780fb9280484e3da4d6b44eb536f516257f46f575b9934438be1",
-   "checks.json": "sha256:2723c0b1720dbc7ad8cbd90232eb677874af3aed39504b2cd1f5a55ea37ce298",
-   "calls.jsonl": null
+   "readings/3.xd": "sha256:17722283976d00409d870ab0eec2ba8a2802c1f5954607e5b1efac79c85b2e83",
+   "readings/3.doubts.tsv": "sha256:60aef5682f37de6ae85fcb5c129e74231b58b2638e1fd31bbd03ba00e184d843",
+   "readings/4.xd": "sha256:9c6066b7badfc15e3db965fecf07ce5691c4fd7d5b765eda50739baa9c897afb",
+   "readings/4.doubts.tsv": "sha256:0ecc5e5dfddf8e7bb65bef392f803a534404663291d24f352faa7a87c2c05380",
+   "compare.json": "sha256:167df125e01f951622beccac43affea5a72787888593e2b34eb99902ebd33784",
+   "trace.json": "sha256:72bf9b3e22e4bb73d94abe7651ba73aad60aa810d2145228341a7c103b9be2f5",
+   "checks.json": "sha256:c377d85c1b3b0bbb3e0ba188d06c4959505e3c9fffb15266b9d59fa675813fd3",
+   "calls.jsonl": "sha256:c319a1ce99db6383cf6965facf49515820a5b41632620210318f243fa85469a5",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
+ },
+ "voting": [
+  3,
+  4
+ ],
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-10T15:36:20Z",
+  "xdid": "games1983-12-01d",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "games-1983",
+  "xd": "xd/games1983-12-01d.xd",
+  "xd_sha256": "sha256:22ae169989d78999fd8b33c57267ee6be975facebe9f10d2ff7fcdd155ae0a78",
+  "xd_fp": "c55888757eb6",
+  "transcription": "sha256:bc6a14a33eceee9d69a6474382b84e8f65490cdb9e03291362a05119dee0806d",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1983-12-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-December-1983-images/page/n58/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-December-1983-images leaf 58)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-December-1983-images/page/n93/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-December-1983-images leaf 93)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1983-12-01d.xd",
+   "sha256": "22ae169989d78999fd8b33c57267ee6be975facebe9f10d2ff7fcdd155ae0a78",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1983 has not been published",
+   "updated_at": "2026-12-10"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g90595a9",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
  }
 }

@@ -1,24 +1,26 @@
 {
  "format": "compare/1",
  "tool": "blitz 0.1.0",
- "made": "2026-12-08T04:39:30Z",
+ "made": "2026-12-10T15:35:23Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
   "readings/1.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
-  "readings/2.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58"
+  "readings/2.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
+  "readings/3.xd": "sha256:17722283976d00409d870ab0eec2ba8a2802c1f5954607e5b1efac79c85b2e83",
+  "readings/4.xd": "sha256:9c6066b7badfc15e3db965fecf07ce5691c4fd7d5b765eda50739baa9c897afb"
  },
  "counts": {
-  "values": 826,
+  "values": 827,
   "agreed": 826,
-  "differ": 0,
-  "agreement": 1.0,
+  "differ": 1,
+  "agreement": 0.9988,
   "by_kind": {
    "header": {
-    "values": 4,
-    "agreed": 4
+    "values": 5,
+    "agreed": 5
    },
    "grid": {
     "values": 1,
@@ -30,9 +32,481 @@
    },
    "clue": {
     "values": 196,
-    "agreed": 196
+    "agreed": 195
    }
   }
  },
- "differ": []
+ "differ": [
+  {
+   "id": "clue:A70",
+   "kind": "clue",
+   "values": {
+    "3": "\"___ pin, pick it up...\"",
+    "4": "\"___ pin, pick it up ...\""
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"___ pin, pick it up ...\"",
+    "reading": "4"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:ff8452c0f49981ce4ddf15dc03435576242eb3d7c47a10d8b3f38b2f568a925b"
+   }
+  }
+ ],
+ "extra": {
+  "1": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.9045,
+   "agrees with 4": 0.9057,
+   "on the pair's agreed values": {
+    "values": 826,
+    "differs": 78,
+    "differs_by_kind": {
+     "header": 1,
+     "cell": 77
+    },
+    "first": [
+     {
+      "id": "header:Special",
+      "extra": null,
+      "pair": "circle"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r1c6",
+      "extra": "H",
+      "pair": "h"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r1c11",
+      "extra": "Y",
+      "pair": "y"
+     },
+     {
+      "id": "cell:r1c12",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r1c16",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r1c20",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r1c22",
+      "extra": "D",
+      "pair": "d"
+     },
+     {
+      "id": "cell:r1c24",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r2c20",
+      "extra": "W",
+      "pair": "w"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r4c6",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r4c9",
+      "extra": "J",
+      "pair": "j"
+     },
+     {
+      "id": "cell:r4c15",
+      "extra": "U",
+      "pair": "u"
+     },
+     {
+      "id": "cell:r4c25",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r5c19",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r5c22",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r6c2",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r6c3",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r6c14",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r8c1",
+      "extra": "F",
+      "pair": "f"
+     },
+     {
+      "id": "cell:r8c5",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r8c19",
+      "extra": "H",
+      "pair": "h"
+     },
+     {
+      "id": "cell:r8c21",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r8c25",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r9c4",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r9c21",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r9c22",
+      "extra": "U",
+      "pair": "u"
+     },
+     {
+      "id": "cell:r10c19",
+      "extra": "Z",
+      "pair": "z"
+     },
+     {
+      "id": "cell:r10c20",
+      "extra": "Z",
+      "pair": "z"
+     },
+     {
+      "id": "cell:r11c5",
+      "extra": "L",
+      "pair": "l"
+     },
+     {
+      "id": "cell:r11c14",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r11c15",
+      "extra": "F",
+      "pair": "f"
+     },
+     {
+      "id": "cell:r11c20",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r12c6",
+      "extra": "D",
+      "pair": "d"
+     },
+     {
+      "id": "cell:r12c19",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r13c2",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r13c11",
+      "extra": "H",
+      "pair": "h"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 1,
+    "neither": 0
+   }
+  },
+  "2": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.9045,
+   "agrees with 4": 0.9057,
+   "on the pair's agreed values": {
+    "values": 826,
+    "differs": 78,
+    "differs_by_kind": {
+     "header": 1,
+     "cell": 77
+    },
+    "first": [
+     {
+      "id": "header:Special",
+      "extra": null,
+      "pair": "circle"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r1c6",
+      "extra": "H",
+      "pair": "h"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r1c11",
+      "extra": "Y",
+      "pair": "y"
+     },
+     {
+      "id": "cell:r1c12",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r1c16",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r1c20",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r1c22",
+      "extra": "D",
+      "pair": "d"
+     },
+     {
+      "id": "cell:r1c24",
+      "extra": "I",
+      "pair": "i"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r2c20",
+      "extra": "W",
+      "pair": "w"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r4c6",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r4c9",
+      "extra": "J",
+      "pair": "j"
+     },
+     {
+      "id": "cell:r4c15",
+      "extra": "U",
+      "pair": "u"
+     },
+     {
+      "id": "cell:r4c25",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r5c19",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r5c22",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r6c2",
+      "extra": "N",
+      "pair": "n"
+     },
+     {
+      "id": "cell:r6c3",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r6c14",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r8c1",
+      "extra": "F",
+      "pair": "f"
+     },
+     {
+      "id": "cell:r8c5",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r8c19",
+      "extra": "H",
+      "pair": "h"
+     },
+     {
+      "id": "cell:r8c21",
+      "extra": "O",
+      "pair": "o"
+     },
+     {
+      "id": "cell:r8c25",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r9c4",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r9c21",
+      "extra": "P",
+      "pair": "p"
+     },
+     {
+      "id": "cell:r9c22",
+      "extra": "U",
+      "pair": "u"
+     },
+     {
+      "id": "cell:r10c19",
+      "extra": "Z",
+      "pair": "z"
+     },
+     {
+      "id": "cell:r10c20",
+      "extra": "Z",
+      "pair": "z"
+     },
+     {
+      "id": "cell:r11c5",
+      "extra": "L",
+      "pair": "l"
+     },
+     {
+      "id": "cell:r11c14",
+      "extra": "E",
+      "pair": "e"
+     },
+     {
+      "id": "cell:r11c15",
+      "extra": "F",
+      "pair": "f"
+     },
+     {
+      "id": "cell:r11c20",
+      "extra": "A",
+      "pair": "a"
+     },
+     {
+      "id": "cell:r12c6",
+      "extra": "D",
+      "pair": "d"
+     },
+     {
+      "id": "cell:r12c19",
+      "extra": "S",
+      "pair": "s"
+     },
+     {
+      "id": "cell:r13c2",
+      "extra": "T",
+      "pair": "t"
+     },
+     {
+      "id": "cell:r13c11",
+      "extra": "H",
+      "pair": "h"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 1,
+    "neither": 0
+   }
+  }
+ },
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 72699,
+  "seconds": 9.5,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "tokens_from": "added by hand after collect (2026-12-10, rethink slice 7): collect was given 0; tokens and seconds are the adjudicator agent's own usage report"
+ }
 }

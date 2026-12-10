@@ -1,17 +1,17 @@
 {
  "format": "checks/1",
  "tool": "blitz 0.1.0",
- "version": "checks/4",
- "made": "2026-12-08T04:39:33Z",
+ "version": "checks/5",
+ "made": "2026-12-10T15:41:47Z",
  "inputs": {
-  "readings/1.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
-  "readings/2.xd": "sha256:77b3a4b46c5215c8ffff696e0dc762094a00b4f727baf6b9d9e76dbff4b2ac58",
-  "compare.json": "sha256:7be7338172cd394233b5c0ef97326603da5249a9738c2677f1b79e6d032431d4",
-  "calls.jsonl": null,
+  "readings/3.xd": "sha256:17722283976d00409d870ab0eec2ba8a2802c1f5954607e5b1efac79c85b2e83",
+  "readings/4.xd": "sha256:9c6066b7badfc15e3db965fecf07ce5691c4fd7d5b765eda50739baa9c897afb",
+  "compare.json": "sha256:167df125e01f951622beccac43affea5a72787888593e2b34eb99902ebd33784",
+  "calls.jsonl": "sha256:c319a1ce99db6383cf6965facf49515820a5b41632620210318f243fa85469a5",
   "puzzle.json#pages": "sha256:6a7554926a5b04b34ba2875bf24a24555ed528b5408cb67cfed16e54c0b5024b"
  },
- "of": "the merge of readings 1 and 2 with the calls",
- "passed": 8,
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 9,
  "failed": 0,
  "skipped": 1,
  "checks": [
@@ -19,6 +19,11 @@
    "code": "grid-rectangular",
    "ok": true,
    "says": "25x25"
+  },
+  {
+   "code": "special",
+   "ok": true,
+   "says": "77 circle square(s), lower case"
   },
   {
    "code": "squares-letters",
@@ -62,7 +67,7 @@
   }
  ],
  "readings_fail": {
-  "1": [],
-  "2": []
+  "3": [],
+  "4": []
  }
 }

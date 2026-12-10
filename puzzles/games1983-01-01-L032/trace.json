@@ -3,7 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "made": "2026-12-08T04:20:00Z",
+ "request": "trace/3",
+ "made": "2026-12-10T15:30:20Z",
  "readings": [
   1,
   2
@@ -24,7 +25,7 @@
   },
   "headers": {
    "tight": 3,
-   "loose": 0,
+   "loose": 1,
    "page": 0
   },
   "squares": {
@@ -32,7 +33,7 @@
    "solution": "tight"
   }
  },
- "seconds": 2.12,
+ "seconds": 1.56,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -1661,6 +1662,27 @@
    "ocr": "Getting Along in Brooklyn",
    "aligned_text": "Getting Along in Brooklyn",
    "tightness": "tight"
+  },
+  "header:Difficulty": {
+   "status": "none",
+   "score": 1.0,
+   "boxes": [
+    {
+     "page": "Games-Magazine-January-1983-images/32",
+     "box": [
+      394,
+      362,
+      2625,
+      576
+     ],
+     "scan": "Games-Magazine-January-1983-images",
+     "leaf": 32
+    }
+   ],
+   "ocr": "Getting Along in Brooklyn",
+   "tightness": "loose",
+   "within": "header:Title",
+   "from": "the Title's box: the marks are printed on the title line, but its OCR did not read them"
   },
   "header:Author": {
    "status": "none",

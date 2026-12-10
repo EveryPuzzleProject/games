@@ -169,10 +169,36 @@
    "step": "calls",
    "tool": "blitz 0.1.0",
    "says": "21 call(s) taken in from local:games-1983-calls.jsonl@b89f7d15: Title right by oops6498 (person), Difficulty right by oops6498 (person), Author right by oops6498 (person), Byline right by oops6498 (person), A32 right by oops6498 (person), A45 right by oops6498 (person), A52 right by oops6498 (person), A54 right by oops6498 (person)"
+  },
+  {
+   "at": "2026-12-10T15:30:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 138, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T15:31:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T15:31:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-10T15:32:00Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "unchanged: games1983-03-01c is this transcription, shipped 2026-12-08",
+   "state": "shipped"
   }
  ],
  "decision": {
-  "version": "decide/5",
+  "version": "decide/6",
   "decision": "ship",
   "grade": "clean",
   "held": [],
@@ -331,9 +357,10 @@
    "readings/2.xd": "sha256:4ee481159b677f54a258702bdec576ba2106e1e64d2197b6c6922e424378baac",
    "readings/2.doubts.tsv": "sha256:d994f7f4195c5e761dc3d1a4dab2cb452e21238d331313b71e7c7d7af22de511",
    "compare.json": "sha256:141f1b484e5d51feeaea8156b28e0b5955674ba2260b4ae7b98299dfa9429394",
-   "trace.json": "sha256:ded8b9b57a7d15d7d734daa5c10f1dd778a9f31323197a02d3289072da2961d4",
-   "checks.json": "sha256:0821908144e8066f9486e2c30925edb868467d6a8b930110b2024765fc18c873",
-   "calls.jsonl": null
+   "trace.json": "sha256:390d65be8da5d3b93e0e7ff274fb253ffc6553e012650e7d89c77de6bc5617df",
+   "checks.json": "sha256:09124cbdbafe5ba3b081b9f3b648bfae59b96cc75d1c460749a48271cdff1e7e",
+   "calls.jsonl": "sha256:56d36ab5afa0326f9be2d46fbd5e1cd2e3d8bd0aef6f8f97a6a2317497669059",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
  },
  "ships": [],
