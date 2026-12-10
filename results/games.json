@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-10T16:57:07Z",
+ "made": "2026-12-10T17:49:24Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -499,6 +499,7 @@
    ],
    "line": "8 puzzles: 7 shipped (7 clean), 1 waiting, 0 held, $0.55 and 410,498 tokens per shipped puzzle",
    "repeats_out": [],
+   "parts_out": [],
    "audit": null,
    "stop_rules": [
     {
@@ -3565,6 +3566,7 @@
    ],
    "line": "53 puzzles: 29 shipped (29 clean), 9 waiting, 10 held, $1.11 and 2,227,508 tokens per shipped puzzle",
    "repeats_out": [],
+   "parts_out": [],
    "audit": {
     "task": {
      "auditor": "oops6498",
@@ -6508,8 +6510,8 @@
     },
     {
      "issue": "1984-06-01",
-     "printed": 11,
-     "in_scope": 6,
+     "printed": 10,
+     "in_scope": 5,
      "out": 5,
      "map_tokens": 157891,
      "map_seconds": 93.0,
@@ -6535,8 +6537,8 @@
     },
     {
      "issue": "1984-09-01",
-     "printed": 11,
-     "in_scope": 5,
+     "printed": 10,
+     "in_scope": 4,
      "out": 6,
      "map_tokens": 155020,
      "map_seconds": 102.0,
@@ -6572,19 +6574,19 @@
    ],
    "printed": {
     "issues": 12,
-    "printed": 149,
-    "in_scope": 55,
+    "printed": 147,
+    "in_scope": 53,
     "out": 94
    },
    "states": {
-    "counted": 6,
+    "counted": 4,
     "located": 0,
     "read": 0,
     "settled": 0,
     "shipped": 23,
     "waiting": 15,
     "held": 11,
-    "out": 0
+    "out": 2
    },
    "shipped_by_grade": {
     "unsolved": 1,
@@ -6613,16 +6615,16 @@
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication"
     },
     "harvest_map": {
-     "tokens": 2039147,
-     "seconds": 1427.0,
-     "hours": 0.4,
-     "dollars": 2.75,
+     "tokens": 2109480,
+     "seconds": 1471.1,
+     "hours": 0.41,
+     "dollars": 2.85,
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
      "tokens": 43852773,
      "hours": 0.9,
-     "owner_messages": 1,
+     "owner_messages": 2,
      "rows": [
       {
        "at": "2026-12-10",
@@ -6634,16 +6636,27 @@
        "dollars": "12.68",
        "by": "claude-opus-5-5 (games-1984 run session)",
        "note": "43.29M cache read, 0.48M cache write, 0.08M output, 502 input, from the session transcript, 15:50:06Z to 16:45:53Z less the two development windows below; owner message: the GPU reminder relayed by the PM session; the map agents, readers and adjudicators are counted in the issue records and puzzle folders, not here; one reader (f7914789) was launched twice by mistake and the copy stopped before it wrote anything: its tokens are not recorded anywhere"
+      },
+      {
+       "at": "2026-12-10",
+       "kind": "operating",
+       "what": "the owner's decision, relayed by the PM: \"Yes, publish\" (count split grids once, undo both corrections): two reading calls recorded and re-shipped, two parts confirmed and the two issues counted again",
+       "tokens": "0",
+       "hours": "0",
+       "owner_messages": "1",
+       "dollars": "0",
+       "by": "oops6498 via the PM session",
+       "note": "the agent work for it is in the next row"
       }
      ],
      "dollars": 12.68,
      "from": "batches/games-1984.cost.tsv"
     },
     "development": {
-     "tokens": 19010154,
-     "hours": 0.13,
+     "tokens": 35197757,
+     "hours": 0.31,
      "owner_messages": 0,
-     "dollars": 4.9,
+     "dollars": 9.47,
      "rows": [
       {
        "at": "2026-12-10",
@@ -6666,20 +6679,42 @@
        "dollars": "3.90",
        "by": "claude-opus-5-5 (games-1984 run session)",
        "note": "15.14M cache read, 0.06M cache write, 0.03M output, 106 input, from the session transcript, 16:45:53Z to 16:52:02Z; the commits, PRs and the review loop after 16:52Z are not counted"
+      },
+      {
+       "at": "2026-12-10",
+       "kind": "development",
+       "what": "the review loop: the audit bound as a boolean, parse_xd never takes a clue line for a header, the write-up owner question, shipped.tsv why for 03-01d (blitz 801ad6d, games f8fb31e)",
+       "tokens": "6219463",
+       "hours": "0.10",
+       "owner_messages": "0",
+       "dollars": "1.53",
+       "by": "claude-opus-5-5 (games-1984 run session)",
+       "note": "16:52:06Z to 16:58:22Z, 19 turns; 6.19M cache read"
+      },
+      {
+       "at": "2026-12-10",
+       "kind": "development",
+       "what": "from the owner's decision: decide's word guard and the part-confirmed decision (blitz#161), with the calls, re-ship and count above",
+       "tokens": "9968140",
+       "hours": "0.08",
+       "owner_messages": "0",
+       "dollars": "3.04",
+       "by": "claude-opus-5-5 (games-1984 run session)",
+       "note": "17:44:05Z to 17:49:07Z (to this row), 37 turns; the publish after merge is not counted"
       }
      ],
      "from": "batches/games-1984.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
-    "tokens": 56458702,
-    "hours": 4.24,
-    "owner_messages": 1,
-    "dollars": 29.7,
+    "tokens": 56529035,
+    "hours": 4.25,
+    "owner_messages": 2,
+    "dollars": 29.79,
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 2454726.0,
+     "tokens": 2457784.0,
      "hours": 0.18,
-     "owner_messages": 0.04,
-     "dollars": 1.29
+     "owner_messages": 0.09,
+     "dollars": 1.3
     }
    },
    "boxes": {
@@ -7005,25 +7040,6 @@
      "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
     },
     {
-     "pid": "games1984-06-01-L045b",
-     "title": "Playing a Hunch",
-     "value": "",
-     "why": "counted, not located: numbers-fit: 19 of the grid's 21 clue numbers start OCR lines in the areas named (90%, at least 40%); 19 of the 60 numbers read are start squares of the grid (32%, at least 90%)",
-     "link": "/review/count/?pub=games&issue=1984-06-01&page=s0-L045",
-     "thumb": {
-      "scan": "Games-Magazine-June-1984-images",
-      "leaf": 45,
-      "area": [
-       3769,
-       2842,
-       4513,
-       5587
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:fc2721cd3003): its quad's bounding box, grid s0-L045-g2 15x4"
-     },
-     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
-    },
-    {
      "pid": "games1984-07-01-L032",
      "title": "Machine Language",
      "value": "",
@@ -7134,25 +7150,6 @@
        2785
       ],
       "from": "grid page, the grid finder (layout stage, record sha256:41f6178fa8f6): its quad's bounding box, grid s0-L030-g1 15x10"
-     },
-     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
-    },
-    {
-     "pid": "games1984-09-01-L030b",
-     "title": "R-r-r-rip!",
-     "value": "",
-     "why": "counted, not located: numbers-fit: 24 of the grid's 25 clue numbers start OCR lines in the areas named (96%, at least 40%); 24 of the 62 numbers read are start squares of the grid (39%, at least 90%)",
-     "link": "/review/count/?pub=games&issue=1984-09-01&page=s0-L030",
-     "thumb": {
-      "scan": "Games-Magazine-September-1984-images",
-      "leaf": 30,
-      "area": [
-       2338,
-       629,
-       3083,
-       2793
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:41f6178fa8f6): its quad's bounding box, grid s0-L030-g2 15x5"
      },
      "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
     },
@@ -7537,15 +7534,7 @@
      "out": null,
      "waits_on": [],
      "waits": [],
-     "unconfirmed": [
-      {
-       "value": "clue:D1",
-       "printed": "Berkhampshire",
-       "meant": "Berkhamsted",
-       "by": "reading 1",
-       "class": "letters"
-      }
-     ],
+     "unconfirmed": [],
      "model": {
       "readings": 2,
       "tokens": 184835,
@@ -8453,13 +8442,22 @@
      "pid": "games1984-06-01-L045b",
      "issue": "1984-06-01",
      "title": "Playing a Hunch",
-     "state": "counted",
+     "state": "out",
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
-     "out": null,
+     "out": "a part of games1984-06-01-L045's grid: the grid finder split one printed grid in two, confirmed by oops6498 2026-12-10 (issues/1984-06-01/decisions.jsonl)",
+     "part_out": {
+      "pub": "games",
+      "issue": "1984-06-01",
+      "grid": "s0-L045-g2",
+      "part_of": "s0-L045-g1",
+      "whole_pid": "games1984-06-01-L045",
+      "by": "oops6498",
+      "at": "2026-12-10T17:48:46Z"
+     },
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
@@ -8483,14 +8481,6 @@
        5587
       ],
       "from": "grid page, the grid finder (layout stage, record sha256:fc2721cd3003): its quad's bounding box, grid s0-L045-g2 15x4"
-     },
-     "not_located": {
-      "doubts": [
-       "numbers-fit: 19 of the grid's 21 clue numbers start OCR lines in the areas named (90%, at least 40%); 19 of the 60 numbers read are start squares of the grid (32%, at least 90%)"
-      ],
-      "grid": "s0-L045-g2",
-      "page": "s0-L045",
-      "link": "/review/count/?pub=games&issue=1984-06-01&page=s0-L045"
      }
     },
     {
@@ -8622,15 +8612,7 @@
      "out": null,
      "waits_on": [],
      "waits": [],
-     "unconfirmed": [
-      {
-       "value": "clue:A70",
-       "printed": "Tranquillity,",
-       "meant": "Tranquility,",
-       "by": "reading 2",
-       "class": "letters"
-      }
-     ],
+     "unconfirmed": [],
      "model": {
       "readings": 2,
       "tokens": 210564,
@@ -8904,13 +8886,22 @@
      "pid": "games1984-09-01-L030b",
      "issue": "1984-09-01",
      "title": "R-r-r-rip!",
-     "state": "counted",
+     "state": "out",
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
-     "out": null,
+     "out": "a part of games1984-09-01-L030's grid: the grid finder split one printed grid in two, confirmed by oops6498 2026-12-10 (issues/1984-09-01/decisions.jsonl)",
+     "part_out": {
+      "pub": "games",
+      "issue": "1984-09-01",
+      "grid": "s0-L030-g2",
+      "part_of": "s0-L030-g1",
+      "whole_pid": "games1984-09-01-L030",
+      "by": "oops6498",
+      "at": "2026-12-10T17:48:46Z"
+     },
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
@@ -8934,14 +8925,6 @@
        2793
       ],
       "from": "grid page, the grid finder (layout stage, record sha256:41f6178fa8f6): its quad's bounding box, grid s0-L030-g2 15x5"
-     },
-     "not_located": {
-      "doubts": [
-       "numbers-fit: 24 of the grid's 25 clue numbers start OCR lines in the areas named (96%, at least 40%); 24 of the 62 numbers read are start squares of the grid (39%, at least 90%)"
-      ],
-      "grid": "s0-L030-g2",
-      "page": "s0-L030",
-      "link": "/review/count/?pub=games&issue=1984-09-01&page=s0-L030"
      }
     },
     {
@@ -9625,8 +9608,54 @@
      }
     }
    ],
-   "line": "55 puzzles: 23 shipped (22 clean, 1 unsolved), 15 waiting, 11 held, $1.29 and 2,454,726 tokens per shipped puzzle",
+   "line": "55 puzzles: 23 shipped (22 clean, 1 unsolved), 15 waiting, 11 held, $1.30 and 2,457,784 tokens per shipped puzzle",
    "repeats_out": [],
+   "parts_out": [
+    {
+     "pid": "games1984-06-01-L045b",
+     "title": "Playing a Hunch",
+     "thumb": {
+      "scan": "Games-Magazine-June-1984-images",
+      "leaf": 45,
+      "area": [
+       3769,
+       2842,
+       4513,
+       5587
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fc2721cd3003): its quad's bounding box, grid s0-L045-g2 15x4"
+     },
+     "pub": "games",
+     "issue": "1984-06-01",
+     "grid": "s0-L045-g2",
+     "part_of": "s0-L045-g1",
+     "whole_pid": "games1984-06-01-L045",
+     "by": "oops6498",
+     "at": "2026-12-10T17:48:46Z"
+    },
+    {
+     "pid": "games1984-09-01-L030b",
+     "title": "R-r-r-rip!",
+     "thumb": {
+      "scan": "Games-Magazine-September-1984-images",
+      "leaf": 30,
+      "area": [
+       2338,
+       629,
+       3083,
+       2793
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:41f6178fa8f6): its quad's bounding box, grid s0-L030-g2 15x5"
+     },
+     "pub": "games",
+     "issue": "1984-09-01",
+     "grid": "s0-L030-g2",
+     "part_of": "s0-L030-g1",
+     "whole_pid": "games1984-09-01-L030",
+     "by": "oops6498",
+     "at": "2026-12-10T17:48:46Z"
+    }
+   ],
    "audit": {
     "task": {
      "auditor": "oops6498",
@@ -10279,10 +10308,10 @@
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
-     "value": "37 of 47 = 79%",
+     "value": "37 of 45 = 82%",
      "threshold": "4 in 5 (80%)",
-     "met": true,
-     "on": "23 shipped + 14 waiting on at most 3 calls, of 55 counted less 8 held for shape; waiting on more than 3: games1984-11-01-L056-s1"
+     "met": false,
+     "on": "23 shipped + 14 waiting on at most 3 calls, of 53 counted less 8 held for shape; waiting on more than 3: games1984-11-01-L056-s1"
     },
     {
      "rule": "tight boxes under 90% of the clues",
@@ -10293,31 +10322,20 @@
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$1.29",
+     "value": "$1.30",
      "threshold": "$15",
      "met": false,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
     },
     {
      "rule": "more than one owner message per five shipped puzzles",
-     "value": "1 for 23 shipped: 0.22 per five",
+     "value": "2 for 23 shipped: 0.43 per five",
      "threshold": "1 per five",
      "met": false,
      "on": "the operating rows' owner_messages"
     }
    ],
    "unconfirmed": [
-    {
-     "pid": "games1984-01-01-L046",
-     "title": "Word Wise",
-     "state": "shipped",
-     "value": "clue:D1",
-     "printed": "Berkhampshire",
-     "meant": "Berkhamsted",
-     "by": "reading 1",
-     "class": "letters",
-     "link": "/review/puzzle/?p=games1984-01-01-L046&v=clue:D1"
-    },
     {
      "pid": "games1984-02-01-L046",
      "title": "Lady Bugs",
@@ -10339,17 +10357,6 @@
      "by": "reading 1",
      "class": "letters",
      "link": "/review/puzzle/?p=games1984-06-01-L034&v=clue:D44"
-    },
-    {
-     "pid": "games1984-07-01-L040",
-     "title": "Counter Fit",
-     "state": "shipped",
-     "value": "clue:A70",
-     "printed": "Tranquillity,",
-     "meant": "Tranquility,",
-     "by": "reading 2",
-     "class": "letters",
-     "link": "/review/puzzle/?p=games1984-07-01-L040&v=clue:A70"
     }
    ],
    "editions": {
@@ -10400,24 +10407,24 @@
    "shipped": 23,
    "waiting": 15,
    "held": 11,
-   "tokens": 56458702,
-   "dollars": 29.7,
-   "dollars_per_shipped": 1.29,
-   "owner_messages": 1,
+   "tokens": 56529035,
+   "dollars": 29.79,
+   "dollars_per_shipped": 1.3,
+   "owner_messages": 2,
    "accuracy": "no audit yet"
   }
  ],
  "whole": {
   "puzzles": 586,
   "states": {
-   "counted": 21,
+   "counted": 19,
    "located": 74,
    "read": 0,
    "settled": 0,
    "shipped": 59,
    "waiting": 25,
    "held": 28,
-   "out": 379
+   "out": 381
   },
   "shipped_by_grade": {
    "clean": 58,
@@ -10435,13 +10442,13 @@
    "puzzles": 28,
    "says": "1 wrong of 726 values audited"
   },
-  "line": "586 puzzles: 59 shipped (58 clean, 1 unsolved), 25 waiting, 28 held, $1.12 and 826,550 tokens per shipped puzzle",
+  "line": "586 puzzles: 59 shipped (58 clean, 1 unsolved), 25 waiting, 28 held, $1.12 and 828,976 tokens per shipped puzzle",
   "cost": {
-   "tokens": 48766421,
-   "hours": 13.4,
-   "dollars": 65.83,
+   "tokens": 48909575,
+   "hours": 13.42,
+   "dollars": 66.03,
    "per_shipped": {
-    "tokens": 826550.0,
+    "tokens": 828976.0,
     "hours": 0.23,
     "owner_messages": 0.0,
     "dollars": 1.12
