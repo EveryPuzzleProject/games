@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T20:11:04Z",
+ "inputs": {
+  "readings/1.xd": "sha256:ca8e4cbd55b69e4f0793a55ec88530efa764394434bec28a028b74c75d92935b",
+  "readings/2.xd": "sha256:210ae47a89acce3a8f8b550b3c97db4fc114ca0aa20a227f453b6ae83b4e6734",
+  "compare.json": "sha256:92999fd78bdd28c48670f1e7d9ac3982a265688a2f32e5f612c107ecdb56ff6e",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:d5b742132d58b68f666660e0e5e5016fe74be0767ba20747fb994dc60f15a307"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 2,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "198 clues for 198 slots"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": false,
+   "says": "^Easy 101 clues for 198 slots; no ^Easy clue for A1, A11, A17, A24, A25, A26, A27, A28, A30, A31, A32, A34"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match^Easy",
+    "ok": false,
+    "says": "^Easy 101 clues for 198 slots; no ^Easy clue for A1, A11, A17, A24, A25, A26, A27, A28, A30, A31, A32, A34"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match^Easy",
+    "ok": false,
+    "says": "^Easy 101 clues for 198 slots; no ^Easy clue for A1, A11, A17, A24, A25, A26, A27, A28, A30, A31, A32, A34"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

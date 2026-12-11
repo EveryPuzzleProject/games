@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0038": "sha256:bbf42c5f0e109bd6275b5071f97298ce5dd143ad7b65009e5d8cb6d475db57ec",
+  "leaf0077": "sha256:43cca383a85c4e25772a372a4321b28070a1299b57c54416fe2b21521a6f79e4"
+ },
+ "tokens": 285163,
+ "seconds": 154.8,
+ "made": "2026-12-11T20:07:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:571340bb4a7db54106e925dc773aa7b75228202637e540f229f8957b587551c0",
+ "doubts": "sha256:8b09cb56773baf982e36cf2bde46f1d6f5129b1bfac4e00bf1746e8d4ac9db26",
+ "notes": "# Notes\n\n- GRID: 21x21 (across by down), counted on the puzzle grid (leaf0038) and on the answer key; the black-square pattern is the same in both and is rotationally symmetric.\n- Solution used: \"31 His and Hers\" on leaf0077 (Answer Drawer, page 64), the grid outlined in red. Its title matches the puzzle and its black-square pattern matches the puzzle grid exactly. The puzzle page also points to \"Answer Drawer, page 64\".\n- The puzzle grid on leaf0038 has handwritten answers in pen from a previous owner. I ignored them and took every letter from the printed key. The handwriting mostly matches the key, but it has stray marks (e.g. r18c1-c3 \"B B\", r16 SASE written over).\n- No circled or shaded letter squares. No feature name is printed. Difficulty ★★★ is printed after the title.\n- Every grid word has a printed clue. The clues are in the Across column on the left and in the Across/Down columns along the bottom, and they were clear to read. Italics are not marked.\n- SELF-CHECK: a script (work/build.py) rebuilt the numbering from the grid: 69 across slots / 69 across clues, 71 down slots / 71 down clues, numbers identical. Answers come straight from the grid slots, so every length matches its slot. All rows are 21 wide.\n",
+ "usage": {
+  "input": 28,
+  "output": 7811,
+  "cache_read": 239538,
+  "cache_write": 37786
+ },
+ "dollars": 0.3932,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

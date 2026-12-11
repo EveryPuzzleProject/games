@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:f58cd8bd5c7d9f345859e37a3fbff559ac1e4f5b837f0a4ad6fae95b6f20d2a8",
+  "leaf0073": "sha256:69b22511500be219f69098429c36ac93b8bd7bcc98d69fbcaea13d05c1824187"
+ },
+ "tokens": 318317,
+ "seconds": 141.9,
+ "made": "2026-12-11T20:07:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2dd5ae7842540180ccd5699b05a2c39a85af971c2ebbbbe0502eb0129b54dc53",
+ "doubts": "sha256:121f53b02608c16c66e5374a36462ded025766454e8a02d69df7f66c956050b5",
+ "notes": "# Notes: Parking Spaces (leaf0036)\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0036 and the key on leaf0073).\n- Solution used: \"29 Parking Spaces\" on leaf0073 (Answer Drawer, page 60), the grid outlined in red. The title matches, the page reference \"Answer Drawer, page 60\" under the puzzle matches, and its black-square pattern matches the puzzle grid.\n- Special squares: in the key, six squares print a car symbol in place of letters (the theme: a car \"parked\" in a word). They are r1c7, r3c12, r6c8, r10c2, r12c2 and r13c12. The `C` I wrote is only the first letter of CAR, so the answers in out.xd show C where CAR stands. See the shape doubt.\n- The puzzle grid on leaf0036 has been filled in by hand in pen by a previous owner (including \"CAR\" written in those squares). I ignored the handwriting and took letters only from the printed key.\n- No circled or shaded letter squares. Every word has a printed clue.\n- Clues are on leaf0036 in three columns under the title, and the last Down clues (53-65) run in a strip under the grid. 13D \"Coming Home\" and 65D \"Uno + due\" are printed in italics (not marked).\n- No unreadable text and no `?` squares.\nSELF-CHECK: script over out.xd grid: 37 across and 41 down slots; slot numbers equal the printed clue numbers (37 A, 41 D); answer lengths equal slot lengths (answers are generated from the grid). The rebus squares count as one character each.\n",
+ "usage": {
+  "input": 32,
+  "output": 7190,
+  "cache_read": 279463,
+  "cache_write": 31632
+ },
+ "dollars": 0.358,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

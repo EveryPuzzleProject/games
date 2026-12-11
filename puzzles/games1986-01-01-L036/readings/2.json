@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:f58cd8bd5c7d9f345859e37a3fbff559ac1e4f5b837f0a4ad6fae95b6f20d2a8",
+  "leaf0073": "sha256:69b22511500be219f69098429c36ac93b8bd7bcc98d69fbcaea13d05c1824187"
+ },
+ "tokens": 223619,
+ "seconds": 139.6,
+ "made": "2026-12-11T20:07:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0f37ae26d54d2da2e414a6ad136c2712b9c74f85e71baf0f00d9df205eee364a",
+ "doubts": "sha256:cdcc2939686dd4b92f3e211358ff15c88a369ffc54c65387bcc65a1a26dd9913",
+ "notes": "# Parking Spaces (leaf0036 / key leaf0073)\n\nGRID: 15x15 (counted on the puzzle grid on leaf0036 and on the key).\n\n- Solution used: the key headed \"29 Parking Spaces\" at top left of leaf0073 (the outlined one). The title, page number (29) and black-square pattern match the puzzle grid on leaf0036.\n- Special squares: six squares in the key hold a small car symbol instead of letters (rebus for CAR, e.g. 5A S-car-ES = SCARES, 17A MISS LILLIAN CARTER). They are at r1c7, r3c12, r6c8, r10c2, r12c2, r13c12. The form can hold only one character per square, so I wrote C (first letter), and the answers show C where the key prints the car. The puzzle grid itself has no printed symbols. Its squares carry only numbers (and a solver's handwriting, which I ignored).\n- No circled or shaded letter squares.\n- The puzzle grid on the scan was filled in by hand in pen; I took all letters from the printed key only.\n- Clues: Across and Down 1-50 are in three columns left of the grid; Down 53-65 are below the grid. 13D \"Coming Home\" is italic, and so is 65D \"Uno + due\".\n- D34 is printed \"___- garou\" with a gap after the hyphen; I wrote \"___-garou\".\n- D49's key answer ENDOFA is written as printed.\n- Words with no clue: none.\n\nSELF-CHECK: script over the grid: all rows 15 wide; numbering gives 37 across and 41 down slots, which exactly matches the 37 across and 41 down printed clue numbers; every answer is taken from its slot, so the lengths match. OK.\n",
+ "usage": {
+  "input": 28,
+  "output": 6411,
+  "cache_read": 188341,
+  "cache_write": 28839
+ },
+ "dollars": 0.3102,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,26 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:61068ee5526a7e9b2c2a3c5177c98afae256dff8500efc5d8477a91c79f472ef",
+  "leaf0047": "sha256:2db04a9e3f644b38a19549bc2a1ac5b4308f425d6380a30eb18e7d0fb190498f",
+  "leaf0074": "sha256:dc1dc83f25c5631d5cdb6955081f32359258131c73f8a5706bd4412b07a0c9ed"
+ },
+ "tokens": 1115379,
+ "seconds": 289.3,
+ "made": "2026-12-11T20:10:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:210ae47a89acce3a8f8b550b3c97db4fc114ca0aa20a227f453b6ae83b4e6734",
+ "doubts": "sha256:6884e9fe992fdb1ddd9dda21cf66ed4f0658cac404a85c63ef53e3e6259e4e02",
+ "notes": "# Notes\n\nGRID: 25x25 (across by down), counted on the puzzle grid on leaf0048 (p.39) and on the key.\n\n- Answer key: leaf0074 (Answer Drawer, p.61), the grid headed \"39 Open Corners\", i.e. the solution for the puzzle on page 39. It is 25x25, its black-square pattern matches the printed grid on leaf0048, and its numbering gives exactly the printed clue numbers (Across 1-175, Down 1-169). A reader's pencilled/inked letters in the leaf0048 grid also agree with it. The grid letters come from the key only.\n- No circled or shaded letter squares. The only shading is the black squares.\n- Clues: Hard Down are on leaf0048 (\"Hard Clues (cont'd)\", p.39). Easy Across and Easy Down are on leaf0047 (\"Easy Clues ★\", p.38). The Hard Across clues are not in the folder (they are presumably on p.37). So the A lines carry the Easy Across clues, and the D lines carry Hard Down, each followed by `^Easy:` with its Easy Down clue. This is listed as a `shape` doubt.\n- Title is from the p.38 heading \"The World's Most Ornery Crossword (Continued)\". That page also says \"Don't Peek Until You Read Page 37!\". I saw no byline or author in the supplied pages. \"BRYAN WIGGINS\", printed vertically at the edge of p.38, appears to credit the illustration, so I did not use it as the author. The ★ after \"Easy Clues\" marks the clue set, not the puzzle's difficulty, so I wrote no Difficulty header.\n- Every word in the grid has a printed clue. Nothing was unreadable. Small print quirks: D44 \"fi!ler\" (broken l), and D62 \"x\" used as the multiplication sign.\n\nSELF-CHECK: script over out.xd: grid 25 rows x 25 cols; across 97 slots / 97 clues, down 101 slots / 101 Hard clues (+101 ^Easy lines); all clue numbers match grid numbering; all answers match slot letters and lengths; 0 mismatches.\n",
+ "usage": {
+  "input": 74,
+  "output": 16431,
+  "cache_read": 1028783,
+  "cache_write": 70091
+ },
+ "dollars": 0.8851,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}
