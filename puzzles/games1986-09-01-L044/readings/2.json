@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0044": "sha256:5756b5ed21d76327cbd47b78ab264b35cd89c93edf7fe2694cc513533db8bbf7",
+  "leaf0066": "sha256:7466a9c0cf18deffc4bfd2c6180b63a45a2f5838bd084e0620d84831fb0b09a1"
+ },
+ "tokens": 210517,
+ "seconds": 165.7,
+ "made": "2026-12-11T21:21:49Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:734c47e5c35112b78f611f5f1646bf3f6cbbe548709b089d6f0e222a793eb184",
+ "doubts": "sha256:68fae186b2ae21388d703e8bc26733630942204cc49af4ecba9cbb12cc2ce87a",
+ "notes": "# Notes\n\nGRID: hexagonal, 19 rows of hexagons with 4,5,6,7,6,5,4,5,6,7,6,5,4,5,6,7,6,5,4 cells (103 hexagons: 82 letter squares, 21 black). Written as 13x19 (across by down) in doubled columns: each hex at column 2*x, `_` between/outside hexes, so neighbours are (r,c+-2) across, (r+1,c-1) down left, (r+1,c+1) down right.\n\n- Puzzle: \"THREE-WAY ★★ BY BRIAN GREER\", GAMES September 1986 p.35 (leaf0044). Intro: words run across, down to the left, and down to the right.\n- Solution: \"35 THREE-WAY\" on p.57 (leaf0066), the hexagonal key outlined; the puzzle says \"ANSWER, PAGE 57\" and the key's shape and black hexes match the grid exactly. The red outline on both pages omits the top (ERST) and bottom (OATH) rows, but they are part of the puzzle and were included.\n- Clues are in three lists: ACROSS, DOWN LEFT (1,3,6,9,11,13,16,19,21,23,26,29) and DOWN RIGHT (2,4,5,8,12,14,15,18,22,24,25,28). The two down lists use disjoint numbers, so both are written as D clues in number order; which list each came from is given here. Down-left answers read top-right to bottom-left, down-right top-left to bottom-right.\n- No circled/shaded squares. Every grid word has a printed clue. Key print is clean; no unreadable text.\n\nSELF-CHECK: script (work/build.py) over the hex geometry: numbering by reading order gives 1-31 matching the printed numbers; 10 across + 24 down slots = 34 clues (10 A, 12 DL, 12 DR); every answer length equals its slot; all grid rows 13 chars. OK.\n",
+ "usage": {
+  "input": 20,
+  "output": 8283,
+  "cache_read": 176560,
+  "cache_write": 25654
+ },
+ "dollars": 0.3293,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

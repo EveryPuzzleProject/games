@@ -1,0 +1,25 @@
+{
+ "reading": 3,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:f58cd8bd5c7d9f345859e37a3fbff559ac1e4f5b837f0a4ad6fae95b6f20d2a8"
+ },
+ "tokens": 192830,
+ "seconds": 165.8,
+ "made": "2026-12-11T21:13:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
+ "doubts": "sha256:a41673ba2d6f959262740bccd90b6dd71fa3480372aad51dd9c1094810569a30",
+ "notes": "# Notes: Parking Spaces (GAMES, January 1986, p. 29, leaf0036)\n\n- GRID: 15x15 (across by down), counted from the printed numbered grid at top right of the page. 37 across slots, 41 down slots.\n- No printed solution was supplied (\"Answer Drawer, page 60\" is not in the folder), so every letter square is `.`.\n- The scan has a previous owner's handwritten answers in pen. I ignored them for the grid. They do show \"CAR\" written into single squares (at 6, 29, 47 and 57, and in the 17-Across and 63-Across rows), which suggests a rebus theme (\"Parking Spaces\"). The file format can't hold that, so I listed it as a `shape` doubt.\n- No circled or shaded squares.\n- The pen marks overlap the printed numbers in a few cells, but all numbers could be read.\n- D3: there is a small stray mark before \"Chincoteague\". Ignored.\n- D25: there is a speck after \"Chemical\". I took it as dirt, not a comma (listed in doubts).\n- D13 \"Coming Home\" is printed in italics, and so is D65 \"Uno + due\" (italics not marked).\n- Same page also has \"Link Acrostic\" by Will Shortz. Not transcribed.\n\nSELF-CHECK: script (work/make.py) numbered the grid: across numbers = printed across clue numbers (37 = 37), down = printed down (41 = 41), no missing or extra numbers. All rows are 15 wide. There are no answers to length-check because there is no printed solution.\n",
+ "supersedes": 1,
+ "usage": {
+  "input": 24,
+  "output": 6883,
+  "cache_read": 163918,
+  "cache_write": 22005
+ },
+ "dollars": 0.2806,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

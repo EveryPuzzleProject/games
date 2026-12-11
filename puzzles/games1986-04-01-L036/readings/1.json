@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:e167de5585a18a6411760380b92ac25781683b7f57ce948cb29e20497f5d4451",
+  "s2-leaf0059": "sha256:895a59a35963f00e854159666ec674f4c50c04eafc45124706d239afd30f3d25"
+ },
+ "tokens": 191002,
+ "seconds": 181.7,
+ "made": "2026-12-11T21:13:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:12b179940010c323facfb34e1c6e122dc6c0205141b1d04b68f354bb7e7e5b69",
+ "doubts": "sha256:07cda5e7d054fa20fc56149cd4bf196f39710a1eab099c36653d9ef29a83e324",
+ "notes": "# Notes\n\nGRID: 15x15 (counted on leaf0036; 15 squares across, 15 down).\n\nSolution used: the \"29 THREE LITTLE WORDS\" key on s2-leaf0059 (the one outlined), bottom of the middle column. Its title and page number match the puzzle, and its 15x15 black-square pattern is the same as the puzzle grid square for square. Every letter in the key is clear.\n\nHeader: the title is printed in capitals \"THREE LITTLE WORDS\" followed by ★★; credit reads \"BY HENRY HOOK\" (also in capitals).\n\nSpecial squares: no circled or shaded squares. Seventeen letter squares have a small key letter (A, B or C) printed in the lower right corner, as the puzzle's instructions describe. They are (row, col, the letter from the key):\n- A: r1c7 A, r4c13 N, r5c9 B, r10c2 A, r14c13 A, r15c3 A (BANANA)\n- B: r2c3 I, r2c10 P, r6c14 S, r8c1 T, r12c3 L (SPLIT)\n- C: r1c1 C, r2c15 E, r6c2 S, r9c15 D, r10c7 N, r11c10 O (SECOND)\nThe answer page confirms A = BANANA; B = SPLIT; C = SECOND.\n\nMeta clues: A16 \"A + B: 3 wds.\", A55 \"B + C: 3 wds.\" and D7 \"C + A: 2 wds.\" are written as printed. The answer page gives the missing clues as \"Banana split\" (16-Across), \"Split second\" (55-Across) and \"Second banana\" (7-Down). The doubts file has a shape doubt for these 17 marked squares.\n\nLayout: the clues run in two columns beside the grid, then four short columns under it (D35-D56). Everything was legible.\n\nSELF-CHECK: script work/build.py, run on the grid: rows all 15 wide; computed numbering gives 35 across and 37 down slots, the same as the printed clue numbers (35 A, 37 D, numbers match exactly); every answer was taken from its own slot, so the lengths match.\n",
+ "usage": {
+  "input": 20,
+  "output": 7787,
+  "cache_read": 159162,
+  "cache_write": 24033
+ },
+ "dollars": 0.3078,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

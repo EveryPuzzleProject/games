@@ -1,0 +1,73 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T21:30:52Z",
+ "inputs": {
+  "readings/1.xd": "sha256:4096fb7e246ea94653ab72c589731775606367eab66d83c297bc70abea78b2c8",
+  "readings/2.xd": "sha256:4187da44a0b24b3a472faf0c32839194254d67c5128719368f53220562460515",
+  "compare.json": "sha256:979fbacfa971636bdd5cc8c353da64efdfcd8c74a3f3e9c0ffd18248a26bd7e9",
+  "calls.jsonl": "sha256:b0262276884772019ae1f418dfea411998a147d353baf240f562fab0d7e366b6",
+  "puzzle.json#pages": "sha256:5e0db0f752289189c0cc95382894eed3b9c1bb5fc61a73f3d81dbd87fd9b509b"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 10,
+ "failed": 0,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "192 clues for 192 slots"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": true,
+   "says": "^Easy 192 clues for 192 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [],
+  "2": []
+ }
+}

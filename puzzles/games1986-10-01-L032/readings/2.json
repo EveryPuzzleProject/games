@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:53a36e2bb7c11ae5b782eae5d19d206717ef15e1eb6ec2ab9109a410f6e3dc45",
+  "leaf0066": "sha256:a44d0efe961a646d2bdd5ce7b775772ee41f58f2b8b072a6704112fa7112e111"
+ },
+ "tokens": 383847,
+ "seconds": 215.7,
+ "made": "2026-12-11T21:23:24Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a5f93f553a8eea7a0a47398ae511d22bf15bace972105835ca2d72c88dbc6b2d",
+ "doubts": "sha256:2a39a278bd0a4b8e215468c775636d2cbf5f294be19fe8a0e6a4f9c552d9436f",
+ "notes": "# Notes: MISS CASTING (GAMES, October 1986, p. 29)\n\n- GRID: 21x21 (across by down), counted on the puzzle grid on leaf0032 and on the answer key. 67 across clues and 75 down clues.\n- Answer key: \"29 MISS CASTING\" on leaf0066 (the ANSWERS page, p. 57), the box outlined in leaf0066_where.jpg. The puzzle page says \"ANSWER, PAGE 57\", and the key's title matches. I checked its black-square pattern cell by cell against the puzzle grid, and it matches.\n- Black squares in the key were found by sampling cell corners with PIL. I read every letter by eye from a full-resolution crop. The key print is sharp, so no cells were in doubt.\n- No circled or shaded letter squares. No unclued words.\n- Header: title, byline and difficulty marks (★★★) are all printed in caps, and I kept them in caps. There is no feature name.\n- Clues: Across is one column plus the top of the second column; Down runs across five columns. Clue 42 Down, \"Infamous Marquis\", is split over two lines. The number column of the Down list sits away from its clue text, so I matched them by line position.\n- Italics (film/book titles) not marked. The printed \". . .\" in 55A is written as \"...\".\n- Nothing unreadable.\n\nSELF-CHECK: a script over the grid (work/build.py) numbered the 21x21 grid: 67 across slots and 75 down slots. The clue numbers exactly match the grid numbering (both sets equal). Every answer is taken from its slot in the grid, so all lengths match. All 21 rows have 21 characters.\n",
+ "usage": {
+  "input": 38,
+  "output": 11770,
+  "cache_read": 343127,
+  "cache_write": 28912
+ },
+ "dollars": 0.4487,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

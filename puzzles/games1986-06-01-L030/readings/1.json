@@ -1,0 +1,26 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:600da122c3d917c459891e63f32deafa224653c5902d2e8105c778ed84319272",
+  "s2-leaf0072": "sha256:68a425120ff78ff57babde07a24724de3db408774bf5dd126ccae602426dbf35",
+  "s2-leaf0077": "sha256:eb217bd5cc7139da4b999011a20474ce7d12841ea9168a26601a3489f4cc8b11"
+ },
+ "tokens": 269108,
+ "seconds": 149.6,
+ "made": "2026-12-11T21:16:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4669b155c97ffa0bd2e4e1716e7c2a347eb60eb005ca77b9b14ae6f50ae1eece",
+ "doubts": "sha256:a47f1f3f0c066a5d142cac9ecbea23ae853b05ec5917d1e25f52e896be45d9d0",
+ "notes": "# Notes\n\nGRID: 15x15 (counted on leaf0030; 35 across slots, 39 down slots).\n\nKey used: none. s2-leaf0072.jpg: its key is headed \"27 LADY'S DAY\", a different title, and its row 1 pattern (5-4-4) does not match this grid (4-5-4); the page is from a July issue. s2-leaf0077.jpg: its key is headed \"29 CROSS-COUNTRY\", a different title and page, on page 64 of the July 1986 issue. This puzzle is \"UNCOMMON DENOMINATOR\", GAMES June 1986 p. 27, and it prints \"ANSWER, PAGE 58\", which is not one of the supplied pages. So every letter square is written `.` and no answers are given.\n\n- Difficulty: one star after the title. No feature name is printed.\n- No circled or shaded squares.\n- The page also has \"ALL'S WELL THAT ENDS WELL\" by Mary McCool (inside the outlined area), which is not transcribed.\n- D4: the quoted character could be the digit zero or the letter O. I wrote \"0\".\n\nSELF-CHECK: work/check.py over out.xd: rows all 15 wide; 35 across clues for 35 across slots, 39 down clues for 39 down slots; clue numbers match the grid numbering. There are no answers, so no length check applies.\n",
+ "usage": {
+  "input": 30,
+  "output": 7310,
+  "cache_read": 235154,
+  "cache_write": 26614
+ },
+ "dollars": 0.3264,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,367 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-12-01-L044",
+ "publication": "games",
+ "issue": "1986-12-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 19,
+  "rows": 19
+ },
+ "title_printed": "\"The Birds II\"",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-December-1986-images",
+   "scan": "Games-Magazine-December-1986-images",
+   "leaf": 44,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1161,
+    589,
+    4418,
+    3864
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:eae44a5e8e49): its quad's bounding box, grid s0-L044-g1 19x19",
+   "grid": "s0-L044-g1",
+   "twins": [
+    "s0-L042-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-December-1986-images",
+   "scan": "Games-Magazine-December-1986-images",
+   "leaf": 44,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    302,
+    301,
+    4484,
+    6018
+   ],
+   "area_from": "OCR text blocks b1, b5, b7, b6, b9, b11 of s0-L044 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b5",
+    "b7",
+    "b6",
+    "b9",
+    "b11"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-December-1986-images",
+   "scan": "Games-Magazine-December-1986-images",
+   "leaf": 68,
+   "role": "solution",
+   "area": [
+    339,
+    2206,
+    1620,
+    3497
+   ],
+   "area_from": "the grid finder (s0-L068-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:83ec4c1a08f6b1324c047e3f0a73129664da1c9ce0d73652f65cc9162e884379",
+  "map_json": "sha256:91c1e1276f0f437aaa9e20b898133801535aba81ff35bca7c8feaa16790ff6ac",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 59",
+   "page": "s0-L068",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-12-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:08:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-December-1986-images leaf 68"
+  },
+  {
+   "at": "2026-12-11T21:25:54Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T21:26:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:30:28Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "483 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T21:30:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 115, loose 0, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:30:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T21:30:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 1 clue(s): D49"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "\"THE BIRDS II\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The Birds II",
+    "why": "printed in caps inside quotes; unsure whether quotes/case belong in title"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "U.S. OPEN CROSSWORD CHAMPIONSHIP",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(omit)",
+    "why": "banner above the puzzle; unsure it counts as the feature name"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "BY MAURA JACOBSON",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "by Maura Jacobson",
+    "why": "all-caps display type"
+   },
+   {
+    "value": "clue:D37",
+    "reading": 1,
+    "where": "D37",
+    "wrote": "Keystone Kops-style comedy",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Keystone Kopsstyle comedy",
+    "why": "hyphen falls at line end; kept as part of compound"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 1,
+    "where": "D8",
+    "wrote": "Anagram of 7-Down",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Anagram of 7- Down",
+    "why": "slight gap after hyphen at line start"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "\"THE BIRDS II\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "THE BIRDS II",
+    "why": "printed with quote marks; unsure whether they belong in the title"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "U.S. OPEN CROSSWORD CHAMPIONSHIP",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature line)",
+    "why": "banner above the puzzle box; may be a section heading rather than a series name"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 2,
+    "where": "D8",
+    "wrote": "Anagram of 7-Down",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Anagram of 7- Down",
+    "why": "visible gap after hyphen, probably just typesetting"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D49",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r1c18": 16,
+   "r1c19": 17,
+   "r2c1": 18,
+   "r2c8": 19,
+   "r2c14": 20,
+   "r3c1": 21,
+   "r3c8": 22,
+   "r3c13": 23,
+   "r4c1": 24,
+   "r4c7": 25,
+   "r4c15": 26,
+   "r5c5": 27,
+   "r5c11": 28,
+   "r5c14": 29,
+   "r6c1": 30,
+   "r6c2": 31,
+   "r6c3": 32,
+   "r6c4": 33,
+   "r6c7": 34,
+   "r6c8": 35,
+   "r6c9": 36,
+   "r6c10": 37,
+   "r6c14": 38,
+   "r6c17": 39,
+   "r6c18": 40,
+   "r6c19": 41,
+   "r7c1": 42,
+   "r7c6": 43,
+   "r7c12": 44,
+   "r7c13": 45,
+   "r7c17": 46,
+   "r8c1": 47,
+   "r8c5": 48,
+   "r8c11": 49,
+   "r8c16": 50,
+   "r9c2": 51,
+   "r9c10": 52,
+   "r9c15": 53,
+   "r10c3": 54,
+   "r10c7": 55,
+   "r10c8": 56,
+   "r10c9": 57,
+   "r10c14": 58,
+   "r11c1": 59,
+   "r11c2": 60,
+   "r11c7": 61,
+   "r11c14": 62,
+   "r11c18": 63,
+   "r12c1": 64,
+   "r12c6": 65,
+   "r12c11": 66,
+   "r12c12": 67,
+   "r12c13": 68,
+   "r12c19": 69,
+   "r13c1": 70,
+   "r13c5": 71,
+   "r13c10": 72,
+   "r13c16": 73,
+   "r14c1": 74,
+   "r14c4": 75,
+   "r14c10": 76,
+   "r14c15": 77,
+   "r15c4": 78,
+   "r15c7": 79,
+   "r15c8": 80,
+   "r15c9": 81,
+   "r15c13": 82,
+   "r15c14": 83,
+   "r16c1": 84,
+   "r16c2": 85,
+   "r16c3": 86,
+   "r16c7": 87,
+   "r16c10": 88,
+   "r16c11": 89,
+   "r16c12": 90,
+   "r16c16": 91,
+   "r16c17": 92,
+   "r16c18": 93,
+   "r16c19": 94,
+   "r17c1": 95,
+   "r17c6": 96,
+   "r17c14": 97,
+   "r18c1": 98,
+   "r18c8": 99,
+   "r18c14": 100,
+   "r19c1": 101,
+   "r19c8": 102,
+   "r19c14": 103
+  },
+  "transcription": "sha256:24f09323a5455a2a8e17de2c87397eb909d54ca668f9aebf58406cef94c2a538",
+  "inputs": {
+   "readings/1.xd": "sha256:24f09323a5455a2a8e17de2c87397eb909d54ca668f9aebf58406cef94c2a538",
+   "readings/1.doubts.tsv": "sha256:d087a3e6d3500bc8b5de3ca3ec6e9ba84963ae972091c24841e1396e988e31c2",
+   "readings/2.xd": "sha256:24f09323a5455a2a8e17de2c87397eb909d54ca668f9aebf58406cef94c2a538",
+   "readings/2.doubts.tsv": "sha256:1926f854984480c565f9af77537a519386c9f3698aba5467653a175b0583504b",
+   "compare.json": "sha256:38645a0401c64f4b67afd930efc004c1922f4ec4f0dc9d88f7256e356592cc6b",
+   "trace.json": "sha256:23a91da17a6a38c8867df84c950614c20d439cb19569338061bb77f400e49fa4",
+   "checks.json": "sha256:1c30a595bc97cf90b41ba7c23f86fcae0d9e092b133bc0518b9c84c9f04f3a8b",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

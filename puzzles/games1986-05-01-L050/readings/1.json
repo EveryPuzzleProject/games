@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0050": "sha256:d248e214dc9fa69b817697c41b7871282327cd5125b46ad719d3fe13837991fb",
+  "leaf0081": "sha256:4fd52d9d1598153cd1f3a5fbbe72ef947061d5d06400efa8959dc34fab3df1e1"
+ },
+ "tokens": 450738,
+ "seconds": 231.4,
+ "made": "2026-12-11T21:17:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2eca42d51a81b178a107fa737418aa997fdc1bfe55ff416abcdc46fd8adb9f52",
+ "doubts": "sha256:49fedb13aa37168459a48b23a98534fbd818a9e58cdee037b1087d740765fbe6",
+ "notes": "# Notes\n\n- GRID: 21x21 (counted on the puzzle grid on leaf0050; the answer key has the same 21x21 pattern).\n- Solution used: the grid headed \"33 COUNTRY KITCHEN\" under ANSWERS on leaf0081 (page 60). The puzzle is on page 33 and says \"ANSWER, PAGE 60\"; title matches, and its black-square pattern and numbering match the puzzle grid square for square.\n- The key is crisp; every letter was read by sight, no `?` squares.\n- No circled or shaded letter squares. No unclued words. No `[unreadable]` text.\n- Title, byline printed in all caps; kept as printed. Difficulty printed as three stars after the title.\n- Clues: Across in the left column and bottom; Down in the bottom columns. Symbols \"×\" in A96 and D9 kept. Spaced ellipses written as \"...\". A65's closing quote is printed raised above the blank and ellipsis on the line break.\n- A83's printed \"R.S.V.P.\" has a speck by the third period; read as R.S.V.P.\n\nSELF-CHECK: script work/build.py derives answers from the grid; 71 across slots / 71 across clues, 69 down slots / 69 down clues; clue numbers match the grid numbering in both directions; every answer is taken from its slot so lengths match; all rows 21 wide.\n",
+ "usage": {
+  "input": 38,
+  "output": 12831,
+  "cache_read": 408273,
+  "cache_write": 29596
+ },
+ "dollars": 0.4864,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

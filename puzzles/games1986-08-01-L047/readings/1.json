@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0047": "sha256:af296017b3ed461d274d21a34de2ae3c05461f0163224cfebbb82622f1a8b9d1",
+  "leaf0071": "sha256:492e2a1e51c03d903878ce22bff97ec3c4d31c7de21c5896e2e77298e7d42f90"
+ },
+ "tokens": 254517,
+ "seconds": 132.6,
+ "made": "2026-12-11T21:19:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:28006dcc3c18b7c496a73a305d5a87e239164a09b9249104ff590418b7172b51",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes\n\n- GRID: 17x17 (counted on the puzzle grid on leaf0047; the answer key has the same 17x17 pattern).\n- Solution used: the grid headed \"Pool Party\" under \"36 CLUED IN\" on leaf0071 (page 62), the one outlined in leaf0071_where.jpg. The puzzle page says \"ANSWER, PAGE 62\"; its black-square pattern and numbering match the puzzle grid and every answer fits its clue.\n- No circled or shaded letter squares, and no words without clues.\n- Title \"POOL PARTY\" and byline \"BY MERL REAGLE\" are written in capitals, as printed. The difficulty is ★★★.\n- No Feature header was written. The page header \"TOURNAMENT REPORT\" and the \"STAMFORD\" / \"TIME LIMIT: 20 MINUTES\" lines under the grid are labels for the article and tournament, not the name of a series.\n- Clue 57 Across has a stray dot before its number (\".57\"). I treated it as a speck and left it out.\n- Italic text (A25 \"Hair\", D13 \"Damn Yankees\", D32 \"Enigma Variations\") is not marked.\n- Down clues continue in four columns under the grid. All the print was clear, so nothing was unreadable.\n\nSELF-CHECK: script work/build.py numbered the grid from out.xd's rows: 45 across slots = 45 across clues, 47 down slots = 47 down clues, clue numbers match the grid numbering exactly, and every answer is taken from its slot, so all lengths match; all rows are 17 wide.\n",
+ "usage": {
+  "input": 22,
+  "output": 7007,
+  "cache_read": 214154,
+  "cache_write": 33334
+ },
+ "dollars": 0.3497,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

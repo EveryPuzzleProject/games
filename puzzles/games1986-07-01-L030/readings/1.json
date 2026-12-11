@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:19798ad934cd9e2e2415f8fac7a557b855e35a9ee20cd8998bb4333cc37f07a9",
+  "leaf0072": "sha256:68a425120ff78ff57babde07a24724de3db408774bf5dd126ccae602426dbf35"
+ },
+ "tokens": 180869,
+ "seconds": 106.3,
+ "made": "2026-12-11T21:16:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:693758029d86c62bb0caf7b154dcd5f00ff5bacb704cb518f131122fe48f9c83",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes\n\n- GRID: 15x15 (across by down), counted on the puzzle grid on leaf0030 and on the key.\n- Solution used: the \"27 LADY'S DAY\" key on leaf0072 (ANSWERS page, left column, outlined in red). The page number 27 and title match the puzzle page (GAMES July 1986, p. 27, \"ANSWER, PAGE 59\"), and its black-square pattern matches the puzzle grid square for square.\n- No circled or shaded letter squares. No words without a printed clue.\n- Title, byline are printed in capitals (\"LADY'S DAY\", \"BY CYNTHIA SHIPLEY\"); transcribed as printed. Difficulty: one star.\n- Clue layout: Across runs in the left two columns; Down continues in the second column and then in the four columns below the grid (35-61). Italic titles in A55, D53, D55 are not marked.\n- Everything was clearly legible; nothing unreadable.\n\nSELF-CHECK: script over out.xd's grid (work/make.py) — 37 across slots / 37 across clues, 43 down slots / 43 down clues, clue numbers match the grid numbering exactly, every answer taken from its slot so lengths match.\n",
+ "usage": {
+  "input": 20,
+  "output": 5167,
+  "cache_read": 148509,
+  "cache_write": 27173
+ },
+ "dollars": 0.269,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

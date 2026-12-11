@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0024": "sha256:9b3cac6d2fc9d4fef7b4f6b760b798cd2e12e6054e56c1df4d9cfd60586392b3",
+  "leaf0067": "sha256:3629f8eb7e8a1b7f7c3895de691fff1c72214853b3316e8646c782a2a411104b"
+ },
+ "tokens": 148422,
+ "seconds": 136.2,
+ "made": "2026-12-11T21:24:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:39a5644a7041c172ebd4536e2b3a29268d106bf558d0e48ee5b0fcf832f84e87",
+ "doubts": "sha256:f7923e9f7d17a14419e2e7dcae89dbeef09877443bfc4a4e877b010e08cfd009",
+ "notes": "GRID: 19x16 (across by down), counted on the puzzle grid on leaf0024 and confirmed by the answer key.\n\n- Freeform word-lattice grid: there are no black squares. Positions that are not squares (blank paper) are written as `_`. r1c10 and r16c12 separate the two words in rows 1 and 16.\n- Answer key: the outline on leaf0067_where.jpg is wrong. It marks a tiny empty corner at the top left of the page. This puzzle's key is the box headed \"23 FOUR-MID-ABLE\" at the bottom right of page 58. It matches the puzzle's page number (23) and title (\"ANSWER, PAGE 58\" is printed under the intro). Its shape matches the grid exactly, and every key letter was clear.\n- Header: the banner \"PENCILWISE\" (edited by Will Shortz) is above the title. The title \"FOUR-MID-ABLE\" is followed by ★★, and the byline is \"BY BERNIE COSELL\" in capitals. The intro paragraph (four consecutive letters from inside each answer) is not transcribed.\n- Clues are four-letter fragments plus the answer length. All are clearly printed. There is a stray mark before \"13.\" in the across column, and it is not part of the clue.\n- No circled or shaded squares. Every grid word has a clue.\nSELF-CHECK: script work/check.py: grid 19x16, rows equal length; 25 numbered slots (11 across, 14 down) = 25 clues; numbering matches printed numbers; every answer equals its slot letters; every printed length (n) matches slot length; every clue fragment occurs in its answer. All passed.\n",
+ "usage": {
+  "input": 16,
+  "output": 7325,
+  "cache_read": 120085,
+  "cache_write": 20996
+ },
+ "dollars": 0.2756,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

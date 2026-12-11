@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0058": "sha256:ef4f6b0d0862c5f17e5af31eb1c3b05c3d3fc2d150c5e1b20332cb1b67c62084",
+  "leaf0056": "sha256:19a3c693b3ad93ba32762f05abb95491a5176f85e5f7cf78e57e4e86f42c84b6",
+  "leaf0057": "sha256:a8bf347f570e023309b737479f2ed46adbc5970fe20c0d3dac92e0b44529dbca",
+  "leaf0071": "sha256:c3646dd67eb2f000299726c23e36e2a7a652c35fa7fb00b888b575e781cbe242"
+ },
+ "tokens": 1187556,
+ "seconds": 415.2,
+ "made": "2026-12-11T21:28:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7d8664e1c5e7f86a35a671d52460a967bab45610aaad1b8d48d7b1e9709af02a",
+ "doubts": "sha256:8d2590f10e8baa940cbe06f72dade34c75b2a85c0a0ab2a4327fd8b7069e29f0",
+ "notes": "# Notes\n\n- GRID: 25x25 (across by down). Counted from the 12-letter entries in row 1 and the printed numbers (1-4, black, 5-11, black, 12-23 in row 1); black-square pattern sampled from both the puzzle grid (leaf0058) and the key (leaf0071) and they match square for square. 171 is the last printed number, which matches the computed numbering.\n- Solution used: leaf0071, the grid headed \"49 GALLIMAUFRY\" (outlined in red). It is this puzzle's: same 25x25 pattern, and the title \"Gallimaufry\" appears under the puzzle heading on leaf0056; the grid is on page 49.\n- Two clue sets: HARD CLUES ★★★ (leaf0056 right column, continued under the grid on leaf0058) used as the main A/D lines; EASY CLUES ★ (leaf0057) as the `^Easy:` lines.\n- Headers: puzzle is printed under the heading \"THE WORLD'S MOST ORNERY CROSSWORD\" (a recurring feature) with \"Gallimaufry\" beneath it; I took Gallimaufry as Title and the heading as Feature. Caps kept as printed.\n- No circled or shaded squares. Every slot has a clue in both sets.\n- Small-caps words in Easy clue anagram hints (e.g. \"(PRATE anag.)\") written in capitals. Italics not marked. A146 Hard prints a stacked fraction, written 1/16.\n- Nothing unreadable; no `?` squares.\n- SELF-CHECK: 25 rows x 25 cols, all rows equal length; 85 across + 105 down slots, 85 + 105 Hard clues with numbers matching the computed numbering, 190 Easy alternates; every answer matches its slot's letters and length (0 mismatches).\n",
+ "usage": {
+  "input": 66,
+  "output": 26851,
+  "cache_read": 1099723,
+  "cache_write": 60916
+ },
+ "dollars": 1.0618,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

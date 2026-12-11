@@ -1,0 +1,107 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T21:30:19Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:282c17b6d804141b47ae8776f5fa1c4ea1d3824317e0d9b0c219c334e95df8f6",
+  "readings/2.xd": "sha256:7d8664e1c5e7f86a35a671d52460a967bab45610aaad1b8d48d7b1e9709af02a"
+ },
+ "counts": {
+  "values": 1011,
+  "agreed": 1008,
+  "differ": 3,
+  "agreement": 0.997,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 380,
+    "agreed": 380
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "The World's Most Ornery Crossword",
+    "2": "THE WORLD'S MOST ORNERY CROSSWORD"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "Ernst Theimer",
+    "2": "ERNST THEIMER"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "ERNST THEIMER",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:8c7be4c62cf324c96a7e4f406a67c2904762874173a8b8a982d003a06e213776"
+   }
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "by Ernst Theimer",
+    "2": "BY ERNST THEIMER"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY ERNST THEIMER",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:8c7be4c62cf324c96a7e4f406a67c2904762874173a8b8a982d003a06e213776"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 33506,
+  "seconds": 8.9,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 710,
+   "cache_read": 29350,
+   "cache_write": 3438
+  },
+  "dollars": 0.0373,
+  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+ }
+}

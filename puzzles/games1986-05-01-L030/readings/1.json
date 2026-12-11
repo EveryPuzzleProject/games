@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:a2346834904a646d7b96c8feb8ce95076e682ac801cc4e6bfd5dda2d77ee6a49",
+  "leaf0081": "sha256:4fd52d9d1598153cd1f3a5fbbe72ef947061d5d06400efa8959dc34fab3df1e1"
+ },
+ "tokens": 343062,
+ "seconds": 191.4,
+ "made": "2026-12-11T21:13:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8a46c5eb8e7f42c6fa274e145e1f039eb520caea6e96ad34668534a577e67b6f",
+ "doubts": "sha256:7f275ca21f24d769d385587ade5e6d1192de657595b4533ac59a51094b02c1f5",
+ "notes": "GRID: 15x15 (hexagonal cells in a parallelogram; 15 hexes per row, 15 rows, each row offset half a hex to the right)\n\n- Puzzle: \"BUZZY SIGNALS ★\" by Harry Bee, GAMES May 1986 p. 27, subtitle \"A Hexagonal Crossword\" (not used as Feature; it's a subtitle). Instruction: \"The Diagonal answers in this crossword read downward from left to right. The Across answers proceed as usual.\"\n- Hex form: written as a sheared rectangle. Row r is the printed row; column c is the c-th hex in that row. The down-right hex neighbour is the same column in the next row, so the \"Diagonal\" answers are the Down columns of out.xd (D labels = printed DIAGONAL list). The down-left hex adjacency carries no words. A shape doubt is listed.\n- Solution: key \"27 BUZZY SIGNALS\" on page 60 (leaf0081, right column, between 33 COUNTRY KITCHEN and 29 GRIDLOCK 2). Its title and page number match, and its black-cell pattern matches the puzzle grid hex for hex. The key is clear, so no letters are in doubt.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- A56 prints a short dash in \"1899–1902\"; I wrote it as a hyphen.\n\nSELF-CHECK: script work/build.py numbered the grid itself and filled in the answers. Across: 41 slots, 41 clues, numbers match. Down/Diagonal: 37 slots, 37 clues, numbers match. Every answer comes from its slot, so all lengths match. 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 34,
+  "output": 9118,
+  "cache_read": 302102,
+  "cache_write": 31808
+ },
+ "dollars": 0.402,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

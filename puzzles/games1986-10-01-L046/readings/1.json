@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0046": "sha256:f9c59ef4e4e738a5a9eae70b1394cb7acc5d6d82f5eea6a64f17c2db4623e18f",
+  "leaf0044": "sha256:2e3022414af7d9b0b04159bddc288d61662217d8a40c8157ef710d454f3f23cd",
+  "leaf0045": "sha256:8df43a01790e2eee935e7fd7e086f0ce982e50c3ce0fdcb6a594bd791ab35eaa",
+  "leaf0065": "sha256:4841e867ee5325a9d919e4f4fc0c7768bc505a93b258d199d7a66bc35836e8b2"
+ },
+ "tokens": 1667020,
+ "seconds": 300.1,
+ "made": "2026-12-11T21:25:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:34455bbff25bc013c1048b3986e49275c69301d5e5236a4822949badeb984a0c",
+ "doubts": "sha256:83a0f943a444e316333dbffcb2348f8ce2c14d53f41de5bf31b384ce6eeb10e1",
+ "notes": "# Notes\n\n- GRID: 25x25 (25 across by 25 down), symmetric under 180-degree rotation. No circled or shaded letter squares.\n- Solution: the \"37 FOUR STARTERS\" key on leaf0065 (top right, outlined). It is this puzzle's key: the grid is on page 37, its 25x25 block pattern matches the puzzle grid on leaf0046, and the numbering from that pattern gives every printed clue number (91 across, 91 down) and matches the numbers in the grid. The key print is sharp; no unclear letters.\n- Headings: page 35 (leaf0044) prints \"THE WORLD'S MOST ORNERY CROSSWORD / BY HENRY HOOK / Four Starters*\". The * links to a footnote: \"*No answer has fewer than four letters.\" I used \"Four Starters\" as the Title and the big heading as the Feature (see doubts).\n- Two clue sets: HARD CLUES ★★★ (Across and Down 1-3 on leaf0044; Down 4-150 continue under the grid on leaf0046), used as the main set; EASY CLUES ★ (leaf0045), written as `^Easy:` lines.\n- Easy clues have anagram hints in small caps, e.g. \"(SUB LOO anag.)\". I wrote these in upper case. Italic titles are not marked. D64 Hard has subscript digits, written as plain digits.\n- Every grid word has a printed clue. Nothing unreadable.\nSELF-CHECK: script over out.xd: grid 25x25, all rows the same length; 182 slots (91 across, 91 down); 182 main clues and 182 Easy alternatives, one for each slot; clue numbers match the grid numbering; every answer matches its slot's letters and length; 0 mismatches.\n",
+ "usage": {
+  "input": 98,
+  "output": 17726,
+  "cache_read": 1571904,
+  "cache_write": 77292
+ },
+ "dollars": 1.0558,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -2,19 +2,19 @@
  "format": "issue-map/1",
  "issue": "1986-01-01",
  "publication": "games",
- "made": "2026-12-11T20:03:42Z",
+ "made": "2026-12-11T21:06:36Z",
  "tool": "blitz 0.1.0",
  "rules": "map/3 sha256:853458b465a0",
  "model": "claude-opus-5-5",
- "tokens": 1142555,
- "seconds": 156.8,
+ "tokens": 1126866,
+ "seconds": 154.6,
  "usage": {
   "input": 32,
-  "output": 16543,
-  "cache_read": 1014218,
-  "cache_write": 111762
+  "output": 15649,
+  "cache_read": 1001606,
+  "cache_write": 109579
  },
- "dollars": 1.0926,
+ "dollars": 1.0613,
  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run",
  "inputs": {
   "pages.json": "sha256:6aca855c806845ebf025998c1f583e0a45a3e6b2c11e992fa9ebec1b96e436bc"
@@ -89,6 +89,11 @@
    "file": "s0-L045.jpg",
    "scale": 0.24938,
    "source": "sha256:8c9a36c9cd37f7828444a1b6df2f69e751505e9f8f13c479f7ecf8ba56f30b89"
+  },
+  "s0-L046": {
+   "file": "s0-L046.jpg",
+   "scale": 0.24938,
+   "source": "sha256:306b638fa159762efc8b3c5234c826b2ba8e88b4dbdafef9136016df64f29a71"
   },
   "s0-L047": {
    "file": "s0-L047.jpg",
@@ -251,7 +256,7 @@
     "page": "s0-L077",
     "where": "page"
    },
-   "notes": "Rows clues in b1/b3/b6/b8, Bands clues (lettered) in b9. Answer is on printed page 64 = s0-L077 (task folio table maps it to s0-L069, which is wrong).",
+   "notes": "Rows clues in b1 (with intro), b3, b6, b8; Bands clues in b9. Printed page 64 is s0-L077 (folio 64 printed there), not s0-L069 as the pointer table resolved.",
    "checks": [
     {
      "check": "clues-text",
@@ -290,8 +295,8 @@
      "blocks": [
       "b1",
       "b3",
-      "b5",
-      "b4"
+      "b4",
+      "b5"
      ],
      "set": ""
     }
@@ -302,7 +307,7 @@
     "page": "s0-L073",
     "where": "page"
    },
-   "notes": "Shares page with Double-Takes (no grid). b1 also holds Double-Takes text; b4 also holds Double-Takes intro. Answer on printed page 60 = s0-L073.",
+   "notes": "Shares page with Double-Takes (no grid); b1 and b4 also take in Double-Takes text. Printed page 60 is s0-L073, not s0-L065.",
    "checks": [
     {
      "check": "clues-text",
@@ -339,11 +344,11 @@
    "clues": [],
    "continuation": [],
    "solution": {
-    "quote": "Answer Drawer, page 60",
-    "page": "s0-L073",
-    "where": "page"
+    "quote": "",
+    "page": "",
+    "where": "not said"
    },
-   "notes": "Same printed page 29 as s0-L036, photographed with a gift-subscription card over the left half.",
+   "notes": "Second photograph of printed page 29 with a subscription card laid over the left half.",
    "checks": [
     {
      "check": "repeat-pattern",
@@ -368,11 +373,11 @@
    "clues": [],
    "continuation": [],
    "solution": {
-    "quote": "Answer Drawer, page 64",
-    "page": "s0-L077",
-    "where": "page"
+    "quote": "",
+    "page": "",
+    "where": "not said"
    },
-   "notes": "Same printed page 29 as s0-L036, partly covered by a reply card; only bottom rows visible.",
+   "notes": "Second photograph of printed page 29, grid partly covered by a subscription card.",
    "checks": [
     {
      "check": "repeat-pattern",
@@ -397,9 +402,9 @@
      "page": "s0-L036",
      "blocks": [
       "b1",
+      "b2",
       "b3",
-      "b4",
-      "b2"
+      "b4"
      ],
      "set": ""
     }
@@ -410,7 +415,7 @@
     "page": "s0-L073",
     "where": "page"
    },
-   "notes": "Grid filled in by a reader in handwriting (not an answer key). b2 also holds the Link Acrostic intro and clues. Answer on printed page 60 = s0-L073.",
+   "notes": "Grid hand-filled by a previous owner. b2 holds Down 60-65 and also the Link Acrostic clues. Shares page with Link Acrostic.",
    "checks": [
     {
      "check": "clues-text",
@@ -459,7 +464,7 @@
     "page": "s0-L077",
     "where": "page"
    },
-   "notes": "Reader's handwriting in grid. Its A/B/C clue lists are in b2, which also holds Parking Spaces Down 60-65.",
+   "notes": "Hand-filled. Clues (A/B/C lists) are in the lower part of b2, which also holds Parking Spaces Down 60-65.",
    "checks": [
     {
      "check": "clues-text",
@@ -505,7 +510,7 @@
     "page": "s0-L077",
     "where": "page"
    },
-   "notes": "Grid filled in by a reader in handwriting. Answer on printed page 64 = s0-L077.",
+   "notes": "21x21, hand-filled.",
    "checks": [
     {
      "check": "clues-text",
@@ -546,7 +551,7 @@
     "page": "s0-L073",
     "where": "page"
    },
-   "notes": "Lower puzzle (by Scott Marley). Two cryptics share the page; b1 is one big block holding both puzzles' clues, including Puzzle 2's Down 22-26 under its grid.",
+   "notes": "Lower grid on the page (Puzzle 2, by Scott Marley). b1 covers the whole page, both puzzles' clues; Puzzle 2's Down 22-26 under the grid are inside b1.",
    "checks": [
     {
      "check": "clues-text",
@@ -597,7 +602,7 @@
     "page": "s0-L073",
     "where": "page"
    },
-   "notes": "Upper puzzle (by Emily Cox and Henry Rathvon). b1 also holds Puzzle 2's clues. Answers (text only) on printed page 60 = s0-L073.",
+   "notes": "Upper grid (Puzzle 1, by Emily Cox and Henry Rathvon). b1 is shared with Puzzle 2; b3-b5 hold Puzzle 1 Down 18-26.",
    "checks": [
     {
      "check": "clues-text",
@@ -647,7 +652,7 @@
     "page": "",
     "where": "page"
    },
-   "notes": "Double-crostic; filled in by a reader in handwriting. Lettered word clues A-L in b2, M-X in b10. Printed page 58 not given.",
+   "notes": "Double-crostic, hand-filled. Clues are lettered A-X (b2 A-L, b10 M-X). Answer page 58 not among pages given (s0-L063 prints folio 52).",
    "checks": [
     {
      "check": "clues-text",
@@ -673,11 +678,11 @@
    "clues": [],
    "continuation": [],
    "solution": {
-    "quote": "Answer Drawer, page 58",
+    "quote": "",
     "page": "",
-    "where": "page"
+    "where": "not said"
    },
-   "notes": "Same printed page 36 as s0-L043, photographed with a reply envelope over most of it; grid cut off at right.",
+   "notes": "Second photograph of printed page 36 with a business reply card over the right side; grid cut by the card.",
    "checks": [
     {
      "check": "repeat-pattern",
@@ -698,6 +703,14 @@
    "kind": "crossword",
    "title": "The World's Most Ornery Crossword",
    "clues": [
+    {
+     "page": "s0-L046",
+     "blocks": [
+      "b35",
+      "b49"
+     ],
+     "set": "Hard Clues"
+    },
     {
      "page": "s0-L048",
      "blocks": [
@@ -720,14 +733,32 @@
      "set": "Easy Clues"
     }
    ],
-   "continuation": [],
+   "continuation": [
+    {
+     "page": "s0-L048",
+     "blocks": [
+      "b1",
+      "b3",
+      "b2",
+      "b5",
+      "b6"
+     ],
+     "set": "Hard Clues"
+    }
+   ],
    "solution": {
     "quote": "Answer Drawer, page 61",
     "page": "s0-L074",
     "where": "page"
    },
-   "notes": "25x25 on printed page 39, reader's handwriting in grid. Hard Down clues '(cont'd)' on this page; puzzle starts on printed page 37 (Hard Across clues) which was not given. Easy Clues (Across and Down) on printed page 38 = s0-L047. Answer on printed page 61 = s0-L074 under heading '39 Open Corners'.",
+   "notes": "25x25, subtitled 'Open Corners', by Stanley Newman; hand-filled. Hard Across on s0-L046 (fold-over page), Hard Down '(cont'd)' under the grid on s0-L048; Easy set on s0-L047 ('Continued'). Answer printed on s0-L074 under '39 Open Corners'.",
    "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L046",
+     "says": "91 of 174 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
     {
      "check": "clues-text",
      "ok": true,
@@ -739,6 +770,12 @@
      "ok": true,
      "page": "s0-L047",
      "says": "200 of 335 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "continuation-text",
+     "ok": true,
+     "page": "s0-L048",
+     "says": "98 of 154 OCR lines start with a clue number; an ACROSS/DOWN heading"
     },
     {
      "check": "solution-quote",
@@ -757,7 +794,7 @@
   {
    "grid": "s0-L057-g1",
    "kind": "other",
-   "title": "",
+   "title": "Last Word",
    "clues": [],
    "continuation": [],
    "solution": {
@@ -765,7 +802,7 @@
     "page": "",
     "where": "not said"
    },
-   "notes": "Photo of the Last Word game board (game review), not a puzzle.",
+   "notes": "Photo of the Last Word game board in a game review.",
    "checks": [],
    "page": "s0-L057"
   },
@@ -780,7 +817,7 @@
     "page": "",
     "where": "not said"
    },
-   "notes": "Lettering in a MasterKey jigsaw ad on The Gallery ad page.",
+   "notes": "Lettering in the MASTERKEY puzzle ad on The Gallery ad page.",
    "checks": [],
    "page": "s0-L060"
   },
@@ -788,13 +825,13 @@
    "grid": "s0-L073-g1",
    "kind": "answer grid",
    "title": "27 Marksmanship",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "27 Marksmanship",
     "title": "Marksmanship",
     "folio": 27
    },
-   "clues": [],
-   "continuation": [],
    "notes": "Answer Drawer, printed page 60.",
    "checks": [],
    "page": "s0-L073"
@@ -803,13 +840,13 @@
    "grid": "s0-L073-g2",
    "kind": "answer grid",
    "title": "29 Parking Spaces",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "29 Parking Spaces",
     "title": "Parking Spaces",
     "folio": 29
    },
-   "clues": [],
-   "continuation": [],
    "notes": "Answer Drawer, printed page 60.",
    "checks": [],
    "page": "s0-L073"
@@ -818,14 +855,14 @@
    "grid": "s0-L074-g1",
    "kind": "answer grid",
    "title": "39 Open Corners",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Bottom fragment of the one 25x25 answer grid for the Ornery Crossword (s0-L048-g1); finder split it into g1-g4.",
+   "notes": "Lower part of the single 25x25 Open Corners (World's Most Ornery Crossword) answer grid; finder split it into g1-g4.",
    "checks": [],
    "page": "s0-L074"
   },
@@ -833,14 +870,14 @@
    "grid": "s0-L074-g2",
    "kind": "answer grid",
    "title": "39 Open Corners",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Top-right fragment of the same 25x25 answer grid as s0-L074-g1.",
+   "notes": "Upper-right part of the same Open Corners answer grid.",
    "checks": [],
    "page": "s0-L074"
   },
@@ -848,14 +885,14 @@
    "grid": "s0-L074-g3",
    "kind": "answer grid",
    "title": "39 Open Corners",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Top-left fragment of the same 25x25 answer grid as s0-L074-g1.",
+   "notes": "Upper-left part of the same Open Corners answer grid.",
    "checks": [],
    "page": "s0-L074"
   },
@@ -863,14 +900,14 @@
    "grid": "s0-L074-g4",
    "kind": "answer grid",
    "title": "39 Open Corners",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Small top-left fragment (inside g3) of the same 25x25 answer grid as s0-L074-g1.",
+   "notes": "Top-left corner piece of the same Open Corners answer grid (overlaps g3).",
    "checks": [],
    "page": "s0-L074"
   },
@@ -878,13 +915,13 @@
    "grid": "s0-L077-g1",
    "kind": "answer grid",
    "title": "31 His and Hers",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "31 His and Hers",
     "title": "His and Hers",
     "folio": 31
    },
-   "clues": [],
-   "continuation": [],
    "notes": "Answer Drawer, printed page 64.",
    "checks": [],
    "page": "s0-L077"
@@ -893,13 +930,13 @@
    "grid": "s0-L077-g2",
    "kind": "answer grid",
    "title": "25 Marching Bands",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "25 Marching Bands",
     "title": "Marching Bands",
     "folio": 25
    },
-   "clues": [],
-   "continuation": [],
    "notes": "Answer Drawer, printed page 64.",
    "checks": [],
    "page": "s0-L077"
@@ -908,13 +945,13 @@
    "grid": "s0-L077-g3",
    "kind": "answer grid",
    "title": "29 Link Acrostic",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "29 Link Acrostic",
     "title": "Link Acrostic",
     "folio": 29
    },
-   "clues": [],
-   "continuation": [],
    "notes": "Answer Drawer, printed page 64.",
    "checks": [],
    "page": "s0-L077"
@@ -924,28 +961,52 @@
    "kind": "variety",
    "letters": true,
    "title": "Marching Bands",
-   "same_as": "s0-L030-g1",
-   "clues": [],
+   "clues": [
+    {
+     "page": "s1-L026",
+     "blocks": [
+      "b1",
+      "b3",
+      "b6",
+      "b8",
+      "b5"
+     ],
+     "set": ""
+    }
+   ],
    "continuation": [],
    "solution": {
     "quote": "Answer Drawer, page 64",
-    "page": "s0-L077",
+    "page": "s1-L065",
     "where": "page"
    },
-   "notes": "Same printed page 25 in the other scan.",
+   "notes": "Other scan's copy of the puzzle on s0-L030 (unfilled here). Bands clues are inside b5 with the right intro column.",
    "checks": [
     {
-     "check": "repeat-pattern",
+     "check": "clues-text",
      "ok": false,
-     "says": "the 13x13 grid's black squares on the 13x13's: 72 differ (at most 14)"
+     "page": "s1-L026",
+     "says": "13 of 93 OCR lines start with a clue number"
     },
     {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.444,
+     "share_valid": 1.0,
+     "says": "12 of the grid's 27 clue numbers start OCR lines in the areas named (44%, at least 40%); 12 of the 12 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s1-L026",
+     "says": "the quote is in the OCR of s1-L026"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s1-L065 is a page of the issue"
     }
    ],
-   "repeat_ok": false,
    "page": "s1-L026"
   },
   {
@@ -953,438 +1014,345 @@
    "kind": "variety",
    "letters": true,
    "title": "Link Acrostic",
-   "same_as": "s0-L036-g2",
-   "clues": [],
+   "clues": [
+    {
+     "page": "s1-L030",
+     "blocks": [
+      "b3"
+     ],
+     "set": ""
+    }
+   ],
    "continuation": [],
    "solution": {
     "quote": "Answer Drawer, page 64",
-    "page": "s0-L077",
+    "page": "s1-L065",
     "where": "page"
    },
-   "notes": "Same printed page 29 in the other scan (unfilled copy).",
+   "notes": "Other scan's copy of s0-L036-g2 (unfilled). b3 also holds Parking Spaces Down 60-65.",
    "checks": [
     {
-     "check": "repeat-pattern",
-     "ok": false,
-     "says": "the 7x11 grid's black squares on the 7x11's: 9 differ (at most 6)"
+     "check": "clues-text",
+     "ok": true,
+     "page": "s1-L030",
+     "says": "22 of 34 OCR lines start with a clue number"
     },
     {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.231,
+     "share_valid": 0.6,
+     "says": "6 of the grid's 26 clue numbers start OCR lines in the areas named (23%, at least 40%); 6 of the 10 numbers read are start squares of the grid (60%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s1-L030",
+     "says": "the quote is in the OCR of s1-L030"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s1-L065 is a page of the issue"
     }
    ],
-   "repeat_ok": false,
    "page": "s1-L030"
   },
   {
    "grid": "s1-L036-g2",
    "kind": "cryptic",
    "title": "Cryptic Crosswords: Puzzle 1",
-   "same_as": "s0-L042-g2",
-   "clues": [],
+   "clues": [
+    {
+     "page": "s1-L036",
+     "blocks": [
+      "b1",
+      "b3",
+      "b9",
+      "b17"
+     ],
+     "set": ""
+    }
+   ],
    "continuation": [],
    "solution": {
     "quote": "Answer Drawer, page60",
-    "page": "s0-L073",
+    "page": "s1-L061",
     "where": "page"
    },
-   "notes": "Fragment (lower-left part) of Puzzle 1 grid, printed page 35 in the other scan.",
+   "notes": "Fragment (lower-left) of the Puzzle 1 grid; finder split the 15x15 grid. Same puzzle as s0-L042-g2.",
    "checks": [
     {
-     "check": "repeat-pattern",
+     "check": "clues-text",
      "ok": true,
-     "says": "the 7x10 grid's black squares on the 15x15's: 0 differ (at most 5)"
+     "page": "s1-L036",
+     "says": "58 of 184 OCR lines start with a clue number; an ACROSS/DOWN heading"
     },
     {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 1.0,
+     "share_valid": 0.367,
+     "says": "11 of the grid's 11 clue numbers start OCR lines in the areas named (100%, at least 40%); 11 of the 30 numbers read are start squares of the grid (37%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s1-L036",
+     "says": "the quote is in the OCR of s1-L036"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s1-L061 is a page of the issue"
     }
    ],
-   "repeat_ok": true,
    "page": "s1-L036"
   },
   {
    "grid": "s1-L036-g3",
    "kind": "cryptic",
    "title": "Cryptic Crosswords: Puzzle 1",
-   "same_as": "s0-L042-g2",
-   "clues": [],
+   "clues": [
+    {
+     "page": "s1-L036",
+     "blocks": [
+      "b1",
+      "b3",
+      "b9",
+      "b17"
+     ],
+     "set": ""
+    }
+   ],
    "continuation": [],
    "solution": {
     "quote": "Answer Drawer, page60",
-    "page": "s0-L073",
+    "page": "s1-L061",
     "where": "page"
    },
-   "notes": "Fragment (upper-left part) of Puzzle 1 grid, printed page 35 in the other scan.",
+   "notes": "Fragment (upper-left) of the same Puzzle 1 grid as s1-L036-g2.",
    "checks": [
     {
-     "check": "repeat-pattern",
+     "check": "clues-text",
      "ok": true,
-     "says": "the 7x6 grid's black squares on the 15x15's: 0 differ (at most 4)"
+     "page": "s1-L036",
+     "says": "58 of 184 OCR lines start with a clue number; an ACROSS/DOWN heading"
     },
     {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 1.0,
+     "share_valid": 0.2,
+     "says": "6 of the grid's 6 clue numbers start OCR lines in the areas named (100%, at least 40%); 6 of the 30 numbers read are start squares of the grid (20%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s1-L036",
+     "says": "the quote is in the OCR of s1-L036"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s1-L061 is a page of the issue"
     }
    ],
-   "repeat_ok": true,
    "page": "s1-L036"
   },
   {
    "grid": "s1-L049-g1",
    "kind": "other",
-   "title": "",
-   "same_as": "s0-L057-g1",
+   "title": "Last Word",
    "clues": [],
    "continuation": [],
-   "notes": "Photo of the Last Word game board; same printed page 48 in the other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": false,
-     "says": "the 9x9 grid's black squares on the 10x10's: 22 differ (at most 6)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": false,
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Photo of the Last Word game board in a game review.",
+   "checks": [],
    "page": "s1-L049"
   },
   {
    "grid": "s1-L050-g1",
    "kind": "advertisement",
    "title": "",
-   "same_as": "s0-L060-g1",
    "clues": [],
    "continuation": [],
-   "notes": "MasterKey ad lettering; same Gallery ad page in the other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 2x11 grid's black squares on the 2x13's: 0 differ (at most 4)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Lettering in the MASTERKEY puzzle ad on The Gallery ad page.",
+   "checks": [],
    "page": "s1-L050"
   },
   {
    "grid": "s1-L061-g1",
    "kind": "answer grid",
    "title": "27 Marksmanship",
-   "same_as": "s0-L073-g1",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "27 Marksmanship",
     "title": "Marksmanship",
     "folio": 27
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Same Answer Drawer page 60 in the other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 15x14 grid's black squares on the 15x15's: 0 differ (at most 17)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Answer Drawer, printed page 60.",
+   "checks": [],
    "page": "s1-L061"
   },
   {
    "grid": "s1-L061-g2",
    "kind": "answer grid",
    "title": "29 Parking Spaces",
-   "same_as": "s0-L073-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "29 Parking Spaces",
     "title": "Parking Spaces",
     "folio": 29
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Fragment of the Parking Spaces answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 10x11 grid's black squares on the 15x15's: 0 differ (at most 9)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Lower part of the Parking Spaces answer grid; finder split it into g2-g4.",
+   "checks": [],
    "page": "s1-L061"
   },
   {
    "grid": "s1-L061-g3",
    "kind": "answer grid",
    "title": "29 Parking Spaces",
-   "same_as": "s0-L073-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "29 Parking Spaces",
     "title": "Parking Spaces",
     "folio": 29
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Top fragment of the Parking Spaces answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 5x15 grid's black squares on the 15x15's: 0 differ (at most 6)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Upper part of the same Parking Spaces answer grid.",
+   "checks": [],
    "page": "s1-L061"
   },
   {
    "grid": "s1-L061-g4",
    "kind": "answer grid",
    "title": "29 Parking Spaces",
-   "same_as": "s0-L073-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "29 Parking Spaces",
     "title": "Parking Spaces",
     "folio": 29
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Small fragment of the Parking Spaces answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 9x7 grid's black squares on the 15x15's: 0 differ (at most 5)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Small inner piece of the same Parking Spaces answer grid.",
+   "checks": [],
    "page": "s1-L061"
   },
   {
    "grid": "s1-L062-g1",
    "kind": "answer grid",
    "title": "39 Open Corners",
-   "same_as": "s0-L074-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Fragment of the Ornery Crossword 25x25 answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": false,
-     "says": "the 16x8 grid does not fit inside the 15x13"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": false,
+   "notes": "Piece of the single Open Corners answer grid; finder split it into g1-g5.",
+   "checks": [],
    "page": "s1-L062"
   },
   {
    "grid": "s1-L062-g2",
    "kind": "answer grid",
    "title": "39 Open Corners",
-   "same_as": "s0-L074-g1",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Fragment of the Ornery Crossword 25x25 answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 7x9 grid's black squares on the 9x25's: 0 differ (at most 5)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Piece of the same Open Corners answer grid.",
+   "checks": [],
    "page": "s1-L062"
   },
   {
    "grid": "s1-L062-g3",
    "kind": "answer grid",
    "title": "39 Open Corners",
-   "same_as": "s0-L074-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Fragment of the Ornery Crossword 25x25 answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 10x6 grid's black squares on the 15x13's: 0 differ (at most 5)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Piece of the same Open Corners answer grid.",
+   "checks": [],
    "page": "s1-L062"
   },
   {
    "grid": "s1-L062-g4",
    "kind": "answer grid",
    "title": "39 Open Corners",
-   "same_as": "s0-L074-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Fragment of the Ornery Crossword 25x25 answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": false,
-     "says": "the 6x7 grid's black squares on the 15x13's: 7 differ (at most 4)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": false,
+   "notes": "Piece of the same Open Corners answer grid.",
+   "checks": [],
    "page": "s1-L062"
   },
   {
    "grid": "s1-L062-g5",
    "kind": "answer grid",
    "title": "39 Open Corners",
-   "same_as": "s0-L074-g1",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "39 Open Corners",
     "title": "Open Corners",
     "folio": 39
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Fragment of the Ornery Crossword 25x25 answer grid; other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 7x6 grid's black squares on the 9x25's: 0 differ (at most 4)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Piece of the same Open Corners answer grid.",
+   "checks": [],
    "page": "s1-L062"
   },
   {
    "grid": "s1-L065-g2",
    "kind": "answer grid",
    "title": "25 Marching Bands",
-   "same_as": "s0-L077-g2",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "25 Marching Bands",
     "title": "Marching Bands",
     "folio": 25
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Same Answer Drawer page 64 in the other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 13x13 grid's black squares on the 13x13's: 0 differ (at most 14)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Answer Drawer, printed page 64.",
+   "checks": [],
    "page": "s1-L065"
   },
   {
    "grid": "s1-L065-g3",
    "kind": "answer grid",
    "title": "29 Link Acrostic",
-   "same_as": "s0-L077-g3",
+   "clues": [],
+   "continuation": [],
    "answers": {
     "quote": "29 Link Acrostic",
     "title": "Link Acrostic",
     "folio": 29
    },
-   "clues": [],
-   "continuation": [],
-   "notes": "Same Answer Drawer page 64 in the other scan.",
-   "checks": [
-    {
-     "check": "repeat-pattern",
-     "ok": true,
-     "says": "the 7x10 grid's black squares on the 7x11's: 0 differ (at most 5)"
-    },
-    {
-     "check": "repeat-folio",
-     "ok": null,
-     "says": "a folio not read on both pages (numbers in the bands: [], []): not checked"
-    }
-   ],
-   "repeat_ok": true,
+   "notes": "Answer Drawer, printed page 64.",
+   "checks": [],
    "page": "s1-L065"
   }
  ],
@@ -1393,58 +1361,28 @@
   {
    "page": "",
    "what": "page not given",
-   "why": "Answer Drawer, page 58 (Double Cross s0-L043, Search Party s0-L033): printed page 58 was not given; the task maps it to s0-L063, which is a contest page (printed 52)."
-  },
-  {
-   "page": "",
-   "what": "page not given",
-   "why": "s0-L047: 'Don't Peek Until You Read Page 37!' - printed page 37, where The World's Most Ornery Crossword starts (title, Hard Across clues), was not given."
+   "why": "Double Cross (s0-L043) and Search Party (s0-L033) say 'Answer Drawer, page 58'; printed page 58 is not among the pages (s0-L063, resolved as 58, prints folio 52)."
   },
   {
    "page": "s0-L031",
    "what": "grid missed",
-   "why": "Vintage Humor word search letter grid (printed page 26) fills the middle of the page; not in the grid list. Same in s1-L027."
+   "why": "Vintage Humor word search (letter grid with shaded circles) fills the middle of the page, not in the grid list; same on s1-L027."
   },
   {
-   "page": "s0-L077",
-   "what": "grid missed",
-   "why": "Vintage Humor word-search answer grid at the bottom left (heading '26 Vintage Humor'); not in the grid list. Same in s1-L065."
-  },
-  {
-   "page": "s1-L026",
-   "what": "repeat unchecked",
-   "why": "s1-L026-g1 same_as s0-L030-g1: the 13x13 grid's black squares on the 13x13's: 72 differ (at most 14)"
-  },
-  {
-   "page": "s1-L030",
-   "what": "repeat unchecked",
-   "why": "s1-L030-g2 same_as s0-L036-g2: the 7x11 grid's black squares on the 7x11's: 9 differ (at most 6)"
-  },
-  {
-   "page": "s1-L049",
-   "what": "repeat unchecked",
-   "why": "s1-L049-g1 same_as s0-L057-g1: the 9x9 grid's black squares on the 10x10's: 22 differ (at most 6)"
-  },
-  {
-   "page": "s1-L062",
-   "what": "repeat unchecked",
-   "why": "s1-L062-g1 same_as s0-L074-g2: the 16x8 grid does not fit inside the 15x13"
-  },
-  {
-   "page": "s1-L062",
-   "what": "repeat unchecked",
-   "why": "s1-L062-g4 same_as s0-L074-g2: the 6x7 grid's black squares on the 15x13's: 7 differ (at most 4)"
+   "page": "",
+   "what": "page not given",
+   "why": "Pointer table resolved 'Answer Drawer, page 60/64' to s0-L065/s0-L069, but those print other folios; the Answer Drawer pages are s0-L073 (60), s0-L074 (61), s0-L077 (64) and s1-L061/s1-L062/s1-L065. Links use the latter."
   }
  ],
- "notes": "Task folios for scan s0 are off: printed folios are L042=35, L043=36, L047=38, L048=39, L069=56, L073=60, L074=61, L077=64 (s1: L061=60, L062=61, L065=64). Answer Drawer pointers were linked by printed page (60 -> s0-L073, 61 -> s0-L074, 64 -> s0-L077), not by the task's pointer table, which names ad/contest pages. Scan s0 is a reader-solved copy (handwriting in grids, reply cards over L034/L045); scan s1 is clean. same_as is used for the same printed page in either scan.",
+ "notes": "Two scans. Scan s0 copy is hand-filled by a previous owner; s0-L034/s0-L036 and s0-L043/s0-L045 are repeat photographs of the same printed pages (with reply cards over them). Folio column in task.md is off for several pages; printed folios on the answer pages: s0-L073=60, s0-L074=61, s0-L077=64, s1-L061=60, s1-L062=61, s1-L065=64. Crosswords: Marksmanship, Parking Spaces, His and Hers, The World's Most Ornery Crossword (Hard/Easy sets); cryptics: Cryptic Crosswords Puzzles 1 and 2.",
  "counts": {
   "grids": 40,
   "gridless": 0,
-  "doubts": 9,
-  "links": 72,
-  "links_failed": 8,
-  "repeats": 15,
-  "repeats_refused": 5,
+  "doubts": 3,
+  "links": 56,
+  "links_failed": 7,
+  "repeats": 3,
+  "repeats_refused": 0,
   "by_kind": {
    "crossword": 5,
    "cryptic": 4,

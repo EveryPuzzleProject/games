@@ -27,23 +27,44 @@
    "grid": "s1-L026-g1",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-71-1986-january",
+   "scan": "games-71-1986-january",
+   "leaf": 26,
+   "role": "clues",
+   "folio": 25,
+   "area": [
+    178,
+    877,
+    2060,
+    2623
+   ],
+   "area_from": "OCR text blocks b1, b3, b6, b8, b5 of s1-L026 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b6",
+    "b8",
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
   }
  ],
  "located_by": {
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/2",
   "pages_json": "sha256:6aca855c806845ebf025998c1f583e0a45a3e6b2c11e992fa9ebec1b96e436bc",
-  "map_json": "sha256:ec99a5844ff9231b4130bab0fe01f80e1c9639686784ccae055fbf1e5ab1b603",
+  "map_json": "sha256:6b235c95e3683aae7e08a1c05b6b451817ccfcd554d834e16a458f85e0573e73",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/3 sha256:853458b465a0",
   "solution_pointer": {
    "quote": "Answer Drawer, page 64",
-   "page": "s0-L077",
+   "page": "s1-L065",
    "where": "page"
   },
   "doubts": [
-   "repeat unchecked: the map says it repeats s0-L030-g1; counted on its own",
-   "repeat-pattern: the 13x13 grid's black squares on the 13x13's: 72 differ (at most 14)"
+   "clues-text: 13 of 93 OCR lines start with a clue number"
   ]
  },
  "batches": [],
@@ -55,6 +76,13 @@
    "tool": "blitz 0.1.0",
    "state": "out",
    "says": "variety, out (repeat unchecked: the map says it repeats s0-L030-g1; counted on its own; repeat-pattern: the 13x13 grid's black squares on the 13x13's: 72 differ (at most 14)); 1 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "out",
+   "says": "variety, out (clues-text: 13 of 93 OCR lines start with a clue number); 2 page(s)"
   }
  ]
 }

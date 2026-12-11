@@ -1,0 +1,27 @@
+{
+ "reading": 3,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:61068ee5526a7e9b2c2a3c5177c98afae256dff8500efc5d8477a91c79f472ef",
+  "leaf0046": "sha256:306b638fa159762efc8b3c5234c826b2ba8e88b4dbdafef9136016df64f29a71",
+  "leaf0047": "sha256:2db04a9e3f644b38a19549bc2a1ac5b4308f425d6380a30eb18e7d0fb190498f"
+ },
+ "tokens": 1224606,
+ "seconds": 309.3,
+ "made": "2026-12-11T21:15:50Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a9c5733dc621a13d39f9c9b2746d2ac6844087f9d3afd214e687baa5344605de",
+ "doubts": "sha256:ff6151b3487bf2eb1ab93ae001ae0bb4ad271ef2d736755b9081d05f2cecfa8e",
+ "notes": "# Notes\n\nGRID: 25x25 (across by down), 175 numbered squares, rotationally symmetric.\n\n- No printed solution was supplied, so every letter square is `.`. The grid scan on leaf0048 (page 39) has been filled in by hand in pen by a solver. I ignored that handwriting; it is not a printed solution.\n- Black squares: I found them by measuring how dark each cell is on the full-resolution scan and checked the result against the printed numbers. My numbering gives 175, the same as the highest printed number, and the spot checks I made (11, 17, 29, 33, 40, 162, 169) are in the right cells.\n- Title printed as \"The World's Most Ornery Crossword\" with \"by Stanley Newman\". The line \"Open Corners\" is printed under it as a subtitle; I did not put it in a header.\n- There are two clue sets. \"Hard Clues ★★★\" are on leaf0046 (Across, page 37) and leaf0048 (Down, page 39, \"Hard Clues (cont'd)\"). \"Easy Clues ★\" are on leaf0047 (page 38). Hard is the main set; Easy goes on the `^Easy:` lines.\n- In the Easy clues, anagram hints are printed in small capitals (e.g. \"(ROPE IT anag.)\"); I wrote them in capitals. Italics are not marked.\n- Hard D44: the \"l\" in \"filler\" is broken in the print and looks like \"fi!ler\"; I wrote \"filler\".\n- Easy D62 is printed \"551  Roman-style\" with a wide gap; I wrote one space.\n- Every slot has a clue, and every clue was readable.\n\nSELF-CHECK: grid 25x25, all rows the same length; across: 97 slots / 97 clues, numbers match; down: 101 slots / 101 clues, numbers match; Easy alternatives: 97 across + 101 down, one for every Hard clue. There are no answers, because no solution was printed, so I could not check answer lengths.\n",
+ "supersedes": 1,
+ "usage": {
+  "input": 52,
+  "output": 16783,
+  "cache_read": 1120615,
+  "cache_write": 87156
+ },
+ "dollars": 0.9958,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

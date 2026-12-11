@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0050": "sha256:838ab99881f5e53f896c204e40da8318b0f31223b42e63a15a07d4a02916696f",
+  "leaf0048": "sha256:f3a900427e25416eb6629a36c891f307ad9d830272633c5aa627e2b2b7cda142",
+  "leaf0049": "sha256:e49933f05dc594364c674a9ba134975e300c72736b6b15a56250f7225c65cc05",
+  "leaf0071": "sha256:4516c0e9f88163bc4f5515cc88239710831ff23e3fb8ac6b972e32f3e306b6e8"
+ },
+ "tokens": 1397782,
+ "seconds": 366.2,
+ "made": "2026-12-11T21:20:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6c61c572a5c8f171c1b726d1b68fdc57c819227bcf67e0e179b2b362243b53bd",
+ "doubts": "sha256:a19ad184cb62b59aa384e60235eaf94ff97da57c825867e24e81e1e7c28aa12c",
+ "notes": "# Notes\n\n- GRID: 25x25 (counted on leaf0050; highest printed number 156). No circled or shaded letter squares.\n- Solution: the key headed \"37 ACROSS AND DOWN\" on leaf0071 (page 58), the one outlined in red. I knew it\n  was this puzzle's because the puzzle page says \"ANSWER, PAGE 58\", page 37 (where the puzzle starts) carries the\n  subhead \"Across and Down\", and its black-square pattern matches the puzzle grid on leaf0050 in all 625 cells\n  (I checked by sampling cell darkness on both images).\n- Two clue sets: \"HARD CLUES ★★★\" (Across on leaf0048 / page 37, Down continued on leaf0050 / page 39) is the\n  main set; \"EASY CLUES ★\" (leaf0049 / page 38) is the alternative set, written as `^Easy:` lines.\n- Title printed in caps (\"THE WORLD'S MOST ORNERY CROSSWORD\"); written in title case. Byline printed \"BY MERL REAGLE\".\n- Anagram hints in Easy clues are printed in small caps (e.g. \"(RAM 'EM ALL anag.)\"); written as upper case.\n- Every slot has clues in both sets; no unclued words. No `?` squares, no `[unreadable]`.\n- Easy 28A is printed \"2 wds\" with no period (kept as printed).\n- SELF-CHECK: work/check.py over out.xd: grid 25x25, all rows same length; 89 across + 89 down Hard clues match\n  the 89 + 89 numbered slots exactly (numbers 1-156); every answer equals its slot letters, lengths match; 89 + 89\n  Easy lines, one per slot. Result: pass.\n",
+ "usage": {
+  "input": 68,
+  "output": 26930,
+  "cache_read": 1306700,
+  "cache_write": 64084
+ },
+ "dollars": 1.1206,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

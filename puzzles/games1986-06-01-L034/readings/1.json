@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:57583332bab905c444f7cc52fb54919b2e6c5fcfdbc0292fa62b8f376f288d7a",
+  "leaf0075": "sha256:7ba4900c34df7b869c63ad429252ab6ea90df7a1e3fa58d3119e85a903543378"
+ },
+ "tokens": 278688,
+ "seconds": 139.4,
+ "made": "2026-12-11T21:16:04Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c880fb4290c040447eb20f7419fae883b6e35fb0b535b8bd1927f0ff974b5e00",
+ "doubts": "sha256:6ad8e9db48ac2c64dbcda34e4383192588c49ce4e5d8d15b12fc218eee940e12",
+ "notes": "# Notes\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0034; standard numbered lattice, 1 to 65).\n- Solution used: the key \"29 IF AT FIRST YOU DON'T . . .\" on leaf0075 (page 62), the one outlined in leaf0075_where.jpg. The puzzle says \"ANSWERS, PAGE 62\", the heading matches the title, and its black-square pattern matches the puzzle grid square for square.\n- Title, byline: printed in all caps (\"IF AT FIRST YOU DON'T... ★★\", \"BY MARGARET RIGBY\"), kept that way. Difficulty ★★.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- The answer key is crisp; no letters were in doubt. Clue text is all readable. Italics (Great Expectations, Andrea, Meet Me ... Louis, Soufflé) not marked.\n- Clues run over several columns, including a strip of down clues under the grid (29-58).\n- SELF-CHECK: work/build.py rebuilt slots from the grid: 35 across slots / 35 across clues, 39 down slots / 39 down clues; clue numbers equal the grid numbering; every answer is taken from its slot, so all lengths match. All OK.\n",
+ "usage": {
+  "input": 32,
+  "output": 6752,
+  "cache_read": 241711,
+  "cache_write": 30193
+ },
+ "dollars": 0.3345,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0044": "sha256:c6679dcf144e58129e6a05f5d0d3c7a5f36f4108ab5b124267f6dd59488c6be5",
+  "leaf0068": "sha256:3850ed64638dd7afea93ad6f132b47f1144ae033d313c87ddae9ba90b3f4aee3"
+ },
+ "tokens": 282863,
+ "seconds": 152.8,
+ "made": "2026-12-11T21:25:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:24f09323a5455a2a8e17de2c87397eb909d54ca668f9aebf58406cef94c2a538",
+ "doubts": "sha256:d087a3e6d3500bc8b5de3ca3ec6e9ba84963ae972091c24841e1396e988e31c2",
+ "notes": "# \"THE BIRDS II\" (Maura Jacobson), GAMES December 1986, p. 35\n\nGRID: 19x19 (counted on the puzzle grid on leaf0044 and on the key; both agree in black-square pattern; 180-degree symmetric).\n\n- Solution used: the grid labelled \"The Birds II\" under \"34 U.S. OPEN\" on leaf0068 (page 59), the one outlined in leaf0068_where.jpg. The label matches the puzzle title and its black-square pattern matches the puzzle grid; the puzzle page says \"ANSWER, PAGE 59\".\n- Key print is clean; every letter is legible. No ? squares.\n- No circled or shaded letter squares.\n- All grid words have printed clues; no unreadable clue text.\n- Clues 22, 24, 47, 54, 65, 87, 95 A are italic theme prompts (\"Starring ...\", etc.); italics not marked. Titles in italics (Exodus, Toujours, Of Mice and Men, Fables in, Metamorphoses) likewise unmarked.\n- Header: page banner \"U.S. OPEN CROSSWORD CHAMPIONSHIP\" written as Feature; title and byline in all caps as printed. Also printed: \"TIME LIMIT: 30 MINUTES\" and \"ANSWER, PAGE 59\" (not transcribed).\n\nSELF-CHECK: script work/build.py over out.xd's grid: 49 across slots = 49 across clues, 67 down slots = 67 down clues, clue numbers match grid numbering exactly, answers taken from slots so lengths match; grid rows all 19 wide; symmetry OK.\n",
+ "usage": {
+  "input": 28,
+  "output": 8450,
+  "cache_read": 244420,
+  "cache_write": 29965
+ },
+ "dollars": 0.3678,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:2ff74b66ed70d4c254da3501ca2a4dc1fe79c4e09e9de8308c75cf516e531205",
+  "leaf0071": "sha256:492e2a1e51c03d903878ce22bff97ec3c4d31c7de21c5896e2e77298e7d42f90"
+ },
+ "tokens": 353484,
+ "seconds": 202.5,
+ "made": "2026-12-11T21:20:31Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:64b70dfad13b8f26529ee600637036eb5d0820de286169df0651aa9a912b23fe",
+ "doubts": "sha256:1d3c7688a15eab9a99817eb1113b53f6749bc8302acc828bf5c708f7bee84637",
+ "notes": "# Notes\n\n- GRID: 19x19 (counted from the puzzle grid on leaf0048 and from the key on leaf0071; both have 19 columns and 19 rows, same black-square pattern).\n- Solution used: the grid headed \"Is There a Doctor in the House?\" under \"36 CLUED IN\" on leaf0071 (page 62), the one outlined in leaf0071_where.jpg. The puzzle grid's footer says \"ANSWER, PAGE 62\", the title matches, and the black squares and numbering match. The key is printed clearly; no letter was in doubt.\n- No circled or shaded letter squares.\n- Every slot has a printed clue: 61 across, 61 down.\n- Puzzle header: \"IS THERE A DOCTOR IN THE HOUSE? ★★★\" and \"BY MAURA JACOBSON\", all in caps. The page banner reads \"TOURNAMENT REPORT\". Below the grid: \"BALTIMORE\" (the tournament, not used as a header) and \"TIME LIMIT: 30 MINUTES\".\n- D84 is printed \"What's missng?\" (written as printed; possible misprint).\n- Italic words in clues (Uno e due, Paesano, Paper Moon, F Troop, avis, Für) are not marked.\n- SELF-CHECK: ran work/check.py on out.xd. Grid is 19x19 with rectangular rows. Numbering derived from the grid gives 61 across and 61 down slots. All 122 clue numbers match a slot, no slot is missing a clue, and every answer is the same length as its slot and agrees with the grid letters.\n",
+ "usage": {
+  "input": 30,
+  "output": 10489,
+  "cache_read": 305507,
+  "cache_write": 37458
+ },
+ "dollars": 0.4583,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

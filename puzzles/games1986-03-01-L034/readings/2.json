@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:9d00e21923334c019e92fbebacd5b1d02ac74e5ca1671cd1928369b9a7fe9a59",
+  "leaf0074": "sha256:0844ef1e072ae011222dd809f5ab901f5b0cb877299ea417979a5fb84e9f6ff1"
+ },
+ "tokens": 244307,
+ "seconds": 172.5,
+ "made": "2026-12-11T21:13:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:adebb0c2a21ae496e4eec2f92829d1d5e417b85fa071a4e8d231e0dc29f34802",
+ "doubts": "sha256:de1cbbd2dca912f898a5b1be2822e0703daff1bc7d907a4f2f36cfcdfa6b69ac",
+ "notes": "GRID: 15x15 (counted on leaf0034; 15 columns x 15 rows, standard numbering 1-65).\n\n- Puzzle: \"What's \"New\"?\" ★★ by Henry Hook, top of leaf0034 (page 29). Clues in three columns left of the grid plus a row of down clues (51-59) under the grid.\n- Solution: leaf0074 (page 61), box \"29 What's \"New\"?\" (the outlined key). Its black-square pattern matches the puzzle grid exactly, the page reference \"Answer Drawer, page 61\" matches, and every answer fits its clue.\n- No circled or shaded squares. No unclued words. No `?` squares, no `[unreadable]` text.\n- A42 has a long dash right after the blank, written as `___--`.\n- Italic words (Mikado, Oliver!, Bounty, Pinafore, Upstairs, Downstairs, \"See puzzle title:\") are not marked.\n\nSELF-CHECK: script work/build.py: answer lengths taken from slots (all match); clue numbers match grid numbering (across 34 slots/34 clues, down 37 slots/37 clues); all rows 15 wide.\n",
+ "usage": {
+  "input": 24,
+  "output": 6484,
+  "cache_read": 205327,
+  "cache_write": 32472
+ },
+ "dollars": 0.3332,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

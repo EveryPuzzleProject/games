@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:e167de5585a18a6411760380b92ac25781683b7f57ce948cb29e20497f5d4451",
+  "s2-leaf0059": "sha256:895a59a35963f00e854159666ec674f4c50c04eafc45124706d239afd30f3d25"
+ },
+ "tokens": 253294,
+ "seconds": 181.9,
+ "made": "2026-12-11T21:13:42Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b62003a7bad5227cf7d00c1ae8c0a76dc07ab4f2d24b764639c5764313ad6fd6",
+ "doubts": "sha256:1f06f493ee7846999c98273c0983b5a925827ef8728201faadef70e9910e3fb3",
+ "notes": "# Three Little Words (Games, April 1986, p. 29) — Henry Hook\n\n- GRID: 15x15 (15 across by 15 down), counted on the puzzle grid on leaf0036; 35 across and 37 down slots.\n- Solution used: the grid under \"29 THREE LITTLE WORDS\" on s2-leaf0059 (answers page 58; the puzzle says\n  \"ANSWER, PAGE 58\" and is on page 29). Its black-square pattern matches the puzzle grid exactly, and its\n  note (A = BANANA; B = SPLIT; C = SECOND; 16-Across \"Banana split\", 55-Across \"Split second\",\n  7-Down \"Second banana\") fits the puzzle's instructions. The key is clear; no letter was in doubt.\n- Special squares: no circled or shaded squares. 17 squares have a small key letter printed in the lower\n  right corner (puzzle grid, row/col 1-based):\n  A: r1c7, r4c13, r5c9, r10c2, r14c13, r15c3 (letters A N B A N A)\n  B: r2c3, r2c10, r6c14, r8c1, r12c3 (I P S T L)\n  C: r1c1, r2c15, r6c2, r9c15, r10c7, r11c10 (C E S D N O)\n  6 A, 5 B, 6 C, as the instructions say; they anagram to BANANA, SPLIT, SECOND as the answer page states.\n  The transcription cannot hold these marks; a `shape` doubt is listed.\n- Clues 16-Across, 55-Across and 7-Down are printed as \"A + B: 3 wds.\", \"B + C: 3 wds.\", \"C + A: 2 wds.\"\n  (the solver-supplied \"missing clues\"); transcribed as printed.\n- Not part of this puzzle: \"Speed Reading\" by Rebecca Napierski, also inside the red outline on leaf0036,\n  is a word quiz with no grid; not transcribed.\n- Title bar prints \"THREE LITTLE WORDS ★★\" and \"BY HENRY HOOK\" in capitals. Title written in title case,\n  Byline kept in capitals as printed. No feature name printed.\n- Nothing unreadable.\n\nSELF-CHECK: script work/build.py over the grid: all 15 rows length 15; numbering gives 35 across / 37 down\nslots, exactly matching the printed clue numbers (35 across, 37 down clues); each answer is taken from its\nslot, so lengths match.\n",
+ "usage": {
+  "input": 22,
+  "output": 8225,
+  "cache_read": 211450,
+  "cache_write": 33597
+ },
+ "dollars": 0.3749,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

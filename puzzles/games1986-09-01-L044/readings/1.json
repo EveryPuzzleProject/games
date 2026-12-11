@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0044": "sha256:5756b5ed21d76327cbd47b78ab264b35cd89c93edf7fe2694cc513533db8bbf7",
+  "leaf0066": "sha256:7466a9c0cf18deffc4bfd2c6180b63a45a2f5838bd084e0620d84831fb0b09a1"
+ },
+ "tokens": 280002,
+ "seconds": 168.4,
+ "made": "2026-12-11T21:21:36Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e9ca97af883e1095ca8ddf56daf6ab4f67d60021b4e137e20e907cde924c2eb5",
+ "doubts": "sha256:d763616aeade70fd98553456777047060ddee35216163e90ce65385940a3b101",
+ "notes": "# THREE-WAY (Games, September 1986, p. 35)\n\nGRID: 13x19 in out.xd (doubled-width offset coordinates); the real figure is 19 rows of hexagons, 4/5/6/7/6/5/4/5/6/7/6/5/4/5/6/7/6/5/4 hexes per row (widest row 7), 97 hexagons, 31 of them black.\n\n- Hexagonal grid. Words run Across, Down Left and Down Right. In out.xd each hex row is one line; hexes in a row are 2 columns apart with `_` between them, and the rows are offset by one column, so Down Left = next line, one column left; Down Right = next line, one column right. The `_` characters are not squares.\n- Clue lists printed: ACROSS, DOWN LEFT, DOWN RIGHT. The Down Left and Down Right numbers do not overlap, so both are written as `D` lines: first the DOWN LEFT list (D1-D29), then the DOWN RIGHT list (D2-D28), each in printed order.\n- Solution: \"35 THREE-WAY\" on p. 57 (leaf0066), the hex key outlined in red. Its header number matches this page (35) and its title, and its shape and black hexes match the puzzle grid. All key letters are clear.\n- In the 7-hex rows, the single letters between black hexes are not across words and have no clue (this is expected).\n- No circled or shaded letter squares.\n- Doubts: only the shape doubt.\n\nSELF-CHECK: a script over out.xd (hex numbering with 3 directions) shows that 34 clues = 34 slots, all clue numbers match the computed numbering, and all answer lengths and letters match their slots: OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 8935,
+  "cache_read": 245395,
+  "cache_write": 25646
+ },
+ "dollars": 0.3561,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0045": "sha256:dbff74995255e61209f2a729c49f81cee9b438cd57fd38b160d6b4b346d20f4a",
+  "leaf0068": "sha256:3850ed64638dd7afea93ad6f132b47f1144ae033d313c87ddae9ba90b3f4aee3"
+ },
+ "tokens": 545856,
+ "seconds": 224.8,
+ "made": "2026-12-11T21:27:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9c3cd37fbbe5f96eaa7910626efa360819c8b6cce6b07dfae5a72ce298b5d95e",
+ "doubts": "sha256:bf0c9594d11598cf3580aec3e5202951b12d391d7551ff0dc7d7ff4d4496fbd7",
+ "notes": "# Notes: \"Can You Draw?\" by Henry Hook (GAMES, December 1986, p. 36)\n\n- GRID: 21x21 (21 across by 21 down), counted from the puzzle grid on leaf0045; the black squares are not symmetric but the key matches every black square.\n- Solution used: leaf0068 (page 59, ANSWERS, \"34 U.S. OPEN\"), the grid captioned \"Can You Draw?\" (top right, outlined in red). Caption matches the title, and its black-square pattern and size match the puzzle grid; the slot numbering it gives matches all 142 printed clue numbers.\n- Special squares: there are no circled or shaded squares. In the answer key 10 squares hold a small drawing of a can (a CAN rebus, e.g. 1A [CAN]ARD, 23A VUL[CAN]NERVEPINCHES, 115A REPUBLI[CAN][CAN]DIDATES). The format can't hold these, so I wrote each one as C (r1c1, r3c4, r6c15, r7c15, r9c3, r10c9, r12c7, r14c19, r19c13, r19c14). In the puzzle grid these squares are blank like the others.\n- Header text is in capitals as printed (\"CAN YOU DRAW?\", \"BY HENRY HOOK\"). The feature banner above the puzzle reads \"U.S. OPEN CROSSWORD CHAMPIONSHIP\". Also printed: \"TIME LIMIT: 45 MINUTES\" and \"ANSWER, PAGE 59\".\n- Every grid word has a printed clue. Nothing was unreadable.\n- Layout: the across list continues from the left column into the bottom columns, and the down list starts below 125 Across. 84A's ending (period, \". . .\" and closing quote) wraps awkwardly.\n- Leaf0068 also has a scoring table for the championship (not transcribed).\nSELF-CHECK: script work/check.py over out.xd: 21 rows x 21 cols, all rows the same length; 142 slots (74 across, 68 down) and 142 clues; every clue number matches the grid's numbering; every answer matches its slot's letters and length; 0 mismatches.\n",
+ "usage": {
+  "input": 38,
+  "output": 13935,
+  "cache_read": 487492,
+  "cache_write": 44391
+ },
+ "dollars": 0.5983,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

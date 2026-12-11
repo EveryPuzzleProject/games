@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:96433d9cb205477052f8112558ea301fcf58250bf11282758a0287e622c3a28d",
+  "leaf0075": "sha256:0b806dbe8ecd5c2aedda98d2840bb951f8f37e1761a5cee4e2e21bee0d496c48"
+ },
+ "tokens": 260154,
+ "seconds": 137.5,
+ "made": "2026-12-11T21:12:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:50121db63f6e231824e762116dfa0425a2bf7ac658bb0872c7f97002b763bb08",
+ "doubts": "sha256:570cc66c0a1166bdadeb4dc272d0778eb9458bfd0a5b9630c236f1e3e1161a6c",
+ "notes": "# Notes: FISHY DOINGS (GAMES, April 1986, p. 27)\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0032; 15 rows of 15 squares), no circled or shaded squares.\n- Solution used: \"27 FISHY DOINGS\" on leaf0075 (p. 62, ANSWERS), the grid outlined in red. The puzzle page says \"ANSWER, PAGE 62\" and is page 27. The title and number match, and the key's block pattern matches the puzzle grid square for square.\n- Key print is clean; every letter is legible. All clues are clearly legible.\n- Clues: 39 across, 39 down. All grid words have clues.\n- Title, author and byline are printed in all caps; I kept that case as printed (listed in doubts in case the other reader normalises).\n- Italics in D33 (Moby Dick) and D60 (Adam) are not marked.\n- No Feature header: the puzzle is not printed under any series name.\n\nSELF-CHECK: script (work/build.py) recomputed numbering from out.xd's grid: 39 across slots = 39 across clues, 39 down slots = 39 down clues, clue numbers identical to grid numbering, every answer is the slot's letters so all lengths match.\n",
+ "usage": {
+  "input": 22,
+  "output": 5613,
+  "cache_read": 222412,
+  "cache_write": 32107
+ },
+ "dollars": 0.3174,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:d1249ad2ab23662826cf47ad59458795c631267c3a5fc0008768e563d99db8c5",
+  "leaf0081": "sha256:4fd52d9d1598153cd1f3a5fbbe72ef947061d5d06400efa8959dc34fab3df1e1"
+ },
+ "tokens": 247750,
+ "seconds": 121.6,
+ "made": "2026-12-11T21:15:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8be97e2a2d7a25e69e61ab2efaa590654fdc04390b955da9856253cf6652abc5",
+ "doubts": "sha256:02969ec702811f949be99e20dd68f426f10cc3ebffc843b3b2f70fc67ed4b5a6",
+ "notes": "# Notes\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0034; black-square pattern matches the key and is rotationally symmetric).\n- Solution used: the grid headed \"29 GRIDLOCK 2\" on leaf0081 (bottom of the Answers column, outlined in leaf0081_where.jpg). Its heading names this puzzle and its page (29), and its black squares match the puzzle grid exactly.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- Header: \"GRIDLOCK 2 ★★\" and \"BY MIKE SHENK\", both set in capitals; I transcribed them as printed (caps).\n- Clues: Across runs down the left column into the top of the second column (50, 51); Down continues in the second column and then in four short columns under the grid. 31-Down's \"in-\" at a line end is kept as \"in-depth\" because the hyphen belongs to the word.\n- Nothing unreadable. The answer key is crisp.\n- SELF-CHECK: script work/build.py derives the numbering from the grid: 27 across slots / 27 across clues, 37 down slots / 37 down clues, clue numbers match the grid numbering in both directions, answers are taken from the slots so every length matches.\n",
+ "usage": {
+  "input": 22,
+  "output": 5886,
+  "cache_read": 211010,
+  "cache_write": 30832
+ },
+ "dollars": 0.3142,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}
