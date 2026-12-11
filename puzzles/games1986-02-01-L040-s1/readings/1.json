@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0040": "sha256:16cbcc6da124b3fe1665c1e453a450e3256fbfc37d7b5e8cce2ce9038fd31ea2",
+  "leaf0038": "sha256:e92b83ac46aa2b1078fe5696ca794c81de5abcd5eaf563256784a2d7bbaa6b52",
+  "leaf0039": "sha256:3c34199df561479c331e8fffe69ea9bcd7fbe446e247aa6030845e678eb05506",
+  "leaf0065": "sha256:b6789622549e8740a8d1723af073bb06682e5c951b1dd479b0d9542c948d1477"
+ },
+ "tokens": 1275390,
+ "seconds": 421.9,
+ "made": "2026-12-11T19:35:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:159d8dbed72b72fbc16353552e8b32c320b4e53575fd8c6ee96414f33545dae0",
+ "doubts": "sha256:742ec14abc4e12875a93ac45918a600fa91cccd91c8e36245a159b7849734999",
+ "notes": "# Notes\n\nGRID: 25x25 (across by down), counted from the ruled lines of the puzzle grid on leaf0040 and checked against the answer key's row lengths.\n\n- Answer key: the \"37 Words on Parade\" grid on leaf0065 (the one outlined in red). It is this puzzle's key: its title matches the \"Words on Parade\" heading on p. 37, and every one of its 25 rows has the same black-square pattern as the puzzle grid on leaf0040. All letters were clearly legible.\n- Black squares: many black squares in the puzzle grid print as mid-grey (a tint) rather than solid black, mostly in the left half. The key shows them as black and they hold no letters, so I wrote them as `#`. There are no circled or shaded letter squares.\n- Clues: Hard set (★★★) on p. 37 (leaf0038, Across 1-164, Down 1-10), continued under the grid on p. 39 (leaf0040, Down 11-160). Easy set (★) on p. 38 (leaf0039). Hard clues are the main `A`/`D` lines; Easy clues are the `^Easy:` lines.\n- Every grid word has a Hard clue and an Easy clue.\n- Easy-clue anagram/hidden-word fodder is printed in small capitals (e.g. \"(REED anag.)\"); I wrote it in upper case. Italic titles are not marked.\n- There is a stray tick mark to the left of \"Band\" in Hard D156; I took it to be a blemish, not part of the clue.\n- Line-end hyphens kept as part of the word: box-office (A1), Schleswig-Holstein's (A58), iron-bound (D22, doubtful), net-holder (Easy A113, doubtful), Government-supported (Easy A92), end-of-the-day (Easy A164).\n- Nothing unreadable; no `?` squares.\n\nSELF-CHECK: work/check.py over out.xd: 25x25 grid, all rows the same length; 90 across clues for 90 across slots and 86 down clues for 86 down slots; clue numbers match the grid's numbering; every answer matches its slot's letters and length; every slot has one ^Easy line. No problems found.\n",
+ "usage": {
+  "input": 1341,
+  "output": 28388,
+  "cache_read": 1184221,
+  "cache_write": 61440
+ },
+ "dollars": 1.1118,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

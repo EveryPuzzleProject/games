@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:9210a644c9a13433f6915c00dabcc607c1b1efde402fb3f6d0b4cceb15d51642",
+  "leaf0075": "sha256:42ab6076aed714f646e520c432500fb5969541f5b6d17a80a0eb5a1734bbd503"
+ },
+ "tokens": 332783,
+ "seconds": 145.9,
+ "made": "2026-12-11T19:30:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:76bd16dfacf9519c6e877320fa3476e7356bc53bdd761e316f0f580f1aa1b4b0",
+ "doubts": "sha256:e61ac61eb7cc527b288e3882a25d5059a9c6dd0fc990777e830bf3af4106c089",
+ "notes": "# Notes\n\n- GRID: 17x17 (counted on the puzzle grid on leaf0036; matches the answer key).\n- Solution used: \"31 Hi-Ho Pentomino\" on leaf0075 (top right, outlined in red); same title, 17x17, black-square pattern matches the puzzle grid exactly. Key also prints the quote: \"So full of shapes is fancy that it alone is high fantastical. (Twelfth Night)\".\n- Special squares: 12 letter squares carry a grey filled dot (the intro calls them \"the 12 shaded squares\"): r3c7 L, r3c13 F, r5c6 C, r8c9 H, r8c14 S, r9c2 I, r10c10 S, r12c6 G, r13c3 T, r15c17 E, r16c13 O, r17c4 Y. Written lower case with `Special: shaded`. The answer key does not mark them.\n- Second diagram: a separate \"Pentominoes\" grid (lower right of leaf0036) with pentomino outlines and pre-printed letters O, A, F, Y, H, I, E, S, G, T, C, L; the solver transfers crossword letters into it. Not transcribed (shape doubt).\n- Instruction text at the top (pentomino explanation, \"Answer Drawer, page 62\") not transcribed.\n- No feature/series name printed. All clues legible; no unclued words. Quotation marks printed as double apostrophes, written as straight \".\n- Grid entries that look odd but are as printed: A21 INEE, A58 ANTONE, A73 HURTA.\nSELF-CHECK: script over out.xd grid: 47 across slots = 47 across clues, 51 down slots = 51 down clues, all clue numbers match grid numbering, every answer taken from its slot (lengths match); 12 lower-case shaded squares.\n",
+ "usage": {
+  "input": 1310,
+  "output": 7977,
+  "cache_read": 292989,
+  "cache_write": 30507
+ },
+ "dollars": 0.3705,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

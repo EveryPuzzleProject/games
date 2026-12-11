@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:302002e24b3121c952ba6d21c9887dc9fb246227d5758175207f04dc0f23d38b",
+  "leaf0061": "sha256:29a4e6705c7e951acbb01942ade60ee682eb753f36949fbae107ac9f07900d8e"
+ },
+ "tokens": 219907,
+ "seconds": 173.9,
+ "made": "2026-12-11T19:28:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0f37ae26d54d2da2e414a6ad136c2712b9c74f85e71baf0f00d9df205eee364a",
+ "doubts": "sha256:ef68a97fb12ce60b11c3b486feac5e643184f20ee371ad76fcb1eff9676704cd",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0030; 78 slots: 37 across, 41 down).\n\nAnswer key: \"29 Parking Spaces\" at top left of the Answer Drawer on leaf0061 (page 60). The title matches, the page number 29 matches, the puzzle says \"Answer Drawer, page 60\", and its black-square pattern is the same as the puzzle grid.\n\nSpecial squares: the key prints a small car pictogram (meaning CAR, rebus, which fits the title) in six squares: r1c7, r3c12, r6c8, r10c2, r12c2, r13c12. The puzzle grid does not mark these squares. Each one is written as `C` (first letter of CAR), so answers that cross them look shortened, e.g. A5 SCES = S(CAR)ES, D6 COL = (CAR)OL, D62 ECTE = E(CAR)TE. There are no circled or shaded squares.\n\nEvery word in the grid has a printed clue. The clues are clear; the only thing to note is that the clue numbers for Across 47-71 and Down 1-7 are printed in a separate column, apart from the clue text. In D13, \"Coming Home\" is in italics, and so is D65 \"Uno + due\". Italics are not marked in the transcription.\n\nSELF-CHECK: script work/build.py computes the numbering from out.xd's grid: 37 across slots / 37 across clues, 41 down slots / 41 down clues, clue numbers identical to grid numbering, every answer is taken from its slot so lengths match. All OK.\n",
+ "usage": {
+  "input": 1297,
+  "output": 6275,
+  "cache_read": 185382,
+  "cache_write": 26953
+ },
+ "dollars": 0.2971,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

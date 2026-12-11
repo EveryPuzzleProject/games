@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0038": "sha256:bbf42c5f0e109bd6275b5071f97298ce5dd143ad7b65009e5d8cb6d475db57ec",
+  "leaf0077": "sha256:43cca383a85c4e25772a372a4321b28070a1299b57c54416fe2b21521a6f79e4"
+ },
+ "tokens": 298000,
+ "seconds": 182.8,
+ "made": "2026-12-11T19:28:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:571340bb4a7db54106e925dc773aa7b75228202637e540f229f8957b587551c0",
+ "doubts": "sha256:34634c0942f37a41171a8d6ecdde05fcc4dde8f5065f3e87d345b2e3c2520b38",
+ "notes": "# His and Hers (GAMES, January 1986, p. 31)\n\nGRID: 21x21 (across by down), counted from the answer key and matched to the black-square pattern of the puzzle grid on leaf0038.\n\n- Answer key: leaf0077 (Answer Drawer, p. 64), the box headed \"31 His and Hers\", outlined in leaf0077_where.jpg. The title matches. Its block pattern matches the puzzle grid, and so do the solver's handwritten letters in the puzzle grid (BETTE, ETHEL, CALIFORNIA GIRLS...). Grid letters come from the printed key only.\n- The puzzle grid on leaf0038 has a previous solver's pencil/ink fill-in. I ignored it.\n- No circled or shaded squares. No pictures or unclued words.\n- Header: title \"His and Hers\", difficulty ★★★, \"by Michael Perry\". No feature name is printed.\n- Italics in the clues (titles, French words, \"The\") are not marked. Clues are printed in five columns, and the Down list continues under the grid.\n- D16: the hyphen in \"Jackson-McCartney\" falls at a line end. I kept it because it belongs to the compound name.\n- Nothing unreadable.\n\nSELF-CHECK: script work/build.py numbers the grid from out.xd's rows. Result: 69 across slots / 69 across clues, 71 down slots / 71 down clues. Clue numbers equal the grid numbering in both directions, every answer is taken from its slot (lengths match), and all rows are 21 wide. PASS.\n",
+ "usage": {
+  "input": 1305,
+  "output": 8638,
+  "cache_read": 250842,
+  "cache_write": 37215
+ },
+ "dollars": 0.4089,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

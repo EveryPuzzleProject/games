@@ -1,0 +1,73 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T19:35:39Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9e36e8d996915cf8ab4dd660d4e7135d734fd52d1341a2acfe2d3c1b42cc7716",
+  "readings/2.xd": "sha256:bcd7b67bef294bc1dcd155cce54c947274952e6d4cceccbce234d4fd0218ecc3"
+ },
+ "counts": {
+  "values": 983,
+  "agreed": 982,
+  "differ": 1,
+  "agreement": 0.999,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 5
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 352,
+    "agreed": 351
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D22",
+   "kind": "clue",
+   "values": {
+    "1": "No longer iron-bound?",
+    "2": "No longer ironbound?"
+   },
+   "settled": {
+    "waits": "the adjudicator could not tell"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:52d358793577174f2347cd60c730d4b06d4fe674ef2b9e40b479cead391fd940"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 33709,
+  "seconds": 7.4,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 0,
+  "waits": 1,
+  "unanswered": 0,
+  "usage": {
+   "input": 1292,
+   "output": 695,
+   "cache_read": 28775,
+   "cache_write": 2947
+  },
+  "dollars": 0.0341,
+  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+ }
+}

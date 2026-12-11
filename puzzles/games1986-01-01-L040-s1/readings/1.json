@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0040": "sha256:dcfe016b4a648d2bb75b78478827af10424023e76beb1938c55ebde7ae32a881",
+  "leaf0038": "sha256:9d6fc567b43cb1a25ad23645a8662315e7cd95a5cbe734ddb556abc06b22183d",
+  "leaf0039": "sha256:0cd4c5b7f922dd8bde8626a9f8f1385265db2dda40bc83a9c2213d58f7c2e12a",
+  "leaf0062": "sha256:b4f9c4723451cda24d0057b742d3f33ad955e49c3b5c32dd8f9d5a80f328e2e1"
+ },
+ "tokens": 1963861,
+ "seconds": 455.8,
+ "made": "2026-12-11T19:32:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ee7ba8a2d225b1ecaa4d8ce67d39027fa7cda1e07da4f284d46497ec8b78ecd3",
+ "doubts": "sha256:be47c9d7fb8d1352f9056d9e1f1219220b5723c28cc26eb6a8787a737edf89bd",
+ "notes": "# Notes\n\nGRID: 25x25 (across by down), counted on the puzzle grid on leaf0040 (page 39); 97 across and 101 down slots. No circled or shaded letter squares.\n\n- Solution used: the small grid headed \"39 Open Corners\" at the bottom left of the Answer Drawer page (leaf0062, page 61, the page the grid itself refers to with \"Answer Drawer, page 61\"). It is the only 25x25 key on the page. Its black-square pattern matches the puzzle grid in every square, and every across and down answer read from it fits its clue.\n- The key is printed very small and the page is curved, so its rows slope (the left end of each row sits about one row lower than the right end). I read it row by row against the black-square pattern of the puzzle grid. No square was undeterminable.\n- Headers: page 37 has the heading \"The World's Most Ornery Crossword\" with \"Open Corners\" under it, and the answer key calls the puzzle \"Open Corners\". I took \"Open Corners\" as the title and the heading as the recurring feature (see doubts).\n- There are two clue sets. Hard Clues (★★★) are on page 37 (leaf0038, across) and page 39 (leaf0040, down, \"Hard Clues (cont'd)\"). Easy Clues (★) are on page 38 (leaf0039). Hard is the main set; each Easy clue follows its Hard clue as `^Easy`.\n- The Easy clues print anagram hints such as \"(ROPE IT anag.)\" and \"(in PAULINE)\" in small capitals. I wrote them in upper case.\n- Every slot has a clue, and every clue has a slot.\n- Hard A41 ends in a blank printed on its own line (\"Emerald Point ___\").\n\nSELF-CHECK: I ran work/check.py over out.xd. Grid 25x25, all rows the same length. Across: 97 slots, 97 clues, 97 Easy clues. Down: 101 slots, 101 clues, 101 Easy clues. The clue numbers match the grid's numbering, and every answer matches its slot's letters and length (0 mismatches).\n",
+ "usage": {
+  "input": 1364,
+  "output": 27078,
+  "cache_read": 1865291,
+  "cache_write": 70128
+ },
+ "dollars": 1.2653,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

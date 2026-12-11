@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:c55b71b09ca3575e6a9031f1cc5d454d11923d6a290104094ce3e10bfab55fbd",
+  "leaf0075": "sha256:42ab6076aed714f646e520c432500fb5969541f5b6d17a80a0eb5a1734bbd503"
+ },
+ "tokens": 257647,
+ "seconds": 116.8,
+ "made": "2026-12-11T19:29:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:432467eceeea822cb0d1b7c2ce03b14560dc30ff918f895ed97124499c5c9148",
+ "doubts": "sha256:b6c3654365ddea2d700df9c27099db96c45ba942a848ec6d9918d2aaa979dfd7",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0034; the answer key on leaf0075 matches it).\n- Puzzle: \"Something's Brewing\" ★★ by Lois Sidway, GAMES February 1986, p. 29. Clues are in three columns beside the grid, and the last Down clues (52-61) run in a row under the grid.\n- Solution used: the key headed \"29 Something's Brewing\" on leaf0075 (Answer Drawer, p. 62), the one outlined in red. Its heading matches the title and page, and its black-square pattern matches the puzzle grid square for square.\n- No circled or shaded squares. Every slot has a printed clue.\n- D3 \"father-in-law\" is split at the line end after \"in-\"; I kept the hyphen because it is part of the word.\n- A53 \"Heroes\" is printed in italics (not marked here). D2's printed \". . .\" is written as \"...\".\n- Nothing unreadable.\nSELF-CHECK: script (work/build.py) builds the answers from the grid: all 35 across and 37 down clue numbers match the grid's numbering, the clue counts match the slot counts, and every answer's length matches its slot.\n",
+ "usage": {
+  "input": 1296,
+  "output": 6457,
+  "cache_read": 217684,
+  "cache_write": 32210
+ },
+ "dollars": 0.3335,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,26 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:61068ee5526a7e9b2c2a3c5177c98afae256dff8500efc5d8477a91c79f472ef",
+  "leaf0047": "sha256:2db04a9e3f644b38a19549bc2a1ac5b4308f425d6380a30eb18e7d0fb190498f",
+  "leaf0074": "sha256:dc1dc83f25c5631d5cdb6955081f32359258131c73f8a5706bd4412b07a0c9ed"
+ },
+ "tokens": 1592533,
+ "seconds": 402.3,
+ "made": "2026-12-11T19:31:50Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ca8e4cbd55b69e4f0793a55ec88530efa764394434bec28a028b74c75d92935b",
+ "doubts": "sha256:75655d622881771695629a985fa271d4ac6e510dfc34a1f790a8cec74bff7e79",
+ "notes": "# Notes\n\n- GRID: 25x25 (across by down), counted from the printed puzzle grid on leaf0048 and from the key. The black-square pattern matches square for square, and the numbering 1-175 matches both clue lists.\n- Solution used: the grid headed \"39 Open Corners\" in the Answer Drawer on leaf0074 (the outlined one). It is this puzzle's key: the grid is on page 39, the black squares match, and every entry fits its clue (1A SPARETIRES \"Cars' fifth wheels\", 11A PIETRO, 164A ANTONIOSALIERI, etc.).\n- Title: the clue page (leaf0047, page 38) is headed \"The World's Most Ornery Crossword (Continued) / Don't Peek Until You Read Page 37!\". The key's heading \"Open Corners\" may be the puzzle's own title, printed on page 37, which is not supplied. No author or byline is printed on the supplied pages. \"BRYAN WIGGINS\", printed sideways at the edge of leaf0047, looks like the illustrator credit and is not used.\n- Two clue sets: \"Easy Clues ★\" (Across and Down, all on leaf0047) and \"Hard Clues (cont'd)\" (Down 1-169 only, below the grid on leaf0048). The Hard Across clues must be on page 37, which is not supplied. So:\n  - The A lines hold the Easy across clues (the only across clues available).\n  - Each D line holds the Hard clue, followed by the Easy clue as `^Easy:`.\n- The puzzle grid on leaf0048 has been partly filled in by hand in pen by a reader. These handwritten letters are not printed and were ignored; all letters come from the printed key.\n- No circled or shaded letter squares.\n- Every grid word has a printed clue.\n- Clue notes: 41A \"Nose: Prefix\" gives NAS, written as printed. 62D Easy is printed \"551 Roman-style\". 139A's spaced dots \". . .\" are written as \"...\".\n- SELF-CHECK: a script (work/build.py) recomputed the numbering from the grid. Result: 97 across and 101 down slots, matched by 97 A clues, 101 D (Hard) clues and 101 ^Easy clues. Every clue number equals a slot number, with no missing or extra numbers, and every answer is taken from its slot so lengths match. Rows are all 25 wide, with 25 rows. Result: PASS.\n",
+ "usage": {
+  "input": 1365,
+  "output": 19157,
+  "cache_read": 1485684,
+  "cache_write": 86327
+ },
+ "dollars": 1.112,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

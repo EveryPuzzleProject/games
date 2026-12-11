@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:c32b7d9d96ee8216e297a4f0d188a68d066e23b309b93093f771a9c5169fe5fa",
+  "leaf0063": "sha256:ee1e8c2823d8147d46bf3e98d2c6662c588b5a91d112f0b22c3c04b86dcecac2"
+ },
+ "tokens": 195119,
+ "seconds": 163.0,
+ "made": "2026-12-11T19:27:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:432467eceeea822cb0d1b7c2ce03b14560dc30ff918f895ed97124499c5c9148",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes: Something's Brewing (Games, February 1986, p. 29)\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0030; 15 columns, 15 rows). Its right edge sits near the page's binding side, but every square is visible.\n- Solution used: leaf0063 (page 62), \"29 Something's Brewing\" in the Answer Drawer, outlined in leaf0063_where.jpg. It is this puzzle's key because the title matches, the page 29 puzzle says \"Answer Drawer, page 62\", and its black-square pattern matches the puzzle grid square for square.\n- Special squares: none. Every square has the same light paper tint; there are no circles and no shading.\n- Every word in the grid has a printed clue. The last six Down clues (52, 54, 55, 57, 60, 61) are printed in a strip under the grid.\n- Normalised: the printed \". . .\" in D2 is written as \"...\", and fill-in blanks as \"___\". In A53 the word \"Heroes\" is printed in italics (italics are not marked).\n- Nothing was unreadable. The key's print is clean.\n\nSELF-CHECK: work/build.py over the grid: 35 across slots = 35 across clues, 37 down slots = 37 down clues; the grid's numbering gives exactly the printed clue numbers; all answers are taken from their slots, so the lengths match.\n",
+ "usage": {
+  "input": 1293,
+  "output": 6801,
+  "cache_read": 166047,
+  "cache_write": 20978
+ },
+ "dollars": 0.2685,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

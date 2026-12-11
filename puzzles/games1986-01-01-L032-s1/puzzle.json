@@ -1,0 +1,332 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-01-01-L032-s1",
+ "publication": "games",
+ "issue": "1986-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "His and Hers",
+ "pages": [
+  {
+   "source": "ia:games-71-1986-january",
+   "scan": "games-71-1986-january",
+   "leaf": 32,
+   "role": "grid",
+   "folio": 8,
+   "area": [
+    533,
+    262,
+    2020,
+    1730
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:0b260bcc2498): its quad's bounding box, grid s1-L032-g1 21x21",
+   "grid": "s1-L032-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-71-1986-january",
+   "scan": "games-71-1986-january",
+   "leaf": 32,
+   "role": "clues",
+   "folio": 8,
+   "area": [
+    153,
+    142,
+    2016,
+    2664
+   ],
+   "area_from": "OCR text blocks b1, b3, b5, b4, b8, b7 of s1-L032 (issue-pages/4)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b5",
+    "b4",
+    "b8",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:games-71-1986-january",
+   "scan": "games-71-1986-january",
+   "leaf": 65,
+   "role": "solution",
+   "area": [
+    846,
+    674,
+    1432,
+    1242
+   ],
+   "area_from": "the grid finder (s1-L065-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:cf2016b63c7598a638f28778091c2ad375305bb1a2e7debc6b21087efcfb0bb1",
+  "map_json": "sha256:163d6d46167f9552b70eff600bdd43565c53767e3204cef8bd815bbdda317295",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 64",
+   "page": "s1-L065",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T19:24:15Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T19:24:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-71-1986-january leaf 65"
+  },
+  {
+   "at": "2026-12-11T19:28:30Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T19:28:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T19:35:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "586 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T19:35:10Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 140, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T19:35:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T19:35:10Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D90: reading 2 proposes 'Goldie,' be corrected to 'Goldie' (a comma): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D90",
+    "printed": "Goldie,",
+    "meant": "Goldie",
+    "by": "reading 2",
+    "why": "misprint? comma printed after Goldie",
+    "class": "a comma",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A29",
+    "reading": 1,
+    "where": "A29",
+    "wrote": "\"... grace of God ___\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"...grace of God ___\"",
+    "why": "spaced ellipsis printed as \". . .\"; space after it uncertain"
+   },
+   {
+    "value": "clue:D16",
+    "reading": 1,
+    "where": "D16",
+    "wrote": "1982 Jackson-McCartney chart topper",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1982 JacksonMcCartney chart topper",
+    "why": "hyphen falls at line end; kept as part of the name"
+   },
+   {
+    "value": "clue:D90",
+    "reading": 2,
+    "where": "D90",
+    "wrote": "Goldie, and others",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Goldie and others",
+    "why": "misprint? comma printed after Goldie"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D90",
+    "why": "reading 2 proposes 'Goldie,' be corrected to 'Goldie' (a comma): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c17": 14,
+   "r1c18": 15,
+   "r1c19": 16,
+   "r1c20": 17,
+   "r1c21": 18,
+   "r2c1": 19,
+   "r2c8": 20,
+   "r2c17": 21,
+   "r3c1": 22,
+   "r3c7": 23,
+   "r3c17": 24,
+   "r4c1": 25,
+   "r4c6": 26,
+   "r4c14": 27,
+   "r4c16": 28,
+   "r4c19": 29,
+   "r5c1": 30,
+   "r5c7": 31,
+   "r5c12": 32,
+   "r5c13": 33,
+   "r5c18": 34,
+   "r6c1": 35,
+   "r6c4": 36,
+   "r6c6": 37,
+   "r6c11": 38,
+   "r6c16": 39,
+   "r6c17": 40,
+   "r7c1": 41,
+   "r7c5": 42,
+   "r7c10": 43,
+   "r7c16": 44,
+   "r7c20": 45,
+   "r7c21": 46,
+   "r8c4": 47,
+   "r8c9": 48,
+   "r8c17": 49,
+   "r9c1": 50,
+   "r9c2": 51,
+   "r9c3": 52,
+   "r9c8": 53,
+   "r9c14": 54,
+   "r9c15": 55,
+   "r9c16": 56,
+   "r10c1": 57,
+   "r10c7": 58,
+   "r10c13": 59,
+   "r10c19": 60,
+   "r11c1": 61,
+   "r11c6": 62,
+   "r11c12": 63,
+   "r11c18": 64,
+   "r12c1": 65,
+   "r12c5": 66,
+   "r12c11": 67,
+   "r12c17": 68,
+   "r13c1": 69,
+   "r13c4": 70,
+   "r13c10": 71,
+   "r13c16": 72,
+   "r14c1": 73,
+   "r14c9": 74,
+   "r14c15": 75,
+   "r15c1": 76,
+   "r15c6": 77,
+   "r15c8": 78,
+   "r15c14": 79,
+   "r15c19": 80,
+   "r15c20": 81,
+   "r15c21": 82,
+   "r16c3": 83,
+   "r16c8": 84,
+   "r16c13": 85,
+   "r16c18": 86,
+   "r17c1": 87,
+   "r17c2": 88,
+   "r17c6": 89,
+   "r17c7": 90,
+   "r17c12": 91,
+   "r17c19": 92,
+   "r18c1": 93,
+   "r18c5": 94,
+   "r18c11": 95,
+   "r18c16": 96,
+   "r18c18": 97,
+   "r19c1": 98,
+   "r19c4": 99,
+   "r19c7": 100,
+   "r19c9": 101,
+   "r19c10": 102,
+   "r19c17": 103,
+   "r20c1": 104,
+   "r20c7": 105,
+   "r20c16": 106,
+   "r21c1": 107,
+   "r21c7": 108,
+   "r21c16": 109
+  },
+  "transcription": "sha256:571340bb4a7db54106e925dc773aa7b75228202637e540f229f8957b587551c0",
+  "inputs": {
+   "readings/1.xd": "sha256:571340bb4a7db54106e925dc773aa7b75228202637e540f229f8957b587551c0",
+   "readings/1.doubts.tsv": "sha256:27a0cd169eec3e95521c3607e94184cd3a7c198a12afa4a1dbdbd7874404d247",
+   "readings/2.xd": "sha256:571340bb4a7db54106e925dc773aa7b75228202637e540f229f8957b587551c0",
+   "readings/2.doubts.tsv": "sha256:1a36626a3eac7841342208fa36f992f4c52a45c1fd716c3466ed1387a01aefa5",
+   "compare.json": "sha256:ed24dc345befe66014a9e36498ddd76d924f6f20659154a4136f820eeeb6e077",
+   "trace.json": "sha256:d09624238ad5830b7d3677eab0c758de92e975e5db8fd6d929e5860c31fb0535",
+   "checks.json": "sha256:16fbb8cd371e3f12f1f35032cf8ee98e6cd9ea5f7863c45de8646e5fc05180d2",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

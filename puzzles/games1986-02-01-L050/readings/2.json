@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0050": "sha256:ad30a5cee242b73bf7634a32fb525a8242705f77991f36756dcfbb143b6459b3",
+  "leaf0048": "sha256:7102d294293314e92b95dd684acc5b9a160a3dafc2600607a5f31584ed450b56",
+  "leaf0049": "sha256:918e4ebdea9b1e0b6e28345a2cf707ea651fa759f3035ba882c3056aa6e02b20",
+  "leaf0077": "sha256:21549dac9a0c04e2476e68d98b0c4deaa2dc2dfbf890ee10c6b092851c08e7a7"
+ },
+ "tokens": 2046043,
+ "seconds": 353.7,
+ "made": "2026-12-11T19:34:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bcd7b67bef294bc1dcd155cce54c947274952e6d4cceccbce234d4fd0218ecc3",
+ "doubts": "sha256:e5aed52ec92aaad569f2de1b9b0ddd1c4ea41f97a5dff40f8854567642613a17",
+ "notes": "# Notes\n\nGRID: 25x25 (I counted 25 across and 25 down on the puzzle grid on leaf0050, and the same in the key).\n\n- **Answer key:** I used the key headed \"37 Words on Parade\" on leaf0077, the one outlined in leaf0077_where.jpg. It belongs to this puzzle: the heading gives page 37 and the title \"Words on Parade\", which is where the puzzle starts. I also mapped the black squares of both grids with a pixel-darkness script, and the two patterns are identical. Every letter in the key is printed clearly, so no square is in doubt.\n- **Clue sets:** There are two independent sets. The Hard Clues (★★★) start on leaf0048 (p. 37) and continue under the grid on leaf0050 (p. 39); these are the `A`/`D` lines. The Easy Clues (★) are on leaf0049 (p. 38); these are the `^Easy` lines.\n- **Special squares:** None. The puzzle grid has no circled or shaded squares.\n- **Pencil marks:** A previous owner pencilled answers into the puzzle grid, and some of them are wrong (for example \"HELD\" at 101-Across). I ignored them and took every letter from the printed key.\n- **Small capitals:** The anagram and hidden-word hints in the Easy clues (e.g. \"REED anag.\", \"in BLACKNESS\") are printed in small capitals. I wrote them in upper case.\n- **Italics:** Not marked, as the rules say (e.g. *Hair*, *Happy Days*, *Avocat*).\n- **Unclued words:** None. Every slot has a Hard clue and an Easy clue.\n- **Unreadable text:** None.\n\nSELF-CHECK: script over out.xd: grid 25x25, all rows equal; slots A=90 D=86, Hard clues A=90 D=86, 176 Easy alternatives; clue numbers match the grid numbering exactly; every answer matches its slot length and letters (0 mismatches).\n",
+ "usage": {
+  "input": 1355,
+  "output": 26787,
+  "cache_read": 1909618,
+  "cache_write": 108283
+ },
+ "dollars": 1.459,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

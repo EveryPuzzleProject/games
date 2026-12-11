@@ -1,0 +1,323 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-02-01-L032-s1",
+ "publication": "games",
+ "issue": "1986-02-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 17
+ },
+ "title_printed": "Hi-Ho Pentomino",
+ "pages": [
+  {
+   "source": "ia:games-72-1986-february",
+   "scan": "games-72-1986-february",
+   "leaf": 32,
+   "role": "grid",
+   "folio": 12,
+   "area": [
+    837,
+    717,
+    2009,
+    1884
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:69cccc59efe8): its quad's bounding box, grid s1-L032-g1 17x17",
+   "grid": "s1-L032-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-72-1986-february",
+   "scan": "games-72-1986-february",
+   "leaf": 32,
+   "role": "clues",
+   "folio": 12,
+   "area": [
+    175,
+    156,
+    1119,
+    2614
+   ],
+   "area_from": "OCR text blocks b1, b3 of s1-L032 (issue-pages/4)",
+   "blocks": [
+    "b1",
+    "b3"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:games-72-1986-february",
+   "scan": "games-72-1986-february",
+   "leaf": 63,
+   "role": "solution",
+   "area": [
+    1445,
+    317,
+    2022,
+    875
+   ],
+   "area_from": "the grid finder (s1-L063-g1): 7 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2cb0e86c8021940dd2ef638c3cc9afce63282df0088a60e7bda843cc3201fc26",
+  "map_json": "sha256:7db67a122cb4171bf018c9f8d4510c116b3ba66701fe829f034c9e9e6e73b182",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 62",
+   "page": "s1-L063",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-02-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-11T19:24:15Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T19:24:38Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-72-1986-february leaf 63"
+  },
+  {
+   "at": "2026-12-11T19:28:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T19:28:47Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T19:35:30Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "393 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T19:35:31Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 98, loose 0, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T19:35:31Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T19:35:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: second diagram (Pentominoes grid with letters O,A,F,Y,H,I,E,S,T,G,C,L) not held by the format; reading 2: puzzle has a second diagram (the separate \"Pentominoes\" grid with letters O,A,F,Y,H,I,E,S,G,T,C,L) that out.xd cannot hold",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: second diagram (Pentominoes grid with letters O,A,F,Y,H,I,E,S,T,G,C,L) not held by the format; reading 2: puzzle has a second diagram (the separate \"Pentominoes\" grid with letters O,A,F,Y,H,I,E,S,G,T,C,L) that out.xd cannot hold"
+  ],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Special",
+    "reading": 1,
+    "where": "Special",
+    "wrote": "shaded",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "circle",
+    "why": "squares carry grey filled dots; intro text calls them \"shaded squares\""
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "main grid only",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second diagram (Pentominoes grid with letters O,A,F,Y,H,I,E,S,T,G,C,L) not held by the format"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 1,
+    "where": "D28",
+    "wrote": "IOOO",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1000",
+    "why": "key prints I O O O letters for \"Grand\" (= 1000); written as printed"
+   },
+   {
+    "value": "header:Special",
+    "reading": 2,
+    "where": "Special",
+    "wrote": "shaded",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "circle",
+    "why": "the 12 marked squares hold a gray filled disc; the instructions call them \"shaded squares\""
+   },
+   {
+    "value": "cell:r16c14",
+    "reading": 2,
+    "where": "cell r16c14",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print in answer key (OFTEN)"
+   },
+   {
+    "value": "cell:r17c14",
+    "reading": 2,
+    "where": "cell r17c14",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print in answer key (TSARS)"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "Hi-Ho Pentomino",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "puzzle has a second diagram (the separate \"Pentominoes\" grid with letters O,A,F,Y,H,I,E,S,G,T,C,L) that out.xd cannot hold"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c7": 16,
+   "r2c13": 17,
+   "r3c1": 18,
+   "r3c7": 19,
+   "r3c13": 20,
+   "r4c1": 21,
+   "r4c6": 22,
+   "r4c12": 23,
+   "r4c14": 24,
+   "r5c1": 25,
+   "r5c5": 26,
+   "r5c12": 27,
+   "r5c13": 28,
+   "r6c5": 29,
+   "r6c10": 30,
+   "r6c11": 31,
+   "r7c1": 32,
+   "r7c2": 33,
+   "r7c3": 34,
+   "r7c4": 35,
+   "r7c9": 36,
+   "r7c15": 37,
+   "r7c16": 38,
+   "r7c17": 39,
+   "r8c1": 40,
+   "r8c8": 41,
+   "r8c13": 42,
+   "r8c14": 43,
+   "r9c1": 44,
+   "r9c7": 45,
+   "r9c14": 46,
+   "r10c1": 47,
+   "r10c5": 48,
+   "r10c7": 49,
+   "r10c12": 50,
+   "r10c13": 51,
+   "r11c1": 52,
+   "r11c5": 53,
+   "r11c6": 54,
+   "r11c11": 55,
+   "r12c4": 56,
+   "r12c10": 57,
+   "r13c1": 58,
+   "r13c2": 59,
+   "r13c3": 60,
+   "r13c9": 61,
+   "r13c14": 62,
+   "r13c15": 63,
+   "r13c16": 64,
+   "r13c17": 65,
+   "r14c1": 66,
+   "r14c6": 67,
+   "r14c7": 68,
+   "r14c8": 69,
+   "r14c14": 70,
+   "r15c1": 71,
+   "r15c5": 72,
+   "r15c7": 73,
+   "r15c13": 74,
+   "r16c1": 75,
+   "r16c7": 76,
+   "r16c13": 77,
+   "r17c1": 78,
+   "r17c7": 79,
+   "r17c13": 80
+  },
+  "transcription": "sha256:24fdba0fefe2624e80a4bd033b469545a281e3ddd04f07c15cd6c8b43b2b9671",
+  "inputs": {
+   "readings/1.xd": "sha256:24fdba0fefe2624e80a4bd033b469545a281e3ddd04f07c15cd6c8b43b2b9671",
+   "readings/1.doubts.tsv": "sha256:634fe61d6430001a26d6677fa26058791568d0a6d99e11c9ea134cc11346fcb8",
+   "readings/2.xd": "sha256:24fdba0fefe2624e80a4bd033b469545a281e3ddd04f07c15cd6c8b43b2b9671",
+   "readings/2.doubts.tsv": "sha256:33456df75d4ee471d06448f94093bfd8b5f9dcf2f6e5885f84be282c4d549719",
+   "compare.json": "sha256:64cb1e223c293b897f34363f595fd286b0662821445d19190c389ab5bdc73c0c",
+   "trace.json": "sha256:408374bddae69517f18694a7e06e979da17dee124edb3a9231fbb0a551be8276",
+   "checks.json": "sha256:d7b387414b26ed41646529837a4a81f4aa8eefa6e6b848e16091360171ec8dfe",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

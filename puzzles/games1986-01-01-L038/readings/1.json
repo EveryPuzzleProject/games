@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0038": "sha256:bbf42c5f0e109bd6275b5071f97298ce5dd143ad7b65009e5d8cb6d475db57ec",
+  "leaf0077": "sha256:43cca383a85c4e25772a372a4321b28070a1299b57c54416fe2b21521a6f79e4"
+ },
+ "tokens": 354140,
+ "seconds": 191.6,
+ "made": "2026-12-11T19:28:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:571340bb4a7db54106e925dc773aa7b75228202637e540f229f8957b587551c0",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes\n\n- GRID: 21x21 (21 across by 21 down), counted on the puzzle grid on leaf0038 and checked against the answer key.\n- The solution grid I used is \"31 His and Hers\" on leaf0077 (Answer Drawer, page 64), the one outlined in leaf0077_where.jpg. Its title matches the puzzle's, the puzzle page says \"Answer Drawer, page 64\", and its black-square pattern is the same as the puzzle grid's (checked row by row).\n- On the puzzle page, a previous owner has filled in the grid in handwriting. I ignored that and took every letter from the printed key.\n- There are no circled or shaded letter squares and no ornaments.\n- Every grid word has a printed clue: 69 across and 71 down.\n- The header has the title \"His and Hers\" followed by ★★★, and the byline \"by Michael Perry\". No feature or series name is printed.\n- Everything was legible. A100 \"1960 teen movie\" has a small stray mark on the \"1\", but the reading is clear.\n- SELF-CHECK: a script (work/build.py) built the answers from the grid: all 69 across and 71 down answers match their slot lengths, the clue numbers match the standard numbering of the grid exactly (no missing or extra numbers), and the clue counts equal the slot counts (69/69, 71/71). All rows are 21 characters.\n",
+ "usage": {
+  "input": 1306,
+  "output": 7758,
+  "cache_read": 302202,
+  "cache_write": 42874
+ },
+ "dollars": 0.4298,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}
