@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0024": "sha256:9b3cac6d2fc9d4fef7b4f6b760b798cd2e12e6054e56c1df4d9cfd60586392b3",
+  "leaf0067": "sha256:3629f8eb7e8a1b7f7c3895de691fff1c72214853b3316e8646c782a2a411104b"
+ },
+ "tokens": 150950,
+ "seconds": 132.4,
+ "made": "2026-12-11T21:24:04Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:39a5644a7041c172ebd4536e2b3a29268d106bf558d0e48ee5b0fcf832f84e87",
+ "doubts": "sha256:9d4f8fe5bedc75e475bfdf3b85956faa133047f9a8c81f45f2d6808297e43007",
+ "notes": "# Notes\n\nGRID: 19x16 (across by down), a freeform grid of crossing word bars; positions that are not squares are written `_`. No black squares, no circled or shaded squares.\n\nAnswer key: leaf0067 at \"23 FOUR-MID-ABLE\" in the right-hand column, lower part of the page (heading names the puzzle; page 58 matches \"ANSWER, PAGE 58\"). The red outline in leaf0067_where.jpg is a tiny box in the top-left corner over \"THE GALLERY\" header, not on the key; I ignored it and used the key headed 23 FOUR-MID-ABLE. Its layout matches the puzzle grid square for square.\n\nClues are four-letter fragments with the answer length in parentheses, e.g. \"IPAS (9)\"; transcribed with the length kept. Every word has a clue. A small speck before \"13. SGUS\" is a print mark, not text.\n\nHeaders: page banner \"PENCILWISE\" (\"EDITED BY WILL SHORTZ\") used as Feature; title and byline printed in capitals and written as printed.\n\nSELF-CHECK: script work/check.py over out.xd: grid 19x16, rows equal length; 25 slots (11 across, 14 down) and 25 clues; numbering matches printed numbers; every answer equals its slot and matches the printed length in parentheses: OK.\n",
+ "usage": {
+  "input": 16,
+  "output": 6956,
+  "cache_read": 122967,
+  "cache_write": 21011
+ },
+ "dollars": 0.2688,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:5a930af04e89597971018e83a9684b2176d20e27a378fbb28b07890ab64e8ffb",
+  "leaf0066": "sha256:a44d0efe961a646d2bdd5ce7b775772ee41f58f2b8b072a6704112fa7112e111"
+ },
+ "tokens": 364279,
+ "seconds": 185.0,
+ "made": "2026-12-11T21:22:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2dd65c78f4eea74a618c7bec1dfadb78eaa365d6c80038fbce96a458c8067fae",
+ "doubts": "sha256:a80666259227b70289e81e3fe43561b4c5f63200e3708abefa64dbec78dbf6c3",
+ "notes": "# Notes: TOE-TAPPERS (GAMES, October 1986, p. 27)\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0030). The black-square pattern and numbering match the key.\n- Solution used: \"27 TOE-TAPPERS\" on leaf0066 (Answers, p. 57), the grid outlined in red there. Its title matches the puzzle, the puzzle's \"ANSWER, PAGE 57\" line points to it, and its black-square layout is the same as the puzzle grid. All letters were clearly printed.\n- No circled or shaded letter squares. No Feature header is printed.\n- Title and byline are printed in display capitals (\"TOE-TAPPERS ★★\", \"BY CHARLOTTE SHORE\"), and I kept the capitals. Difficulty is ★★.\n- Italic words (A50 \"Nada\", D52 \"Shrugged\") are written without marks. The hyphen in A32 \"Newton-John\" is part of the name and is kept.\n- The red outline on leaf0030 also takes in the header and intro of \"MAKING ENDS MEET\", which is a separate puzzle. I did not transcribe it.\n- Every word in the grid has a printed clue. Nothing was unreadable.\nSELF-CHECK: script work/build.py numbers the grid. 35 across slots / 35 across clues, 41 down slots / 41 down clues. Every clue number matches a slot start and the grid's numbering. Every answer is taken from its slot, so all lengths match. All rows are 15 wide. Result: OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 9216,
+  "cache_read": 320591,
+  "cache_write": 34442
+ },
+ "dollars": 0.4208,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

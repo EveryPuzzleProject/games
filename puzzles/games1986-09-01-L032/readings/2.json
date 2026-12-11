@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:8e0cd1ed948c35a6dfe9eb6fb80e40000c7731338c5ac5d61206c5665bbc6a1f",
+  "leaf0066": "sha256:7466a9c0cf18deffc4bfd2c6180b63a45a2f5838bd084e0620d84831fb0b09a1"
+ },
+ "tokens": 604166,
+ "seconds": 277.5,
+ "made": "2026-12-11T21:23:25Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:247bf79810f954eefe148deced47f7f6c9923e111632beb8ffd55cf9f9e20b66",
+ "doubts": "sha256:4176754b3fd0a6b9579f3549969e1394e7d02094d28066e02a422a6a6a4e2ff6",
+ "notes": "# Notes\n\nGRID: 21x21 (across by down), counted from the puzzle grid on leaf0032 and from the key; black-square pattern of the key matches the puzzle grid square for square (checked by pixel sampling of both), and is rotationally symmetric.\n\n- Solution used: the key headed \"29 JUST A PUT-ON?\" on leaf0066 (page 57), right column, the one outlined in leaf0066_where.jpg. Its title matches the puzzle's title and its black pattern matches the grid. The puzzle page has \"ANSWER, PAGE 57\" under the grid.\n- Key letters are clear, printed in large type; no doubtful squares.\n- No circled or shaded letter squares.\n- Headers: title \"JUST A PUT-ON?\" with difficulty ★★★; credit printed in capitals \"BY CALISTA LUMINATI\", kept as printed.\n- Clues: 65 across, 75 down; all legible. Across runs down the left column and continues under the grid (102-129); Down takes the remaining four columns under the grid. Italics (Falcon Crest, femme, Taxi, Das ist etwas) not marked.\n- A56 is printed \"Tonder toast\" (plain o); D112 is printed \"Rule Brittania\". Both written as printed and listed in doubts as possible misprints.\n- Every grid word has a printed clue.\n\nSELF-CHECK: script over out.xd (work/check.py): grid 21x21, all rows equal length; 140 clues for 140 slots (65 across, 75 down), no missing or extra numbers; every answer matches its slot's letters and length: 0 mismatches.\n",
+ "usage": {
+  "input": 46,
+  "output": 13560,
+  "cache_read": 549417,
+  "cache_write": 41143
+ },
+ "dollars": 0.587,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

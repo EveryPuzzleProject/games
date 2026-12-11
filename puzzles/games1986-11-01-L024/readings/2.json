@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0024": "sha256:7d959a75244988eb5ed6692c83796c73680358a6c781f0db61aceff8a4b5f1e0",
+  "leaf0077": "sha256:456e9ad146010caa5237475a1dd9cca17a7f52737578ea05cf2937f1847edf8c"
+ },
+ "tokens": 321470,
+ "seconds": 168.4,
+ "made": "2026-12-11T21:24:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ab949d57be74856ae0d0bc5914741e66d3c3a412ccc126df06559919116687ca",
+ "doubts": "sha256:e7e66cf5b6567751403cf866911dfbacf822522de73b3953db591906282337ac",
+ "notes": "# Notes\n\n- GRID: 15x15 (across by down), standard black-square lattice, 225 squares.\n- Source: grid, title, ★★ and byline \"BY STANLEY NEWMAN\" on leaf0024 (GAMES November 1986, page 23); clues in the columns beside and below the grid. The \"Altered States\" puzzle below on the same page was left out.\n- Solution: the grid headed \"23 JEWEL OF DENIAL\" on leaf0077 (answers page 68), the one outlined in leaf0077_where.jpg. Page number and title match, and its black-square pattern matches the puzzle grid square by square.\n- Special squares: none (no circles or shading).\n- Every grid word has a printed clue. No `?`, no `[unreadable]`.\n- Clue texts are as printed: \"Gardener or bricklayer's tools\" (A39), \"Eye sore\" (D13); D41 and D44 are both printed \"Logical\". Italics (A15, A17, A26, A38 \"Variety\", A50, A63, D31, D49) are not marked.\n- Title and byline are printed in all caps (\"JEWEL OF DENIAL\", \"BY STANLEY NEWMAN\"). I wrote them in title case and listed both as doubts.\n- SELF-CHECK: a script over out.xd's grid (work/build.py) numbered the grid: 37 across slots = 37 across clues, 41 down slots = 41 down clues, numbers identical; each answer is taken from its slot, so lengths match; all rows are 15 wide.\n",
+ "usage": {
+  "input": 28,
+  "output": 6820,
+  "cache_read": 281022,
+  "cache_write": 33600
+ },
+ "dollars": 0.3607,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

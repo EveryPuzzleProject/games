@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:56b553b70bab586ad6ebc1f0606f01489fb66afe24997711f0e0d93c827580a7",
+  "leaf0074": "sha256:0844ef1e072ae011222dd809f5ab901f5b0cb877299ea417979a5fb84e9f6ff1"
+ },
+ "tokens": 217126,
+ "seconds": 146.4,
+ "made": "2026-12-11T21:13:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:23ec4321195cd3bc16be20b9af2ce887dd939da7de80ea3ac54d4ce2d7d78be6",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0030, upper right of the \"Calling Mr. Fixit\" box). 39 across, 39 down.\n- Solution: the \"27 Calling Mr. Fixit\" key on leaf0074 (Answer Drawer, page 61), the one outlined in red. Its title and page number match (\"Answer Drawer, page 61\" under the grid; puzzle is on page 27), and its black-square pattern matches the puzzle grid square for square.\n- The difficulty mark is printed as one star after the title. No feature or series name is printed.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- The right edge of the puzzle grid runs into the page gutter, but all 15 columns can be seen in the full scan.\n- A19 has a small stray vertical mark after \"2 wds.\" (a printing speck, not text). I left it out.\n- The ellipsis in D30 is printed as spaced dots \". . .\" and written as \"...\". Italic titles (Casablanca, Hullabaloo, Coming Home, This Is ___ Tap, The Neverending Story) are not marked.\n- Nothing unreadable.\n\nSELF-CHECK: work/build.py rebuilt the slots from the grid. All 15 rows are 15 wide. The across numbers (39) and down numbers (39) match the printed clue numbers exactly. Every answer comes straight from its slot, so every length matches.\n",
+ "usage": {
+  "input": 26,
+  "output": 6414,
+  "cache_read": 182145,
+  "cache_write": 28541
+ },
+ "dollars": 0.3075,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,413 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-08-01-L043",
+ "publication": "games",
+ "issue": "1986-08-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Give Us the High Sign",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-August-1986-images",
+   "scan": "Games-Magazine-August-1986-images",
+   "leaf": 43,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1826,
+    2507,
+    4498,
+    5229
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:fe14980e9d7b): its quad's bounding box, grid s0-L043-g1 15x15",
+   "grid": "s0-L043-g1",
+   "twins": [
+    "s1-L037-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-August-1986-images",
+   "scan": "Games-Magazine-August-1986-images",
+   "leaf": 43,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    365,
+    265,
+    4472,
+    6038
+   ],
+   "area_from": "OCR text blocks b1, b7, b8, b11, b10 of s0-L043 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b7",
+    "b8",
+    "b11",
+    "b10"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-August-1986-images",
+   "scan": "Games-Magazine-August-1986-images",
+   "leaf": 71,
+   "role": "solution",
+   "area": [
+    410,
+    2591,
+    2543,
+    3909
+   ],
+   "area_from": "the grid finder (s0-L071-g1): 7 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 4 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:375aad747dad7634273a41c2f62d57691b516e1b1320db41318cfb809b5a7317",
+  "map_json": "sha256:1b666b3007cca26d4abc829004728d06a210ff36a9947c92b2ec8b69da59b705",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER,PAGE 62",
+   "page": "s0-L071",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-08-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:08:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-August-1986-images leaf 71"
+  },
+  {
+   "at": "2026-12-11T21:18:39Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T21:19:25Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:29:45Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T21:29:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:29:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T21:29:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: key prints a solid star (stands for STAR) in r1c12 r2c6 r4c1 r6c8 r7c1 r9c15 r11c9 r12c1 r12c15 r15c4; a square holding a symbol cannot be written; first letter S used; reading 2: key prints a star symbol (stands for STAR) in 10 squares; written as S, first letter of STAR",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: key prints a solid star (stands for STAR) in r1c12 r2c6 r4c1 r6c8 r7c1 r9c15 r11c9 r12c1 r12c15 r15c4; a square holding a symbol cannot be written; first letter S used; reading 2: key prints a star symbol (stands for STAR) in 10 squares; written as S, first letter of STAR"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Feature: the readings differ (not adjudicated)",
+   "header:Author: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [
+   "cell:r11c9",
+   "cell:r12c1",
+   "cell:r12c15",
+   "cell:r15c4",
+   "cell:r1c12",
+   "cell:r2c6",
+   "cell:r4c1",
+   "cell:r6c8",
+   "cell:r7c1",
+   "cell:r9c15"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Feature",
+   "header:Author"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "S in 10 star squares",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "key prints a solid star (stands for STAR) in r1c12 r2c6 r4c1 r6c8 r7c1 r9c15 r11c9 r12c1 r12c15 r15c4; a square holding a symbol cannot be written; first letter S used"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "CLUED IN",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "TOURNAMENT REPORT",
+    "why": "article heading above the puzzle; answer page lists it as \"36 CLUED IN\"; page banner reads TOURNAMENT REPORT"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★",
+    "why": "key prints a star symbol (stands for STAR) in 10 squares; written as S, first letter of STAR"
+   },
+   {
+    "value": "cell:r1c12",
+    "reading": 2,
+    "where": "cell r1c12",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r2c6",
+    "reading": 2,
+    "where": "cell r2c6",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r4c1",
+    "reading": 2,
+    "where": "cell r4c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r6c8",
+    "reading": 2,
+    "where": "cell r6c8",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r7c1",
+    "reading": 2,
+    "where": "cell r7c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r9c15",
+    "reading": 2,
+    "where": "cell r9c15",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r11c9",
+    "reading": 2,
+    "where": "cell r11c9",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r12c1",
+    "reading": 2,
+    "where": "cell r12c1",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r12c15",
+    "reading": 2,
+    "where": "cell r12c15",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "cell:r15c4",
+    "reading": 2,
+    "where": "cell r15c4",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "★ / STAR",
+    "why": "key prints ★ symbol, not a letter"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Clued In",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(none)",
+    "why": "section heading \"CLUED IN\" of a tournament report; key labels it \"36 CLUED IN\"; unclear if a recurring feature"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Author",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r1c14": 10,
+   "r1c15": 11,
+   "r2c1": 12,
+   "r2c6": 13,
+   "r2c10": 14,
+   "r2c12": 15,
+   "r3c1": 16,
+   "r3c6": 17,
+   "r3c12": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c9": 21,
+   "r4c11": 22,
+   "r5c4": 23,
+   "r5c10": 24,
+   "r6c2": 25,
+   "r6c3": 26,
+   "r6c8": 27,
+   "r6c9": 28,
+   "r6c13": 29,
+   "r6c14": 30,
+   "r6c15": 31,
+   "r7c1": 32,
+   "r7c7": 33,
+   "r7c13": 34,
+   "r8c1": 35,
+   "r8c6": 36,
+   "r8c12": 37,
+   "r9c1": 38,
+   "r9c5": 39,
+   "r9c11": 40,
+   "r10c1": 41,
+   "r10c4": 42,
+   "r10c10": 43,
+   "r11c4": 44,
+   "r11c9": 45,
+   "r12c1": 46,
+   "r12c2": 47,
+   "r12c3": 48,
+   "r12c7": 49,
+   "r12c9": 50,
+   "r12c13": 51,
+   "r12c14": 52,
+   "r12c15": 53,
+   "r13c1": 54,
+   "r13c6": 55,
+   "r13c8": 56,
+   "r13c12": 57,
+   "r14c1": 58,
+   "r14c6": 59,
+   "r14c12": 60,
+   "r15c1": 61,
+   "r15c7": 62,
+   "r15c12": 63
+  },
+  "transcription": "sha256:04e3ea19d877d002a870450971b3e5f834c97172b267364f463aecc328a1e50c",
+  "inputs": {
+   "readings/1.xd": "sha256:bb812146f5feef8d72d2908dab04c6f3532148e414a848b34922e2c0bc149b19",
+   "readings/1.doubts.tsv": "sha256:6049c0b2a2d42fae508d5f0fa33b25d40bcb76706a8163268b5e5497d72989b0",
+   "readings/2.xd": "sha256:76e88889b18321cfafa0ee76506fefd2a15d4a00598f70d04bc2acfdbe2966cb",
+   "readings/2.doubts.tsv": "sha256:b2315e3c30b566dd937d5a79dea8ca065cd1b4bd21891cceb2aa2d91bab96f1e",
+   "compare.json": "sha256:f88bf11d652f66c6bc3bbc259f271e97a016420fea8c1e5e256c00ec339455c0",
+   "trace.json": "sha256:19c01817ccf4073e2ea4ad9b6adf59cd3659def279998e71d949002aa1670cd8",
+   "checks.json": "sha256:6c37f74c6e7a65e6b6a216873664bccdbb3146aa824cd7d33aa99bfa8ef912ba",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

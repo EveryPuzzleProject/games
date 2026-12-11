@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:96433d9cb205477052f8112558ea301fcf58250bf11282758a0287e622c3a28d",
+  "leaf0075": "sha256:0b806dbe8ecd5c2aedda98d2840bb951f8f37e1761a5cee4e2e21bee0d496c48"
+ },
+ "tokens": 183646,
+ "seconds": 148.9,
+ "made": "2026-12-11T21:13:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:50121db63f6e231824e762116dfa0425a2bf7ac658bb0872c7f97002b763bb08",
+ "doubts": "sha256:a6b275a9acdcd3b85104fca356d0a626ee14cad79a1893d7af28d9a42fb1559a",
+ "notes": "# FISHY DOINGS (Games, April 1986, p. 27)\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0032), 36 black squares, standard symmetric lattice.\n- Solution used: \"27 FISHY DOINGS\" key at top left of leaf0075 (answers page 62; the puzzle page says \"ANSWER, PAGE 62\"). Its black squares match the puzzle grid square for square, and all its answers fit the clues.\n- No circled or shaded letter squares.\n- Every word in the grid has a printed clue. 39 across, 39 down.\n- Title and byline are printed in all capitals (\"FISHY DOINGS\", \"BY EMILY COX AND HENRY RATHVON\"). I kept them as printed. Difficulty is one filled star.\n- Clues are in two columns beside the grid, and the end of the Down list (32-65) is in a row below the grid. \"Moby Dick\" (D33) and \"Adam\" (D60) are in italics (not marked).\n- Nothing was unreadable.\n\nSELF-CHECK: script (work/build.py) numbered the grid and found 39 across and 39 down slots. The clue numbers match the printed numbers exactly, every answer is taken from its slot so its length matches, all rows are 15 wide, and there are 0 ? squares.\n",
+ "usage": {
+  "input": 18,
+  "output": 5909,
+  "cache_read": 154289,
+  "cache_write": 23430
+ },
+ "dollars": 0.2663,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

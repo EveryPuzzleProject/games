@@ -1,0 +1,321 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-05-01-L030",
+ "publication": "games",
+ "issue": "1986-05-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "BUZZY SIGNALS",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-May-1986-images",
+   "scan": "Games-Magazine-May-1986-images",
+   "leaf": 30,
+   "role": "grid",
+   "folio": 11,
+   "area": [
+    236,
+    961,
+    4604,
+    3421
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:4d110b75806c): its quad's bounding box, grid s0-L030-g1 15x15",
+   "grid": "s0-L030-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-May-1986-images",
+   "scan": "Games-Magazine-May-1986-images",
+   "leaf": 30,
+   "role": "clues",
+   "folio": 11,
+   "area": [
+    371,
+    3499,
+    4501,
+    6047
+   ],
+   "area_from": "OCR text blocks b2, b3, b5, b4, b8, b7 of s0-L030 (issue-pages/5)",
+   "blocks": [
+    "b2",
+    "b3",
+    "b5",
+    "b4",
+    "b8",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-May-1986-images",
+   "scan": "Games-Magazine-May-1986-images",
+   "leaf": 81,
+   "role": "solution",
+   "area": [
+    3218,
+    3621,
+    4804,
+    4538
+   ],
+   "area_from": "the grid finder (s0-L081-g3): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:8ec96fd7d9680a45b21aaa1a31ea26e3fa67da0b96d60e85fe03968f11b80910",
+  "map_json": "sha256:e137f0d054d2f683d1eb81c7433042955c1e83c588e61f6363326043047d0508",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 60",
+   "page": "s0-L081",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-05-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:08:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-May-1986-images leaf 81"
+  },
+  {
+   "at": "2026-12-11T21:13:54Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T21:14:27Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:29:07Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "307 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T21:29:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:29:08Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T21:29:08Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: hexagonal cells; Diagonal (down-right) answers written as Down columns of the sheared grid; format cannot hold hex shape; reading 2: hex cells in a rhombus, rows offset by half a cell; Diagonal (down-right) clues written as D; subtitle \"A Hexagonal Crossword\" has no header",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: hexagonal cells; Diagonal (down-right) answers written as Down columns of the sheared grid; format cannot hold hex shape; reading 2: hex cells in a rhombus, rows offset by half a cell; Diagonal (down-right) clues written as D; subtitle \"A Hexagonal Crossword\" has no header"
+  ],
+  "waits": [
+   "header:Author: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Author"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "hexagonal grid as 15x15 parallelogram rows",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "hexagonal cells; Diagonal (down-right) answers written as Down columns of the sheared grid; format cannot hold hex shape"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "BUZZY SIGNALS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Buzzy Signals",
+    "why": "printed in all caps display type; case convention unclear"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "BY HARRY BEE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "by Harry Bee",
+    "why": "printed in all caps"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 1,
+    "where": "A56",
+    "wrote": "___ War (1899-1902)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "___ War (1899--1902)",
+    "why": "printed short dash in year range, rendered as hyphen"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "hexagonal grid mapped to 15x15 rectangle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "hex cells in a rhombus, rows offset by half a cell; Diagonal (down-right) clues written as D; subtitle \"A Hexagonal Crossword\" has no header"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 2,
+    "where": "A56",
+    "wrote": "___ War (1899-1902)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "___ War (1899--1902)",
+    "why": "short en dash in year range, written as hyphen"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "HARRY BEE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Harry Bee",
+    "why": "byline printed all caps; kept as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Author",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c6": 21,
+   "r4c11": 22,
+   "r5c1": 23,
+   "r5c5": 24,
+   "r5c10": 25,
+   "r5c14": 26,
+   "r5c15": 27,
+   "r6c1": 28,
+   "r6c5": 29,
+   "r6c9": 30,
+   "r6c13": 31,
+   "r7c4": 32,
+   "r7c8": 33,
+   "r7c12": 34,
+   "r8c1": 35,
+   "r8c2": 36,
+   "r8c3": 37,
+   "r8c7": 38,
+   "r8c11": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c10": 42,
+   "r10c1": 43,
+   "r10c5": 44,
+   "r10c9": 45,
+   "r10c13": 46,
+   "r10c14": 47,
+   "r10c15": 48,
+   "r11c1": 49,
+   "r11c4": 50,
+   "r11c8": 51,
+   "r11c12": 52,
+   "r12c3": 53,
+   "r12c7": 54,
+   "r12c12": 55,
+   "r13c1": 56,
+   "r13c2": 57,
+   "r13c6": 58,
+   "r13c12": 59,
+   "r14c1": 60,
+   "r14c6": 61,
+   "r14c12": 62,
+   "r15c1": 63,
+   "r15c6": 64,
+   "r15c12": 65
+  },
+  "transcription": "sha256:8a46c5eb8e7f42c6fa274e145e1f039eb520caea6e96ad34668534a577e67b6f",
+  "inputs": {
+   "readings/1.xd": "sha256:8a46c5eb8e7f42c6fa274e145e1f039eb520caea6e96ad34668534a577e67b6f",
+   "readings/1.doubts.tsv": "sha256:7f275ca21f24d769d385587ade5e6d1192de657595b4533ac59a51094b02c1f5",
+   "readings/2.xd": "sha256:0bb6e2f277107e30ecb76ea61a7c4cabf56969a5b83ca53f2d4a5740863cace7",
+   "readings/2.doubts.tsv": "sha256:ed87dd13980238cb1a046ef564a3825a08feba38eb8136e35dcc751d2befee16",
+   "compare.json": "sha256:c577be4a63aa32098cbdb13f738119890e173f7b97c6174c1bca1ed195a7d514",
+   "trace.json": "sha256:ab7bfad29856bdc790cf1e9a5d7ce652d3951c77da6086108e9688822da06fce",
+   "checks.json": "sha256:2689dad717b4c603eb968877ae25be476596117315fc297316f9ebdabe577e6d",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

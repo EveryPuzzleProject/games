@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:80dba45537f1e9c28d4f59346820d14a940fb5b8d6c55b99863c5530f1c31e00",
+  "leaf0077": "sha256:7c25ade4eaf7374d622c794b5954a33ebb99f959a92060bbedae5fd240fd5bfd"
+ },
+ "tokens": 221503,
+ "seconds": 157.9,
+ "made": "2026-12-11T21:16:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:564c630bf01ef145068e3c781691394e214ebbb5d7a981b7e29280f4d3c1cfee",
+ "doubts": "sha256:2d37a8fecaefe6666d7f876294778ffe980e34bd93f96129d2d231d7e9d1cdcb",
+ "notes": "# Notes\n\n- GRID: 21x21 (counted on the puzzle grid on leaf0036 and on the answer key; both have 21 columns and 21 rows, and the black squares are in the same places).\n- Solution used: the key headed \"31 SOMETHING GOING ROUND\" on leaf0077 (the red-outlined one). The title matches, and its black-square layout matches the puzzle grid square for square.\n- No circled or shaded letter squares.\n- Every grid word has a printed clue (65 across, 69 down).\n- Title, byline and author are written in capitals because they are printed that way (\"SOMETHING GOING ROUND ★★★\", \"BY MIKE SHENK\"). The difficulty is three stars.\n- D10: there is a small mark between \"Phillip\" and \"s\" that could be an apostrophe or a speck of ink. I wrote \"Phillip's\" and listed it as a doubt.\n- A22: a small speck before \"household\" is a print blemish, not punctuation. I left it out.\n- Clue italics (titles) are not marked.\n- SELF-CHECK: a script (work/build.py) numbered the grid. All 65 across and 69 down clue numbers match the grid's slots, and the clue counts match the slot counts. The answers are taken from the grid slots, so their lengths match.\n",
+ "usage": {
+  "input": 20,
+  "output": 9282,
+  "cache_read": 185487,
+  "cache_write": 26714
+ },
+ "dollars": 0.3564,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

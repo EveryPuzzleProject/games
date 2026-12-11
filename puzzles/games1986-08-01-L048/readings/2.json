@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:2ff74b66ed70d4c254da3501ca2a4dc1fe79c4e09e9de8308c75cf516e531205",
+  "leaf0071": "sha256:492e2a1e51c03d903878ce22bff97ec3c4d31c7de21c5896e2e77298e7d42f90"
+ },
+ "tokens": 341393,
+ "seconds": 165.6,
+ "made": "2026-12-11T21:19:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1abb7d77a433324616a79d6ff57b8fff4ba08dd592604b75905d80182275d910",
+ "doubts": "sha256:609b9ffcbf1567d666ac4f89d5d4cee626e6ea5a1aeb74668cd05704f7fbd9eb",
+ "notes": "# Notes\n\n- GRID: 19x19 (counted on leaf0048: 19 squares across, 19 rows; clue numbers 1-105). Standard black-square lattice, no circled or shaded letter squares.\n- Solution used: leaf0071, the grid headed \"Is There a Doctor in the House?\" under \"36 CLUED IN\" (bottom middle, the one outlined in red). Its title matches and its black-square pattern matches the puzzle grid row for row. The print is sharp, and every letter is clearly legible.\n- Headers: title \"IS THERE A DOCTOR IN THE HOUSE? ★★★\", \"BY MAURA JACOBSON\"; page banner \"TOURNAMENT REPORT\" used as Feature. Under the grid: \"BALTIMORE\", \"TIME LIMIT: 30 MINUTES\", \"ANSWER, PAGE 62\" (not transcribed).\n- Clues: all clearly legible. D84 is printed \"What's missng?\" (answer ANI), which I take to be intentional wordplay, so it is transcribed as printed. Italic words (Uno e due, Paesano, Paper Moon, Für, avis, F Troop) are not marked.\n- Every grid word has a printed clue.\n- SELF-CHECK: script over out.xd's grid: 19 rows x 19 columns, all rows the same length; numbering gives 61 across and 61 down slots, which match exactly the 61 across and 61 down clue numbers; each answer is taken from its slot, so all lengths match.\n",
+ "usage": {
+  "input": 28,
+  "output": 8899,
+  "cache_read": 295442,
+  "cache_write": 37024
+ },
+ "dollars": 0.4223,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0050": "sha256:2489e5fcbd854a6152a4b3600336514dcb0e7b3d341d94af398588a582e7826e",
+  "leaf0048": "sha256:a06fee9d0c3d03950bdaf54434a98e75ab32b746229275a334a87d16728d5068",
+  "leaf0049": "sha256:a1243c6c82c26b546b4f796e52d44ca57f636235a3f440d091e0600bd227c1e7",
+  "leaf0077": "sha256:eb217bd5cc7139da4b999011a20474ce7d12841ea9168a26601a3489f4cc8b11"
+ },
+ "tokens": 1576820,
+ "seconds": 445.6,
+ "made": "2026-12-11T21:23:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4096fb7e246ea94653ab72c589731775606367eab66d83c297bc70abea78b2c8",
+ "doubts": "sha256:5284d51bc3f3807df8af48265f96f2217ce340c21248b982f91b67c0c164fc36",
+ "notes": "# Notes\n\n- GRID: 25x25 (counted from the puzzle grid on leaf0050: 10+1+6+1+7 squares across row 1, 25 rows).\n- Answer key: \"37 LIVELY LANGUAGE\" on leaf0077 (the outlined key). Its title matches the puzzle's subtitle \"Lively Language\" (leaf0048), and its black-square pattern matches the puzzle grid exactly, square for square (I measured the cell darkness of both with a small PIL script and compared them). Key print is sharp; all letters read clearly.\n- No circled or shaded letter squares.\n- Two clue sets: \"HARD CLUES ★★★\" (leaf0048 right column, continued as \"HARD CLUES (CONT'D)\" under the grid on leaf0050) are the main set; \"EASY CLUES ★\" (leaf0049) appear as `^Easy:` lines.\n- Feature/Title: the headline \"THE WORLD'S MOST ORNERY CROSSWORD\" is the series name; \"Lively Language\" is the puzzle's own title. Headline and byline are printed in capitals, and I normalized their case.\n- Every slot has a clue in both sets. No words without clues.\n- Line-end hyphens kept where they belong to the word (get-together, Second-generation, Japanese-American, Hall-of-Famer, Rimsky-Korsakov).\n- Some easy-clue lines were clipped in my first crops; I re-cropped wider and read them in full. Nothing unreadable.\n- 92 across slots, 100 down slots; numbers 1-176.\n\nSELF-CHECK: script work/check.py over out.xd: grid 25x25 rectangular; across 92 clues + 92 Easy for 92 slots, down 100 + 100 for 100 slots; clue numbers equal the grid numbering; every answer matches its slot letters and length; 0 errors.\n",
+ "usage": {
+  "input": 82,
+  "output": 21246,
+  "cache_read": 1468546,
+  "cache_write": 86946
+ },
+ "dollars": 1.1537,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

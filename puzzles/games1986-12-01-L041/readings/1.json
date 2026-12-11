@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0041": "sha256:54631ac290a08d38754f066c72897938db1ac514854f5123373a46513035cf88",
+  "leaf0068": "sha256:3850ed64638dd7afea93ad6f132b47f1144ae033d313c87ddae9ba90b3f4aee3"
+ },
+ "tokens": 279807,
+ "seconds": 141.2,
+ "made": "2026-12-11T21:25:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bdadaf5133e303bead10297f74b94c3c6f91de77a0acc14a89f2d2dac2651052",
+ "doubts": "sha256:7876836593d44cf5970ad9fcdc91dc51a6c744bcecd761c41096cfba36c3a3de",
+ "notes": "# Notes\n\nGRID: 15x15 (counted on the puzzle grid on leaf0041; 59 numbered squares).\n\n- Solution used: the \"A Puzzlement\" grid under \"34 U.S. OPEN\" at top left of leaf0068 (outlined in red). Its title matches, and its black-square pattern matches the puzzle grid square for square.\n- No circled or shaded letter squares.\n- Headers: \"A PUZZLEMENT ★★\" and \"BY MIKE SHENK\" as printed. The page banner \"U.S. OPEN CROSSWORD CHAMPIONSHIP\" is used as Feature (listed as a doubt).\n- Quotes are printed as paired single quotes (''); I wrote them as straight \". Italics (Jeune, Not, Harper's, The Karate Kid, I Married Adventure, Uno e due, The Disasters of War) are not marked.\n- Every grid word has a printed clue. Nothing was unreadable.\n\nSELF-CHECK: a script (work/build.py) worked out the numbering from out.xd's grid. 34 across slots match 34 across clues and 36 down slots match 36 down clues. The clue numbers match the grid numbering, and each answer was taken from its slot, so every length matches.\n",
+ "usage": {
+  "input": 28,
+  "output": 6671,
+  "cache_read": 240467,
+  "cache_write": 32641
+ },
+ "dollars": 0.3448,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

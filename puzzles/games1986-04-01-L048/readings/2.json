@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:e4e8015eae772a7c22176f7a39a2c42a20661b1f343b3698771787c583d40f81",
+  "leaf0046": "sha256:22a6da0f4f36cab28c70f19c16d1cfd9d18bc7284eb6bd0b8c32850eb9343f89",
+  "leaf0047": "sha256:e4381e338926dc5a7171ba6f99e5674ef76a40e0e06a2422142da625dda8480c",
+  "leaf0074": "sha256:dd31b9c4a731bab3cdaed841f3aac8ed80ca6c960ffca88c06398d7a3c385e03"
+ },
+ "tokens": 1191188,
+ "seconds": 390.2,
+ "made": "2026-12-11T21:17:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:af812ebc386ffa1aa225c8d44f69224fc413292edfc00219f9d7ed39ca736c4b",
+ "doubts": "sha256:109ac6bc1fcf40b921f1cec238c11e1a6517188d3ab5ca93bb5e140881f380f1",
+ "notes": "# Notes\n\nGRID: 25x25 (25 across by 25 down), 161 numbered starts, 97 across slots, 87 down slots. Black squares are rotationally symmetric.\n\n- Solution used: the key headed \"37 SOMETHING FOR EVERYONE\" on leaf0074 (Answers, page 61), the one outlined in leaf0074_where.jpg. It is this puzzle's key: same 25x25 pattern as the grid on leaf0048, and its entries (WALL, ABIDE, BASSO, HIC, LAST...) are the same as the reader's pen fill in the top rows of the leaf0048 grid. The key is printed clearly; no letters were in doubt.\n- The puzzle grid on leaf0048 is filled in by hand in pen (red/blue); I ignored that ink and took letters only from the printed key. No circled or shaded letter squares.\n- Header: the page-37 heading is \"THE WORLD'S MOST ORNERY CROSSWORD\" with \"BY ARTHUR SCHULMAN\", and \"Something for Everyone\" below it. The answer key names the puzzle \"Something for Everyone\", so I used that as the Title and the headline as the Feature (listed in doubts).\n- Two clue sets: \"Hard Clues ★★★\" (across on leaf0046 p.37, down under the grid on leaf0048 p.39) is the main set; \"Easy Clues\" (leaf0047 p.38) is written as `^Easy` lines.\n- Small-caps anagram hints in the Easy clues (e.g. \"(DO HIT anag.)\") are written in capitals. Italics are not marked. Spaced \". . .\" is written as \"...\". En dashes in year ranges are written as \"-\".\n- In Hard D48 the number is printed slightly damaged (looks like \"4ß\"); the grid numbering confirms 48.\n- Every grid word has a printed clue in both sets.\n\nSELF-CHECK: script (work/build.py) over the grid: all 25 rows are 25 wide; black squares symmetric; computed numbering gives 97 across + 87 down slots, and the Hard across (97), Easy across (97), Hard down (87), Easy down (87) clue numbers match the slot numbers exactly; each answer is taken from its slot in the grid, so every answer length matches its slot. 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 60,
+  "output": 24318,
+  "cache_read": 1104379,
+  "cache_write": 62431
+ },
+ "dollars": 1.0196,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

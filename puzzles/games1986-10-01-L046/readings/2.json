@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0046": "sha256:f9c59ef4e4e738a5a9eae70b1394cb7acc5d6d82f5eea6a64f17c2db4623e18f",
+  "leaf0044": "sha256:2e3022414af7d9b0b04159bddc288d61662217d8a40c8157ef710d454f3f23cd",
+  "leaf0045": "sha256:8df43a01790e2eee935e7fd7e086f0ce982e50c3ce0fdcb6a594bd791ab35eaa",
+  "leaf0065": "sha256:4841e867ee5325a9d919e4f4fc0c7768bc505a93b258d199d7a66bc35836e8b2"
+ },
+ "tokens": 1714951,
+ "seconds": 411.0,
+ "made": "2026-12-11T21:27:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1fb5bff04adeb4d001e29bc6ccfba59017ae499cef848811ec7d4a4c7f0a6ca9",
+ "doubts": "sha256:38e14c43b944055851aad94ce5caf12938e20a87cb67d0e08744d07a541c61e6",
+ "notes": "# Notes\n\n- GRID: 25x25 (25 across by 25 down), counted on the leaf0046 puzzle grid. The numbers run from 1 to 163.\n- Solution used: the \"37 FOUR STARTERS\" grid at top right of leaf0065 (Answers, page 56). It is outlined in red in the where image. Its label gives the puzzle's page (37) and title, and its black-square pattern matches the leaf0046 grid. Numbering it gives exactly the clue numbers printed in both clue sets.\n- Headers: page 35 (leaf0044) prints \"THE WORLD'S MOST ORNERY CROSSWORD BY HENRY HOOK\" with \"Four Starters*\" below it. I used the first as the Feature and the second as the Title. The asterisk points to the footnote \"*No answer has fewer than four letters.\" Every slot in my grid has at least 4 letters, which agrees with that.\n- Two clue sets: HARD CLUES ★★★ (Across and Down 1-3 on leaf0044; Down 4-150 under the grid on leaf0046) is the main set. EASY CLUES ★ (leaf0045) goes in the `^Easy:` lines.\n- There are no circled or shaded squares, and every grid word has a clue.\n- D64 Hard is a chemical formula with subscripts (CH3CH(OC2H5)2); I wrote the subscripts as plain digits.\n- Words printed in italic in the clues (titles, foreign words) are left unmarked.\n- I could read everything: no `?` squares and no `[unreadable]` text.\nSELF-CHECK: I ran a script (work/check.py) over out.xd. It found a 25x25 grid with 91 across and 91 down slots, and 91 A plus 91 D Hard clues, each with one ^Easy alternative (182). Every clue number matches the grid numbering, every answer matches its slot's letters and length, and there are no missing or extra clues.\n",
+ "usage": {
+  "input": 108,
+  "output": 18777,
+  "cache_read": 1616608,
+  "cache_write": 79458
+ },
+ "dollars": 1.0966,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

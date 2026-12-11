@@ -42,35 +42,21 @@
     4549,
     6041
    ],
-   "area_from": "OCR text blocks b1, b3, b4, b2 of s0-L036 (issue-pages/5)",
+   "area_from": "OCR text blocks b1, b2, b3, b4 of s0-L036 (issue-pages/5)",
    "blocks": [
     "b1",
+    "b2",
     "b3",
-    "b4",
-    "b2"
+    "b4"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
-  },
-  {
-   "source": "ia:Games-Magazine-January-1986-images",
-   "scan": "Games-Magazine-January-1986-images",
-   "leaf": 73,
-   "role": "solution",
-   "area": [
-    434,
-    581,
-    1711,
-    1878
-   ],
-   "area_from": "the grid finder (s0-L073-g2): 0 squares disagree with the puzzle's",
-   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
   }
  ],
  "located_by": {
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/2",
   "pages_json": "sha256:6aca855c806845ebf025998c1f583e0a45a3e6b2c11e992fa9ebec1b96e436bc",
-  "map_json": "sha256:ec99a5844ff9231b4130bab0fe01f80e1c9639686784ccae055fbf1e5ab1b603",
+  "map_json": "sha256:6b235c95e3683aae7e08a1c05b6b451817ccfcd554d834e16a458f85e0573e73",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/3 sha256:853458b465a0",
   "solution_pointer": {
@@ -78,12 +64,7 @@
    "page": "s0-L073",
    "where": "page"
   },
-  "doubts": [],
-  "pairing": {
-   "version": "pair/1",
-   "decision": "paired",
-   "pairing_json": "issues/1986-01-01/pairing.json"
-  }
+  "doubts": []
  },
  "batches": [],
  "state": "held",
@@ -138,18 +119,65 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: six squares hold a printed car symbol standing for CAR (rebus); format holds one letter, written as C at r1c7 r3c12 r6c8 r10c2 r12c2 r13c12; reading 2: six squares (r1c7, r3c12, r6c8, r10c2, r12c2, r13c12) hold a printed car symbol in the key standing for CAR; written as C",
    "state": "held"
+  },
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:13:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:13:26Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1"
+  },
+  {
+   "at": "2026-12-11T21:28:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-11T21:28:39Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:28:39Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 0 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-11T21:28:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 3: title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed; reading 4: title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as .",
+   "state": "held"
   }
+ ],
+ "voting": [
+  3,
+  4
  ],
  "decision": {
   "version": "decide/6",
   "decision": "hold",
   "grade": null,
   "held": [
-   "shape: reading 1: six squares hold a printed car symbol standing for CAR (rebus); format holds one letter, written as C at r1c7 r3c12 r6c8 r10c2 r12c2 r13c12; reading 2: six squares (r1c7, r3c12, r6c8, r10c2, r12c2, r13c12) hold a printed car symbol in the key standing for CAR; written as C"
+   "shape: reading 3: title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed; reading 4: title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as ."
   ],
-  "waits": [
-   "clue:D34: the readings differ (not adjudicated)"
-  ],
+  "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
   "called_by_person": [],
@@ -158,57 +186,50 @@
   "misprints_proposed": [],
   "misprints_waiting": [],
   "marked_wrong": [],
-  "unsettled": [
-   "clue:D34"
-  ],
+  "unsettled": [],
   "doubts": [
    {
     "value": "shape",
-    "reading": 1,
+    "reading": 3,
     "where": "shape",
-    "wrote": "C",
+    "wrote": "(single-letter squares, all .)",
     "confidence": "likely",
-    "how": "sight",
-    "alternative": "CAR",
-    "why": "six squares hold a printed car symbol standing for CAR (rebus); format holds one letter, written as C at r1c7 r3c12 r6c8 r10c2 r12c2 r13c12"
+    "how": "context",
+    "alternative": "some squares hold CAR (rebus)",
+    "why": "title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed"
    },
    {
-    "value": "clue:D34",
-    "reading": 1,
-    "where": "D34",
-    "wrote": "___- garou (werewolf)",
+    "value": "clue:D25",
+    "reading": 3,
+    "where": "D25",
+    "wrote": "Chemical compound",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "___-garou (werewolf)",
-    "why": "space after hyphen as printed, unlike D18"
+    "alternative": "Chemical, compound",
+    "why": "speck after \"Chemical\" looks like a stray mark, not a comma"
    },
    {
     "value": "shape",
-    "reading": 2,
+    "reading": 4,
     "where": "shape",
-    "wrote": "C",
+    "wrote": ".",
     "confidence": "likely",
-    "how": "sight",
-    "alternative": "CAR",
-    "why": "six squares (r1c7, r3c12, r6c8, r10c2, r12c2, r13c12) hold a printed car symbol in the key standing for CAR; written as C"
+    "how": "context",
+    "alternative": "CAR rebus squares",
+    "why": "title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as ."
    },
    {
     "value": "clue:D34",
-    "reading": 2,
+    "reading": 4,
     "where": "D34",
     "wrote": "___-garou (werewolf)",
     "confidence": "likely",
     "how": "sight",
     "alternative": "___- garou (werewolf)",
-    "why": "printed with a gap after the hyphen"
+    "why": "printed with a small space after the hyphen"
    }
   ],
-  "waits_on": [
-   {
-    "value": "clue:D34",
-    "why": "the readings differ (not adjudicated)"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -282,15 +303,15 @@
    "r15c7": 70,
    "r15c12": 71
   },
-  "transcription": "sha256:2dd5ae7842540180ccd5699b05a2c39a85af971c2ebbbbe0502eb0129b54dc53",
+  "transcription": "sha256:6a8ced590c48fbe3585a37a524350e9e72f0d19af54d8eb68d6d39cf2ed501c2",
   "inputs": {
-   "readings/1.xd": "sha256:2dd5ae7842540180ccd5699b05a2c39a85af971c2ebbbbe0502eb0129b54dc53",
-   "readings/1.doubts.tsv": "sha256:121f53b02608c16c66e5374a36462ded025766454e8a02d69df7f66c956050b5",
-   "readings/2.xd": "sha256:0f37ae26d54d2da2e414a6ad136c2712b9c74f85e71baf0f00d9df205eee364a",
-   "readings/2.doubts.tsv": "sha256:cdcc2939686dd4b92f3e211358ff15c88a369ffc54c65387bcc65a1a26dd9913",
-   "compare.json": "sha256:d2bca62a80673140564002c4988e8365a723a3cc6d924aa6ff7844c2addd18dc",
-   "trace.json": "sha256:e653af9de81ecd0f2d23443ee49c60a2642824c9e3702b141257b3c6c2ecef16",
-   "checks.json": "sha256:956de6b75959c042baf98175b755fa9f3dba190bdbdfae519ca59b6126047795",
+   "readings/3.xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
+   "readings/3.doubts.tsv": "sha256:a41673ba2d6f959262740bccd90b6dd71fa3480372aad51dd9c1094810569a30",
+   "readings/4.xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
+   "readings/4.doubts.tsv": "sha256:da88d4db9d8a0c91b74b6bf3adcb090435c7477146022fee54a99f8dcffd18e5",
+   "compare.json": "sha256:9f8a34ace262eee983ade3a269b924970fab84d1c0def30753bb88c3d5dc91d4",
+   "trace.json": "sha256:ded9ac0899208b005260a25e728ae134ecd7a07ef4f0f255ea05a14ee83cd370",
+   "checks.json": "sha256:3ea83f7c1ad417095e19d0b097ca119a4f496f97bb15a81465566eab2456accd",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }

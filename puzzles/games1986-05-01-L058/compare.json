@@ -1,0 +1,113 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T21:29:11Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:8f49fbe428221228a662e6823538c4f0be7ea8b16b3a1f44bf3538daadb28575",
+  "readings/2.xd": "sha256:ff9441e06460ced615e13452c2c58685c081f00ea8642182a720031beb7c8a33"
+ },
+ "counts": {
+  "values": 1011,
+  "agreed": 1008,
+  "differ": 3,
+  "agreement": 0.997,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 380,
+    "agreed": 378
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "BY STANLEY NEWMAN",
+    "2": "by Stanley Newman"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY STANLEY NEWMAN",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:2f9ac3a074fa62e597babfd435fb91d3eab6656729c6f02e97d17c129fef1627"
+   }
+  },
+  {
+   "id": "clue:A108^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "\"...slip out of these wet clothes and ___ martini\" (Benchley): 3 wds.",
+    "2": "\"... slip out of these wet clothes and ___ martini\" (Benchley): 3 wds."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"... slip out of these wet clothes and ___ martini\" (Benchley): 3 wds.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:d68303d72f89645c61d310cc78de3ebfea8340baacd49488a01adf44705437e6"
+   }
+  },
+  {
+   "id": "clue:A153^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "\"Do ___ others...\"",
+    "2": "\"Do ___ others ...\""
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "\"Do ___ others ...\"",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:07d044f899c7ebd01ee2dca5c5538afea7fcb85f108c0c1b27d08728beb3c528"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 39755,
+  "seconds": 10.2,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 3,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 855,
+   "cache_read": 32431,
+   "cache_write": 6461
+  },
+  "dollars": 0.0559,
+  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+ }
+}

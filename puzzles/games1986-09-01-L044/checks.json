@@ -1,0 +1,80 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T21:29:57Z",
+ "inputs": {
+  "readings/1.xd": "sha256:e9ca97af883e1095ca8ddf56daf6ab4f67d60021b4e137e20e907cde924c2eb5",
+  "readings/2.xd": "sha256:734c47e5c35112b78f611f5f1646bf3f6cbbe548709b089d6f0e222a793eb184",
+  "compare.json": "sha256:d5c27e05ba4be62be3927a238f55e02b4cef68aabc04f4e098ba5e86c14ab082",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:8079190b92cf7475c10126934791919657ce30207164db14d4bd056dc97fdb32"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x19"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "34 clues for 0 slots; no slot for A1, A7, A10, A11, A17, A20, A21, A27, A30, A31, D1, D2"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "34 clues for 0 slots; no slot for A1, A7, A10, A11, A17, A20, A21, A27, A30, A31, D1, D2"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "34 clues for 0 slots; no slot for A1, A7, A10, A11, A17, A20, A21, A27, A30, A31, D1, D2"
+   }
+  ]
+ }
+}

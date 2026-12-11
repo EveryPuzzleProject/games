@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:fac83cca61cb9853623367debc86e09c123b6ee652e1de1fd90aff3238a91c3a",
+  "leaf0068": "sha256:3850ed64638dd7afea93ad6f132b47f1144ae033d313c87ddae9ba90b3f4aee3"
+ },
+ "tokens": 225054,
+ "seconds": 152.0,
+ "made": "2026-12-11T21:24:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b4cd82b52c045a9acd960ff3077436aa5d78ee9efe2b6910cd83dc54daae96b3",
+ "doubts": "sha256:9b187a371d5ad0a968b3bd3089bdd7b2427a5e52ecfdd67cf81eebe1a5a85b0a",
+ "notes": "# Notes\n\nGRID: 13x13 (counted on the puzzle grid on leaf0030; 33 across slots, 33 down slots).\n\n- Solution used: the key headed \"27 THE 50% SOLUTION\" on leaf0068 (page 59), bottom-centre. The puzzle is on page 27 and its grid says \"ANSWER, PAGE 59\"; the key's black-square pattern matches the puzzle grid exactly (non-symmetric pattern). The red outline in leaf0068_where.jpg also takes in the right-hand part of the neighbouring key \"25 ANY WAY YOU SPELL IT\"; that part was ignored.\n- Key print is clean; no letter was hard to read.\n- Theme: italic clues (A8, A11, A12, A16, A17, A29, A33, A51; D2, D4, D21, D23, D32, D34, D37, D38, D41, D45) are answered with half of a doubled word (CHA for cha-cha, SING for Sing Sing, BANG for bang-bang, etc.). Italics not marked in out.xd, per rules.\n- No circled or shaded squares. No unclued words. No [unreadable] text, no `?` squares.\n- Layout: clues in three columns left of/under the grid, with Down 35-45 in a strip below the grid.\n- Title and byline are printed in all capitals; transcribed in capitals (listed as doubts).\n\nSELF-CHECK: script work/build.py recomputed numbering from the grid: 33 across and 33 down slots, clue numbers match the grid numbering exactly, every answer is taken from its slot so lengths match; grid rows all 13 wide.\n",
+ "usage": {
+  "input": 20,
+  "output": 7251,
+  "cache_read": 190068,
+  "cache_write": 27715
+ },
+ "dollars": 0.3217,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

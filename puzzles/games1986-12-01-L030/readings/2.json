@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:fac83cca61cb9853623367debc86e09c123b6ee652e1de1fd90aff3238a91c3a",
+  "leaf0068": "sha256:3850ed64638dd7afea93ad6f132b47f1144ae033d313c87ddae9ba90b3f4aee3"
+ },
+ "tokens": 178630,
+ "seconds": 135.2,
+ "made": "2026-12-11T21:24:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b4cd82b52c045a9acd960ff3077436aa5d78ee9efe2b6910cd83dc54daae96b3",
+ "doubts": "sha256:662f2da59f32891bd27b9dca3e7d14add8a37fc896689b46bf5c9667804ff8e9",
+ "notes": "# Notes\n\nGRID: 13x13 (13 across by 13 down), counted on the puzzle grid on leaf0030; 33 across slots, 33 down slots.\n\n- Solution used: the key headed \"27 THE 50% SOLUTION\" at the lower right of leaf0068 (page 59). The red outline in leaf0068_where.jpg also takes in the right part of the neighbouring key \"25 ANY WAY YOU SPELL IT\"; I used only the key under the \"27 THE 50% SOLUTION\" heading. Its block pattern matches the puzzle grid square for square, the title matches, and the puzzle page says \"ANSWER, PAGE 59\".\n- Theme: the clues printed in italics (A8, A11, A12, A16, A17, A29, A33, A51, D2, D4, D21, D23, D32, D34, D37, D38, D41, D45) have answers that are half of a doubled word (CHA[CHA], BOO[BOO], WALLA[WALLA], etc.), as the title says. Italics are not marked in out.xd.\n- No circled or shaded squares. Every grid word has a printed clue.\n- Header: title \"THE 50% SOLUTION\" followed by two stars (difficulty); credit \"BY CHARLES DEBER\", printed in capitals.\n- Clues for D35-D45 are printed below the grid in three short columns.\n- Everything was legible; no `?` and no `[unreadable]`.\n\nSELF-CHECK: script (work/build.py) found that the grid is rectangular 13x13 and its numbering gives across 1..51 (33) and down 1..45 (33), the same as the printed clue numbers. Every answer is taken from its slot, so the lengths match; 33/33 across and 33/33 down clues.\n",
+ "usage": {
+  "input": 20,
+  "output": 5515,
+  "cache_read": 145195,
+  "cache_write": 27900
+ },
+ "dollars": 0.2789,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

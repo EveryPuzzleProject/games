@@ -1,0 +1,113 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T21:29:22Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:564c630bf01ef145068e3c781691394e214ebbb5d7a981b7e29280f4d3c1cfee",
+  "readings/2.xd": "sha256:c9e1a3c1f801df225823bd0a8ab50c4c07573d40b8a7ecbebf54ba9bfe6258c0"
+ },
+ "counts": {
+  "values": 580,
+  "agreed": 577,
+  "differ": 3,
+  "agreement": 0.9948,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 134,
+    "agreed": 134
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "SOMETHING GOING ROUND",
+    "2": "Something Going Round"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "SOMETHING GOING ROUND",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:46aa1171b6b904b42f2d419b29fdb3150ad7d859b7d264f952af8e3a0546826f"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "MIKE SHENK",
+    "2": "Mike Shenk"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "MIKE SHENK",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:d4ca5261f61e9d72e9091028589f83a3ab06d358f26a6ebab89535edf99a2816"
+   }
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "BY MIKE SHENK",
+    "2": "by Mike Shenk"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY MIKE SHENK",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:d4ca5261f61e9d72e9091028589f83a3ab06d358f26a6ebab89535edf99a2816"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 35378,
+  "seconds": 9.7,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 3,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 797,
+   "cache_read": 30258,
+   "cache_write": 4315
+  },
+  "dollars": 0.0436,
+  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+ }
+}

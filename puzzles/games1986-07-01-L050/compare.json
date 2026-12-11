@@ -1,0 +1,126 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T21:29:36Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:4096fb7e246ea94653ab72c589731775606367eab66d83c297bc70abea78b2c8",
+  "readings/2.xd": "sha256:4187da44a0b24b3a472faf0c32839194254d67c5128719368f53220562460515"
+ },
+ "counts": {
+  "values": 1015,
+  "agreed": 1011,
+  "differ": 4,
+  "agreement": 0.9961,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 384,
+    "agreed": 383
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "The World's Most Ornery Crossword",
+    "2": "THE WORLD'S MOST ORNERY CROSSWORD"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "Stanley Newman",
+    "2": "STANLEY NEWMAN"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "STANLEY NEWMAN",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:1454201de95311d0e0cf2bfd70ef8410d28074e5447bfdb4e534fe5ce552bb3a"
+   }
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "By Stanley Newman",
+    "2": "BY STANLEY NEWMAN"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY STANLEY NEWMAN",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:1454201de95311d0e0cf2bfd70ef8410d28074e5447bfdb4e534fe5ce552bb3a"
+   }
+  },
+  {
+   "id": "clue:A167^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "Unstable (BELLA anag.)",
+    "2": "Unstable (BELLA I anag.)"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Unstable (BELLA I anag.)",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v004",
+    "crop": "sha256:8361d6906ea50473d016931d41e62d8ed5aa4053b11e3339212f7bff52631ceb"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 35495,
+  "seconds": 8.7,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 3,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 814,
+   "cache_read": 30318,
+   "cache_write": 4355
+  },
+  "dollars": 0.0442,
+  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+ }
+}

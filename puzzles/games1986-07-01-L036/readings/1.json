@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:31d3d59e4b46b8cb0f2278961868c548c897f7375713f4b9124a54096a4f076d",
+  "leaf0077": "sha256:eb217bd5cc7139da4b999011a20474ce7d12841ea9168a26601a3489f4cc8b11"
+ },
+ "tokens": 473289,
+ "seconds": 195.0,
+ "made": "2026-12-11T21:18:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8ed5227c0381f558c1e2d483bcbb49794d369b80cdc24d6d7dd90a73d8e81ae5",
+ "doubts": "sha256:8aa8d1d4f1e47320eaca4c2a10d5eee2a347e64d1119c5a0a64b31bae0b51c86",
+ "notes": "# Notes\n\nGRID: 21x21 (counted on the puzzle grid on leaf0036; 21 columns, 21 rows). Unsymmetrical black-square pattern (e.g. r10c14 white under black r9c14-15); detected black squares match the answer key exactly.\n\n- Solution used: \"31 DROPSIES\" on leaf0077 (page 64, ANSWERS), left column, the grid outlined in red. Its heading names the puzzle, its 21x21 shape and black pattern match the puzzle grid, and every slot's numbering matches the printed clue numbers.\n- Title DROPSIES with difficulty ★★★; byline printed in caps \"BY LOIS SIDWAY\". No feature/series name printed.\n- No circled or shaded letter squares. No unclued words.\n- Clues: Across in left column continuing into a second column; Down in four columns below the grid. All clue text clearly legible; no [unreadable], no `?` cells.\n- A80 printed as \"67½°\" (built-up fraction). D88 ends with spaced dots \". . .\" written as \"...\". D102 \"Orkan-style\" hyphen kept (word hyphen across line break).\n- Italics (titles) not marked.\n\nSELF-CHECK: script over out.xd grid: 73 across slots / 73 across clues, 71 down slots / 71 down clues; clue numbers equal grid numbering in order; all answers taken from the grid so lengths match slots; all rows 21 wide.\n",
+ "usage": {
+  "input": 38,
+  "output": 9384,
+  "cache_read": 418328,
+  "cache_write": 45539
+ },
+ "dollars": 0.4992,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

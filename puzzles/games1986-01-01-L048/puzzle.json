@@ -32,6 +32,26 @@
   {
    "source": "ia:Games-Magazine-January-1986-images",
    "scan": "Games-Magazine-January-1986-images",
+   "leaf": 46,
+   "role": "clues",
+   "folio": 41,
+   "area": [
+    2467,
+    249,
+    4452,
+    6102
+   ],
+   "area_from": "OCR text blocks b35, b49 of s0-L046 (issue-pages/5)",
+   "blocks": [
+    "b35",
+    "b49"
+   ],
+   "set": "Hard Clues",
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1986-images",
+   "scan": "Games-Magazine-January-1986-images",
    "leaf": 48,
    "role": "clues",
    "folio": 43,
@@ -77,23 +97,32 @@
   {
    "source": "ia:Games-Magazine-January-1986-images",
    "scan": "Games-Magazine-January-1986-images",
-   "leaf": 74,
-   "role": "solution",
+   "leaf": 48,
+   "role": "continuation",
+   "folio": 43,
    "area": [
-    424,
-    4866,
-    1708,
-    6150
+    316,
+    4010,
+    4339,
+    6219
    ],
-   "area_from": "the key finder pattern fit (fit:sha256:ecfca36a884b): 0 squares disagree with the puzzle's",
-   "how": "paired (pair/1): same issue, the page the issue points to; 1 candidate(s) in the window"
+   "area_from": "OCR text blocks b1, b3, b2, b5, b6 of s0-L048 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b2",
+    "b5",
+    "b6"
+   ],
+   "set": "Hard Clues",
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
   }
  ],
  "located_by": {
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/2",
   "pages_json": "sha256:6aca855c806845ebf025998c1f583e0a45a3e6b2c11e992fa9ebec1b96e436bc",
-  "map_json": "sha256:ec99a5844ff9231b4130bab0fe01f80e1c9639686784ccae055fbf1e5ab1b603",
+  "map_json": "sha256:6b235c95e3683aae7e08a1c05b6b451817ccfcd554d834e16a458f85e0573e73",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/3 sha256:853458b465a0",
   "solution_pointer": {
@@ -101,15 +130,10 @@
    "page": "s0-L074",
    "where": "page"
   },
-  "doubts": [],
-  "pairing": {
-   "version": "pair/1",
-   "decision": "paired",
-   "pairing_json": "issues/1986-01-01/pairing.json"
-  }
+  "doubts": []
  },
  "batches": [],
- "state": "held",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-11T20:04:34Z",
@@ -161,22 +185,75 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: Hard Across clues are on page 37 (not in folder); the A lines are the printed Easy Clues, the only across clues available. Down has both sets (hard main, Easy as ^Easy); reading 2: Hard Across clues are not in the folder (presumably on p.37); only the Easy Across set is printed here, so A lines hold Easy clues while D lines hold Hard with ^Easy alternatives",
    "state": "held"
+  },
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 5 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:15:27Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:15:50Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1"
+  },
+  {
+   "at": "2026-12-11T21:28:39Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1025 values agreed, 2 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-11T21:28:49Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 373, loose 23, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:28:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 2 skipped"
+  },
+  {
+   "at": "2026-12-11T21:28:49Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T21:30:33Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 2 wait for a person"
   }
+ ],
+ "voting": [
+  3,
+  4
  ],
  "decision": {
   "version": "decide/6",
-  "decision": "hold",
+  "decision": "wait",
   "grade": null,
-  "held": [
-   "shape: reading 1: Hard Across clues are on page 37 (not in folder); the A lines are the printed Easy Clues, the only across clues available. Down has both sets (hard main, Easy as ^Easy); reading 2: Hard Across clues are not in the folder (presumably on p.37); only the Easy Across set is printed here, so A lines hold Easy clues while D lines hold Hard with ^Easy alternatives"
-  ],
+  "held": [],
   "waits": [
-   "header:Difficulty: the readings differ (not adjudicated)",
-   "header:Title: reading 1 guessed “The World's Most Ornery Crossword” (page 38 heading is \"The World's Most Ornery Crossword (Continued)\"; the answer key is headed \"39 Open Corners\", which may be the puzzle's own title (printed on page 37, not in folder) with the other as series name)",
-   "check labels-match^Easy: ^Easy 101 clues for 198 slots; no ^Easy clue for A1, A11, A17, A24, A25, A26, A27, A28, A30, A31, A32, A34",
-   "check headers-present: no Author"
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Feature: the readings differ (not adjudicated)"
   ],
-  "solved_not_read": [],
+  "solved_not_read": [
+   "header:Title"
+  ],
   "settled_by_model": [],
   "called_by_person": [],
   "typed": [],
@@ -185,98 +262,89 @@
   "misprints_waiting": [],
   "marked_wrong": [],
   "unsettled": [
-   "header:Difficulty"
+   "header:Title",
+   "header:Feature"
   ],
   "doubts": [
    {
-    "value": "header:Title",
-    "reading": 1,
-    "where": "Title",
-    "wrote": "The World's Most Ornery Crossword",
-    "confidence": "guess",
-    "how": "sight",
-    "alternative": "Open Corners",
-    "why": "page 38 heading is \"The World's Most Ornery Crossword (Continued)\"; the answer key is headed \"39 Open Corners\", which may be the puzzle's own title (printed on page 37, not in folder) with the other as series name"
-   },
-   {
-    "value": "header:Difficulty",
-    "reading": 1,
-    "where": "Difficulty",
-    "wrote": "Easy: ★",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Hard: ? ; Easy: ★",
-    "why": "only the Easy Clues star is visible; hard-clue heading and any rating are on page 37, not in folder"
-   },
-   {
-    "value": "shape",
-    "reading": 1,
-    "where": "shape",
-    "wrote": "easy Across clues as A lines",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "Hard Across clues are on page 37 (not in folder); the A lines are the printed Easy Clues, the only across clues available. Down has both sets (hard main, Easy as ^Easy)"
-   },
-   {
     "value": "clue:D44",
-    "reading": 1,
-    "where": "D44",
-    "wrote": "Mare filler",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "fi!ler",
-    "why": "broken letter in \"filler\" (looks like \"fi!ler\"), print defect"
-   },
-   {
-    "value": "shape",
-    "reading": 2,
-    "where": "shape",
-    "wrote": "Across lines carry the Easy clue set",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Hard Across clues as A lines",
-    "why": "Hard Across clues are not in the folder (presumably on p.37); only the Easy Across set is printed here, so A lines hold Easy clues while D lines hold Hard with ^Easy alternatives"
-   },
-   {
-    "value": "header:Title",
-    "reading": 2,
-    "where": "Title",
-    "wrote": "The World's Most Ornery Crossword",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Open Corners",
-    "why": "title taken from the p.38 continuation heading (without '(Continued)'); first page not supplied; answer key is headed '39 Open Corners'"
-   },
-   {
-    "value": "clue:D44",
-    "reading": 2,
+    "reading": 3,
     "where": "D44",
     "wrote": "Mare filler",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Mare fi!ler",
-    "why": "broken type: 'l' in filler prints like '!'"
+    "why": "broken l in print looks like '!'"
+   },
+   {
+    "value": "header:Title",
+    "reading": 3,
+    "where": "Title",
+    "wrote": "The World's Most Ornery Crossword",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Open Corners",
+    "why": "'Open Corners' printed under the title as a subtitle; left out"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 3,
+    "where": "Difficulty",
+    "wrote": "Hard: ★★★; Easy: ★",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "★★★",
+    "why": "stars printed separately on each clue set's heading"
+   },
+   {
+    "value": "header:Title",
+    "reading": 4,
+    "where": "Title",
+    "wrote": "Open Corners",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "The World's Most Ornery Crossword",
+    "why": "big heading may be the title and \"Open Corners\" a subtitle; judged which is series vs puzzle title"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 4,
+    "where": "Feature",
+    "wrote": "The World's Most Ornery Crossword",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "(none; as Title)",
+    "why": "same judgement as Title"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 4,
+    "where": "Difficulty",
+    "wrote": "Hard: ★★★; Easy: ★",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Hard: ★★★",
+    "why": "stars printed separately on each clue set heading; combined format is mine"
    },
    {
     "value": "clue:D62",
-    "reading": 2,
+    "reading": 4,
     "where": "D62",
     "wrote": "XXIX x XIX",
     "confidence": "likely",
     "how": "sight",
     "alternative": "XXIX × XIX",
-    "why": "multiplication sign printed as a small x; plain x written"
+    "why": "printed multiplication sign looks like a lower-case x"
    }
   ],
   "waits_on": [
    {
-    "value": "header:Difficulty",
+    "value": "header:Title",
     "why": "the readings differ (not adjudicated)"
    },
    {
-    "value": "header:Title",
-    "why": "reading 1 guessed “The World's Most Ornery Crossword” (page 38 heading is \"The World's Most Ornery Crossword (Continued)\"; the answer key is headed \"39 Open Corners\", which may be the puzzle's own title (printed on page 37, not in folder) with the other as series name)"
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
    }
   ],
   "numbers": {
@@ -456,15 +524,15 @@
    "r25c9": 174,
    "r25c16": 175
   },
-  "transcription": "sha256:ca8e4cbd55b69e4f0793a55ec88530efa764394434bec28a028b74c75d92935b",
+  "transcription": "sha256:d3cb23329ab6f50b7d1d65d9e8c407867d9ec8b22219551ef484a05eb7d80be6",
   "inputs": {
-   "readings/1.xd": "sha256:ca8e4cbd55b69e4f0793a55ec88530efa764394434bec28a028b74c75d92935b",
-   "readings/1.doubts.tsv": "sha256:19472e654822a96e2de883cd2f92cc644acdca8307d8442b84add95d444765be",
-   "readings/2.xd": "sha256:210ae47a89acce3a8f8b550b3c97db4fc114ca0aa20a227f453b6ae83b4e6734",
-   "readings/2.doubts.tsv": "sha256:6884e9fe992fdb1ddd9dda21cf66ed4f0658cac404a85c63ef53e3e6259e4e02",
-   "compare.json": "sha256:92999fd78bdd28c48670f1e7d9ac3982a265688a2f32e5f612c107ecdb56ff6e",
-   "trace.json": "sha256:0661b52a7f93f2fa396adb52711403e08d5d3200467433ea4f8d151b90f8be0b",
-   "checks.json": "sha256:49d40ba8939f382271a4f3c435e80bb49c6f7b30e9b817d28402bfcce35a2ad6",
+   "readings/3.xd": "sha256:a9c5733dc621a13d39f9c9b2746d2ac6844087f9d3afd214e687baa5344605de",
+   "readings/3.doubts.tsv": "sha256:ff6151b3487bf2eb1ab93ae001ae0bb4ad271ef2d736755b9081d05f2cecfa8e",
+   "readings/4.xd": "sha256:a66747766a20a1435b101b6d5c58a4c8a6baccdbbf34479bd50d53f880166f00",
+   "readings/4.doubts.tsv": "sha256:3ea7ee81d2408e5af425bf3c2e2f2641e95febb69eca5480d388d1420c670102",
+   "compare.json": "sha256:985107cd4b27874e81d9be2ee4a4e42838277ddd47cebfb3843903a07c36f19c",
+   "trace.json": "sha256:6c049103b1d0c9cee843999e74b436ba6744df77ad36835ea95379c5b01c635a",
+   "checks.json": "sha256:35cb419d0e52d3393863bc86a7e768b39cbed217b1e0a5a76105d6cbe5d39aaa",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }

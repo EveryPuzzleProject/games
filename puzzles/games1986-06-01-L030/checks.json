@@ -1,0 +1,68 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T21:29:21Z",
+ "inputs": {
+  "readings/1.xd": "sha256:4669b155c97ffa0bd2e4e1716e7c2a347eb60eb005ca77b9b14ae6f50ae1eece",
+  "readings/2.xd": "sha256:4669b155c97ffa0bd2e4e1716e7c2a347eb60eb005ca77b9b14ae6f50ae1eece",
+  "compare.json": "sha256:6bca3b979db4778fdfbfc3c23fd3174e89159cdc90ecb7c7df0dea3a632cadb7",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:922d9fcc1f4b0dd8cf6b7473903fec18e2ddbffecbb1a041a0b5ca9b95b58edf"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 0,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "74 clues for 74 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [],
+  "2": []
+ }
+}

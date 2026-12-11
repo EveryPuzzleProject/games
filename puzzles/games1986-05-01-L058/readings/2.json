@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0058": "sha256:7c08ce66b521906b39c8ffceebdc41ca0bde02c4cbf8cd1f006a9894dde31dcf",
+  "leaf0056": "sha256:13e4c4c1b280cc6d1b27e1cb3da30fa04d8311c25e7acb3db614ea8ee84af86c",
+  "leaf0057": "sha256:556352beae4bb506d8714762ee835cd64cf6806552dcc999f2d0689ee1efc531",
+  "leaf0082": "sha256:c0ae0a11255d2d20426bcd011ccb54856788faedbfb99effe3cb7820a2e7fc77"
+ },
+ "tokens": 1680551,
+ "seconds": 358.4,
+ "made": "2026-12-11T21:19:27Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ff9441e06460ced615e13452c2c58685c081f00ea8642182a720031beb7c8a33",
+ "doubts": "sha256:c595e8d0e817555b0bebd37b303c6276dd4610a7dbeb54aa4dad95b645263256",
+ "notes": "# Notes\n\nGRID: 25x25 (25 across by 25 down), counted on the puzzle grid on leaf0058 (25 squares per row, 25 rows; numbers run 1–171). An early count of 23 columns was wrong; I recounted the top-row numbers (1–4, black, 5–11, black, 12–23 = 25 squares).\n\n- Solution grid: the one headed \"39 IN A PHRASE\" at top left of leaf0082 (outlined in leaf0082_where.jpg). It is this puzzle's key: the page number 39 matches the grid page, the title \"In a Phrase\" matches the puzzle's subtitle on leaf0056, and its black-square pattern matches the puzzle grid row for row. Every slot's length and numbering also agrees with both printed clue lists.\n- Headers: leaf0056 prints \"THE WORLD'S MOST ORNERY CROSSWORD\" (the series name, repeated with \"(CONTINUED)\" on leaf0057) then \"BY STANLEY NEWMAN\" and the subtitle \"In a Phrase\". I used \"In a Phrase\" as Title and the series name as Feature. Stars are printed by the clue-set headings: \"HARD CLUES ★★★\" and \"EASY CLUES ★\".\n- Two clue sets: Hard clues (main set) are on leaf0056 (Across 1–171, Down 1–17) and continue under the grid on leaf0058 (\"HARD CLUES (CONT'D)\", Down 18–165). Easy clues are all on leaf0057 and are written as `^Easy:` lines after each main clue.\n- Special squares: none. The grid has no circled or shaded letter squares.\n- Every grid word has a printed clue in both sets.\n- Small caps in the Easy-clue anagram hints (e.g. \"(GATE \"E\" anag.)\") are written in upper case. Italic titles are not marked.\n- A166 (Hard) prints the Greek capitals \"H Θ I\", written with the Unicode Θ.\n- Nothing was unreadable. The scans of the clues and key are sharp.\n\nSELF-CHECK: I ran work/check.py over out.xd. The grid is 25x25 with all rows the same length. It has 85 across and 105 down slots, with 85 across and 105 down main clues plus 190 ^Easy lines. Every clue number matches the grid numbering, there are no slots without clues and no clues without slots, and every answer matches its slot's letters and length. There are 0 `?` cells and 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 60,
+  "output": 27891,
+  "cache_read": 1551537,
+  "cache_write": 101063
+ },
+ "dollars": 1.3737,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

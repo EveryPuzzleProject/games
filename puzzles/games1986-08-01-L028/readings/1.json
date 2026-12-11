@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0028": "sha256:22df382194533923982c107b96cd02eba8d76b270917e5f69bfd0945513581a8",
+  "leaf0073": "sha256:84700fb3f2adb35cb9e79ef8beac8c7d95216b596cfb796168d50af2567bc6db"
+ },
+ "tokens": 336111,
+ "seconds": 150.9,
+ "made": "2026-12-11T21:18:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1f2e48c71d211528942857dce8acbea4de259cb63e21a0105fe40bb6073bc954",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes\n\nGRID: 15x15 (counted on the puzzle grid on leaf0028; 189 letter squares, 36 black).\n\n- Solution used: \"27 BODY SHOP\" on leaf0073 (page 64), bottom left, the one outlined in leaf0073_where.jpg. The puzzle's page says \"ANSWER, PAGE 64\", its title matches, and its pattern of black squares matches the puzzle grid square for square. The key's print is clear.\n- Someone filled the puzzle grid on leaf0028 by hand in red ink, with overwrites at r8c6 and r14c10/r15c10. I ignored that ink and took every letter from the printed key.\n- There are no circled or shaded letter squares.\n- Header: \"BODY SHOP ★\" on the left, \"BY SUSAN GELFAND\" (all caps) on the right. The puzzle has one difficulty mark (★).\n- Layout: the Across clues run in two narrow columns to the left of the grid, then the Down clues continue. Down 31-57 are in four short columns under the grid. Italic titles (A46, D4, D13) are written as plain text.\n- D41: the printed \". . .\" after \"boy\" is written as \"...\".\n- Every slot in the grid has a printed clue, and every printed clue has a slot.\n\nSELF-CHECK: a script (work/build.py) over the grid found 37 across and 41 down slots. Their numbers match the printed clue numbers exactly (37 A, 41 D clues). Every answer is read from the grid, so each length matches its slot. There are 0 `?` squares and 0 `[unreadable]` clues.\n",
+ "usage": {
+  "input": 28,
+  "output": 6316,
+  "cache_read": 298633,
+  "cache_write": 31134
+ },
+ "dollars": 0.3418,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

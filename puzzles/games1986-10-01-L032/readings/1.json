@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:53a36e2bb7c11ae5b782eae5d19d206717ef15e1eb6ec2ab9109a410f6e3dc45",
+  "leaf0066": "sha256:a44d0efe961a646d2bdd5ce7b775772ee41f58f2b8b072a6704112fa7112e111"
+ },
+ "tokens": 875534,
+ "seconds": 296.4,
+ "made": "2026-12-11T21:24:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a5f93f553a8eea7a0a47398ae511d22bf15bace972105835ca2d72c88dbc6b2d",
+ "doubts": "sha256:228ffd281fb219b73cf060f21b9a8c2e7dcc04ebef7238a12f4b53cfe27e102f",
+ "notes": "# Notes\n\n- GRID: 21x21 (across by down), counted from the puzzle grid on leaf0032 and from the key; 76 black squares, rotationally symmetric.\n- Solution used: \"29 MISS CASTING\" on leaf0066 (the box outlined in red, top centre). The title matches the puzzle and page number (page 29, \"ANSWER, PAGE 57\"). Its black-square pattern, detected per cell, is identical to the puzzle grid's.\n- No circled or shaded letter squares. The puzzle page has some show-through from the reverse side, but it does not hide anything.\n- Every grid word has a printed clue: 67 across, 75 down.\n- The title, author and byline are printed in all capitals (\"MISS CASTING ★★★\", \"BY STANLEY NEWMAN\"). I kept the capitals and listed them as doubts, with title case as the alternative.\n- D14 is printed as two words, \"Eye sore\" (checked under zoom).\n- A55 is printed as \"''____ fair in . . .''\" with spaced dots; I wrote it as `\"___ fair in ...\"`.\n- Nothing unreadable; no `?` squares.\n\nSELF-CHECK: a script over the grid gives 67 across and 75 down slots. The clue numbers match the grid's numbering exactly (no missing or extra numbers in either direction). Every answer is taken from its slot, so all lengths match. All rows are 21 wide, and the black squares are symmetric.\n",
+ "usage": {
+  "input": 60,
+  "output": 13872,
+  "cache_read": 813694,
+  "cache_write": 47908
+ },
+ "dollars": 0.68,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

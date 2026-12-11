@@ -1,0 +1,203 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-09-01-L044",
+ "publication": "games",
+ "issue": "1986-09-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 7,
+  "rows": 17
+ },
+ "title_printed": "Three-Way",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-September-1986-images",
+   "scan": "Games-Magazine-September-1986-images",
+   "leaf": 44,
+   "role": "grid",
+   "folio": 35,
+   "area": [
+    582,
+    1208,
+    2114,
+    4461
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:21fb6f684580): its quad's bounding box, grid s0-L044-g1 17x7",
+   "grid": "s0-L044-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-September-1986-images",
+   "scan": "Games-Magazine-September-1986-images",
+   "leaf": 44,
+   "role": "clues",
+   "folio": 35,
+   "area": [
+    352,
+    4776,
+    2344,
+    6044
+   ],
+   "area_from": "OCR text blocks b2 of s0-L044 (issue-pages/5)",
+   "blocks": [
+    "b2"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-September-1986-images",
+   "scan": "Games-Magazine-September-1986-images",
+   "leaf": 66,
+   "role": "solution",
+   "area": [
+    1777,
+    830,
+    3101,
+    3615
+   ],
+   "area_from": "the grid finder (s0-L066-g3): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:fbda7d7f50eb99eae5795f0c1eae86a58c80621dd67b714b9e4254a73df8f9d6",
+  "map_json": "sha256:c3990cf621dc0cd69a09584b54228905a9b9980be796090d7fbb3f2b345c742d",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER,PAGE 57",
+   "page": "s0-L066",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-09-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:08:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-September-1986-images leaf 66"
+  },
+  {
+   "at": "2026-12-11T21:21:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T21:21:49Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:29:56Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "286 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T21:29:57Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 1, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:29:57Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T21:29:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: grid of hexagons with three directions (Across, Down Left, Down Right); xd format cannot hold it; D1-D29 are the DOWN LEFT list, D2-D28 the DOWN RIGHT list; reading 2: hexagonal grid with three directions (Across, Down Left, Down Right); xd cannot hold hex cells or two down lists",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: grid of hexagons with three directions (Across, Down Left, Down Right); xd format cannot hold it; D1-D29 are the DOWN LEFT list, D2-D28 the DOWN RIGHT list; reading 2: hexagonal grid with three directions (Across, Down Left, Down Right); xd cannot hold hex cells or two down lists"
+  ],
+  "waits": [
+   "check labels-match: 34 clues for 0 slots; no slot for A1, A7, A10, A11, A17, A20, A21, A27, A30, A31, D1, D2"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "hexagonal grid written in doubled-width offset rows (_ between hexes)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "compact per-row layout",
+    "why": "grid of hexagons with three directions (Across, Down Left, Down Right); xd format cannot hold it; D1-D29 are the DOWN LEFT list, D2-D28 the DOWN RIGHT list"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "hex grid in doubled-column layout; Down Left and Down Right clues merged as D labels",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "left-justified rows",
+    "why": "hexagonal grid with three directions (Across, Down Left, Down Right); xd cannot hold hex cells or two down lists"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "hex rows written at doubled columns, _ between squares",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "one char per hex, rows left-justified",
+    "why": "layout choice for hex geometry; diagonals readable as (r+1,c-1) and (r+1,c+1)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {},
+  "transcription": "sha256:734c47e5c35112b78f611f5f1646bf3f6cbbe548709b089d6f0e222a793eb184",
+  "inputs": {
+   "readings/1.xd": "sha256:e9ca97af883e1095ca8ddf56daf6ab4f67d60021b4e137e20e907cde924c2eb5",
+   "readings/1.doubts.tsv": "sha256:d763616aeade70fd98553456777047060ddee35216163e90ce65385940a3b101",
+   "readings/2.xd": "sha256:734c47e5c35112b78f611f5f1646bf3f6cbbe548709b089d6f0e222a793eb184",
+   "readings/2.doubts.tsv": "sha256:68fae186b2ae21388d703e8bc26733630942204cc49af4ecba9cbb12cc2ce87a",
+   "compare.json": "sha256:d5c27e05ba4be62be3927a238f55e02b4cef68aabc04f4e098ba5e86c14ab082",
+   "trace.json": "sha256:8b480f013dce15104d908bf9ce09a72b53dc2f0c59af613d8dc7aedbe5b427ab",
+   "checks.json": "sha256:edd4fb93fabc2242c110e5eb840c7e01b9294c14c024389d459583fb5536febd",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

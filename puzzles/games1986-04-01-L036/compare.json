@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T21:28:55Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:12b179940010c323facfb34e1c6e122dc6c0205141b1d04b68f354bb7e7e5b69",
+  "readings/2.xd": "sha256:b62003a7bad5227cf7d00c1ae8c0a76dc07ab4f2d24b764639c5764313ad6fd6"
+ },
+ "counts": {
+  "values": 302,
+  "agreed": 300,
+  "differ": 2,
+  "agreement": 0.9934,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 72,
+    "agreed": 72
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "THREE LITTLE WORDS",
+    "2": "Three Little Words"
+   },
+   "settled": null
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "HENRY HOOK",
+    "2": "Henry Hook"
+   },
+   "settled": null
+  }
+ ]
+}

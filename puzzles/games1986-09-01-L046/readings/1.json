@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0046": "sha256:d8e5da0c18f94283d01ec5460c5edda2e010cc19bf8e21942d23e6cfa3b48fbc",
+  "leaf0044": "sha256:5756b5ed21d76327cbd47b78ab264b35cd89c93edf7fe2694cc513533db8bbf7",
+  "leaf0045": "sha256:4e280bcf74fc426082165a70733b6b8556e75c19610ec7a9e9539a39f1032543",
+  "leaf0069": "sha256:9e2c090330c93e4107b72b2601198c7255c8bb65c0a8d0fa1722da3c889102f8"
+ },
+ "tokens": 2280642,
+ "seconds": 419.7,
+ "made": "2026-12-11T21:26:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7306a8b1d86eca47a1512b7168f5b06c58811c6eddda565a50671d112820bc64",
+ "doubts": "sha256:71a9f7de75dbdd8bd7922b589f30b353a1d6ba1f4abf58d80cdb5914c0a31103",
+ "notes": "# Notes: \"Open-Ended\" (The World's Most Ornery Crossword, Games, September 1986)\n\nGRID: 25x25 (I counted 25 columns from the grid lines and 25 rows; the key is 25x25 too).\n\n- Solution: the key on leaf0069 headed \"35 OPEN ENDED\" (the one outlined in red). It belongs to this puzzle: the black-square pattern matches the puzzle grid on leaf0046 square for square (I checked by script), and the answers fit the clues (e.g. 1A \"Circular file\" = WASTEBASKET, 41A 1983 Henson-Oz project = THEDARKCRYSTAL). The key is clean and sharp, and I had no doubtful letters.\n- Clues: there are two complete, independent sets. HARD CLUES ★★★ (Across and Down 1-4 on leaf0044, the rest of Down under the grid on leaf0046) are the main `A`/`D` lines. EASY CLUES ★ (leaf0045) are the `^Easy:` lines. Small-caps anagram fodder in the easy clues (e.g. \"(HAS I anag.)\") is written in capitals.\n- Special squares: there are no circles or shading. However, 47 letter squares also hold a small italic number in the lower-right corner, running 1-47. Nothing on these pages explains them. They are not in `out.xd`; see the shape doubt. By my count, number (cell r,c): 1 r9c13, 2 r23c16, 3 r11c10, 4 r25c21, 5 r4c17, 6 r2c10, 7 r16c5, 8 r23c25, 9 r8c4, 10 r5c2, 11 r10c23, 12 r25c25, 13 r13c21, 14 r2c4, 15 r18c15, 16 r20c12, 17 r14c7, 18 r16c19, 19 r6c10, 20 r12c13, 21 r8c2, 22 r8c18, 23 r25c10, 24 r9c8, 25 r18c19, 26 r13c11, 27 r12c17, 28 r25c17, 29 r2c21, 30 r17c10, 31 r21c6, 32 r10c2, 33 r2c8, 34 r20c18, 35 r4c23, 36 r6c13, 37 r15c23, 38 r23c19, 39 r8c23, 40 r18c9, 41 r22c4, 42 r17c3, 43 r22c11, 44 r10c16, 45 r7c9, 46 r14c6, 47 r15c5. The column positions come from pixel coordinates, so an individual one could be off by one.\n- Every slot has a clue in both sets, so no words are unclued.\n- Layout: the 4-line \"Hard\" across list and the start of Down are on page 35. The rest of the Down clues are under the grid on page 37, and the Easy set is on page 36. On page 35 there are stray specks beside \"89 Pays penance\" and \"91 FM tuners?\"; they are not part of the text.\n- Unreadable: none.\n\nSELF-CHECK: a script over out.xd found a 25x25 grid with every row the same length. The numbering derived from the grid runs to 169 and matches the printed clue numbers exactly: 91 across and 95 down slots, 91 across and 95 down main clues, and 186 Easy alternatives. Every answer equals its slot's letters (0 mismatches).\n",
+ "usage": {
+  "input": 70,
+  "output": 27704,
+  "cache_read": 2137123,
+  "cache_write": 115745
+ },
+ "dollars": 1.5605,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

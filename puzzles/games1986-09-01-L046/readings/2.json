@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0046": "sha256:d8e5da0c18f94283d01ec5460c5edda2e010cc19bf8e21942d23e6cfa3b48fbc",
+  "leaf0044": "sha256:5756b5ed21d76327cbd47b78ab264b35cd89c93edf7fe2694cc513533db8bbf7",
+  "leaf0045": "sha256:4e280bcf74fc426082165a70733b6b8556e75c19610ec7a9e9539a39f1032543",
+  "leaf0069": "sha256:9e2c090330c93e4107b72b2601198c7255c8bb65c0a8d0fa1722da3c889102f8"
+ },
+ "tokens": 1702604,
+ "seconds": 479.4,
+ "made": "2026-12-11T21:27:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ea45f83a9fb090b26da8cf95c6db3e423e4987d3aee9c1d8005cc8f97e5b53a0",
+ "doubts": "sha256:2e0fa8f225697b325b3295cf5a4b0c31382c871776d233f1e164600b2e55e29e",
+ "notes": "# Notes\n\nGRID: 25x25 (across by down), counted from the puzzle grid on leaf0046 (37 in print) and from the key. 91 across slots, 95 down slots. The grid has 180° rotational symmetry.\n\n- Solution used: the key headed \"35 OPEN ENDED\" on leaf0069 (page 60, the one outlined in red). The puzzle page says \"ANSWER, PAGE 60\". I checked the black-square pattern of the key against the puzzle grid with a script that samples cell centres. All 25 rows match exactly, and the clue numbers printed in the grid match the numbering the key's pattern gives.\n- Headers: the large heading \"THE WORLD'S MOST ORNERY CROSSWORD\" (leaf0044) is the recurring series name, so it goes in Feature. \"Open-Ended\" is the subtitle, so it goes in Title. Byline \"BY EMILY COX AND HENRY RATHVON\" (all caps).\n- Two clue sets. Hard Clues ★★★ are on leaf0044 (across, plus down 1-4) and continue as \"HARD CLUES (CONT'D)\" under the grid on leaf0046. Easy Clues ★ are on leaf0045. Hard clues are the main lines. Each Easy clue follows as `^Easy:`.\n- Small-caps anagram hints in the Easy clues (e.g. \"(HARD APE anag.)\") are written in capitals. Italic titles are not marked.\n- Special squares: there are no circled or shaded letter squares. However, about 47 small italic numbers (values 1-47) are printed in the lower-right corners of scattered letter squares of the puzzle grid. Examples: r2c4 \"14\", r2c8 \"33\", r2c10 \"6\", r5c2 \"10\", r6c10 \"19\", r25c25 \"12\". They are crisp print, not bleed-through. No instructions for them appear on these pages, and the format cannot represent them (shape doubt).\n- Every grid word has a printed clue in both sets. Nothing was unreadable, and there are no `?` squares.\n\nSELF-CHECK: work/check.py over out.xd: grid 25x25, all rows the same length; across clues 91/91 slots, down clues 95/95 slots; clue numbers match the grid numbering; every answer matches its slot's letters and length; 186 ^Easy lines; no errors.\n",
+ "usage": {
+  "input": 92,
+  "output": 26368,
+  "cache_read": 1592826,
+  "cache_write": 83318
+ },
+ "dollars": 1.2629,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

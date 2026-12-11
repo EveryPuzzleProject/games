@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:56b553b70bab586ad6ebc1f0606f01489fb66afe24997711f0e0d93c827580a7",
+  "leaf0074": "sha256:0844ef1e072ae011222dd809f5ab901f5b0cb877299ea417979a5fb84e9f6ff1"
+ },
+ "tokens": 317821,
+ "seconds": 185.3,
+ "made": "2026-12-11T21:13:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:23ec4321195cd3bc16be20b9af2ce887dd939da7de80ea3ac54d4ce2d7d78be6",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Calling Mr. Fixit (GAMES, March 1986, p. 27)\n\nGRID: 15x15 (counted on the puzzle grid on leaf0030; the right edge of the grid is near the page edge but all 15 columns are visible).\n\n- Solution used: leaf0074 (Answer Drawer, p. 61), panel \"27 Calling Mr. Fixit\", outlined in red. The title matches, the puzzle page says \"Answer Drawer, page 61\", and its black-square pattern and numbering match the puzzle grid.\n- Header: title \"Calling Mr. Fixit\" followed by one star (difficulty mark), byline \"by Stanley Newman\". No feature name is printed.\n- No circled or shaded letter squares.\n- Every slot has a printed clue. 38-Across is printed without a colon (\"Needing Mr. Fixit\").\n- 19-Across: a small vertical mark after \"wds.\" looks like bleed-through or a stray mark and is not part of the clue.\n- 30-Down: the printed spaced ellipsis \". . .\" is written as \"...\".\n- Italics (Casablanca, Hullabaloo, Coming Home, This Is ___ Tap, The Neverending Story) are not marked.\n- The key and clues were clear; nothing was unreadable.\n\nSELF-CHECK: script work/check.py: grid 15x15 rectangular; 39 across slots / 39 across clues, 39 down slots / 39 down clues; every clue number matches the grid's numbering and every answer matches its slot's letters and length: OK.\n",
+ "usage": {
+  "input": 32,
+  "output": 7363,
+  "cache_read": 281435,
+  "cache_write": 28991
+ },
+ "dollars": 0.3486,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

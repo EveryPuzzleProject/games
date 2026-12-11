@@ -1,0 +1,626 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1986-11-01-L052",
+ "publication": "games",
+ "issue": "1986-11-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "PLAIN AS BLACK AND WHITE",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-November-1986-images",
+   "scan": "Games-Magazine-November-1986-images",
+   "leaf": 52,
+   "role": "grid",
+   "folio": 43,
+   "area": [
+    1102,
+    595,
+    4426,
+    3940
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:9224c118e7a3): its quad's bounding box, grid s0-L052-g1 21x21",
+   "grid": "s0-L052-g1",
+   "twins": [
+    "s0-L050-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-November-1986-images",
+   "scan": "Games-Magazine-November-1986-images",
+   "leaf": 52,
+   "role": "clues",
+   "folio": 43,
+   "area": [
+    325,
+    294,
+    4423,
+    6038
+   ],
+   "area_from": "OCR text blocks b1, b2, b4, b5, b8 of s0-L052 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b2",
+    "b4",
+    "b5",
+    "b8"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-November-1986-images",
+   "scan": "Games-Magazine-November-1986-images",
+   "leaf": 77,
+   "role": "solution",
+   "area": [
+    406,
+    4693,
+    1695,
+    5992
+   ],
+   "area_from": "the grid finder (s0-L077-g1): 5 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:9cef370a950aec8a390a07a76e867d331a84b00cdcf986608598324548a71364",
+  "map_json": "sha256:981f0880e219d6c6da8942e3d295505d6faf5330c68175f1743e7c13003b4de7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER,PAGE 68",
+   "page": "s0-L077",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-11-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-11T21:08:08Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-11T21:08:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-November-1986-images leaf 77"
+  },
+  {
+   "at": "2026-12-11T21:25:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T21:26:45Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:30:17Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "576 values agreed, 10 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T21:30:19Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 139, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:30:19Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T21:30:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: rebus: 10 squares stand for the word BLACK (key prints a small black square) or WHITE (key prints an empty square); grid holds one letter, so B/W written; reading 2: rebus: 10 squares stand for a whole word (5 WHITE shown blank in key, 5 BLACK shown as small black box in key); written as ?",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: rebus: 10 squares stand for the word BLACK (key prints a small black square) or WHITE (key prints an empty square); grid holds one letter, so B/W written; reading 2: rebus: 10 squares stand for a whole word (5 WHITE shown blank in key, 5 BLACK shown as small black box in key); written as ?"
+  ],
+  "waits": [
+   "cell:r1c7: the readings differ (not adjudicated)",
+   "cell:r1c12: the readings differ (not adjudicated)",
+   "cell:r1c17: the readings differ (not adjudicated)",
+   "cell:r4c1: the readings differ (not adjudicated)",
+   "cell:r6c9: the readings differ (not adjudicated)",
+   "cell:r12c21: the readings differ (not adjudicated)",
+   "cell:r15c6: the readings differ (not adjudicated)",
+   "cell:r15c16: the readings differ (not adjudicated)",
+   "cell:r16c1: the readings differ (not adjudicated)",
+   "cell:r17c14: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [
+   "cell:r12c21",
+   "cell:r15c16",
+   "cell:r15c6",
+   "cell:r16c1",
+   "cell:r17c14",
+   "cell:r1c12",
+   "cell:r1c17",
+   "cell:r1c7",
+   "cell:r4c1",
+   "cell:r6c9"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r1c7",
+   "cell:r1c12",
+   "cell:r1c17",
+   "cell:r4c1",
+   "cell:r6c9",
+   "cell:r12c21",
+   "cell:r15c6",
+   "cell:r15c16",
+   "cell:r16c1",
+   "cell:r17c14"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rebus: 10 squares stand for the word BLACK (key prints a small black square) or WHITE (key prints an empty square); grid holds one letter, so B/W written"
+   },
+   {
+    "value": "cell:r1c7",
+    "reading": 1,
+    "where": "cell r1c7",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or WHITE",
+    "why": "key prints blank = WHITE; first letter written"
+   },
+   {
+    "value": "cell:r1c12",
+    "reading": 1,
+    "where": "cell r1c12",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or WHITE",
+    "why": "key prints blank = WHITE; first letter written"
+   },
+   {
+    "value": "cell:r1c17",
+    "reading": 1,
+    "where": "cell r1c17",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or BLACK",
+    "why": "key prints small black square = BLACK; first letter written"
+   },
+   {
+    "value": "cell:r4c1",
+    "reading": 1,
+    "where": "cell r4c1",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or WHITE",
+    "why": "key prints blank = WHITE; first letter written"
+   },
+   {
+    "value": "cell:r6c9",
+    "reading": 1,
+    "where": "cell r6c9",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or BLACK",
+    "why": "key prints small black square = BLACK; first letter written"
+   },
+   {
+    "value": "cell:r12c21",
+    "reading": 1,
+    "where": "cell r12c21",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or WHITE",
+    "why": "key prints blank = WHITE; first letter written"
+   },
+   {
+    "value": "cell:r15c6",
+    "reading": 1,
+    "where": "cell r15c6",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or BLACK",
+    "why": "key prints small black square = BLACK; first letter written"
+   },
+   {
+    "value": "cell:r15c16",
+    "reading": 1,
+    "where": "cell r15c16",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or WHITE",
+    "why": "key prints blank = WHITE; first letter written"
+   },
+   {
+    "value": "cell:r16c1",
+    "reading": 1,
+    "where": "cell r16c1",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or BLACK",
+    "why": "key prints small black square = BLACK; first letter written"
+   },
+   {
+    "value": "cell:r17c14",
+    "reading": 1,
+    "where": "cell r17c14",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "? or BLACK",
+    "why": "key prints small black square = BLACK; first letter written"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rebus: 10 squares stand for a whole word (5 WHITE shown blank in key, 5 BLACK shown as small black box in key); written as ?"
+   },
+   {
+    "value": "cell:r1c7",
+    "reading": 2,
+    "where": "cell r1c7",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WHITE (W)",
+    "why": "rebus square: blank in printed key, no letter"
+   },
+   {
+    "value": "cell:r1c12",
+    "reading": 2,
+    "where": "cell r1c12",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WHITE (W)",
+    "why": "rebus square: blank in printed key, no letter"
+   },
+   {
+    "value": "cell:r4c1",
+    "reading": 2,
+    "where": "cell r4c1",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WHITE (W)",
+    "why": "rebus square: blank in printed key, no letter"
+   },
+   {
+    "value": "cell:r12c21",
+    "reading": 2,
+    "where": "cell r12c21",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WHITE (W)",
+    "why": "rebus square: blank in printed key, no letter"
+   },
+   {
+    "value": "cell:r15c16",
+    "reading": 2,
+    "where": "cell r15c16",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WHITE (W)",
+    "why": "rebus square: blank in printed key, no letter"
+   },
+   {
+    "value": "cell:r1c17",
+    "reading": 2,
+    "where": "cell r1c17",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "BLACK (B)",
+    "why": "rebus square: key prints a small black box, no letter"
+   },
+   {
+    "value": "cell:r6c9",
+    "reading": 2,
+    "where": "cell r6c9",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "BLACK (B)",
+    "why": "rebus square: key prints a small black box, no letter"
+   },
+   {
+    "value": "cell:r15c6",
+    "reading": 2,
+    "where": "cell r15c6",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "BLACK (B)",
+    "why": "rebus square: key prints a small black box, no letter"
+   },
+   {
+    "value": "cell:r16c1",
+    "reading": 2,
+    "where": "cell r16c1",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "BLACK (B)",
+    "why": "rebus square: key prints a small black box, no letter"
+   },
+   {
+    "value": "cell:r17c14",
+    "reading": 2,
+    "where": "cell r17c14",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "BLACK (B)",
+    "why": "rebus square: key prints a small black box, no letter"
+   },
+   {
+    "value": "clue:D70",
+    "reading": 2,
+    "where": "D70",
+    "wrote": "Chromolithograph",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Chromo-lithograph",
+    "why": "hyphen at line end treated as split"
+   },
+   {
+    "value": "clue:D43",
+    "reading": 2,
+    "where": "D43",
+    "wrote": "\"From ___ shining ...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"From ___ shining . . . \"",
+    "why": "spaced ellipsis before closing quote"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "PLAIN AS BLACK AND WHITE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Plain as Black and White",
+    "why": "all-caps display type"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r1c7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r1c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r1c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r4c1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c9",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r12c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r15c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r15c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r16c1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r17c14",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c17": 14,
+   "r1c18": 15,
+   "r1c19": 16,
+   "r1c20": 17,
+   "r1c21": 18,
+   "r2c1": 19,
+   "r2c7": 20,
+   "r2c12": 21,
+   "r2c17": 22,
+   "r3c1": 23,
+   "r3c7": 24,
+   "r3c12": 25,
+   "r3c17": 26,
+   "r4c1": 27,
+   "r4c6": 28,
+   "r4c12": 29,
+   "r4c16": 30,
+   "r5c5": 31,
+   "r5c10": 32,
+   "r5c11": 33,
+   "r5c14": 34,
+   "r6c1": 35,
+   "r6c2": 36,
+   "r6c3": 37,
+   "r6c4": 38,
+   "r6c9": 39,
+   "r6c13": 40,
+   "r6c15": 41,
+   "r6c18": 42,
+   "r6c19": 43,
+   "r6c20": 44,
+   "r6c21": 45,
+   "r7c1": 46,
+   "r7c8": 47,
+   "r7c14": 48,
+   "r7c16": 49,
+   "r8c1": 50,
+   "r8c7": 51,
+   "r8c12": 52,
+   "r8c15": 53,
+   "r8c17": 54,
+   "r9c1": 55,
+   "r9c6": 56,
+   "r9c12": 57,
+   "r9c16": 58,
+   "r9c18": 59,
+   "r10c1": 60,
+   "r10c5": 61,
+   "r10c12": 62,
+   "r10c17": 63,
+   "r11c5": 64,
+   "r11c15": 65,
+   "r12c1": 66,
+   "r12c2": 67,
+   "r12c3": 68,
+   "r12c4": 69,
+   "r12c8": 70,
+   "r12c9": 71,
+   "r12c10": 72,
+   "r12c12": 73,
+   "r12c13": 74,
+   "r12c14": 75,
+   "r12c18": 76,
+   "r12c19": 77,
+   "r12c20": 78,
+   "r12c21": 79,
+   "r13c1": 80,
+   "r13c6": 81,
+   "r13c12": 82,
+   "r13c18": 83,
+   "r14c1": 84,
+   "r14c5": 85,
+   "r14c7": 86,
+   "r14c12": 87,
+   "r14c17": 88,
+   "r15c1": 89,
+   "r15c6": 90,
+   "r15c8": 91,
+   "r15c11": 92,
+   "r15c16": 93,
+   "r16c1": 94,
+   "r16c7": 95,
+   "r16c9": 96,
+   "r16c15": 97,
+   "r17c5": 98,
+   "r17c8": 99,
+   "r17c10": 100,
+   "r17c14": 101,
+   "r18c1": 102,
+   "r18c2": 103,
+   "r18c3": 104,
+   "r18c4": 105,
+   "r18c9": 106,
+   "r18c12": 107,
+   "r18c13": 108,
+   "r18c18": 109,
+   "r18c19": 110,
+   "r18c20": 111,
+   "r18c21": 112,
+   "r19c1": 113,
+   "r19c7": 114,
+   "r19c12": 115,
+   "r19c17": 116,
+   "r20c1": 117,
+   "r20c7": 118,
+   "r20c12": 119,
+   "r20c17": 120,
+   "r21c1": 121,
+   "r21c7": 122,
+   "r21c12": 123,
+   "r21c17": 124
+  },
+  "transcription": "sha256:e6838fc0c806cdaae7d51013c1e44c69ce92f8063f3b969ff1d26829bbdf487b",
+  "inputs": {
+   "readings/1.xd": "sha256:78030d151b912d48eff2da295f62472db6efe1184537c72e33ddd0153c840580",
+   "readings/1.doubts.tsv": "sha256:523f45b26ea6e86753aeccad556a35e0731e668597f9eae3649a400045730c19",
+   "readings/2.xd": "sha256:df82ce98518040ecb67a42622fb02e88b170afc402936f3da7c8b77cc5788ad2",
+   "readings/2.doubts.tsv": "sha256:2dde77db83c56e84172aab596f300f5cff1b3d6982592e036b34c426c453b6da",
+   "compare.json": "sha256:3069a35e8e998da793c539d8e9a8774002cbcd95624b0dd96f14a70bbf1397c8",
+   "trace.json": "sha256:9eee032177b659c29832b80ece910be6f4a0152e23d534ae8d18cfe10bd47ba8",
+   "checks.json": "sha256:aa8cce9311c18b62ec56c9f8cb8de3f7bbdc15ed212d136265a0c98204c4d006",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

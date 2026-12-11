@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0058": "sha256:7c08ce66b521906b39c8ffceebdc41ca0bde02c4cbf8cd1f006a9894dde31dcf",
+  "leaf0056": "sha256:13e4c4c1b280cc6d1b27e1cb3da30fa04d8311c25e7acb3db614ea8ee84af86c",
+  "leaf0057": "sha256:556352beae4bb506d8714762ee835cd64cf6806552dcc999f2d0689ee1efc531",
+  "leaf0082": "sha256:c0ae0a11255d2d20426bcd011ccb54856788faedbfb99effe3cb7820a2e7fc77"
+ },
+ "tokens": 1889140,
+ "seconds": 449.1,
+ "made": "2026-12-11T21:20:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8f49fbe428221228a662e6823538c4f0be7ea8b16b3a1f44bf3538daadb28575",
+ "doubts": "sha256:3ab17ee3b99fb622c786e8ee32bfc73427875680dea4b83287a888fb1e3db2d0",
+ "notes": "# Notes\n\nGRID: 25x25 (25 across by 25 down), counted on the puzzle grid on leaf0058 (top row numbered 1-4, 5-11, 12-23; 25 rows, last numbers 169/170/171). 171 numbered squares.\n\n- Solution used: the grid headed \"39 IN A PHRASE\" at the top left of leaf0082 (ANSWERS, page 61), the one outlined in leaf0082_where.jpg. The puzzle page says \"ANSWER, PAGE 61\" and the puzzle is on page 39. Its black-square pattern matches the puzzle grid, and its numbering gives 171 squares, the same as the printed grid.\n- No circled or shaded letter squares. No picture inside the grid.\n- Two clue sets: HARD CLUES ★★★ (main set: leaf0056 = p.37, Across 1-171 and Down 1-17; continued as \"HARD CLUES (CONT'D)\" under the grid on leaf0058 = p.39, Down 18-165) and EASY CLUES ★ (leaf0057 = p.38, all Across and Down). I wrote the Easy clues as `^Easy` lines.\n- Header: \"THE WORLD'S MOST ORNERY CROSSWORD\" (the recurring feature, written in normal case) with the subhead \"In a Phrase\" (used as Title). \"BY STANLEY NEWMAN\" is printed in caps.\n- The Easy clues use small capitals inside the anagram hints (e.g. \"(GATE \"E\" anag.)\"); I wrote them as capitals. Italic titles are not marked.\n- A166 (Hard) is printed as three Greek capitals, Eta Theta Iota; I wrote them as \"H Θ I\".\n- Every slot has a printed clue. Nothing was unreadable: 0 `?`, 0 `[unreadable]`.\n\nSELF-CHECK: script work/check.py over out.xd: grid 25x25, all rows the same length; 85 Across clues for 85 slots, 105 Down clues for 105 slots; 190 Easy alternative lines; clue labels match the grid numbering exactly; every answer matches its slot's letters and length (0 mismatches).\n",
+ "usage": {
+  "input": 82,
+  "output": 22547,
+  "cache_read": 1772265,
+  "cache_write": 94246
+ },
+ "dollars": 1.277,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

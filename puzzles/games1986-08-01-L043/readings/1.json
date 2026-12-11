@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0043": "sha256:c3f042c56148528f8b61c5f9befcf67b949ba1d9d5d3094615a5bf976b0b4e86",
+  "leaf0071": "sha256:492e2a1e51c03d903878ce22bff97ec3c4d31c7de21c5896e2e77298e7d42f90"
+ },
+ "tokens": 267522,
+ "seconds": 146.3,
+ "made": "2026-12-11T21:18:39Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bb812146f5feef8d72d2908dab04c6f3532148e414a848b34922e2c0bc149b19",
+ "doubts": "sha256:6049c0b2a2d42fae508d5f0fa33b25d40bcb76706a8163268b5e5497d72989b0",
+ "notes": "# Give Us the High Sign (Games, August 1986, p. 36)\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0043 and on the key; 78 slots).\n- Key used: on leaf0071, the left-hand grid under \"36 CLUED IN\", headed \"Give Us the High Sign\". The red outline in leaf0071_where.jpg is shifted to the right and takes in part of the \"Position Wanted\" key too. I matched the key to this grid by its title, its black-square pattern and its numbering.\n- Special squares: the key prints a solid star in 10 letter squares (r1c12, r2c6, r4c1, r6c8, r7c1, r9c15, r11c9, r12c1, r12c15, r15c4). Each star stands for the word STAR (e.g. STARDOM, STARLING, FOURSTAR, ALLSTAR). I wrote these squares as S, so answers through them show S where the key has the star. The puzzle grid itself prints no stars. The stars and letters in the copy on leaf0043 were added by hand in red ink by a solver, and I ignored them.\n- No circled or shaded squares. Every grid word has a printed clue.\n- Header: \"TOURNAMENT REPORT\" banner and \"CLUED IN\" article heading. Byline \"BY FERNI KINNAW\", complete (checked up to the page edge). Grid footer: \"STAMFORD\", \"TIME LIMIT: 15 MINUTES\", \"ANSWER, PAGE 62\".\n- Clues are clear print; nothing unreadable.\n\nSELF-CHECK: script work/build.py numbered the grid: 39 across slots and 39 down slots, which match 39 across and 39 down clue numbers exactly; every answer was taken from its slot, so all lengths match; all rows are 15 wide.\n",
+ "usage": {
+  "input": 24,
+  "output": 7642,
+  "cache_read": 227020,
+  "cache_write": 32836
+ },
+ "dollars": 0.3625,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

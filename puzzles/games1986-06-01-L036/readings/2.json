@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:80dba45537f1e9c28d4f59346820d14a940fb5b8d6c55b99863c5530f1c31e00",
+  "leaf0077": "sha256:7c25ade4eaf7374d622c794b5954a33ebb99f959a92060bbedae5fd240fd5bfd"
+ },
+ "tokens": 466868,
+ "seconds": 172.8,
+ "made": "2026-12-11T21:16:49Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c9e1a3c1f801df225823bd0a8ab50c4c07573d40b8a7ecbebf54ba9bfe6258c0",
+ "doubts": "sha256:202376694284e31e980a5d5f2b32a01d6ac387120a9a6002fd6186807daf64fb",
+ "notes": "# Notes\n\n- GRID: 21x21 (counted on the puzzle grid on leaf0036; 21 columns, 21 rows, numbers 1-112).\n- Solution used: leaf0077, box \"31 SOMETHING GOING ROUND\" (outlined in leaf0077_where.jpg). Its title matches the puzzle title, and its black-square pattern matches the puzzle grid; all slot numbers derived from it match the printed clue numbers.\n- No circled or shaded letter squares. No alternative clue set. Every grid word has a printed clue.\n- Header: \"SOMETHING GOING ROUND ★★★\" / \"BY MIKE SHENK\" (all caps in print; title and byline written in title case). No feature name printed.\n- A1 \"1861–65\" printed with an en dash; written as a plain hyphen.\n- D10 printed \"Phillip's\" with the apostrophe set oddly between p and s; transcribed as printed (see doubts).\n- Italics in clues (e.g. West Side Story, That Touch of Mink, Henry V, A in D82, Cinéma) not marked.\n- Nothing unreadable.\n\nSELF-CHECK: script (work/build.py) over out.xd grid: 65 across slots = 65 across clues, 69 down slots = 69 down clues, numbering matches printed numbers exactly, answers taken from slots so all lengths match; all rows 21 wide.\n",
+ "usage": {
+  "input": 38,
+  "output": 9141,
+  "cache_read": 416278,
+  "cache_write": 41411
+ },
+ "dollars": 0.4733,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

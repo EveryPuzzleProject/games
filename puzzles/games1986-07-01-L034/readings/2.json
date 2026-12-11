@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:0ef7e2ebb61f7edeec905121cdc3bdb6291c985a474a4cdc750a65c9595220af",
+  "leaf0077": "sha256:eb217bd5cc7139da4b999011a20474ce7d12841ea9168a26601a3489f4cc8b11"
+ },
+ "tokens": 212507,
+ "seconds": 117.0,
+ "made": "2026-12-11T21:17:24Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:23402e135850bc88e459f5790e4a3b25854602a686bb64c104f038978e3886a9",
+ "doubts": "sha256:ec17009ac014413e177b2667acc3d35df0bbf476a0d6c9c6285315f81a736650",
+ "notes": "# Notes\n\n- GRID: 15x15 (counted on leaf0034; standard symmetric pattern, 41 across and 39 down slots).\n- Solution: \"29 CROSS-COUNTRY\" on leaf0077 (Answers, page 64), the grid outlined in red. The puzzle says \"ANSWER, PAGE 64\", and the key's black-square pattern matches the puzzle grid exactly. The letters are clear, with no smudges.\n- No circled or shaded squares.\n- Many clues read only \"SEE MAP\" (A10, 20, 22, 42, 48, 51, 59; D4, 5, 9, 12, 25, 27, 38, 39). They point to a small US map printed beside the grid (outside it), with numbers next to cities. I transcribed them as printed. The answer page also lists the cities with their states, but that is part of the answers, not the clues.\n- Italics in the print (Vissi d'arte, Cocoon) are not marked.\n- The title and byline are in all-caps display type, and I kept them in caps.\n- Nothing was unreadable; there are no ? squares and no [unreadable] clues.\nSELF-CHECK: script work/build.py derived the numbering from the grid: 41 across + 39 down slots; clue numbers match the grid numbering exactly; every answer was taken from its slot, so all lengths match. OK.\n",
+ "usage": {
+  "input": 22,
+  "output": 6165,
+  "cache_read": 183026,
+  "cache_write": 23294
+ },
+ "dollars": 0.2765,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

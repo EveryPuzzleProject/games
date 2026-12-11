@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:0ef7e2ebb61f7edeec905121cdc3bdb6291c985a474a4cdc750a65c9595220af",
+  "leaf0077": "sha256:eb217bd5cc7139da4b999011a20474ce7d12841ea9168a26601a3489f4cc8b11"
+ },
+ "tokens": 195801,
+ "seconds": 113.6,
+ "made": "2026-12-11T21:17:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:23402e135850bc88e459f5790e4a3b25854602a686bb64c104f038978e3886a9",
+ "doubts": "sha256:bd99daeaaf118fc856cdfad883a1fcda00408379f44c7982161efbeee8642745",
+ "notes": "# Notes\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0034; the answer key has the same black-square pattern).\n- Solution used: \"29 CROSS-COUNTRY\" on leaf0077 (page 64), outlined in red. The puzzle page says \"ANSWER, PAGE 64\", and the key's title, its 15x15 pattern and its numbering of the map cities all match this grid.\n- No circled or shaded squares.\n- 15 clues are printed only as \"SEE MAP\" (A10, A20, A22, A42, A48, A51, A59, D4, D5, D9, D12, D25, D27, D38, D39). They point to a small US map printed beside the grid, with numbered dots. The map is not part of the grid. I transcribed these clues as printed. The answer page lists the city for each number, and those cities match the grid answers.\n- Title, byline and author are printed in all capitals, and I kept the capitals. The difficulty is ★★.\n- Clue 19A has \"Vissi d'arte\" in italics, and 7D has \"Cocoon\" in italics. Italics are not marked.\n- The page also has \"FIVE EASY PIECES\", which is a different puzzle and is not transcribed.\n- Nothing was unreadable. The key letters were clear.\n\nSELF-CHECK: script work/build.py: 41 across slots / 41 across clues, 39 down slots / 39 down clues, numbering matches the printed numbers, answer lengths taken from slots (all match).\n",
+ "usage": {
+  "input": 18,
+  "output": 6475,
+  "cache_read": 163132,
+  "cache_write": 26176
+ },
+ "dollars": 0.2931,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}
