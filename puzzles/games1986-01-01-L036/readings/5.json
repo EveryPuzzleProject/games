@@ -1,0 +1,26 @@
+{
+ "reading": 5,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:f58cd8bd5c7d9f345859e37a3fbff559ac1e4f5b837f0a4ad6fae95b6f20d2a8",
+  "leaf0073": "sha256:69b22511500be219f69098429c36ac93b8bd7bcc98d69fbcaea13d05c1824187"
+ },
+ "tokens": 275360,
+ "seconds": 149.7,
+ "made": "2026-12-11T21:43:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2dd5ae7842540180ccd5699b05a2c39a85af971c2ebbbbe0502eb0129b54dc53",
+ "doubts": "sha256:cb4e0785d381ce7d4e2cdbfe4b3d743a516dd219a44d0919845f926bfad10393",
+ "notes": "# Parking Spaces (Lois Sidway), GAMES January 1986, p. 29\n\n- GRID: 15x15 (counted on the puzzle grid on leaf0036 and on the key).\n- Solution used: key \"29 Parking Spaces\" at the top left of leaf0073 (Answer Drawer, page 60). The puzzle page says \"Answer Drawer, page 60\", and the key's title and page number match. The key's block pattern matches the grid.\n- The puzzle grid on leaf0036 has been filled in by hand in pen (letters and \"CAR\" written in). I ignored that and used only the printed key.\n- Special squares: six squares (r1c7, r3c12, r6c8, r10c2, r12c2, r13c12) show a small car pictogram in the key. It is a rebus for CAR, e.g. S(CAR)ES, MISS LILLIAN (CAR)TER, REIN(CAR)NATION, (CAR)PENTER ANTS, S(CAR)F, CALLED ON THE (CAR)PET. The format cannot hold a symbol or several letters, so I wrote the first letter, C. The answers containing them therefore show C where CAR is meant (e.g. A5 ~ SCES, D29 ~ CDOOR).\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- Clue print is clear. D25 has a speck after \"Chemical\"; I took it for dirt, not punctuation.\nSELF-CHECK: script over out.xd: all rows 15 wide; 37 across slots / 37 across clues, 41 down slots / 41 down clues; numbering computed from grid equals printed numbers; answers taken from slots so lengths match.\n",
+ "supersedes": 3,
+ "usage": {
+  "input": 28,
+  "output": 7805,
+  "cache_read": 236134,
+  "cache_write": 31393
+ },
+ "dollars": 0.3604,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

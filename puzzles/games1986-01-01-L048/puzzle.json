@@ -116,6 +116,20 @@
    ],
    "set": "Hard Clues",
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1986-images",
+   "scan": "Games-Magazine-January-1986-images",
+   "leaf": 74,
+   "role": "solution",
+   "area": [
+    424,
+    4866,
+    1708,
+    6150
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:ecfca36a884b): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 1 candidate(s) in the window"
   }
  ],
  "located_by": {
@@ -130,10 +144,15 @@
    "page": "s0-L074",
    "where": "page"
   },
-  "doubts": []
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-01-01/pairing.json"
+  }
  },
  "batches": [],
- "state": "waiting",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-11T20:04:34Z",
@@ -236,117 +255,230 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-11T21:39:07Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "says": "located again (1986-01 re-mapped and re-counted), but the drive did not pair the issue again, so it was read with no answer key (blitz#165 review); set back to located so pair gives it its key and it is read again",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-11T21:39:57Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1986-images leaf 74"
+  },
+  {
+   "at": "2026-12-11T21:47:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 6 by claude-opus-5-5 (reader), in place of reading 4",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:47:55Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 5 by claude-opus-5-5 (reader), in place of reading 3"
+  },
+  {
+   "at": "2026-12-11T21:48:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1026 values agreed, 1 differ (readings 5 and 6)"
+  },
+  {
+   "at": "2026-12-11T21:49:00Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 373, loose 23, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:49:00Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "10 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-11T21:49:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T21:49:02Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T21:49:21Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T21:49:21Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "10 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-11T21:49:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T21:49:39Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1986-01-01d (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1986; edition made, manifest held (not-published: the edition of the batch games-1986 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-11T21:50:38Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1986 (seed 2372074339, redrawn): 26 clue line(s), 5 header(s)"
+  },
+  {
+   "at": "2026-12-11T21:50:42Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "name alex recorded as the auditor's (the owner, via the PM session's task (2026-12-10): auditor oops6498, alias alex)"
   }
  ],
  "voting": [
-  3,
-  4
+  5,
+  6
  ],
  "decision": {
   "version": "decide/6",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "header:Title: the readings differ (not adjudicated)",
-   "header:Feature: the readings differ (not adjudicated)"
-  ],
+  "waits": [],
   "solved_not_read": [
+   "header:Feature",
    "header:Title"
   ],
-  "settled_by_model": [],
+  "settled_by_model": [
+   "clue:D21"
+  ],
   "called_by_person": [],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
   "marked_wrong": [],
-  "unsettled": [
-   "header:Title",
-   "header:Feature"
-  ],
+  "unsettled": [],
   "doubts": [
    {
+    "value": "header:Title",
+    "reading": 5,
+    "where": "Title",
+    "wrote": "Open Corners",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The World's Most Ornery Crossword",
+    "why": "big heading is a recurring feature name; 'Open Corners' is the subtitle and the answer key's name"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 5,
+    "where": "Feature",
+    "wrote": "The World's Most Ornery Crossword",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(as Title)",
+    "why": "unsure which printed heading is title vs feature"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 5,
+    "where": "Difficulty",
+    "wrote": "Hard: ★★★; Easy: ★",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "stars are printed separately after 'Hard Clues' and 'Easy Clues' headings; combined format is my own"
+   },
+   {
     "value": "clue:D44",
-    "reading": 3,
+    "reading": 5,
     "where": "D44",
     "wrote": "Mare filler",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Mare fi!ler",
-    "why": "broken l in print looks like '!'"
+    "why": "print defect: first l looks like '!'"
+   },
+   {
+    "value": "clue:D70^Easy",
+    "reading": 5,
+    "where": "D70^Easy",
+    "wrote": "\"___ You\" (Bryan Adams hit): 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "closing quote mark printed oddly (looks like ':' ')"
    },
    {
     "value": "header:Title",
-    "reading": 3,
-    "where": "Title",
-    "wrote": "The World's Most Ornery Crossword",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Open Corners",
-    "why": "'Open Corners' printed under the title as a subtitle; left out"
-   },
-   {
-    "value": "header:Difficulty",
-    "reading": 3,
-    "where": "Difficulty",
-    "wrote": "Hard: ★★★; Easy: ★",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "★★★",
-    "why": "stars printed separately on each clue set's heading"
-   },
-   {
-    "value": "header:Title",
-    "reading": 4,
+    "reading": 6,
     "where": "Title",
     "wrote": "Open Corners",
     "confidence": "likely",
     "how": "context",
     "alternative": "The World's Most Ornery Crossword",
-    "why": "big heading may be the title and \"Open Corners\" a subtitle; judged which is series vs puzzle title"
+    "why": "headline is the series name; \"Open Corners\" is the subhead and the answer-key label"
    },
    {
     "value": "header:Feature",
-    "reading": 4,
+    "reading": 6,
     "where": "Feature",
     "wrote": "The World's Most Ornery Crossword",
     "confidence": "likely",
     "how": "context",
-    "alternative": "(none; as Title)",
-    "why": "same judgement as Title"
+    "alternative": "(none; use as Title)",
+    "why": "whether the big headline counts as a recurring feature or as the title"
    },
    {
     "value": "header:Difficulty",
-    "reading": 4,
+    "reading": 6,
     "where": "Difficulty",
     "wrote": "Hard: ★★★; Easy: ★",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "Hard: ★★★",
-    "why": "stars printed separately on each clue set heading; combined format is mine"
+    "alternative": "★★★",
+    "why": "two clue sets with their own star marks; how to combine them in one header"
    },
    {
-    "value": "clue:D62",
-    "reading": 4,
-    "where": "D62",
-    "wrote": "XXIX x XIX",
+    "value": "clue:D44",
+    "reading": 6,
+    "where": "D44",
+    "wrote": "Mare filler",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "XXIX × XIX",
-    "why": "printed multiplication sign looks like a lower-case x"
-   }
-  ],
-  "waits_on": [
-   {
-    "value": "header:Title",
-    "why": "the readings differ (not adjudicated)"
+    "alternative": "Mare fi!ler",
+    "why": "the first l of \"filler\" is broken type and looks like \"!\""
    },
    {
-    "value": "header:Feature",
-    "why": "the readings differ (not adjudicated)"
+    "value": "clue:D70^Easy",
+    "reading": 6,
+    "where": "D70^Easy",
+    "wrote": "\"___ You\" (Bryan Adams hit): 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "closing quote after \"You\" is malformed in print"
    }
   ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -524,17 +656,66 @@
    "r25c9": 174,
    "r25c16": 175
   },
-  "transcription": "sha256:d3cb23329ab6f50b7d1d65d9e8c407867d9ec8b22219551ef484a05eb7d80be6",
+  "transcription": "sha256:05f0775d51d80f7e232fff70465eefebc9c8289c17d8a86b91bc9800606f4573",
   "inputs": {
-   "readings/3.xd": "sha256:a9c5733dc621a13d39f9c9b2746d2ac6844087f9d3afd214e687baa5344605de",
-   "readings/3.doubts.tsv": "sha256:ff6151b3487bf2eb1ab93ae001ae0bb4ad271ef2d736755b9081d05f2cecfa8e",
-   "readings/4.xd": "sha256:a66747766a20a1435b101b6d5c58a4c8a6baccdbbf34479bd50d53f880166f00",
-   "readings/4.doubts.tsv": "sha256:3ea7ee81d2408e5af425bf3c2e2f2641e95febb69eca5480d388d1420c670102",
-   "compare.json": "sha256:985107cd4b27874e81d9be2ee4a4e42838277ddd47cebfb3843903a07c36f19c",
-   "trace.json": "sha256:6c049103b1d0c9cee843999e74b436ba6744df77ad36835ea95379c5b01c635a",
-   "checks.json": "sha256:35cb419d0e52d3393863bc86a7e768b39cbed217b1e0a5a76105d6cbe5d39aaa",
-   "calls.jsonl": null,
+   "readings/5.xd": "sha256:1ab84a6a5aaa6272e16f357a4aa3e278e7fff67ec5a8f61389f79b6bf0785bfc",
+   "readings/5.doubts.tsv": "sha256:ba1ad6f461182eca10aec55193db9e5e07288c7334a1f6f0b96703e7d1969858",
+   "readings/6.xd": "sha256:6dc7d114a0c0290a603e900229c6b1c4225504231bf0313e9228dbc8f16a193d",
+   "readings/6.doubts.tsv": "sha256:c88e77fda8ea2fc761ebf3e482d5dd0b1295adc2f4dbd4c82391176d0c052db0",
+   "compare.json": "sha256:85f07c0d29100c4bf4d7ee8e1ea67239fb2734adceda5db724b336be3f52f415",
+   "trace.json": "sha256:fedcd42f99d2feb4a78560c1c5e1a929da4db0a675d90af3676ce96df87516cd",
+   "checks.json": "sha256:3d6d5ec0dc37065337806fdd4c2639ff41d674f339a41f32a887995a7b665465",
+   "calls.jsonl": "sha256:e012f6208bcd8fbfe8201e20934471c36cea8c5e129c277eb0376df8703f450f",
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-11T21:49:35Z",
+  "xdid": "games1986-01-01d",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1986",
+  "xd": "xd/games1986-01-01d.xd",
+  "xd_sha256": "sha256:bd9791a15dc0b7d0e73c36496a44c35acd3348b2345a03e31b0873539d2d6079",
+  "xd_fp": "d656bab89bb1",
+  "transcription": "sha256:05f0775d51d80f7e232fff70465eefebc9c8289c17d8a86b91bc9800606f4573",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1986-01-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-January-1986-images/page/n48/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-January-1986-images leaf 48)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-January-1986-images/page/n74/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-January-1986-images leaf 74)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1986-01-01d.xd",
+   "sha256": "bd9791a15dc0b7d0e73c36496a44c35acd3348b2345a03e31b0873539d2d6079",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1986 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g335c9b0",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
  }
 }

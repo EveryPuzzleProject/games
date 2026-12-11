@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-11T21:32:55Z",
+ "made": "2026-12-11T21:50:57Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -15082,13 +15082,13 @@
     "located": 0,
     "read": 0,
     "settled": 0,
-    "shipped": 25,
-    "waiting": 17,
+    "shipped": 26,
+    "waiting": 16,
     "held": 11,
     "out": 0
    },
    "shipped_by_grade": {
-    "clean": 23,
+    "clean": 24,
     "unsolved": 2
    },
    "held_by_reason": {
@@ -15103,13 +15103,13 @@
    },
    "cost": {
     "model": {
-     "tokens": 56120339,
-     "seconds": 21366.6,
-     "readings": 106,
-     "adjudicator_tokens": 457656,
-     "dollars": 55.26,
-     "measured": 119,
-     "hours": 5.94,
+     "tokens": 59342911,
+     "seconds": 22581.9,
+     "readings": 110,
+     "adjudicator_tokens": 489384,
+     "dollars": 58.04,
+     "measured": 124,
+     "hours": 6.27,
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
     },
     "harvest_map": {
@@ -15121,7 +15121,7 @@
     },
     "operating": {
      "tokens": 1142555,
-     "hours": 1.29,
+     "hours": 1.46,
      "owner_messages": 0,
      "rows": [
       {
@@ -15156,6 +15156,17 @@
        "dollars": "1.09",
        "by": "blitz drive (headless claude -p run)",
        "note": "the map record now in issues/1986-01-01/map.json is the re-map ($1.06); the first one ($1.0926, measured) is counted here so the run's cost keeps it"
+      },
+      {
+       "at": "2026-12-11",
+       "kind": "operating",
+       "what": "games 1986-01-01: blitz drive, stages read, settle, adjudicate, ship, results",
+       "tokens": "0",
+       "hours": "0.17",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it ran 4 read, 1 adjudicate as headless claude -p runs ($2.78, counted in their records, not here); wall clock 10.1 min; 0 exception(s); summary games-1986-20261211T165012.json"
       }
      ],
      "dollars": 1.09,
@@ -15188,25 +15199,36 @@
        "dollars": "0.11",
        "by": "blitz drive (headless claude -p runs)",
        "note": "2 map agents on empty issues ($0.11, measured by claude -p); the drive now stops on an issue with no scans (blitz#164); summary runs/drive/games-1986-20261211T145841.json"
+      },
+      {
+       "at": "2026-12-11",
+       "kind": "development",
+       "what": "games 1986-01-01 L048 and L036: readings 3 and 4 of each, made with no answer key (the drive re-counted 1986-01 but did not pair it again; blitz#165 review), superseded by readings 5 and 6",
+       "tokens": "0",
+       "hours": "0",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (headless claude -p runs)",
+       "note": "$2.27 and 2,394,834 tokens (L048 $1.72, L036 $0.55, measured): left at 0 here because those readings stay on disk and the model line already counts them, so the per-shipped figure includes them; named here so the spend on the bug is visible"
       }
      ],
      "from": "batches/games-1986.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
-    "tokens": 74750967,
-    "hours": 7.76,
+    "tokens": 77973539,
+    "hours": 8.26,
     "owner_messages": 0,
-    "dollars": 70.51,
+    "dollars": 73.29,
     "measured": {
-     "tasks": 131,
-     "measured": 131,
+     "tasks": 136,
+     "measured": 136,
      "unmeasured_attempts": 0,
      "floor": false,
-     "says": "dollars measured for all 131 model tasks (claude -p's own report)"
+     "says": "dollars measured for all 136 model tasks (claude -p's own report)"
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 2990039.0,
-     "hours": 0.31,
+     "tokens": 2998982.0,
+     "hours": 0.32,
      "owner_messages": 0.0,
      "dollars": 2.82
     }
@@ -15220,23 +15242,23 @@
       "page": 6
      },
      "headers": {
-      "tight": 177,
-      "loose": 43,
+      "tight": 178,
+      "loose": 42,
       "page": 0
      }
     },
-    "tight": 7226,
+    "tight": 7227,
     "of": 7400,
-    "share": 0.9765,
+    "share": 0.9766,
     "squares": {
      "grid": {
       "tight": 48,
       "loose": 3
      },
      "solution": {
-      "tight": 28,
-      "none": 4,
-      "loose": 19
+      "tight": 29,
+      "loose": 20,
+      "none": 2
      }
     },
     "difficulty": {
@@ -15252,7 +15274,7 @@
      "pid": "games1986-01-01-L036",
      "title": "Parking Spaces",
      "value": "",
-     "why": "held: shape: reading 3: title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed; reading 4: title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as .",
+     "why": "held: shape: reading 5: six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C; reading 6: rebus: 6 squares print a car picture (CAR in the puzzle grid, car icon in key); file holds one letter per square",
      "link": "/review/puzzle/?p=games1986-01-01-L036",
      "thumb": {
       "scan": "Games-Magazine-January-1986-images",
@@ -15266,44 +15288,6 @@
       "from": "grid page, the grid finder (answer-layout stage, record sha256:ddd2a444eccf): its quad's bounding box, grid s0-L036-g1 15x15"
      },
      "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
-    },
-    {
-     "pid": "games1986-01-01-L048",
-     "title": "The World's Most Ornery Crossword",
-     "value": "header:Title",
-     "why": "the readings differ (not adjudicated)",
-     "thumb": {
-      "scan": "Games-Magazine-January-1986-images",
-      "leaf": 48,
-      "area": [
-       565,
-       215,
-       4207,
-       3887
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:823500b6f095): its quad's bounding box, grid s0-L048-g1 25x25"
-     },
-     "link": "/review/puzzle/?p=games1986-01-01-L048&v=header:Title",
-     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
-    },
-    {
-     "pid": "games1986-01-01-L048",
-     "title": "The World's Most Ornery Crossword",
-     "value": "header:Feature",
-     "why": "the readings differ (not adjudicated)",
-     "thumb": {
-      "scan": "Games-Magazine-January-1986-images",
-      "leaf": 48,
-      "area": [
-       565,
-       215,
-       4207,
-       3887
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:823500b6f095): its quad's bounding box, grid s0-L048-g1 25x25"
-     },
-     "link": "/review/puzzle/?p=games1986-01-01-L048&v=header:Feature",
-     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
     },
     {
      "pid": "games1986-02-01-L028",
@@ -16100,20 +16084,20 @@
       "shape"
      ],
      "held_why": [
-      "shape: reading 3: title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed; reading 4: title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as ."
+      "shape: reading 5: six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C; reading 6: rebus: 6 squares print a car picture (CAR in the puzzle grid, car icon in key); file holds one letter per square"
      ],
      "out": null,
      "waits_on": [],
      "waits": [],
      "unconfirmed": [],
      "model": {
-      "readings": 4,
-      "tokens": 909866,
-      "seconds": 600.6,
+      "readings": 6,
+      "tokens": 1447194,
+      "seconds": 926.7,
       "adjudicator_tokens": 0,
-      "dollars": 1.2164,
-      "tasks": 4,
-      "measured": 4,
+      "dollars": 1.9301,
+      "tasks": 6,
+      "measured": 6,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -16175,37 +16159,25 @@
     {
      "pid": "games1986-01-01-L048",
      "issue": "1986-01-01",
-     "title": "The World's Most Ornery Crossword",
-     "state": "waiting",
-     "grade": null,
-     "xdid": "",
+     "title": "Open Corners",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1986-01-01d",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "the readings differ (not adjudicated)"
-      },
-      {
-       "value": "header:Feature",
-       "why": "the readings differ (not adjudicated)"
-      }
-     ],
-     "waits": [
-      "header:Title: the readings differ (not adjudicated)",
-      "header:Feature: the readings differ (not adjudicated)"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
-      "readings": 4,
-      "tokens": 4475219,
-      "seconds": 1169.8,
-      "adjudicator_tokens": 0,
-      "dollars": 3.7478,
-      "tasks": 4,
-      "measured": 4,
+      "readings": 6,
+      "tokens": 7160463,
+      "seconds": 2059.0,
+      "adjudicator_tokens": 31728,
+      "dollars": 5.8159,
+      "tasks": 7,
+      "measured": 7,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -18713,49 +18685,81 @@
      }
     }
    ],
-   "line": "60 puzzles: 25 shipped (23 clean, 2 unsolved), 17 waiting, 11 held, $2.82 and 2,990,039 tokens per shipped puzzle",
+   "line": "60 puzzles: 26 shipped (24 clean, 2 unsolved), 16 waiting, 11 held, $2.82 and 2,998,982 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "audit": {
     "task": {
      "auditor": "oops6498",
-     "puzzles": 25,
-     "marks": 253,
+     "puzzles": 26,
+     "marks": 258,
      "marked": 0,
-     "left": 253,
+     "left": 258,
      "names": [
       "alex"
      ],
-     "says": "The audit is oops6498's (also marking as alex): open each of the 25 puzzles below; each opens in check mode; mark every drawn value Right or Wrong (on Wrong, say what kind of error). 253 of 253 marks left, as of the marks taken into the puzzles (each puzzle's page counts the marks made since, recorded and not yet taken in)."
+     "says": "The audit is oops6498's (also marking as alex): open each of the 26 puzzles below; each opens in check mode; mark every drawn value Right or Wrong (on Wrong, say what kind of error). 258 of 258 marks left, as of the marks taken into the puzzles (each puzzle's page counts the marks made since, recorded and not yet taken in)."
     },
     "taken_in": {},
     "drawn_values": {
      "games1986-01-01-L032": [
-      "clue:A45",
-      "clue:D55",
+      "clue:A16",
+      "clue:D5",
+      "clue:D11",
+      "clue:D48",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-01-01-L038": [
-      "clue:A39",
-      "clue:A84",
-      "clue:A85",
-      "clue:A104",
-      "clue:D7",
+      "clue:A58",
+      "clue:A59",
+      "clue:A60",
+      "clue:A97",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
+     "games1986-01-01-L048": [
+      "clue:A25^Easy",
+      "clue:A38",
+      "clue:A55^Easy",
+      "clue:A58^Easy",
+      "clue:A61^Easy",
+      "clue:A78",
+      "clue:A149",
+      "clue:A151^Easy",
+      "clue:A171",
+      "clue:A172^Easy",
+      "clue:A174",
+      "clue:A175",
+      "clue:D16",
+      "clue:D23",
+      "clue:D38^Easy",
+      "clue:D40",
+      "clue:D66^Easy",
+      "clue:D80",
+      "clue:D80^Easy",
+      "clue:D92",
+      "clue:D117",
+      "clue:D120^Easy",
+      "clue:D124^Easy",
+      "clue:D128^Easy",
+      "clue:D154^Easy",
+      "clue:D161",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
      "games1986-02-01-L034": [
-      "clue:A14",
-      "clue:A24",
-      "clue:A29",
-      "clue:A51",
-      "clue:A56",
-      "clue:A64",
+      "clue:A1",
+      "clue:A48",
+      "clue:D13",
+      "clue:D15",
       "clue:D37",
       "header:Title",
       "header:Difficulty",
@@ -18763,130 +18767,118 @@
       "header:Byline"
      ],
      "games1986-03-01-L036": [
-      "clue:A9",
-      "clue:A21",
-      "clue:A90",
-      "clue:A103",
-      "clue:D8",
-      "clue:D72",
-      "clue:D73",
+      "clue:A38",
+      "clue:A42",
+      "clue:A54",
+      "clue:A82",
+      "clue:A86",
+      "clue:A99",
+      "clue:A114",
+      "clue:D1",
+      "clue:D9",
+      "clue:D10",
+      "clue:D29",
+      "clue:D100",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-04-01-L032": [
-      "clue:A39",
-      "clue:A43",
-      "clue:A45",
-      "clue:A60",
-      "clue:A66",
-      "clue:D7",
-      "clue:D26",
-      "clue:D57",
+      "clue:A1",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-04-01-L038": [
-      "clue:A75",
-      "clue:A88",
-      "clue:A97",
-      "clue:D9",
+      "clue:A31",
+      "clue:A71",
+      "clue:A76",
+      "clue:D3",
+      "clue:D10",
+      "clue:D41",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-05-01-L034": [
-      "clue:A36",
-      "clue:A46",
-      "clue:D36",
-      "clue:D45",
+      "clue:D35",
+      "clue:D40",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-05-01-L050": [
-      "clue:A1",
-      "clue:A26",
-      "clue:A74",
-      "clue:A123",
-      "clue:A128",
-      "clue:A129",
-      "clue:D5",
-      "clue:D7",
-      "clue:D10",
-      "clue:D40",
-      "clue:D46",
-      "clue:D49",
+      "clue:A71",
+      "clue:A104",
+      "clue:A106",
+      "clue:D15",
+      "clue:D117",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-06-01-L030": [
-      "clue:D13",
-      "clue:D37",
-      "clue:D46",
+      "clue:A22",
+      "clue:A47",
+      "clue:D1",
+      "clue:D56",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-07-01-L030": [
-      "clue:A10",
-      "clue:A24",
-      "clue:A44",
-      "clue:A63",
-      "clue:D3",
-      "clue:D7",
-      "clue:D53",
-      "clue:D57",
+      "clue:A34",
+      "clue:A51",
+      "clue:D12",
+      "clue:D23",
+      "clue:D56",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-07-01-L034": [
-      "clue:A60",
-      "clue:D23",
-      "clue:D41",
-      "clue:D42",
+      "clue:A17",
+      "clue:A51",
+      "clue:A55",
+      "clue:A59",
+      "clue:A64",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-08-01-L028": [
-      "clue:A15",
-      "clue:D1",
+      "clue:A46",
+      "clue:D51",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-08-01-L047": [
-      "clue:A47",
-      "clue:A61",
-      "clue:A74",
-      "clue:D53",
+      "clue:A48",
+      "clue:A76",
+      "clue:D7",
+      "clue:D71",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-08-01-L048": [
-      "clue:A62",
-      "clue:A77",
-      "clue:A83",
-      "clue:A86",
-      "clue:A99",
+      "clue:A27",
+      "clue:A30",
+      "clue:A34",
+      "clue:A39",
       "clue:D14",
-      "clue:D42",
-      "clue:D60",
+      "clue:D64",
       "header:Title",
       "header:Feature",
       "header:Difficulty",
@@ -18894,93 +18886,85 @@
       "header:Byline"
      ],
      "games1986-09-01-L026": [
-      "clue:A20",
-      "clue:A45",
-      "clue:D29",
-      "clue:D50",
+      "clue:A14",
+      "clue:A59",
+      "clue:D39",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-09-01-L030": [
-      "clue:A33",
-      "clue:D5",
+      "clue:A19",
+      "clue:A37",
+      "clue:A58",
+      "clue:D42",
+      "clue:D43",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-09-01-L032": [
-      "clue:A97",
-      "clue:A98",
-      "clue:D12",
-      "clue:D73",
+      "clue:A125",
+      "clue:D1",
+      "clue:D69",
       "clue:D81",
-      "clue:D123",
+      "clue:D106",
+      "clue:D112",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-10-01-L026": [
-      "clue:A9",
-      "clue:A56",
-      "clue:D12",
       "clue:D14",
-      "clue:D26",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-10-01-L030": [
-      "clue:A22",
-      "clue:A32",
       "clue:A35",
-      "clue:A51",
-      "clue:A65",
-      "clue:D15",
-      "clue:D39",
-      "clue:D52",
-      "clue:D56",
+      "clue:D3",
+      "clue:D6",
+      "clue:D44",
+      "clue:D59",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-10-01-L032": [
-      "clue:A34",
-      "clue:A51",
-      "clue:A66",
-      "clue:A71",
-      "clue:A100",
+      "clue:A19",
+      "clue:A23",
+      "clue:A48",
+      "clue:A63",
+      "clue:A84",
       "clue:A116",
-      "clue:D14",
-      "clue:D81",
-      "clue:D103",
+      "clue:D42",
+      "clue:D102",
+      "clue:D115",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-10-01-L046": [
-      "clue:A25^Easy",
-      "clue:A86",
-      "clue:A95^Easy",
-      "clue:A106^Easy",
-      "clue:A108",
-      "clue:A110^Easy",
-      "clue:A159",
-      "clue:D6^Easy",
-      "clue:D15",
+      "clue:A35",
+      "clue:A125^Easy",
+      "clue:A155",
+      "clue:D1",
+      "clue:D4^Easy",
       "clue:D18",
-      "clue:D48^Easy",
-      "clue:D67^Easy",
-      "clue:D69",
-      "clue:D92",
-      "clue:D93",
-      "clue:D133",
+      "clue:D48",
+      "clue:D53^Easy",
+      "clue:D57^Easy",
+      "clue:D58",
+      "clue:D81^Easy",
+      "clue:D94",
+      "clue:D101^Easy",
+      "clue:D143",
       "header:Title",
       "header:Feature",
       "header:Difficulty",
@@ -18988,9 +18972,7 @@
       "header:Byline"
      ],
      "games1986-12-01-L024": [
-      "clue:A9",
-      "clue:A11",
-      "clue:D1",
+      "clue:A24",
       "header:Title",
       "header:Difficulty",
       "header:Author",
@@ -18998,23 +18980,23 @@
      ],
      "games1986-12-01-L030": [
       "clue:A1",
-      "clue:A16",
+      "clue:A12",
       "clue:A25",
-      "clue:A27",
-      "clue:A29",
-      "clue:A40",
-      "clue:D9",
-      "clue:D12",
-      "clue:D33",
+      "clue:D24",
+      "clue:D26",
+      "clue:D42",
+      "clue:D44",
       "header:Title",
       "header:Difficulty",
       "header:Author",
       "header:Byline"
      ],
      "games1986-12-01-L041": [
-      "clue:A42",
-      "clue:A56",
-      "clue:D11",
+      "clue:A25",
+      "clue:A26",
+      "clue:D1",
+      "clue:D9",
+      "clue:D46",
       "header:Title",
       "header:Feature",
       "header:Difficulty",
@@ -19022,12 +19004,9 @@
       "header:Byline"
      ],
      "games1986-12-01-L046": [
-      "clue:A17",
-      "clue:A19",
-      "clue:A37",
-      "clue:A41",
-      "clue:D7",
-      "clue:D22",
+      "clue:A30",
+      "clue:D25",
+      "clue:D45",
       "header:Title",
       "header:Difficulty",
       "header:Author",
@@ -19042,21 +19021,27 @@
      "accounts": []
     },
     "sample": "batches/games-1986.audit.json",
-    "seed": 1595466483,
+    "seed": 2372074339,
     "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
-    "made": "2026-12-11T21:32:06Z",
+    "made": "2026-12-11T21:50:38Z",
     "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
     "auditor": "oops6498",
-    "replaces": null,
+    "replaces": {
+     "seed": 1595466483,
+     "made": "2026-12-11T21:32:06Z",
+     "format": "audit-sample/2",
+     "sha256": "sha256:06cecac05c8a5ab8a2d4f66218f9e8411a4e6796528baca22ea95e2c9c60ab6c",
+     "why": "drawn before games1986-01-01-L048 shipped (re-read with its key after the blitz#165 review); nothing was marked yet"
+    },
     "population": {
-     "puzzles": 25,
-     "lines": 2541,
-     "headers": 103,
-     "puzzles_with_grid": 25
+     "puzzles": 26,
+     "lines": 2937,
+     "headers": 108,
+     "puzzles_with_grid": 26
     },
     "drawn": {
-     "headers": 103,
-     "items": 253,
+     "headers": 108,
+     "items": 258,
      "lines": 150,
      "grids": 0,
      "adjudicated_lines": 9
@@ -19144,7 +19129,7 @@
     "puzzles": [
      {
       "pid": "games1986-01-01-L032",
-      "lines": 2,
+      "lines": 4,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19154,7 +19139,7 @@
      },
      {
       "pid": "games1986-01-01-L038",
-      "lines": 5,
+      "lines": 4,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19163,8 +19148,18 @@
       "link": "/review/puzzle/?p=games1986-01-01-L038&check=1"
      },
      {
+      "pid": "games1986-01-01-L048",
+      "lines": 26,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1986-01-01-L048&check=1"
+     },
+     {
       "pid": "games1986-02-01-L034",
-      "lines": 7,
+      "lines": 5,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19174,7 +19169,7 @@
      },
      {
       "pid": "games1986-03-01-L036",
-      "lines": 7,
+      "lines": 12,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19184,7 +19179,7 @@
      },
      {
       "pid": "games1986-04-01-L032",
-      "lines": 8,
+      "lines": 1,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19194,7 +19189,7 @@
      },
      {
       "pid": "games1986-04-01-L038",
-      "lines": 4,
+      "lines": 6,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19204,7 +19199,7 @@
      },
      {
       "pid": "games1986-05-01-L034",
-      "lines": 4,
+      "lines": 2,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19214,7 +19209,7 @@
      },
      {
       "pid": "games1986-05-01-L050",
-      "lines": 12,
+      "lines": 5,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19224,7 +19219,7 @@
      },
      {
       "pid": "games1986-06-01-L030",
-      "lines": 3,
+      "lines": 4,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19234,7 +19229,7 @@
      },
      {
       "pid": "games1986-07-01-L030",
-      "lines": 8,
+      "lines": 5,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19244,7 +19239,7 @@
      },
      {
       "pid": "games1986-07-01-L034",
-      "lines": 4,
+      "lines": 5,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19274,7 +19269,7 @@
      },
      {
       "pid": "games1986-08-01-L048",
-      "lines": 8,
+      "lines": 6,
       "headers": 5,
       "marked": 0,
       "wrong": 0,
@@ -19284,7 +19279,7 @@
      },
      {
       "pid": "games1986-09-01-L026",
-      "lines": 4,
+      "lines": 3,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19294,7 +19289,7 @@
      },
      {
       "pid": "games1986-09-01-L030",
-      "lines": 2,
+      "lines": 5,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19314,7 +19309,7 @@
      },
      {
       "pid": "games1986-10-01-L026",
-      "lines": 5,
+      "lines": 1,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19324,7 +19319,7 @@
      },
      {
       "pid": "games1986-10-01-L030",
-      "lines": 9,
+      "lines": 5,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19344,7 +19339,7 @@
      },
      {
       "pid": "games1986-10-01-L046",
-      "lines": 16,
+      "lines": 14,
       "headers": 5,
       "marked": 0,
       "wrong": 0,
@@ -19354,7 +19349,7 @@
      },
      {
       "pid": "games1986-12-01-L024",
-      "lines": 3,
+      "lines": 1,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19364,7 +19359,7 @@
      },
      {
       "pid": "games1986-12-01-L030",
-      "lines": 9,
+      "lines": 7,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19374,7 +19369,7 @@
      },
      {
       "pid": "games1986-12-01-L041",
-      "lines": 3,
+      "lines": 5,
       "headers": 5,
       "marked": 0,
       "wrong": 0,
@@ -19384,7 +19379,7 @@
      },
      {
       "pid": "games1986-12-01-L046",
-      "lines": 6,
+      "lines": 3,
       "headers": 4,
       "marked": 0,
       "wrong": 0,
@@ -19407,21 +19402,21 @@
      "value": "not marked yet",
      "threshold": "the bound's low end above 1 in 70",
      "met": null,
-     "on": "253 items drawn, 0 marked"
+     "on": "258 items drawn, 0 marked"
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
      "value": "41 of 51 = 80%",
      "threshold": "4 in 5 (80%)",
      "met": false,
-     "on": "25 shipped + 16 waiting on at most 3 calls, of 60 counted less 9 held for shape; waiting on more than 3: games1986-11-01-L058"
+     "on": "26 shipped + 15 waiting on at most 3 calls, of 60 counted less 9 held for shape; waiting on more than 3: games1986-11-01-L058"
     },
     {
      "rule": "tight boxes under 90% of the clues",
      "value": "97.7%",
      "threshold": "90%",
      "met": false,
-     "on": "7226 tight of 7400 clue lines and headers, as the traces recorded them"
+     "on": "7227 tight of 7400 clue lines and headers, as the traces recorded them"
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
@@ -19432,7 +19427,7 @@
     },
     {
      "rule": "more than one owner message per five shipped puzzles",
-     "value": "0 for 25 shipped: 0.00 per five",
+     "value": "0 for 26 shipped: 0.00 per five",
      "threshold": "1 per five",
      "met": false,
      "on": "the operating rows' owner_messages"
@@ -19487,7 +19482,7 @@
    "editions": {
     "published": null,
     "rows": {
-     "held": 25
+     "held": 26
     },
     "shipped_in": [
      "games-1986"
@@ -19559,11 +19554,11 @@
    "batch": "games-1986",
    "began": "2026-12-11",
    "puzzles": 60,
-   "shipped": 25,
-   "waiting": 17,
+   "shipped": 26,
+   "waiting": 16,
    "held": 11,
-   "tokens": 74750967,
-   "dollars": 70.51,
+   "tokens": 77973539,
+   "dollars": 73.29,
    "dollars_per_shipped": 2.82,
    "dollars_floor": false,
    "owner_messages": 0,
@@ -19577,13 +19572,13 @@
    "located": 74,
    "read": 0,
    "settled": 0,
-   "shipped": 110,
-   "waiting": 55,
+   "shipped": 111,
+   "waiting": 54,
    "held": 50,
    "out": 572
   },
   "shipped_by_grade": {
-   "clean": 106,
+   "clean": 107,
    "unsolved": 4
   },
   "held_by_reason": {
@@ -19598,23 +19593,23 @@
    "puzzles": 28,
    "says": "1 wrong of 726 values audited"
   },
-  "line": "889 puzzles: 110 shipped (106 clean, 4 unsolved), 55 waiting, 50 held, $1.68 and 1,582,441 tokens per shipped puzzle",
+  "line": "889 puzzles: 111 shipped (107 clean, 4 unsolved), 54 waiting, 50 held, $1.69 and 1,597,216 tokens per shipped puzzle",
   "cost": {
-   "tokens": 174068456,
-   "hours": 24.8,
-   "dollars": 184.82,
+   "tokens": 177291028,
+   "hours": 25.13,
+   "dollars": 187.6,
    "per_shipped": {
-    "tokens": 1582441.0,
+    "tokens": 1597216.0,
     "hours": 0.23,
     "owner_messages": 0.0,
-    "dollars": 1.68
+    "dollars": 1.69
    },
    "measured": {
-    "tasks": 514,
-    "measured": 131,
+    "tasks": 519,
+    "measured": 136,
     "unmeasured_attempts": 0,
     "floor": true,
-    "says": "dollars measured for 131 of 514 model tasks; for the other 383, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
+    "says": "dollars measured for 136 of 519 model tasks; for the other 383, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
    }
   }
  }

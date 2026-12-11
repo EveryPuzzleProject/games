@@ -2,18 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-11T21:28:39Z",
+ "made": "2026-12-11T21:48:21Z",
  "inputs": {
-  "readings/3.xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
-  "readings/4.xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
-  "compare.json": "sha256:9f8a34ace262eee983ade3a269b924970fab84d1c0def30753bb88c3d5dc91d4",
+  "readings/5.xd": "sha256:2dd5ae7842540180ccd5699b05a2c39a85af971c2ebbbbe0502eb0129b54dc53",
+  "readings/6.xd": "sha256:0f37ae26d54d2da2e414a6ad136c2712b9c74f85e71baf0f00d9df205eee364a",
+  "compare.json": "sha256:518c13d6a394f76f43e0ed56cadda41f509cbffbb7151b93365d66f88d290eb0",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:a89f118a6466e9ea242ec4da76fcd9d40140ea3c1f1ef7769a28eb3b7a3ca3fa"
+  "puzzle.json#pages": "sha256:9333fccbc9d3ef6f69957bab6ce846fc185ca9aa8fe51799b838c0e7f4241adc"
  },
- "of": "the merge of readings 3 and 4 with the calls",
- "passed": 6,
+ "of": "the merge of readings 5 and 6 with the calls (1 differences unsettled: reading 5's value stands in)",
+ "passed": 8,
  "failed": 0,
- "skipped": 3,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -27,8 +27,8 @@
   },
   {
    "code": "squares-known",
-   "ok": null,
-   "says": "skipped: no printed solution (every letter square is '.')"
+   "ok": true,
+   "says": "every letter square read"
   },
   {
    "code": "labels-match",
@@ -52,8 +52,8 @@
   },
   {
    "code": "answers-fit",
-   "ok": null,
-   "says": "skipped: no printed solution"
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   },
   {
    "code": "sets-named",
@@ -62,7 +62,7 @@
   }
  ],
  "readings_fail": {
-  "3": [],
-  "4": []
+  "5": [],
+  "6": []
  }
 }

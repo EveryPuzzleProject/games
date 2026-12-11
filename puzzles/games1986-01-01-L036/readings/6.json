@@ -1,0 +1,26 @@
+{
+ "reading": 6,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:f58cd8bd5c7d9f345859e37a3fbff559ac1e4f5b837f0a4ad6fae95b6f20d2a8",
+  "leaf0073": "sha256:69b22511500be219f69098429c36ac93b8bd7bcc98d69fbcaea13d05c1824187"
+ },
+ "tokens": 261968,
+ "seconds": 176.4,
+ "made": "2026-12-11T21:43:29Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0f37ae26d54d2da2e414a6ad136c2712b9c74f85e71baf0f00d9df205eee364a",
+ "doubts": "sha256:39403c8ad20671d9cbd456e0e9a6f94c7dc5eccc09f4c028cc78894b2402ecd3",
+ "notes": "# Parking Spaces (Games, January 1986, p. 29)\n\nGRID: 15x15 (across by down), counted on the puzzle grid on leaf0036 and on the key.\n\n- Key used: \"29 Parking Spaces\" on leaf0073 (Answer Drawer, p. 60), outlined in red. The puzzle page says \"Answer Drawer, page 60\" and is page 29. The key's black-square pattern matches the puzzle grid square for square.\n- The grid on leaf0036 has handwritten pencil/ink fill-ins from a reader. I ignored them and took every letter from the printed key.\n- Rebus: 6 squares hold a car symbol in the printed key (r1c7, r3c12, r6c8, r10c2, r12c2, r13c12). It stands for the letters CAR, and the reader wrote \"CAR\" in those squares. Each one is written as `C` (its first letter) and flagged with a `shape` doubt.\n  The affected answers are A5 S(CAR)ES, A17 MISSLILLIAN(CAR)TER, A28 REIN(CAR)NATION, A47 (CAR)PENTERANTS, A56 S(CAR)F, A63 CALLEDONTHE(CAR)PET, D6 (CAR)OL, D10 OS(CAR), D29 (CAR)DOOR, D33 BOX(CAR), D57 (CAR)AFE, D62 E(CAR)TE. In out.xd they are written with C only (e.g. SCES).\n- No circled or shaded squares. Every slot has a printed clue. All clue text was clearly legible.\n- Clue 13 Down has \"Coming Home\" in italics, and 65 Down \"Uno + due\" is italic. Italics are not marked.\n\nSELF-CHECK: script over the out.xd grid: grid 15x15 with all rows length 15; across slots 37 = 37 across clues, down slots 41 = 41 down clues; the computed numbering matches the printed clue numbers exactly; answers are taken from the slots, so every length matches.\n",
+ "supersedes": 4,
+ "usage": {
+  "input": 24,
+  "output": 7413,
+  "cache_read": 222433,
+  "cache_write": 32098
+ },
+ "dollars": 0.3533,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

@@ -1,26 +1,28 @@
 {
  "format": "compare/1",
  "tool": "blitz 0.1.0",
- "made": "2026-12-11T21:28:39Z",
+ "made": "2026-12-11T21:48:21Z",
  "readings": [
-  3,
-  4
+  5,
+  6
  ],
  "inputs": {
   "readings/1.xd": "sha256:ca8e4cbd55b69e4f0793a55ec88530efa764394434bec28a028b74c75d92935b",
   "readings/2.xd": "sha256:210ae47a89acce3a8f8b550b3c97db4fc114ca0aa20a227f453b6ae83b4e6734",
   "readings/3.xd": "sha256:a9c5733dc621a13d39f9c9b2746d2ac6844087f9d3afd214e687baa5344605de",
-  "readings/4.xd": "sha256:a66747766a20a1435b101b6d5c58a4c8a6baccdbbf34479bd50d53f880166f00"
+  "readings/4.xd": "sha256:a66747766a20a1435b101b6d5c58a4c8a6baccdbbf34479bd50d53f880166f00",
+  "readings/5.xd": "sha256:1ab84a6a5aaa6272e16f357a4aa3e278e7fff67ec5a8f61389f79b6bf0785bfc",
+  "readings/6.xd": "sha256:6dc7d114a0c0290a603e900229c6b1c4225504231bf0313e9228dbc8f16a193d"
  },
  "counts": {
   "values": 1027,
-  "agreed": 1025,
-  "differ": 2,
-  "agreement": 0.9981,
+  "agreed": 1026,
+  "differ": 1,
+  "agreement": 0.999,
   "by_kind": {
    "header": {
     "values": 5,
-    "agreed": 3
+    "agreed": 5
    },
    "grid": {
     "values": 1,
@@ -32,52 +34,54 @@
    },
    "clue": {
     "values": 396,
-    "agreed": 396
+    "agreed": 395
    }
   }
  },
  "differ": [
   {
-   "id": "header:Title",
-   "kind": "header",
+   "id": "clue:D21",
+   "kind": "clue",
    "values": {
-    "3": "The World's Most Ornery Crossword",
-    "4": "Open Corners"
+    "5": "Euphemism use",
+    "6": "Euphemism user"
    },
-   "settled": null,
-   "route": {
-    "to": "person",
-    "why": "the text's box is loose"
-   }
-  },
-  {
-   "id": "header:Feature",
-   "kind": "header",
-   "values": {
-    "3": null,
-    "4": "The World's Most Ornery Crossword"
+   "settled": {
+    "by": "adjudicator",
+    "value": "Euphemism user",
+    "reading": "6"
    },
-   "settled": null,
    "route": {
-    "to": "person",
-    "why": "a header one reader did not write: which line is which header is a person's call"
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:f87b7c3484afb31b27a8cc575ec98a728e399b5a50d79ddf4e9adc3b8d98e040"
    }
   }
  ],
  "extra": {
   "1": {
    "model": "claude-opus-5-5",
-   "agrees with 3": 0.2885,
-   "agrees with 4": 0.2872,
+   "agrees with 5": 0.8053,
+   "agrees with 6": 0.8062,
    "on the pair's agreed values": {
-    "values": 928,
-    "differs": 633,
+    "values": 929,
+    "differs": 102,
     "differs_by_kind": {
-     "header": 3,
-     "cell": 533,
+     "header": 5,
      "clue": 97
     },
     "first": [
+     {
+      "id": "header:Title",
+      "extra": "The World's Most Ornery Crossword",
+      "pair": "Open Corners"
+     },
+     {
+      "id": "header:Feature",
+      "extra": null,
+      "pair": "The World's Most Ornery Crossword"
+     },
      {
       "id": "header:Difficulty",
       "extra": "Easy: ★",
@@ -94,211 +98,210 @@
       "pair": "by Stanley Newman"
      },
      {
-      "id": "cell:r1c1",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A1",
+      "extra": "Cars' fifth wheels: 2 wds.",
+      "pair": "Pots, of sorts"
      },
      {
-      "id": "cell:r1c2",
-      "extra": "P",
-      "pair": "."
+      "id": "clue:A11",
+      "extra": "Peter, in Pisa (ROPE IT anag.)",
+      "pair": "Philosopher d'Abano"
      },
      {
-      "id": "cell:r1c3",
-      "extra": "A",
-      "pair": "."
+      "id": "clue:A17",
+      "extra": "___ heart on (hope for): 2 wds.",
+      "pair": "___ cap for (try to catch)"
      },
      {
-      "id": "cell:r1c4",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A24",
+      "extra": "Lacking respect",
+      "pair": "Poking fun at"
      },
      {
-      "id": "cell:r1c5",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A25",
+      "extra": "Mr. Carnegie",
+      "pair": "Charles's kid brother"
      },
      {
-      "id": "cell:r1c6",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A26",
+      "extra": "Double-cross",
+      "pair": "Cheat on"
      },
      {
-      "id": "cell:r1c7",
-      "extra": "I",
-      "pair": "."
+      "id": "clue:A27",
+      "extra": "Puppet on a string",
+      "pair": "Howdy Doody, essentially"
      },
      {
-      "id": "cell:r1c8",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A28",
+      "extra": "Indian: 2 wds.",
+      "pair": "Huron or Erie"
      },
      {
-      "id": "cell:r1c9",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A30",
+      "extra": "Diminutive suffix (in PAULINE)",
+      "pair": "Beirut hijacking heroine stewardess ___ Derickson"
      },
      {
-      "id": "cell:r1c10",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A31",
+      "extra": "Gold purity units: Abbr.",
+      "pair": "Bishops' neighbors: Abbr."
      },
      {
-      "id": "cell:r1c12",
-      "extra": "P",
-      "pair": "."
+      "id": "clue:A32",
+      "extra": "Turn red, as apples",
+      "pair": "Approach readiness"
      },
      {
-      "id": "cell:r1c13",
-      "extra": "I",
-      "pair": "."
+      "id": "clue:A34",
+      "extra": "Yankee Yogi",
+      "pair": "All-time World Series hit leader"
      },
      {
-      "id": "cell:r1c14",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A35",
+      "extra": "Part of an act",
+      "pair": "Public display"
      },
      {
-      "id": "cell:r1c15",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A36",
+      "extra": "French books (SILVER anag.)",
+      "pair": "Bibliothèque stock"
      },
      {
-      "id": "cell:r1c16",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A38",
+      "extra": "Love Story author Erich",
+      "pair": "Oliver Barrett's creator"
      },
      {
-      "id": "cell:r1c17",
-      "extra": "O",
-      "pair": "."
+      "id": "clue:A39",
+      "extra": "College treasurers",
+      "pair": "Tuition collectors"
      },
      {
-      "id": "cell:r1c19",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A41",
+      "extra": "Nose: Prefix",
+      "pair": "Recent TV series Emerald Point ___"
      },
      {
-      "id": "cell:r1c20",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A42",
+      "extra": "French diarist Nin",
+      "pair": "Diarist Nin"
      },
      {
-      "id": "cell:r1c21",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A43",
+      "extra": "Sheer, as a cliff",
+      "pair": "Overpriced"
      },
      {
-      "id": "cell:r1c22",
-      "extra": "O",
-      "pair": "."
+      "id": "clue:A44",
+      "extra": "Linkletter and Fleming",
+      "pair": "Leisure's newspaper partner"
      },
      {
-      "id": "cell:r1c23",
-      "extra": "N",
-      "pair": "."
+      "id": "clue:A45",
+      "extra": "Treated with strong soap",
+      "pair": "Cleaned with strong alkali"
      },
      {
-      "id": "cell:r1c24",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A47",
+      "extra": "And so on: Abbr.",
+      "pair": "\"You get the idea,\" for short"
      },
      {
-      "id": "cell:r1c25",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A48",
+      "extra": "Apple archer William",
+      "pair": "Take effect"
      },
      {
-      "id": "cell:r2c1",
-      "extra": "I",
-      "pair": "."
+      "id": "clue:A49",
+      "extra": "Cry of surprise",
+      "pair": "Cry of amused discovery"
      },
      {
-      "id": "cell:r2c2",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A50",
+      "extra": "Half the ladies in the deck: 2 wds.",
+      "pair": "Places for black jacks"
      },
      {
-      "id": "cell:r2c3",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A53",
+      "extra": "Lassie's breed",
+      "pair": "Relative of the Bedlington terrier"
      },
      {
-      "id": "cell:r2c4",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A55",
+      "extra": "Vital",
+      "pair": "Item on a \"must\" list"
      },
      {
-      "id": "cell:r2c5",
-      "extra": "V",
-      "pair": "."
+      "id": "clue:A58",
+      "extra": "Person, place, or thing, grammatically",
+      "pair": "Grammarian's subject"
      },
      {
-      "id": "cell:r2c6",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A59",
+      "extra": "Take to court",
+      "pair": "Cash's \"Boy\""
      },
      {
-      "id": "cell:r2c7",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A60",
+      "extra": "\"Pin the ___ the donkey\": 2 wds.",
+      "pair": "Put a ___ (have followed)"
      },
      {
-      "id": "cell:r2c8",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A61",
+      "extra": "Canonized",
+      "pair": "Pious"
      },
      {
-      "id": "cell:r2c9",
-      "extra": "N",
-      "pair": "."
+      "id": "clue:A63",
+      "extra": "High school course",
+      "pair": "S.A.T. section"
      },
      {
-      "id": "cell:r2c10",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A65",
+      "extra": "Painter Salvador",
+      "pair": "Persistence of Memory painter"
      },
      {
-      "id": "cell:r2c12",
-      "extra": "A",
-      "pair": "."
+      "id": "clue:A67",
+      "extra": "Metallic element",
+      "pair": "Galvanization requirement"
      },
      {
-      "id": "cell:r2c13",
-      "extra": "N",
-      "pair": "."
-     },
-     {
-      "id": "cell:r2c14",
-      "extra": "D",
-      "pair": "."
-     },
-     {
-      "id": "cell:r2c15",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A68",
+      "extra": "Washes thoroughly",
+      "pair": "Bench warmers"
      }
     ]
    },
    "on the pair's differences": {
-    "took 1": 2,
-    "took 2": 0,
+    "took 1": 0,
+    "took 2": 1,
     "neither": 0
    }
   },
   "2": {
    "model": "claude-opus-5-5",
-   "agrees with 3": 0.2885,
-   "agrees with 4": 0.2872,
+   "agrees with 5": 0.8053,
+   "agrees with 6": 0.8062,
    "on the pair's agreed values": {
-    "values": 928,
-    "differs": 633,
+    "values": 929,
+    "differs": 102,
     "differs_by_kind": {
-     "header": 3,
-     "cell": 533,
+     "header": 5,
      "clue": 97
     },
     "first": [
+     {
+      "id": "header:Title",
+      "extra": "The World's Most Ornery Crossword",
+      "pair": "Open Corners"
+     },
+     {
+      "id": "header:Feature",
+      "extra": null,
+      "pair": "The World's Most Ornery Crossword"
+     },
      {
       "id": "header:Difficulty",
       "extra": null,
@@ -315,197 +318,643 @@
       "pair": "by Stanley Newman"
      },
      {
-      "id": "cell:r1c1",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A1",
+      "extra": "Cars' fifth wheels: 2 wds.",
+      "pair": "Pots, of sorts"
      },
      {
-      "id": "cell:r1c2",
-      "extra": "P",
-      "pair": "."
+      "id": "clue:A11",
+      "extra": "Peter, in Pisa (ROPE IT anag.)",
+      "pair": "Philosopher d'Abano"
      },
      {
-      "id": "cell:r1c3",
-      "extra": "A",
-      "pair": "."
+      "id": "clue:A17",
+      "extra": "___ heart on (hope for): 2 wds.",
+      "pair": "___ cap for (try to catch)"
      },
      {
-      "id": "cell:r1c4",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A24",
+      "extra": "Lacking respect",
+      "pair": "Poking fun at"
      },
      {
-      "id": "cell:r1c5",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A25",
+      "extra": "Mr. Carnegie",
+      "pair": "Charles's kid brother"
      },
      {
-      "id": "cell:r1c6",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A26",
+      "extra": "Double-cross",
+      "pair": "Cheat on"
      },
      {
-      "id": "cell:r1c7",
-      "extra": "I",
-      "pair": "."
+      "id": "clue:A27",
+      "extra": "Puppet on a string",
+      "pair": "Howdy Doody, essentially"
      },
      {
-      "id": "cell:r1c8",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A28",
+      "extra": "Indian: 2 wds.",
+      "pair": "Huron or Erie"
      },
      {
-      "id": "cell:r1c9",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A30",
+      "extra": "Diminutive suffix (in PAULINE)",
+      "pair": "Beirut hijacking heroine stewardess ___ Derickson"
      },
      {
-      "id": "cell:r1c10",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A31",
+      "extra": "Gold purity units: Abbr.",
+      "pair": "Bishops' neighbors: Abbr."
      },
      {
-      "id": "cell:r1c12",
-      "extra": "P",
-      "pair": "."
+      "id": "clue:A32",
+      "extra": "Turn red, as apples",
+      "pair": "Approach readiness"
      },
      {
-      "id": "cell:r1c13",
-      "extra": "I",
-      "pair": "."
+      "id": "clue:A34",
+      "extra": "Yankee Yogi",
+      "pair": "All-time World Series hit leader"
      },
      {
-      "id": "cell:r1c14",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A35",
+      "extra": "Part of an act",
+      "pair": "Public display"
      },
      {
-      "id": "cell:r1c15",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A36",
+      "extra": "French books (SILVER anag.)",
+      "pair": "Bibliothèque stock"
      },
      {
-      "id": "cell:r1c16",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A38",
+      "extra": "Love Story author Erich",
+      "pair": "Oliver Barrett's creator"
      },
      {
-      "id": "cell:r1c17",
-      "extra": "O",
-      "pair": "."
+      "id": "clue:A39",
+      "extra": "College treasurers",
+      "pair": "Tuition collectors"
      },
      {
-      "id": "cell:r1c19",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A41",
+      "extra": "Nose: Prefix",
+      "pair": "Recent TV series Emerald Point ___"
      },
      {
-      "id": "cell:r1c20",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A42",
+      "extra": "French diarist Nin",
+      "pair": "Diarist Nin"
      },
      {
-      "id": "cell:r1c21",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A43",
+      "extra": "Sheer, as a cliff",
+      "pair": "Overpriced"
      },
      {
-      "id": "cell:r1c22",
-      "extra": "O",
-      "pair": "."
+      "id": "clue:A44",
+      "extra": "Linkletter and Fleming",
+      "pair": "Leisure's newspaper partner"
      },
      {
-      "id": "cell:r1c23",
-      "extra": "N",
-      "pair": "."
+      "id": "clue:A45",
+      "extra": "Treated with strong soap",
+      "pair": "Cleaned with strong alkali"
      },
      {
-      "id": "cell:r1c24",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A47",
+      "extra": "And so on: Abbr.",
+      "pair": "\"You get the idea,\" for short"
      },
      {
-      "id": "cell:r1c25",
-      "extra": "S",
-      "pair": "."
+      "id": "clue:A48",
+      "extra": "Apple archer William",
+      "pair": "Take effect"
      },
      {
-      "id": "cell:r2c1",
-      "extra": "I",
-      "pair": "."
+      "id": "clue:A49",
+      "extra": "Cry of surprise",
+      "pair": "Cry of amused discovery"
      },
      {
-      "id": "cell:r2c2",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A50",
+      "extra": "Half the ladies in the deck: 2 wds.",
+      "pair": "Places for black jacks"
      },
      {
-      "id": "cell:r2c3",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A53",
+      "extra": "Lassie's breed",
+      "pair": "Relative of the Bedlington terrier"
      },
      {
-      "id": "cell:r2c4",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A55",
+      "extra": "Vital",
+      "pair": "Item on a \"must\" list"
      },
      {
-      "id": "cell:r2c5",
-      "extra": "V",
-      "pair": "."
+      "id": "clue:A58",
+      "extra": "Person, place, or thing, grammatically",
+      "pair": "Grammarian's subject"
      },
      {
-      "id": "cell:r2c6",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A59",
+      "extra": "Take to court",
+      "pair": "Cash's \"Boy\""
      },
      {
-      "id": "cell:r2c7",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A60",
+      "extra": "\"Pin the ___ the donkey\": 2 wds.",
+      "pair": "Put a ___ (have followed)"
      },
      {
-      "id": "cell:r2c8",
-      "extra": "E",
-      "pair": "."
+      "id": "clue:A61",
+      "extra": "Canonized",
+      "pair": "Pious"
      },
      {
-      "id": "cell:r2c9",
-      "extra": "N",
-      "pair": "."
+      "id": "clue:A63",
+      "extra": "High school course",
+      "pair": "S.A.T. section"
      },
      {
-      "id": "cell:r2c10",
-      "extra": "T",
-      "pair": "."
+      "id": "clue:A65",
+      "extra": "Painter Salvador",
+      "pair": "Persistence of Memory painter"
      },
      {
-      "id": "cell:r2c12",
-      "extra": "A",
-      "pair": "."
+      "id": "clue:A67",
+      "extra": "Metallic element",
+      "pair": "Galvanization requirement"
      },
      {
-      "id": "cell:r2c13",
-      "extra": "N",
-      "pair": "."
-     },
-     {
-      "id": "cell:r2c14",
-      "extra": "D",
-      "pair": "."
-     },
-     {
-      "id": "cell:r2c15",
-      "extra": "R",
-      "pair": "."
+      "id": "clue:A68",
+      "extra": "Washes thoroughly",
+      "pair": "Bench warmers"
      }
     ]
    },
    "on the pair's differences": {
-    "took 1": 2,
-    "took 2": 0,
+    "took 1": 0,
+    "took 2": 1,
+    "neither": 0
+   }
+  },
+  "3": {
+   "model": "claude-opus-5-5",
+   "agrees with 5": 0.4781,
+   "agrees with 6": 0.4791,
+   "on the pair's agreed values": {
+    "values": 1026,
+    "differs": 535,
+    "differs_by_kind": {
+     "header": 2,
+     "cell": 533
+    },
+    "first": [
+     {
+      "id": "header:Title",
+      "extra": "The World's Most Ornery Crossword",
+      "pair": "Open Corners"
+     },
+     {
+      "id": "header:Feature",
+      "extra": null,
+      "pair": "The World's Most Ornery Crossword"
+     },
+     {
+      "id": "cell:r1c1",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c2",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r1c3",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c5",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c6",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c8",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c9",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c10",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c12",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r1c13",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c14",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c15",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c16",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c17",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r1c19",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c20",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c21",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c22",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r1c23",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r1c24",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c25",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r2c1",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r2c2",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c3",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c4",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c5",
+      "extra": ".",
+      "pair": "V"
+     },
+     {
+      "id": "cell:r2c6",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c7",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c9",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r2c10",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r2c12",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r2c13",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r2c14",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c15",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c16",
+      "extra": ".",
+      "pair": "E"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 1,
+    "neither": 0
+   }
+  },
+  "4": {
+   "model": "claude-opus-5-5",
+   "agrees with 5": 0.48,
+   "agrees with 6": 0.481,
+   "on the pair's agreed values": {
+    "values": 1026,
+    "differs": 533,
+    "differs_by_kind": {
+     "cell": 533
+    },
+    "first": [
+     {
+      "id": "cell:r1c1",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c2",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r1c3",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c5",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c6",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c8",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c9",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c10",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c12",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r1c13",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c14",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c15",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c16",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c17",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r1c19",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c20",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c21",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c22",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r1c23",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r1c24",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c25",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r2c1",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r2c2",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c3",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c4",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c5",
+      "extra": ".",
+      "pair": "V"
+     },
+     {
+      "id": "cell:r2c6",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c7",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c9",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r2c10",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r2c12",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r2c13",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r2c14",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c15",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c16",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c17",
+      "extra": ".",
+      "pair": "W"
+     },
+     {
+      "id": "cell:r2c19",
+      "extra": ".",
+      "pair": "T"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 1,
     "neither": 0
    }
   }
+ },
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 31728,
+  "seconds": 9.3,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 534,
+   "cache_read": 28572,
+   "cache_write": 2614
+  },
+  "dollars": 0.0295,
+  "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
  }
 }

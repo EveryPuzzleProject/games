@@ -50,6 +50,20 @@
     "b4"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1986-images",
+   "scan": "Games-Magazine-January-1986-images",
+   "leaf": 73,
+   "role": "solution",
+   "area": [
+    434,
+    581,
+    1711,
+    1878
+   ],
+   "area_from": "the grid finder (s0-L073-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
   }
  ],
  "located_by": {
@@ -64,7 +78,12 @@
    "page": "s0-L073",
    "where": "page"
   },
-  "doubts": []
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1986-01-01/pairing.json"
+  }
  },
  "batches": [],
  "state": "held",
@@ -164,21 +183,82 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 3: title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed; reading 4: title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as .",
    "state": "held"
+  },
+  {
+   "at": "2026-12-11T21:39:57Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1986-images leaf 73",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-11T21:43:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 5 by claude-opus-5-5 (reader), in place of reading 3",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T21:43:29Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 6 by claude-opus-5-5 (reader), in place of reading 4"
+  },
+  {
+   "at": "2026-12-11T21:48:06Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "307 values agreed, 1 differ (readings 5 and 6)"
+  },
+  {
+   "at": "2026-12-11T21:48:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T21:48:21Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T21:48:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 5: six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C; reading 6: rebus: 6 squares print a car picture (CAR in the puzzle grid, car icon in key); file holds one letter per square",
+   "state": "held"
   }
  ],
  "voting": [
-  3,
-  4
+  5,
+  6
  ],
  "decision": {
   "version": "decide/6",
   "decision": "hold",
   "grade": null,
   "held": [
-   "shape: reading 3: title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed; reading 4: title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as ."
+   "shape: reading 5: six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C; reading 6: rebus: 6 squares print a car picture (CAR in the puzzle grid, car icon in key); file holds one letter per square"
   ],
-  "waits": [],
-  "solved_not_read": [],
+  "waits": [
+   "clue:D34: the readings differ (not adjudicated)",
+   "shape: reading 5 guessed “C” (six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C)",
+   "cell:r1c7: reading 5 guessed “C” (car pictogram in key, no letter printed; puzzle grid square is blank)",
+   "cell:r3c12: reading 5 guessed “C” (car pictogram in key, no letter printed)",
+   "cell:r6c8: reading 5 guessed “C” (car pictogram in key, no letter printed)",
+   "cell:r10c2: reading 5 guessed “C” (car pictogram in key, no letter printed)",
+   "cell:r12c2: reading 5 guessed “C” (car pictogram in key, no letter printed)",
+   "cell:r13c12: reading 5 guessed “C” (car pictogram in key, no letter printed)"
+  ],
+  "solved_not_read": [
+   "cell:r10c2",
+   "cell:r12c2",
+   "cell:r13c12",
+   "cell:r1c7",
+   "cell:r3c12",
+   "cell:r6c8"
+  ],
   "settled_by_model": [],
   "called_by_person": [],
   "typed": [],
@@ -186,50 +266,185 @@
   "misprints_proposed": [],
   "misprints_waiting": [],
   "marked_wrong": [],
-  "unsettled": [],
+  "unsettled": [
+   "clue:D34"
+  ],
   "doubts": [
    {
     "value": "shape",
-    "reading": 3,
+    "reading": 5,
     "where": "shape",
-    "wrote": "(single-letter squares, all .)",
-    "confidence": "likely",
+    "wrote": "C",
+    "confidence": "guess",
     "how": "context",
-    "alternative": "some squares hold CAR (rebus)",
-    "why": "title and handwritten fill suggest multi-letter CAR squares (e.g. 6, 29, 47, 57); no printed solution, so not confirmed"
+    "alternative": "CAR",
+    "why": "six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C"
    },
    {
-    "value": "clue:D25",
-    "reading": 3,
-    "where": "D25",
-    "wrote": "Chemical compound",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Chemical, compound",
-    "why": "speck after \"Chemical\" looks like a stray mark, not a comma"
+    "value": "cell:r1c7",
+    "reading": 5,
+    "where": "cell r1c7",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "CAR or #",
+    "why": "car pictogram in key, no letter printed; puzzle grid square is blank"
+   },
+   {
+    "value": "cell:r3c12",
+    "reading": 5,
+    "where": "cell r3c12",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "CAR or #",
+    "why": "car pictogram in key, no letter printed"
+   },
+   {
+    "value": "cell:r6c8",
+    "reading": 5,
+    "where": "cell r6c8",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "CAR or #",
+    "why": "car pictogram in key, no letter printed"
+   },
+   {
+    "value": "cell:r10c2",
+    "reading": 5,
+    "where": "cell r10c2",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "CAR or #",
+    "why": "car pictogram in key, no letter printed"
+   },
+   {
+    "value": "cell:r12c2",
+    "reading": 5,
+    "where": "cell r12c2",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "CAR or #",
+    "why": "car pictogram in key, no letter printed"
+   },
+   {
+    "value": "cell:r13c12",
+    "reading": 5,
+    "where": "cell r13c12",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "CAR or #",
+    "why": "car pictogram in key, no letter printed"
    },
    {
     "value": "shape",
-    "reading": 4,
+    "reading": 6,
     "where": "shape",
-    "wrote": ".",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "CAR rebus squares",
-    "why": "title \"Parking Spaces\" and pencilled fill suggest some squares hold CAR (several letters); no printed solution, so all squares written as ."
-   },
-   {
-    "value": "clue:D34",
-    "reading": 4,
-    "where": "D34",
-    "wrote": "___-garou (werewolf)",
+    "wrote": "C",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "___- garou (werewolf)",
-    "why": "printed with a small space after the hyphen"
+    "alternative": "CAR",
+    "why": "rebus: 6 squares print a car picture (CAR in the puzzle grid, car icon in key); file holds one letter per square"
+   },
+   {
+    "value": "cell:r1c7",
+    "reading": 6,
+    "where": "cell r1c7",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "CAR",
+    "why": "key prints a car symbol, not a letter; C = first letter of CAR"
+   },
+   {
+    "value": "cell:r3c12",
+    "reading": 6,
+    "where": "cell r3c12",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "CAR",
+    "why": "key prints a car symbol, not a letter; C = first letter of CAR"
+   },
+   {
+    "value": "cell:r6c8",
+    "reading": 6,
+    "where": "cell r6c8",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "CAR",
+    "why": "key prints a car symbol, not a letter; C = first letter of CAR"
+   },
+   {
+    "value": "cell:r10c2",
+    "reading": 6,
+    "where": "cell r10c2",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "CAR",
+    "why": "key prints a car symbol, not a letter; C = first letter of CAR"
+   },
+   {
+    "value": "cell:r12c2",
+    "reading": 6,
+    "where": "cell r12c2",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "CAR",
+    "why": "key prints a car symbol, not a letter; C = first letter of CAR"
+   },
+   {
+    "value": "cell:r13c12",
+    "reading": 6,
+    "where": "cell r13c12",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "CAR",
+    "why": "key prints a car symbol, not a letter; C = first letter of CAR"
    }
   ],
-  "waits_on": [],
+  "waits_on": [
+   {
+    "value": "clue:D34",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "shape",
+    "why": "reading 5 guessed “C” (six squares hold a car pictogram standing for CAR (rebus); form cannot hold a symbol or several letters, wrote first letter C)"
+   },
+   {
+    "value": "cell:r1c7",
+    "why": "reading 5 guessed “C” (car pictogram in key, no letter printed; puzzle grid square is blank)"
+   },
+   {
+    "value": "cell:r3c12",
+    "why": "reading 5 guessed “C” (car pictogram in key, no letter printed)"
+   },
+   {
+    "value": "cell:r6c8",
+    "why": "reading 5 guessed “C” (car pictogram in key, no letter printed)"
+   },
+   {
+    "value": "cell:r10c2",
+    "why": "reading 5 guessed “C” (car pictogram in key, no letter printed)"
+   },
+   {
+    "value": "cell:r12c2",
+    "why": "reading 5 guessed “C” (car pictogram in key, no letter printed)"
+   },
+   {
+    "value": "cell:r13c12",
+    "why": "reading 5 guessed “C” (car pictogram in key, no letter printed)"
+   }
+  ],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -303,15 +518,15 @@
    "r15c7": 70,
    "r15c12": 71
   },
-  "transcription": "sha256:6a8ced590c48fbe3585a37a524350e9e72f0d19af54d8eb68d6d39cf2ed501c2",
+  "transcription": "sha256:f05c3f507156176555a830e48a68bc1178765c5345bd07a844c783f05f9266a5",
   "inputs": {
-   "readings/3.xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
-   "readings/3.doubts.tsv": "sha256:a41673ba2d6f959262740bccd90b6dd71fa3480372aad51dd9c1094810569a30",
-   "readings/4.xd": "sha256:bf8ecc011a6f329ff5a7d494c5ab61261c604c13e1c520ca9ed8369a9f6ca7bf",
-   "readings/4.doubts.tsv": "sha256:da88d4db9d8a0c91b74b6bf3adcb090435c7477146022fee54a99f8dcffd18e5",
-   "compare.json": "sha256:9f8a34ace262eee983ade3a269b924970fab84d1c0def30753bb88c3d5dc91d4",
-   "trace.json": "sha256:ded9ac0899208b005260a25e728ae134ecd7a07ef4f0f255ea05a14ee83cd370",
-   "checks.json": "sha256:3ea83f7c1ad417095e19d0b097ca119a4f496f97bb15a81465566eab2456accd",
+   "readings/5.xd": "sha256:2dd5ae7842540180ccd5699b05a2c39a85af971c2ebbbbe0502eb0129b54dc53",
+   "readings/5.doubts.tsv": "sha256:cb4e0785d381ce7d4e2cdbfe4b3d743a516dd219a44d0919845f926bfad10393",
+   "readings/6.xd": "sha256:0f37ae26d54d2da2e414a6ad136c2712b9c74f85e71baf0f00d9df205eee364a",
+   "readings/6.doubts.tsv": "sha256:39403c8ad20671d9cbd456e0e9a6f94c7dc5eccc09f4c028cc78894b2402ecd3",
+   "compare.json": "sha256:518c13d6a394f76f43e0ed56cadda41f509cbffbb7151b93365d66f88d290eb0",
+   "trace.json": "sha256:37559c7bf075b89648978b5c5ac99fc26de137fa035f8773d9200dd8f967797a",
+   "checks.json": "sha256:f1fe2044ef7641bd2a57e90776e58f091459c68c0610051ece4a61c390f1f39a",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
