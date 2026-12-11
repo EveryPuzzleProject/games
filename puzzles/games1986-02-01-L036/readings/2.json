@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:9210a644c9a13433f6915c00dabcc607c1b1efde402fb3f6d0b4cceb15d51642",
+  "leaf0075": "sha256:42ab6076aed714f646e520c432500fb5969541f5b6d17a80a0eb5a1734bbd503"
+ },
+ "tokens": 271511,
+ "seconds": 180.9,
+ "made": "2026-12-11T20:08:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e8b69c7966deddca59d00b8448d3ae451101ab41146d74285ba52bb040463d92",
+ "doubts": "sha256:f08f6b35631f0a1de2ff27559c2d4026fdd890b8638e2b9d526c182aa716e68c",
+ "notes": "# Notes\n\n- GRID: 17x17 (counted on leaf0036: 17 squares across, 17 down; rotationally symmetric).\n- Solution: the \"31 Hi-Ho Pentomino\" key on leaf0075 (Answer Drawer, page 62), the outlined one. Title matches, and its 17x17 black-square pattern matches the puzzle grid exactly. All letters clearly printed.\n- Special squares: 12 squares hold a gray filled disc (the instructions call them \"shaded squares\"). Written lower case with `Special: circle`: r3c7 L, r3c13 F, r5c6 C, r8c9 H, r8c15 A, r9c2 I, r10c10 S, r12c6 G, r13c3 T, r15c17 E, r16c13 O, r17c4 Y. These are the same 12 letters printed in the separate \"Pentominoes\" grid.\n- Second diagram: a \"Pentominoes\" grid (12 pentomino outlines, a few letters given) belongs to the puzzle and is not transcribed. Its quotation (from the key): \"So full of shapes is fancy that it alone is high fantastical.\" (Twelfth Night).\n- Every word in the grid has a printed clue. Clue text was clear. Double-apostrophe quote marks were written as \".\n- Feature header left out: the puzzle is not printed under any series name.\nSELF-CHECK: script over out.xd: across 47 slots / 47 clues, down 51 slots / 51 clues; clue numbers match the grid numbering; every answer is taken from its slot, so all lengths match; all rows are 17 wide.\n",
+ "usage": {
+  "input": 24,
+  "output": 9205,
+  "cache_read": 227784,
+  "cache_write": 34498
+ },
+ "dollars": 0.4022,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

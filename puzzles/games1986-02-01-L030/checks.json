@@ -1,0 +1,80 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T20:11:05Z",
+ "inputs": {
+  "readings/1.xd": "sha256:7e39640f33082dd6f334d9f490ea41dc2076624d8adfda7e59dbd25001212d99",
+  "readings/2.xd": "sha256:7e39640f33082dd6f334d9f490ea41dc2076624d8adfda7e59dbd25001212d99",
+  "compare.json": "sha256:5b8f142e8dc4daefb6227586af334198e1311c8d01d5f8cad1e9e06dce35f836",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:b015a5485cc1cf95e5d31a7f8cda53472771fc84a6426cde8553eb4f08cd114f"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "80 clues for 80 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “'50s TV sitcom: 3 wds.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “'50s TV sitcom: 3 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “'50s TV sitcom: 3 wds.”"
+   }
+  ]
+ }
+}

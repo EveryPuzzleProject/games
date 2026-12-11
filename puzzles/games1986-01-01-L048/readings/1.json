@@ -1,0 +1,26 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0048": "sha256:61068ee5526a7e9b2c2a3c5177c98afae256dff8500efc5d8477a91c79f472ef",
+  "leaf0047": "sha256:2db04a9e3f644b38a19549bc2a1ac5b4308f425d6380a30eb18e7d0fb190498f",
+  "leaf0074": "sha256:dc1dc83f25c5631d5cdb6955081f32359258131c73f8a5706bd4412b07a0c9ed"
+ },
+ "tokens": 1332936,
+ "seconds": 284.1,
+ "made": "2026-12-11T20:10:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ca8e4cbd55b69e4f0793a55ec88530efa764394434bec28a028b74c75d92935b",
+ "doubts": "sha256:19472e654822a96e2de883cd2f92cc644acdca8307d8442b84add95d444765be",
+ "notes": "# Notes\n\nGRID: 25x25 (across by down), counted on the puzzle grid (leaf0048) and on the answer key (leaf0074); 175 numbered squares, last number 175. Rotationally symmetric.\n\n- Solution used: the grid headed \"39 Open Corners\" in the Answer Drawer on leaf0074 (the one outlined). It is this puzzle's: same black-square pattern as the grid on page 39 (leaf0048), and its numbering gives exactly the printed clue numbers of both clue lists (97 across, 101 down).\n- The puzzle grid on leaf0048 has been filled in by hand (pen) by a reader; those handwritten letters were ignored. Grid letters come from the printed key only.\n- No circled or shaded letter squares.\n- Clues: \"Easy Clues ★\" on leaf0047 (page 38) give full Across and Down. \"Hard Clues (cont'd)\" on leaf0048 (page 39) give only the Down list; the Hard Across clues (and the start of the puzzle, title page, rating, any byline) are on page 37, which is not in the folder. So A lines are the Easy across clues; D lines are Hard down clues, each followed by its Easy clue as `^Easy`.\n- Title: page 38 prints \"The World's Most Ornery Crossword (Continued)\"; written without \"(Continued)\". The key calls it \"Open Corners\" (possible real title; listed as a doubt).\n- No author/byline seen. \"BRYAN WIGGINS\" printed vertically in page 38's margin is the illustration credit, not taken as author.\n- Small-caps anagram fodder (e.g. \"ROPE IT anag.\") written in capitals as printed. \". . .\" written as \"...\". Italics (Love Story, Amadeus, The Pawnbroker, Mare, Misérables, Got a Secret) not marked.\n- Easy D62 prints \"551  Roman-style\" with a wide space; written with a single space.\n- Nothing unreadable; no `?` squares.\n\nSELF-CHECK: script over out.xd's grid: 97 across slots / 97 across clues, 101 down slots / 101 down clues (+101 ^Easy), numbering matches all printed clue numbers (no mismatches), every answer is taken from its slot so lengths match; all 25 rows are 25 wide.\n",
+ "usage": {
+  "input": 64,
+  "output": 23398,
+  "cache_read": 1223411,
+  "cache_write": 86063
+ },
+ "dollars": 1.1432,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

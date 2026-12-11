@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0050": "sha256:ad30a5cee242b73bf7634a32fb525a8242705f77991f36756dcfbb143b6459b3",
+  "leaf0048": "sha256:7102d294293314e92b95dd684acc5b9a160a3dafc2600607a5f31584ed450b56",
+  "leaf0049": "sha256:918e4ebdea9b1e0b6e28345a2cf707ea651fa759f3035ba882c3056aa6e02b20",
+  "leaf0077": "sha256:21549dac9a0c04e2476e68d98b0c4deaa2dc2dfbf890ee10c6b092851c08e7a7"
+ },
+ "tokens": 1214485,
+ "seconds": 274.7,
+ "made": "2026-12-11T20:09:55Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9efef1678a16ecb107077f9418c654e0f13b4a081e80d0b7e96c9ce50f6c7a55",
+ "doubts": "sha256:f21caa508174856b36c0aeeee29f03050b521c13dec2aeb3df3384c9bf059155",
+ "notes": "# Notes\n\nGRID: 25x25 (counted on the puzzle grid on leaf0050: 25 squares across, 25 down; black-square pattern checked against the key).\n\n- Solution used: \"37 Words on Parade\" on leaf0077 (Answer Drawer, page 64), the key outlined in leaf0077_where.jpg. It is this puzzle's key: same title as the puzzle's subtitle, same 25x25 black-square pattern, and its numbering gives exactly the printed clue numbers 1-164.\n- Headers: \"The World's Most Ornery Crossword\" is the series name (Feature); \"Words on Parade\" is this puzzle's own title (also used in the answer key heading).\n- Two clue sets: Hard Clues ★★★ (leaf0048, continued under the grid on leaf0050) = main set; Easy Clues ★ (leaf0049, page 38) = `^Easy` lines.\n- No circled or shaded letter squares. No unclued words.\n- The scanned puzzle grid has a previous reader's handwritten pencil/pen entries in some squares; ignored. Grid letters come only from the printed key, which is crisp, so no cell doubts.\n- Easy clues print anagram fodder in small capitals (e.g. REED anag.); written as capitals.\n- Nothing unreadable.\n\nSELF-CHECK: script over out.xd: 25 rows x 25 cols; 176 slots (90 across, 86 down), 176 main clues + 176 Easy alternatives; every answer equals its slot letters (lengths match); clue numbers match grid numbering; no missing or extra clues.\n",
+ "usage": {
+  "input": 62,
+  "output": 17587,
+  "cache_read": 1116019,
+  "cache_write": 80817
+ },
+ "dollars": 0.9793,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

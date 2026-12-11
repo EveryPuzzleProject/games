@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0036": "sha256:9210a644c9a13433f6915c00dabcc607c1b1efde402fb3f6d0b4cceb15d51642",
+  "leaf0075": "sha256:42ab6076aed714f646e520c432500fb5969541f5b6d17a80a0eb5a1734bbd503"
+ },
+ "tokens": 355919,
+ "seconds": 185.6,
+ "made": "2026-12-11T20:08:27Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:24fdba0fefe2624e80a4bd033b469545a281e3ddd04f07c15cd6c8b43b2b9671",
+ "doubts": "sha256:331aa5499bde7e1f67b3c4191af435d597f8afb62f8ec3bb2de6a26a64de18ce",
+ "notes": "# Hi-Ho Pentomino (GAMES, February 1986, p. 31)\n\nGRID: 17x17 (counted on the puzzle grid; the answer key also has 17 rows of 17).\n\n- Solution used: \"31 Hi-Ho Pentomino\" on leaf0075 (Answer Drawer, p. 62), the outlined key. Its title matches, its black-square pattern matches the puzzle grid square for square, and the intro says \"Answer Drawer, page 62\".\n- Special squares: 12 letter squares in the puzzle grid have a gray screened disc in them (the intro calls them \"shaded squares\"). I wrote them in lower case with `Special: shaded`: r3c7, r3c13, r5c6, r8c9, r8c15, r9c2, r10c10, r12c6, r13c3, r15c17, r16c13, r17c4. Their letters (L F C H A I S G T E O Y) match the 12 letters printed in the pentomino grid.\n- Second diagram: a separate 'Pentominoes' grid sits below the crossword (outside the outlined area). It's a meta part of the puzzle, and the key prints its quote: \"So full of shapes is fancy that it alone is high fantastical. (Twelfth Night)\". I didn't transcribe it and listed it as a `shape` doubt.\n- D28 \"Grand\": the key prints IOOO (letters I and O, standing for 1000). I wrote it as printed.\n- Every grid word has a printed clue. Nothing was unreadable; the print is clean.\n- Headers: title \"Hi-Ho Pentomino\", difficulty ★★★, byline \"by Mike Shenk\". No feature name is printed.\n\nSELF-CHECK: work/build.py renumbered the grid: 47 across slots / 47 across clues and 51 down slots / 51 down clues, all numbers match, answers taken from the slots (lengths match by construction), all 17 rows are 17 wide, 12 lower-case squares.\n",
+ "usage": {
+  "input": 34,
+  "output": 8999,
+  "cache_read": 308768,
+  "cache_write": 38118
+ },
+ "dollars": 0.4325,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}
