@@ -86,7 +86,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-10T18:25:51Z",
@@ -100,6 +100,203 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-July-1985-images leaf 69"
+  },
+  {
+   "at": "2026-12-10T18:42:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:42:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:42:20Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "304 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:42:22Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:42:23Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:42:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T15:23:15Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1985-07-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1985; edition made, manifest held (not-published: the edition of the batch games-1985 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-11T15:25:10Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1985 (seed 3197693951): 5 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-11T15:25:16Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "name alex recorded as the auditor's (the owner, via the PM session's task (2026-12-10): auditor oops6498, alias alex)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c5": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c10": 21,
+   "r5c4": 22,
+   "r5c9": 23,
+   "r6c1": 24,
+   "r6c2": 25,
+   "r6c3": 26,
+   "r6c8": 27,
+   "r6c13": 28,
+   "r6c14": 29,
+   "r6c15": 30,
+   "r7c1": 31,
+   "r7c7": 32,
+   "r7c12": 33,
+   "r8c1": 34,
+   "r8c6": 35,
+   "r8c11": 36,
+   "r9c1": 37,
+   "r9c6": 38,
+   "r9c11": 39,
+   "r10c1": 40,
+   "r10c5": 41,
+   "r10c10": 42,
+   "r11c4": 43,
+   "r11c9": 44,
+   "r12c1": 45,
+   "r12c2": 46,
+   "r12c3": 47,
+   "r12c8": 48,
+   "r12c13": 49,
+   "r12c14": 50,
+   "r12c15": 51,
+   "r13c1": 52,
+   "r13c7": 53,
+   "r14c1": 54,
+   "r14c6": 55,
+   "r14c12": 56,
+   "r15c1": 57,
+   "r15c6": 58,
+   "r15c12": 59
+  },
+  "transcription": "sha256:0a334f1a6c50a70f8be8056dffe56fb97963515310dcd3080d14576cda680d5a",
+  "inputs": {
+   "readings/1.xd": "sha256:0a334f1a6c50a70f8be8056dffe56fb97963515310dcd3080d14576cda680d5a",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:0a334f1a6c50a70f8be8056dffe56fb97963515310dcd3080d14576cda680d5a",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:1fa6ca35cd8f720e7858bf5cf52fd2a8fd1ac366f9827e660d168efb0ee9ea8e",
+   "trace.json": "sha256:9e24730327c1333d2498b958cbd0e5ea48fb7e77864319f61bdbded0b7b8c228",
+   "checks.json": "sha256:c7ca1a5cc56bea3e69f43e9ed3b6df1c6a51614bef7ac5b5ee96da342d545232",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-11T15:23:15Z",
+  "xdid": "games1985-07-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1985",
+  "xd": "xd/games1985-07-01.xd",
+  "xd_sha256": "sha256:faf8563d1e4ada03c7ca4c7bc85ce9922155166e8231a7e4a09768d6d3dde5ef",
+  "xd_fp": "970e48f90d2e",
+  "transcription": "sha256:0a334f1a6c50a70f8be8056dffe56fb97963515310dcd3080d14576cda680d5a",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1985-07-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-July-1985-images/page/n30/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-July-1985-images leaf 30)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-July-1985-images/page/n69/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-July-1985-images leaf 69)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1985-07-01.xd",
+   "sha256": "faf8563d1e4ada03c7ca4c7bc85ce9922155166e8231a7e4a09768d6d3dde5ef",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1985 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gaf2f14a",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

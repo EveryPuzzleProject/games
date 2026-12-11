@@ -85,7 +85,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-10T18:24:12Z",
@@ -99,6 +99,271 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-June-1985-images leaf 67"
+  },
+  {
+   "at": "2026-12-10T18:41:56Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:41:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:41:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "302 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:42:00Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 71, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:42:01Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:42:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T15:23:14Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1985-06-01e (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1985; edition made, manifest held (not-published: the edition of the batch games-1985 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-11T15:25:10Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1985 (seed 3197693951): 2 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-11T15:25:16Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "name alex recorded as the auditor's (the owner, via the PM session's task (2026-12-10): auditor oops6498, alias alex)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D29",
+    "reading": 1,
+    "where": "D29",
+    "wrote": "7-6, 4-6, 6-1, in tennis",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "7--6, 4--6, 6--1, in tennis",
+    "why": "printed with short (en) dashes; written as hyphens"
+   },
+   {
+    "value": "clue:D37",
+    "reading": 1,
+    "where": "D37",
+    "wrote": "Pope, 1605-21",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Pope, 1605--21",
+    "why": "printed en dash, written as hyphen"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 1,
+    "where": "D15",
+    "wrote": "\"Say the secret ___ ...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"Say the secret ___ . . .\"",
+    "why": "spaced dots printed as ellipsis; closing quote set above blank line"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 2,
+    "where": "D29",
+    "wrote": "7-6, 4-6, 6-1, in tennis",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "7–6, 4–6, 6–1 (en dashes)",
+    "why": "printed with short en dashes; written as plain hyphens"
+   },
+   {
+    "value": "clue:D37",
+    "reading": 2,
+    "where": "D37",
+    "wrote": "Pope, 1605-21",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Pope, 1605–21 (en dash)",
+    "why": "printed with an en dash; written as a plain hyphen"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Now You See It...",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed ellipsis is three bold dots; the puzzle sits under the article \"Gridlocked\" (Tournament Report), which the answer drawer uses as its heading; not used as Feature"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c11": 15,
+   "r3c1": 16,
+   "r3c6": 17,
+   "r3c11": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c10": 21,
+   "r5c1": 22,
+   "r5c9": 23,
+   "r6c5": 24,
+   "r6c8": 25,
+   "r6c12": 26,
+   "r6c13": 27,
+   "r6c14": 28,
+   "r6c15": 29,
+   "r7c1": 30,
+   "r7c2": 31,
+   "r7c3": 32,
+   "r7c4": 33,
+   "r7c8": 34,
+   "r7c12": 35,
+   "r8c1": 36,
+   "r8c6": 37,
+   "r8c7": 38,
+   "r8c11": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c11": 42,
+   "r10c1": 43,
+   "r10c6": 44,
+   "r10c9": 45,
+   "r10c10": 46,
+   "r11c4": 47,
+   "r11c5": 48,
+   "r11c9": 49,
+   "r11c12": 50,
+   "r11c13": 51,
+   "r11c14": 52,
+   "r11c15": 53,
+   "r12c1": 54,
+   "r12c2": 55,
+   "r12c3": 56,
+   "r12c8": 57,
+   "r13c1": 58,
+   "r13c7": 59,
+   "r13c12": 60,
+   "r14c1": 61,
+   "r14c7": 62,
+   "r14c12": 63,
+   "r15c1": 64,
+   "r15c7": 65,
+   "r15c12": 66
+  },
+  "transcription": "sha256:59ccaea00feabfe603f5ce4c8473c9ac6e2cc91169a2cd947b7940e72320666d",
+  "inputs": {
+   "readings/1.xd": "sha256:59ccaea00feabfe603f5ce4c8473c9ac6e2cc91169a2cd947b7940e72320666d",
+   "readings/1.doubts.tsv": "sha256:370186cebacacaa03249443211f9966dacab5194acbbfc393a058bb2dd8cd9ad",
+   "readings/2.xd": "sha256:59ccaea00feabfe603f5ce4c8473c9ac6e2cc91169a2cd947b7940e72320666d",
+   "readings/2.doubts.tsv": "sha256:5af9cbeb56a7128f5bac6c68f6da44132b8d5d9cb0b22bfec4e2d660769c8c64",
+   "compare.json": "sha256:847f0dcce50da08784a7a094d37c25c79721bde879d020390ea31cdc4464bf12",
+   "trace.json": "sha256:c6e4233b7ccd3def4f2ff9ca652fa09c76555a41db5f79b8d3ed029761a8ae84",
+   "checks.json": "sha256:a5a33bcbbfedbb135684fa6f933307e7b96ff55e027bdf2612ec1152d576ae4c",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-11T15:23:14Z",
+  "xdid": "games1985-06-01e",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1985",
+  "xd": "xd/games1985-06-01e.xd",
+  "xd_sha256": "sha256:925133dbab0684facc6163b3f5f4ed54d6df9ad9a548c0088e7a703f5da4b7d8",
+  "xd_fp": "de84db51bad0",
+  "transcription": "sha256:59ccaea00feabfe603f5ce4c8473c9ac6e2cc91169a2cd947b7940e72320666d",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1985-06-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-June-1985-images/page/n42/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-June-1985-images leaf 42)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-June-1985-images/page/n67/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-June-1985-images leaf 67)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1985-06-01e.xd",
+   "sha256": "925133dbab0684facc6163b3f5f4ed54d6df9ad9a548c0088e7a703f5da4b7d8",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1985 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gaf2f14a",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

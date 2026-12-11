@@ -84,7 +84,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-10T18:24:11Z",
@@ -98,6 +98,168 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-December-1985-images leaf 76"
+  },
+  {
+   "at": "2026-12-10T18:44:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:44:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:44:52Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "304 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:44:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:44:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:44:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T18:46:27Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Feature: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "U.S. OPEN CROSSWORD CHAMPIONSHIP",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "(omit; event banner rather than a recurring feature)",
+    "why": "page banner over the article introducing three championship puzzles; key page labels it \"U.S. Open\""
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c11": 15,
+   "r3c1": 16,
+   "r3c5": 17,
+   "r3c10": 18,
+   "r4c1": 19,
+   "r4c10": 20,
+   "r5c4": 21,
+   "r5c9": 22,
+   "r6c1": 23,
+   "r6c2": 24,
+   "r6c3": 25,
+   "r6c7": 26,
+   "r6c8": 27,
+   "r6c12": 28,
+   "r6c13": 29,
+   "r6c14": 30,
+   "r6c15": 31,
+   "r7c1": 32,
+   "r7c6": 33,
+   "r7c11": 34,
+   "r8c1": 35,
+   "r8c4": 36,
+   "r8c6": 37,
+   "r8c10": 38,
+   "r8c12": 39,
+   "r9c1": 40,
+   "r9c5": 41,
+   "r9c7": 42,
+   "r9c13": 43,
+   "r10c1": 44,
+   "r10c6": 45,
+   "r10c11": 46,
+   "r10c12": 47,
+   "r11c5": 48,
+   "r11c10": 49,
+   "r12c1": 50,
+   "r12c2": 51,
+   "r12c3": 52,
+   "r12c4": 53,
+   "r12c9": 54,
+   "r12c13": 55,
+   "r12c14": 56,
+   "r12c15": 57,
+   "r13c1": 58,
+   "r13c7": 59,
+   "r13c8": 60,
+   "r14c1": 61,
+   "r14c7": 62,
+   "r14c12": 63,
+   "r15c1": 64,
+   "r15c7": 65,
+   "r15c12": 66
+  },
+  "transcription": "sha256:4245557f21d658ed0e62ca180fd1402e2a94bd1b498e16c5ca28e72a11e4945b",
+  "inputs": {
+   "readings/1.xd": "sha256:4245557f21d658ed0e62ca180fd1402e2a94bd1b498e16c5ca28e72a11e4945b",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:55579f9d810ffb78fbceff0a282568a9cb394c99420a0f7dcb436123679559b9",
+   "readings/2.doubts.tsv": "sha256:303b41703599d7ca3811b95d51e4547e6733978f6e08d75cde3e008bf8f8eb24",
+   "compare.json": "sha256:5f8472eea36623d5f33363e949fb551116a13730261f4910d894fd5ad031e202",
+   "trace.json": "sha256:6834bbbcf04e9318bb53ab0cfbe9469156c5d09de1eb8be1a4455f127087c237",
+   "checks.json": "sha256:dd54ac196c6f0e6d36254f4e303c90c1d377c586dc3f512f05a062c365902e82",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }

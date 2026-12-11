@@ -83,7 +83,7 @@
   }
  },
  "batches": [],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-10T18:24:16Z",
@@ -135,6 +135,13 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-11T15:23:12Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1985-03-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1985; edition made, manifest held (not-published: the edition of the batch games-1985 has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -250,5 +257,54 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-11T15:23:12Z",
+  "xdid": "games1985-03-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1985",
+  "xd": "xd/games1985-03-01.xd",
+  "xd_sha256": "sha256:e9d13766469a475374484f8fac50c2a1d7538e671f06f81233c0a6b925fb69a8",
+  "xd_fp": "cbe14bdb4621",
+  "transcription": "sha256:4eee3a75652a77fb18ba812b6042538d37fcc03066bae220a5fe67443283dc71",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1985-03-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-March-1985-images/page/n28/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-March-1985-images leaf 28)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-March-1985-images/page/n64/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-March-1985-images leaf 64)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1985-03-01.xd",
+   "sha256": "e9d13766469a475374484f8fac50c2a1d7538e671f06f81233c0a6b925fb69a8",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1985 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gaf2f14a",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
  }
 }

@@ -84,7 +84,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-10T18:24:11Z",
@@ -98,6 +98,184 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-December-1985-images leaf 76"
+  },
+  {
+   "at": "2026-12-10T18:45:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:45:06Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:45:06Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "297 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:45:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 65, loose 0, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:45:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:45:10Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T18:46:27Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 0 wait for a person"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Feature: reading 1 guessed “U.S. Open Crossword Championship” (page heading of the championship article, set in capitals; may not be a feature name; key page labels it \"U.S. Open\")",
+   "no box on the page for 1 clue(s): A59"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "U.S. Open Crossword Championship",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "(no Feature line)",
+    "why": "page heading of the championship article, set in capitals; may not be a feature name; key page labels it \"U.S. Open\""
+   },
+   {
+    "value": "clue:A46",
+    "reading": 1,
+    "where": "A46",
+    "wrote": "2x² + 7x + 3, and kin",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2x^2 + 7x + 3, and kin",
+    "why": "superscript 2 printed; written as ²"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "U.S. Open Crossword Championship",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(omit; it is the article banner above the puzzle, key labels it \"U.S. Open\")",
+    "why": "unsure the page banner counts as a feature name"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Feature",
+    "why": "reading 1 guessed “U.S. Open Crossword Championship” (page heading of the championship article, set in capitals; may not be a feature name; key page labels it \"U.S. Open\")"
+   },
+   {
+    "value": "clue:A59",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c7": 7,
+   "r1c8": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c9": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c11": 18,
+   "r4c2": 19,
+   "r4c10": 20,
+   "r4c12": 21,
+   "r5c4": 22,
+   "r5c11": 23,
+   "r6c1": 24,
+   "r6c2": 25,
+   "r6c3": 26,
+   "r6c8": 27,
+   "r7c1": 28,
+   "r7c7": 29,
+   "r7c13": 30,
+   "r7c14": 31,
+   "r7c15": 32,
+   "r8c1": 33,
+   "r8c5": 34,
+   "r8c6": 35,
+   "r8c9": 36,
+   "r8c12": 37,
+   "r9c1": 38,
+   "r9c5": 39,
+   "r9c8": 40,
+   "r9c12": 41,
+   "r10c3": 42,
+   "r10c4": 43,
+   "r10c10": 44,
+   "r10c11": 45,
+   "r11c2": 46,
+   "r11c9": 47,
+   "r12c1": 48,
+   "r12c6": 49,
+   "r12c13": 50,
+   "r12c14": 51,
+   "r13c1": 52,
+   "r13c5": 53,
+   "r13c7": 54,
+   "r13c15": 55,
+   "r14c1": 56,
+   "r14c7": 57,
+   "r15c1": 58,
+   "r15c8": 59
+  },
+  "transcription": "sha256:4c4afb5439b4297da4307f84ddc576685ac424fe964782e2e1b47ad6d6f19d8a",
+  "inputs": {
+   "readings/1.xd": "sha256:4c4afb5439b4297da4307f84ddc576685ac424fe964782e2e1b47ad6d6f19d8a",
+   "readings/1.doubts.tsv": "sha256:6124dbfa282b1e3cfd9d47b893d12c0b38ecffcee7ca57b5b3f20daadb93a47f",
+   "readings/2.xd": "sha256:4c4afb5439b4297da4307f84ddc576685ac424fe964782e2e1b47ad6d6f19d8a",
+   "readings/2.doubts.tsv": "sha256:b39b17623e06d340cff46bbcf12a7b9c9754445e0e9a10a459cf9e8362b83f67",
+   "compare.json": "sha256:70a37938901e727907a90170ecc8032f610e2852bffc662e294de0781325ccff",
+   "trace.json": "sha256:58a91585fe1d736e980807ac0aea28e350227af5c3dc3d1fb2c6eaed8bbd457b",
+   "checks.json": "sha256:730d9798319d2b00ee7c4f61e080697acefd9dd5db651d3db43c402764a33d1f",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }

@@ -86,7 +86,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-10T18:25:04Z",
@@ -100,6 +100,229 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-November-1985-images leaf 83"
+  },
+  {
+   "at": "2026-12-10T18:44:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:44:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:44:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:44:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 76, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:44:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:44:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T15:23:18Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1985-11-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1985; edition made, manifest held (not-published: the edition of the batch games-1985 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-11T15:25:10Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1985 (seed 3197693951): 5 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-11T15:25:16Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "name alex recorded as the auditor's (the owner, via the PM session's task (2026-12-10): auditor oops6498, alias alex)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D14",
+    "reading": 1,
+    "where": "D14",
+    "wrote": "\"___ at All\" (Beatles song): 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"___ at All.\" (Beatles song): 2 wds.",
+    "why": "a speck after the closing quote could be a period; read as a speck"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 2,
+    "where": "D8",
+    "wrote": "¿Como esta ___?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "¿Como está ___?",
+    "why": "no accent visible on esta in italic small type; written as printed"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c11": 15,
+   "r3c1": 16,
+   "r3c6": 17,
+   "r3c11": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c10": 21,
+   "r5c1": 22,
+   "r5c9": 23,
+   "r5c13": 24,
+   "r5c14": 25,
+   "r5c15": 26,
+   "r6c1": 27,
+   "r6c5": 28,
+   "r6c7": 29,
+   "r6c8": 30,
+   "r6c12": 31,
+   "r7c4": 32,
+   "r7c11": 33,
+   "r8c1": 34,
+   "r8c2": 35,
+   "r8c3": 36,
+   "r8c9": 37,
+   "r8c10": 38,
+   "r9c1": 39,
+   "r9c8": 40,
+   "r10c1": 41,
+   "r10c6": 42,
+   "r10c7": 43,
+   "r10c13": 44,
+   "r10c14": 45,
+   "r10c15": 46,
+   "r11c1": 47,
+   "r11c5": 48,
+   "r11c10": 49,
+   "r11c12": 50,
+   "r12c3": 51,
+   "r12c4": 52,
+   "r12c8": 53,
+   "r12c9": 54,
+   "r13c1": 55,
+   "r13c2": 56,
+   "r13c7": 57,
+   "r13c12": 58,
+   "r14c1": 59,
+   "r14c7": 60,
+   "r14c12": 61,
+   "r15c1": 62,
+   "r15c7": 63,
+   "r15c12": 64
+  },
+  "transcription": "sha256:4132ec87563a7bf2d8dbe703d752d2125a0519e4931a5afe156de91a060d6eaa",
+  "inputs": {
+   "readings/1.xd": "sha256:4132ec87563a7bf2d8dbe703d752d2125a0519e4931a5afe156de91a060d6eaa",
+   "readings/1.doubts.tsv": "sha256:5dbcb079c14b1278925e1d45fd5249c91930b21f2c998fca83d15fe8a1fb5dd6",
+   "readings/2.xd": "sha256:4132ec87563a7bf2d8dbe703d752d2125a0519e4931a5afe156de91a060d6eaa",
+   "readings/2.doubts.tsv": "sha256:70fd996b8e77b2d6b46644f2b601f578130319e0933645bf68ca288f0226048d",
+   "compare.json": "sha256:7d85d7195481e42401e157b47846c80464a4c73ba36381d854bf376f9ea7da1b",
+   "trace.json": "sha256:096daa3f794f5c1acf3bee04c2906455f3ef1e8be17915defa7e54dc2e5c5c8b",
+   "checks.json": "sha256:c55e7039dac45c41c53ef4a12a50a4c9dd0fceda419880a7b22b633eda2cae7d",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-11T15:23:18Z",
+  "xdid": "games1985-11-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1985",
+  "xd": "xd/games1985-11-01.xd",
+  "xd_sha256": "sha256:70864ecc576172a665b33a8d8b72fb89fa37a1a9d63641eeddb5ce40b4d89428",
+  "xd_fp": "3c6ff5dac072",
+  "transcription": "sha256:4132ec87563a7bf2d8dbe703d752d2125a0519e4931a5afe156de91a060d6eaa",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1985-11-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-November-1985-images/page/n26/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-November-1985-images leaf 26)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-November-1985-images/page/n83/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-November-1985-images leaf 83)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1985-11-01.xd",
+   "sha256": "70864ecc576172a665b33a8d8b72fb89fa37a1a9d63641eeddb5ce40b4d89428",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1985 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gaf2f14a",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

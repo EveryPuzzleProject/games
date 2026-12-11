@@ -1,0 +1,67 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-10T18:41:07Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0aca510b91603159ecb264b90a8bfd45b36bc01324931744f462652b4839471c",
+  "readings/2.xd": "sha256:8b57642c50d5fdb96976125de2489af458534903b8fd229503e91e9af5577007"
+ },
+ "counts": {
+  "values": 991,
+  "agreed": 990,
+  "differ": 1,
+  "agreement": 0.999,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 5
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 360,
+    "agreed": 359
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A41",
+   "kind": "clue",
+   "values": {
+    "1": "Those yet to come out?",
+    "2": "Those yet to come out?."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Those yet to come out?",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:31bae8a99bd0815827bbae928ed98215600839741fc76977d2540be4b1c9f37c"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 73765,
+  "seconds": 16.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0
+ }
+}

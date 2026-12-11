@@ -83,7 +83,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-10T18:24:12Z",
@@ -97,6 +97,174 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-June-1985-images leaf 66"
+  },
+  {
+   "at": "2026-12-10T18:41:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:41:44Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:41:44Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "304 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:41:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:41:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:41:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: every square of the grid (letter and black) is drawn as a circle as the theme style (\"Through the Hoops\"); no individual squares are singled out, so not treated as circled squares; reading 2: every square of the grid is printed as a circle (the title's hoops); no square is set apart, so none is marked as circled",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: every square of the grid (letter and black) is drawn as a circle as the theme style (\"Through the Hoops\"); no individual squares are singled out, so not treated as circled squares; reading 2: every square of the grid is printed as a circle (the title's hoops); no square is set apart, so none is marked as circled"
+  ],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "upper-case letters, no Special header",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "all letters lower case with Special: circle",
+    "why": "every square of the grid (letter and black) is drawn as a circle as the theme style (\"Through the Hoops\"); no individual squares are singled out, so not treated as circled squares"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "plain letters, no Special header",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Special: circle with every letter lower case",
+    "why": "every square of the grid is printed as a circle (the title's hoops); no square is set apart, so none is marked as circled"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 2,
+    "where": "A24",
+    "wrote": "\"___ for the money ...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\" ___ for the money . . .\"",
+    "why": "printed with a space after the opening quote and spaced dots; normalised to ___ and ..."
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r5c4": 23,
+   "r5c10": 24,
+   "r6c1": 25,
+   "r6c2": 26,
+   "r6c3": 27,
+   "r6c8": 28,
+   "r6c9": 29,
+   "r6c13": 30,
+   "r6c14": 31,
+   "r6c15": 32,
+   "r7c1": 33,
+   "r7c7": 34,
+   "r7c13": 35,
+   "r8c1": 36,
+   "r8c6": 37,
+   "r8c11": 38,
+   "r8c12": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c11": 42,
+   "r10c1": 43,
+   "r10c4": 44,
+   "r10c5": 45,
+   "r10c10": 46,
+   "r11c4": 47,
+   "r11c9": 48,
+   "r12c1": 49,
+   "r12c2": 50,
+   "r12c3": 51,
+   "r12c7": 52,
+   "r12c8": 53,
+   "r12c13": 54,
+   "r12c14": 55,
+   "r12c15": 56,
+   "r13c1": 57,
+   "r13c7": 58,
+   "r13c12": 59,
+   "r14c1": 60,
+   "r14c7": 61,
+   "r14c12": 62,
+   "r15c1": 63,
+   "r15c7": 64,
+   "r15c12": 65
+  },
+  "transcription": "sha256:bd9cc875e685aa2d745949799489a2ca77d26a3109823d916c40ad49abe3778c",
+  "inputs": {
+   "readings/1.xd": "sha256:bd9cc875e685aa2d745949799489a2ca77d26a3109823d916c40ad49abe3778c",
+   "readings/1.doubts.tsv": "sha256:55c7f5cfe0511087a2a38261ea7b5a655f1026bbe39046f0a6b3a89a53005dc5",
+   "readings/2.xd": "sha256:bd9cc875e685aa2d745949799489a2ca77d26a3109823d916c40ad49abe3778c",
+   "readings/2.doubts.tsv": "sha256:682c04af217117c843a4e7a4c221c6c0979bd68d8a50a07de05040044ea834bf",
+   "compare.json": "sha256:bd5bf8b71e52dca447fa3d74f55c66c01f6ff9b69de8533629e0a62b88be6784",
+   "trace.json": "sha256:74415c8c560bb78b2227baed57e0e6047ee8e05e3fe3d64ffc4c2f9f97ab7371",
+   "checks.json": "sha256:ea9181b5269f4903b064c1bfecac8d3fdf72d43bd51164a2fa55a71a59e5e5b6",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }
