@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-11T20:11:41Z",
+ "made": "2026-12-11T20:16:56Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -14990,22 +14990,57 @@
     },
     "operating": {
      "tokens": 0,
-     "hours": 0,
+     "hours": 0.19,
      "owner_messages": 0,
-     "rows": [],
-     "dollars": 0,
-     "from": "batches/games-1986.cost.tsv: no rows yet"
+     "rows": [
+      {
+       "at": "2026-12-11",
+       "kind": "operating",
+       "what": "games 1986-01-01 1986-02-01: blitz drive, stages harvest, map, pair, batch, read, settle, adjudicate, ship, results",
+       "tokens": "0",
+       "hours": "0.19",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it ran 2 map, 16 read, 1 adjudicate as headless claude -p runs ($11.24, counted in their records, not here); wall clock 11.1 min; 0 exception(s); summary games-1986-20261211T151142.json"
+      }
+     ],
+     "dollars": 0.0,
+     "from": "batches/games-1986.cost.tsv"
     },
     "development": {
-     "tokens": 0,
-     "hours": 0,
+     "tokens": 25027069,
+     "hours": 0.32,
      "owner_messages": 0,
-     "dollars": 0,
-     "rows": [],
-     "from": "no development rows"
+     "dollars": 22.11,
+     "rows": [
+      {
+       "at": "2026-12-11",
+       "kind": "development",
+       "what": "games 1986-01-01 1986-02-01: the first blitz drive run (blitz#163), discarded: it counted six crosswords twice (harvest issue-pages/4)",
+       "tokens": "24928037",
+       "hours": "0.31",
+       "owner_messages": "0",
+       "dollars": "22.00",
+       "by": "blitz drive (headless claude -p runs)",
+       "note": "the run reset out of this branch for the re-run on issue-pages/5 (blitz#164): 2 map ($5.34), 28 read ($16.57), 2 adjudicate ($0.09), measured by claude -p; its data is commit 39e6627 of this branch; summary runs/drive/games-1986-20261211T143613.json"
+      },
+      {
+       "at": "2026-12-11",
+       "kind": "development",
+       "what": "games 1986-01-01 1986-02-01: a restart that mapped two issues with no scans listed (sources.tsv rows lost in the reset), discarded",
+       "tokens": "99032",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0.11",
+       "by": "blitz drive (headless claude -p runs)",
+       "note": "2 map agents on empty issues ($0.11, measured by claude -p); the drive now stops on an issue with no scans (blitz#164); summary runs/drive/games-1986-20261211T145841.json"
+      }
+     ],
+     "from": "batches/games-1986.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
     "tokens": 12244061,
-    "hours": 0.92,
+    "hours": 1.11,
     "owner_messages": 0,
     "dollars": 11.24,
     "measured": {
@@ -15018,7 +15053,7 @@
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
      "tokens": 4081354.0,
-     "hours": 0.31,
+     "hours": 0.37,
      "owner_messages": 0.0,
      "dollars": 3.75
     }
