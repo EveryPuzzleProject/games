@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-11T15:26:07Z",
+ "made": "2026-12-11T15:35:22Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -5122,15 +5122,7 @@
     "seed": 3161337433,
     "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
     "made": "2026-12-08T05:10:16Z",
-    "how": {
-     "grids": {
-      "part": "grids",
-      "method": "spot check",
-      "said": "it's not really feasible for me to review the grids letter by letter in this tool... i spot checked and what i saw looked good",
-      "source": "the owner, relayed by the PM session, 2026-12-10",
-      "at": "2026-12-10T14:59:49Z"
-     }
-    },
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
     "auditor": "oops6498",
     "replaces": {
      "seed": 19830101,
@@ -5310,6 +5302,15 @@
        "checks_failed": 0
       }
      ]
+    },
+    "methods": {
+     "grids": {
+      "part": "grids",
+      "method": "spot check",
+      "said": "it's not really feasible for me to review the grids letter by letter in this tool... i spot checked and what i saw looked good",
+      "source": "the owner, relayed by the PM session, 2026-12-10",
+      "at": "2026-12-10T14:59:49Z"
+     }
     },
     "others": {
      "marks": 0,
@@ -9967,7 +9968,7 @@
     "seed": 1595297494,
     "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
     "made": "2026-12-10T16:50:40Z",
-    "how": {},
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
     "auditor": "oops6498",
     "replaces": {
      "seed": 3549497975,
@@ -10061,6 +10062,7 @@
      "backed": "the two readings agreed on every square in 0 of 0, and every check passed in 0 of 0 (compare.json, checks.json)",
      "rows": []
     },
+    "methods": {},
     "others": {
      "marks": 0,
      "wrong": 0,
@@ -13582,7 +13584,7 @@
     "seed": 3197693951,
     "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
     "made": "2026-12-11T15:25:10Z",
-    "how": {},
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
     "auditor": "oops6498",
     "replaces": null,
     "population": {
@@ -13670,6 +13672,7 @@
      "backed": "the two readings agreed on every square in 0 of 0, and every check passed in 0 of 0 (compare.json, checks.json)",
      "rows": []
     },
+    "methods": {},
     "others": {
      "marks": 0,
      "wrong": 0,
