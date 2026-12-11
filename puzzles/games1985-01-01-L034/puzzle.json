@@ -1,0 +1,362 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1985-01-01-L034",
+ "publication": "games",
+ "issue": "1985-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "Auto-Suggestion",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-January-1985-images",
+   "scan": "Games-Magazine-January-1985-images",
+   "leaf": 34,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1222,
+    685,
+    4483,
+    3959
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:2b84cba8fea7): its quad's bounding box, grid s0-L034-g1 21x21",
+   "grid": "s0-L034-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1985-images",
+   "scan": "Games-Magazine-January-1985-images",
+   "leaf": 34,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    382,
+    372,
+    4532,
+    6080
+   ],
+   "area_from": "OCR text blocks b1, b2, b4, b3, b6 of s0-L034 (issue-pages/3)",
+   "blocks": [
+    "b1",
+    "b2",
+    "b4",
+    "b3",
+    "b6"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1985-images",
+   "scan": "Games-Magazine-January-1985-images",
+   "leaf": 69,
+   "role": "solution",
+   "area": [
+    427,
+    4053,
+    1729,
+    5369
+   ],
+   "area_from": "the grid finder (s0-L069-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:963a543fee34c62323a30bdae571379b8345e2692a7a46d03fec0b7e2e9d62ff",
+  "map_json": "sha256:aa424d0a09eddcadaee0743012b32c8b165e693c2f883c5192d8f4de8f670879",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 64",
+   "page": "s0-L069",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1985-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T18:24:33Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T18:26:27Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1985-images leaf 69"
+  },
+  {
+   "at": "2026-12-10T18:33:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:33:24Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:33:24Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "582 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:33:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 136, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:33:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:33:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T18:46:15Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 0 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A25: reading 1 proposes 'e.g' be corrected to 'e.g.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A25",
+    "printed": "e.g",
+    "meant": "e.g.",
+    "by": "reading 1",
+    "why": "final period seems missing; misprint?",
+    "class": "a period",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "Misanthropist, e.g",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Misanthropist, e.g.",
+    "why": "final period seems missing; misprint?"
+   },
+   {
+    "value": "clue:D81",
+    "reading": 1,
+    "where": "D81",
+    "wrote": "Speech drop-outs",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Speech dropouts",
+    "why": "hyphen falls at a line end; may only split the word"
+   },
+   {
+    "value": "clue:A59",
+    "reading": 1,
+    "where": "A59",
+    "wrote": "Sayonara Oscar-winner Miyoshi",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sayonara Oscarwinner Miyoshi",
+    "why": "hyphen falls at a line end"
+   },
+   {
+    "value": "clue:D107",
+    "reading": 1,
+    "where": "D107",
+    "wrote": "Philosopher Lao-___",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Philosopher Lao- ___",
+    "why": "printed with a space between hyphen and blank"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "Misanthropist, e.g",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Misanthropist, e.g.",
+    "why": "misprint? final period missing in print"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A25",
+    "why": "reading 1 proposes 'e.g' be corrected to 'e.g.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c17": 14,
+   "r1c18": 15,
+   "r1c19": 16,
+   "r1c20": 17,
+   "r1c21": 18,
+   "r2c1": 19,
+   "r2c7": 20,
+   "r2c13": 21,
+   "r2c17": 22,
+   "r3c1": 23,
+   "r3c12": 24,
+   "r3c17": 25,
+   "r4c1": 26,
+   "r4c5": 27,
+   "r4c10": 28,
+   "r4c16": 29,
+   "r5c1": 30,
+   "r5c4": 31,
+   "r5c8": 32,
+   "r5c9": 33,
+   "r5c15": 34,
+   "r5c21": 35,
+   "r6c1": 36,
+   "r6c7": 37,
+   "r6c11": 38,
+   "r6c14": 39,
+   "r6c19": 40,
+   "r7c1": 41,
+   "r7c5": 42,
+   "r7c6": 43,
+   "r7c9": 44,
+   "r7c10": 45,
+   "r7c13": 46,
+   "r7c18": 47,
+   "r8c1": 48,
+   "r8c8": 49,
+   "r8c12": 50,
+   "r8c17": 51,
+   "r9c5": 52,
+   "r9c11": 53,
+   "r9c17": 54,
+   "r10c1": 55,
+   "r10c2": 56,
+   "r10c3": 57,
+   "r10c4": 58,
+   "r10c11": 59,
+   "r10c15": 60,
+   "r10c17": 61,
+   "r10c21": 62,
+   "r11c1": 63,
+   "r11c9": 64,
+   "r11c10": 65,
+   "r11c15": 66,
+   "r11c16": 67,
+   "r12c1": 68,
+   "r12c7": 69,
+   "r12c8": 70,
+   "r12c14": 71,
+   "r13c2": 72,
+   "r13c8": 73,
+   "r13c12": 74,
+   "r13c13": 75,
+   "r14c2": 76,
+   "r14c7": 77,
+   "r14c12": 78,
+   "r14c18": 79,
+   "r14c19": 80,
+   "r14c20": 81,
+   "r14c21": 82,
+   "r15c1": 83,
+   "r15c6": 84,
+   "r15c11": 85,
+   "r15c15": 86,
+   "r16c1": 87,
+   "r16c5": 88,
+   "r16c10": 89,
+   "r16c13": 90,
+   "r16c14": 91,
+   "r16c18": 92,
+   "r17c1": 93,
+   "r17c4": 94,
+   "r17c9": 95,
+   "r17c12": 96,
+   "r17c16": 97,
+   "r17c17": 98,
+   "r18c2": 99,
+   "r18c8": 100,
+   "r18c14": 101,
+   "r18c15": 102,
+   "r18c19": 103,
+   "r19c1": 104,
+   "r19c7": 105,
+   "r19c13": 106,
+   "r19c18": 107,
+   "r20c1": 108,
+   "r20c7": 109,
+   "r20c11": 110,
+   "r21c1": 111,
+   "r21c7": 112,
+   "r21c11": 113,
+   "r21c16": 114
+  },
+  "transcription": "sha256:068b45e0ee786d10d279e954a85715da7f05e437dbf209b3607f287e3e6edec8",
+  "inputs": {
+   "readings/1.xd": "sha256:068b45e0ee786d10d279e954a85715da7f05e437dbf209b3607f287e3e6edec8",
+   "readings/1.doubts.tsv": "sha256:6f553f48c31c062a8a54485a67090b1a4bb445a95b755e66e9f96175183f119c",
+   "readings/2.xd": "sha256:068b45e0ee786d10d279e954a85715da7f05e437dbf209b3607f287e3e6edec8",
+   "readings/2.doubts.tsv": "sha256:3b2000450158fb25eb0ee74ebe4dde0fc2c79021302855069f875e2dae8f7397",
+   "compare.json": "sha256:45d713d0bcbef2d97be8f1370ffaa50222c862cf0455fde29f6593ca39579ad2",
+   "trace.json": "sha256:52b90133550136afc7be68eb966325ad57cf70c6b78575fee6498741134e62f7",
+   "checks.json": "sha256:18b3c472135d7623dd5991fe3eea29ecf17245ec841feec0cd338d3f55b216d6",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

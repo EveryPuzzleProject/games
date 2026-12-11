@@ -1,5 +1,98 @@
 {
+ "ia:Games-Magazine-December-1985-images/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:12:58+00:00",
+   "output": "sha256:4f2269b1db21a08dd8d6d6c5bdf9b51ee37ed4ba64e1df2671448dcc1f0c720f",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4f2269b1db21a08dd8d6d6c5bdf9b51ee37ed4ba64e1df2671448dcc1f0c720f"
+   },
+   "made": "2026-12-10T18:12:58+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4f2269b1db21a08dd8d6d6c5bdf9b51ee37ed4ba64e1df2671448dcc1f0c720f"
+   },
+   "made": "2026-12-10T18:12:59+00:00",
+   "output": "sha256:a6fab0dca28f587a963924417873b15e89cddf4d879d38d665840de502f90169",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0001": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:12:59+00:00",
+   "output": "sha256:cb039e6ff70ea9c07303678ccf6a31ae022cbe0a4ccecd1ddeeabe28fb347f00",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cb039e6ff70ea9c07303678ccf6a31ae022cbe0a4ccecd1ddeeabe28fb347f00"
+   },
+   "made": "2026-12-10T18:12:59+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cb039e6ff70ea9c07303678ccf6a31ae022cbe0a4ccecd1ddeeabe28fb347f00"
+   },
+   "made": "2026-12-10T18:13:00+00:00",
+   "output": "sha256:fbc2ef11b6b1b751898f8032467870b4d24d439669f50bffb52be3b1d7c2b007",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:Games-Magazine-December-1985-images/0002": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:da653ea0b47a999c1bef6e4a619d68d525dbb4cbc3022117b60c4835fde918fd"
+   },
+   "made": "2026-12-10T18:13:00+00:00",
+   "output": "sha256:bf8a4cd386f72eeb9c68fe7dd037f45b5dc5d4a72187a553caa947d0b01ae8cb",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -24,6 +117,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:da653ea0b47a999c1bef6e4a619d68d525dbb4cbc3022117b60c4835fde918fd"
+   },
+   "made": "2026-12-10T18:13:00+00:00",
+   "output": "sha256:bf8a4cd386f72eeb9c68fe7dd037f45b5dc5d4a72187a553caa947d0b01ae8cb",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:da653ea0b47a999c1bef6e4a619d68d525dbb4cbc3022117b60c4835fde918fd"
+   },
+   "made": "2026-12-10T18:13:01+00:00",
+   "output": "sha256:db024743ea3730f049b96fd395c5072a69fe6951daa3955be43cd9d134b867fc",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0002#key-293b076c1c7a": {
@@ -115,6 +235,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ac69604ec40e39a10ce0b656f2a004b3838ae10e49d9764ba3c9660e8710adf5"
+   },
+   "made": "2026-12-10T18:13:01+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ac69604ec40e39a10ce0b656f2a004b3838ae10e49d9764ba3c9660e8710adf5"
+   },
+   "made": "2026-12-10T18:13:02+00:00",
+   "output": "sha256:c7c07ed426d9b8a6d1a1e397d5d10a3b009b97c31ccd48c0a3939a31e81567dd",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0004": {
@@ -142,6 +289,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:86d5b012520dadbf75ea2bbebc02ad60a3fc8113bc14865ffc63d7e5e37372b2"
+   },
+   "made": "2026-12-10T18:13:02+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:86d5b012520dadbf75ea2bbebc02ad60a3fc8113bc14865ffc63d7e5e37372b2"
+   },
+   "made": "2026-12-10T18:13:03+00:00",
+   "output": "sha256:fc5f09219ab2297e21518d22faa790dc37ac9d2241a8aa3d1a8ece7fe9e553c9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0005": {
@@ -169,6 +343,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b3d0d77b66b67f9801d34cb6db6d517f766564d776fe756445d43ac42ee0bb5c"
+   },
+   "made": "2026-12-10T18:13:03+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b3d0d77b66b67f9801d34cb6db6d517f766564d776fe756445d43ac42ee0bb5c"
+   },
+   "made": "2026-12-10T18:13:05+00:00",
+   "output": "sha256:63698cb71b64312e576d40d472e2f291249ba1c51690119a8ffb3e5280a28f9b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0006": {
@@ -196,6 +397,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:37d4408b5f0198598b4da9f04e8d34c17607235417601d929bc8fbab6b256e51"
+   },
+   "made": "2026-12-10T18:13:05+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:37d4408b5f0198598b4da9f04e8d34c17607235417601d929bc8fbab6b256e51"
+   },
+   "made": "2026-12-10T18:13:06+00:00",
+   "output": "sha256:64d594fc71d3184871fb7c6c7c16f6d027bd8f8721f565f4ddfc5464f3aa3046",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0007": {
@@ -223,6 +451,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b0a22434c640550675f8a5b2497093ed802946fb2abddfd552089359484ee94e"
+   },
+   "made": "2026-12-10T18:13:06+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b0a22434c640550675f8a5b2497093ed802946fb2abddfd552089359484ee94e"
+   },
+   "made": "2026-12-10T18:13:08+00:00",
+   "output": "sha256:78983cc22cb4ec003fdbd7a9f1d4c81969ce369336afbf076354a7845e492229",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0008": {
@@ -250,6 +505,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a05291d449ac0509d2a87eeda2dcc8567341b453835c93ce47bbf6868c30f9e8"
+   },
+   "made": "2026-12-10T18:13:08+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a05291d449ac0509d2a87eeda2dcc8567341b453835c93ce47bbf6868c30f9e8"
+   },
+   "made": "2026-12-10T18:13:10+00:00",
+   "output": "sha256:7f243da8fd9026ef3494595f7a32fbc70db9ae005d66d65f55368326b7c1da61",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0009": {
@@ -277,6 +559,313 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c873b08150bdca941b370f55c1da5605d6b7ab20982ef2bd1c979080ddeca536"
+   },
+   "made": "2026-12-10T18:13:10+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c873b08150bdca941b370f55c1da5605d6b7ab20982ef2bd1c979080ddeca536"
+   },
+   "made": "2026-12-10T18:13:11+00:00",
+   "output": "sha256:c01ebb85ad4107433fa3b85dddd3bbfd536734085a44a9a60ee6be93f84ba1d6",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0010": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:11+00:00",
+   "output": "sha256:91f7039725bad55352d7b6d0b574caec077bc0760979b635fc094f7ebbe8941c",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:91f7039725bad55352d7b6d0b574caec077bc0760979b635fc094f7ebbe8941c"
+   },
+   "made": "2026-12-10T18:13:11+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:91f7039725bad55352d7b6d0b574caec077bc0760979b635fc094f7ebbe8941c"
+   },
+   "made": "2026-12-10T18:13:12+00:00",
+   "output": "sha256:f0a6e08d37f0d16be89c531fddfcb08c93896f619ace24f3add2bac5f4dc62e5",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0011": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:12+00:00",
+   "output": "sha256:cc6a09a786dc7d367a3b3ecf3e1a129c42bddb918ccda026d22a302649b676dd",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cc6a09a786dc7d367a3b3ecf3e1a129c42bddb918ccda026d22a302649b676dd"
+   },
+   "made": "2026-12-10T18:13:13+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cc6a09a786dc7d367a3b3ecf3e1a129c42bddb918ccda026d22a302649b676dd"
+   },
+   "made": "2026-12-10T18:13:14+00:00",
+   "output": "sha256:4759adb4df92bf203c62e9898a2faffe9630d0585e70ee664b253f068303630b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0012": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:14+00:00",
+   "output": "sha256:6ff467b5d65f7a94addcf93075893ddca14f7d83bc811c7750e3b317d640b1e4",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6ff467b5d65f7a94addcf93075893ddca14f7d83bc811c7750e3b317d640b1e4"
+   },
+   "made": "2026-12-10T18:13:15+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6ff467b5d65f7a94addcf93075893ddca14f7d83bc811c7750e3b317d640b1e4"
+   },
+   "made": "2026-12-10T18:13:16+00:00",
+   "output": "sha256:2539636144d656d99588d40c5db871428755ec64ecc062250594c2e8aed91706",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0013": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:16+00:00",
+   "output": "sha256:9f5d89ec46373ba942cd531e35481b7b6a70de81f217a5838c7d5ef7556beecb",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:9f5d89ec46373ba942cd531e35481b7b6a70de81f217a5838c7d5ef7556beecb"
+   },
+   "made": "2026-12-10T18:13:16+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:9f5d89ec46373ba942cd531e35481b7b6a70de81f217a5838c7d5ef7556beecb"
+   },
+   "made": "2026-12-10T18:13:16+00:00",
+   "output": "sha256:a1cb1b6a2bcd6cb62e9118647e5b70ad200415480b61fc0faa51801074bfb452",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0014": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:16+00:00",
+   "output": "sha256:57da22e5e5d3b88422e0a94609cab37bf455ca5ccce9aea93324add2aae940b1",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:57da22e5e5d3b88422e0a94609cab37bf455ca5ccce9aea93324add2aae940b1"
+   },
+   "made": "2026-12-10T18:13:17+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:57da22e5e5d3b88422e0a94609cab37bf455ca5ccce9aea93324add2aae940b1"
+   },
+   "made": "2026-12-10T18:13:18+00:00",
+   "output": "sha256:7fd81b8bc8920407f8edf33c38de610374bc9601ca6bd563d52b6cc616ce0d77",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0015": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:18+00:00",
+   "output": "sha256:463f7dd081500b1fdc0b334f403d1b53981727488ac5b643725fe18ed1f32422",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:463f7dd081500b1fdc0b334f403d1b53981727488ac5b643725fe18ed1f32422"
+   },
+   "made": "2026-12-10T18:13:18+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:463f7dd081500b1fdc0b334f403d1b53981727488ac5b643725fe18ed1f32422"
+   },
+   "made": "2026-12-10T18:13:19+00:00",
+   "output": "sha256:e534dab571b4eeb6de30c355f77022147caac8f3e02c7d01770fcfa697d055ed",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0016": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:19+00:00",
+   "output": "sha256:c8f54c97b0e10ea0ab711b700896e8e014bd9a86b10485d76e2c9ef455dea99e",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c8f54c97b0e10ea0ab711b700896e8e014bd9a86b10485d76e2c9ef455dea99e"
+   },
+   "made": "2026-12-10T18:13:19+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c8f54c97b0e10ea0ab711b700896e8e014bd9a86b10485d76e2c9ef455dea99e"
+   },
+   "made": "2026-12-10T18:13:20+00:00",
+   "output": "sha256:863b783dad68ef797c3c1fe8d0709822e95ff98c83539c44f0242c099e7f4820",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0017": {
@@ -304,6 +893,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b52bc9008736acb87622579d5bb8df94dc91ef02b7d264cd11acc1e10d58de21"
+   },
+   "made": "2026-12-10T18:13:20+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b52bc9008736acb87622579d5bb8df94dc91ef02b7d264cd11acc1e10d58de21"
+   },
+   "made": "2026-12-10T18:13:21+00:00",
+   "output": "sha256:21adbdac537110503f97031f84d847ef2240d8d83a435ec9464b747e046f296c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0017#key-293b076c1c7a": {
@@ -395,6 +1011,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0d1356cdad659c6fd55896ae49048f5d6c9610a9e6530a0c57658a158df9e4c2"
+   },
+   "made": "2026-12-10T18:13:22+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0d1356cdad659c6fd55896ae49048f5d6c9610a9e6530a0c57658a158df9e4c2"
+   },
+   "made": "2026-12-10T18:13:22+00:00",
+   "output": "sha256:624799656912a5f718746bf9af671a6dfd1823674617a2b69db6cec9c3322755",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0019": {
@@ -422,6 +1065,113 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7b2b1a96177052ed257bc2f6627d7a91cf6a8e20dd5167714c0b78f3600d7b26"
+   },
+   "made": "2026-12-10T18:13:22+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7b2b1a96177052ed257bc2f6627d7a91cf6a8e20dd5167714c0b78f3600d7b26"
+   },
+   "made": "2026-12-10T18:13:24+00:00",
+   "output": "sha256:b603a9cd246556a4621eb5aba91764f906812f696925bd8597b1dc6ae63dd43a",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0020": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:24+00:00",
+   "output": "sha256:663013b3f61064a3b101d5764553b594fb6a26a3028e75c8ddefe09828e4d326",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:663013b3f61064a3b101d5764553b594fb6a26a3028e75c8ddefe09828e4d326"
+   },
+   "made": "2026-12-10T18:13:24+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:663013b3f61064a3b101d5764553b594fb6a26a3028e75c8ddefe09828e4d326"
+   },
+   "made": "2026-12-10T18:13:26+00:00",
+   "output": "sha256:b7d5e01e90b03b18d871f0403d5e3fce585d4ba6e36e1ed79460a299ecfd391a",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0021": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:26+00:00",
+   "output": "sha256:92beebadf3414687cfcf48f5765db509ad705e152e8d26dcff07a95bb79e007a",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:92beebadf3414687cfcf48f5765db509ad705e152e8d26dcff07a95bb79e007a"
+   },
+   "made": "2026-12-10T18:13:26+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:92beebadf3414687cfcf48f5765db509ad705e152e8d26dcff07a95bb79e007a"
+   },
+   "made": "2026-12-10T18:13:28+00:00",
+   "output": "sha256:23488ad3ab0be9a4037513ccb02bef83a4f22427c4add071e3c17e5a054a2c7d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0022": {
@@ -449,6 +1199,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1863a61e90f95038b3b576b211de8aed7e62db59ba02b60ae7a793bc2719e583"
+   },
+   "made": "2026-12-10T18:13:28+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1863a61e90f95038b3b576b211de8aed7e62db59ba02b60ae7a793bc2719e583"
+   },
+   "made": "2026-12-10T18:13:30+00:00",
+   "output": "sha256:3bf108673220c69c3048e5dacf4f2cb97cba435109f20fcce81280fbdc4a76c4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0023": {
@@ -476,9 +1253,49 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:3a05d258208af9392fc4adf6f6a86fe4758cc73eb7b46dfcd444dc59d36c576c"
+   },
+   "made": "2026-12-10T18:13:30+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:3a05d258208af9392fc4adf6f6a86fe4758cc73eb7b46dfcd444dc59d36c576c"
+   },
+   "made": "2026-12-10T18:13:31+00:00",
+   "output": "sha256:d2b45f57b4cfcabda2e322ca49cd2d01a92a1d4e1b53d65960c7ca0f5e59b87c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0024": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cc0fb668f4723c65ebb8290217fbc8dcbc1f24b049e2bb1d9702cec93f759bee"
+   },
+   "made": "2026-12-10T18:13:31+00:00",
+   "output": "sha256:6f77c2d63b91208f7f342cff3aa50544e587bb80f911d9317cf78e7f46a91478",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -503,6 +1320,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cc0fb668f4723c65ebb8290217fbc8dcbc1f24b049e2bb1d9702cec93f759bee"
+   },
+   "made": "2026-12-10T18:13:31+00:00",
+   "output": "sha256:6f77c2d63b91208f7f342cff3aa50544e587bb80f911d9317cf78e7f46a91478",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cc0fb668f4723c65ebb8290217fbc8dcbc1f24b049e2bb1d9702cec93f759bee"
+   },
+   "made": "2026-12-10T18:13:32+00:00",
+   "output": "sha256:f0a0a5d03e457ca5ea266d71bbb48e30153f2f7b6254e3d24fdeef86a24919b1",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0024#key-293b076c1c7a": {
@@ -594,6 +1438,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:893510634325d5cc9dcf923dfeb8cf8319526d8047ead98ab7fa803f86f47a58"
+   },
+   "made": "2026-12-10T18:13:32+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:893510634325d5cc9dcf923dfeb8cf8319526d8047ead98ab7fa803f86f47a58"
+   },
+   "made": "2026-12-10T18:13:33+00:00",
+   "output": "sha256:d4e00beb8d2b2ea51cb16a2cd43ac7e35a3537af4a2186980075fd8bdf1abe49",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0026": {
@@ -621,6 +1492,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7d48be9db1ce7a231cebbdb6dfce667a4ef2934b2de67ed206ef6d8ce601bc3c"
+   },
+   "made": "2026-12-10T18:13:33+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7d48be9db1ce7a231cebbdb6dfce667a4ef2934b2de67ed206ef6d8ce601bc3c"
+   },
+   "made": "2026-12-10T18:13:33+00:00",
+   "output": "sha256:f9fd3b655b3c867fc170d4ce71e74ed1d2d9ce86b5ecd5f54b05b49b2a6260e9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0027": {
@@ -648,6 +1546,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a9f5f088dc89061b2e3570b6f60b31ecdfae5b449269eda2dae53f79fb683c59"
+   },
+   "made": "2026-12-10T18:13:34+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a9f5f088dc89061b2e3570b6f60b31ecdfae5b449269eda2dae53f79fb683c59"
+   },
+   "made": "2026-12-10T18:13:34+00:00",
+   "output": "sha256:399e459843a5f47b4894b051d7351558eb912be8509d2ce068de706dda3f2b20",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0028": {
@@ -675,6 +1600,113 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fbe5cb0aeadb23fc366add9fc51bab9eaca7e53358abee188844bd13fa6eb859"
+   },
+   "made": "2026-12-10T18:13:34+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:fbe5cb0aeadb23fc366add9fc51bab9eaca7e53358abee188844bd13fa6eb859"
+   },
+   "made": "2026-12-10T18:13:35+00:00",
+   "output": "sha256:f11534305a75f688a14a4fee2e4f30cd85efac1e66a94bdab6f966e9cd379246",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0029": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:35+00:00",
+   "output": "sha256:2e53efbf4667250047225408be17dc3b9079451ef2896d3e152ef885dfc358d5",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2e53efbf4667250047225408be17dc3b9079451ef2896d3e152ef885dfc358d5"
+   },
+   "made": "2026-12-10T18:13:35+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2e53efbf4667250047225408be17dc3b9079451ef2896d3e152ef885dfc358d5"
+   },
+   "made": "2026-12-10T18:13:35+00:00",
+   "output": "sha256:4db505151aab9b414c73dab11a835cdd9c7c7100fa278528c36de9c6484383b4",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0030": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:36+00:00",
+   "output": "sha256:86894bb6e352abe992a2cece92beeb066f48f3555beabe20b9258dbc5ddfdeee",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:86894bb6e352abe992a2cece92beeb066f48f3555beabe20b9258dbc5ddfdeee"
+   },
+   "made": "2026-12-10T18:13:36+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:86894bb6e352abe992a2cece92beeb066f48f3555beabe20b9258dbc5ddfdeee"
+   },
+   "made": "2026-12-10T18:13:36+00:00",
+   "output": "sha256:67ddc040b97188d138cd9d41c0a5b3aaaba1afe9f237089357e0689946897296",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0031": {
@@ -702,6 +1734,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8e86a887e2cd13e4b889fc883de2101dbda29b2ced27d0877ebd03a0083afa02"
+   },
+   "made": "2026-12-10T18:13:36+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8e86a887e2cd13e4b889fc883de2101dbda29b2ced27d0877ebd03a0083afa02"
+   },
+   "made": "2026-12-10T18:13:36+00:00",
+   "note": "adopted leaf0031.ocr.json",
+   "output": "sha256:82d22978dd31d3a4bdcb4b40dfee57aaa1ff74ade7912c9c7c37522c32e010ce",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0032": {
@@ -730,6 +1790,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:882984b7f7623c469b99a2d9c4d1e8012f5778208a78eaa956827fcb864bef0b"
+   },
+   "made": "2026-12-10T18:13:37+00:00",
+   "output": "sha256:871e9dd6e6c4f607a9c06a5f93c92e82f814838a8ede196fd45301f668dbdf3e",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -836,6 +1909,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8d5150251ae513cc0837f306abf510131e04c9058d29ab66966e3d779ddf5547"
+   },
+   "made": "2026-12-10T18:13:37+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8d5150251ae513cc0837f306abf510131e04c9058d29ab66966e3d779ddf5547"
+   },
+   "made": "2026-12-10T18:13:37+00:00",
+   "note": "adopted leaf0033.ocr.json",
+   "output": "sha256:3208066fe943f7ee2a7c576bbe9b10c52e40d52ae40e9546c34dd60513a3f4c2",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0034": {
@@ -864,6 +1965,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:19f1e20fa37415a40769b87bae713a75106ee00b615d7437b557d1d173ad901f"
+   },
+   "made": "2026-12-10T18:13:38+00:00",
+   "output": "sha256:f3b8d80a28a38060994e3e4ae97c2134b0797ce6c0b3e160e8f764003d0aa711",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -945,6 +2059,126 @@
    "version": "keysearch/2"
   }
  },
+ "ia:Games-Magazine-December-1985-images/0035": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:38+00:00",
+   "output": "sha256:c15485c5e093678bf22a9defe0c859ce77ce1e3e1975d7192ab60245e6994e18",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c15485c5e093678bf22a9defe0c859ce77ce1e3e1975d7192ab60245e6994e18"
+   },
+   "made": "2026-12-10T18:13:39+00:00",
+   "output": "sha256:ee934cf3016712cdd531fc2ded5d3e2d670375cd4ba484f20339bc8d035e4f12",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c15485c5e093678bf22a9defe0c859ce77ce1e3e1975d7192ab60245e6994e18"
+   },
+   "made": "2026-12-10T18:13:40+00:00",
+   "output": "sha256:cdcb0896408eb4a1bad599fe2c27e6acbd3a049de696517aea2378e64c722f83",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0036": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:40+00:00",
+   "output": "sha256:4162315082de6736fc1a3d68e7edbb4a7db26853c9cd4b8d7f161333b7648ba9",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4162315082de6736fc1a3d68e7edbb4a7db26853c9cd4b8d7f161333b7648ba9"
+   },
+   "made": "2026-12-10T18:13:40+00:00",
+   "output": "sha256:e94ca1480712cf767e7676b02fb6f71263c5ed6555cb766294da36ffcb911975",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4162315082de6736fc1a3d68e7edbb4a7db26853c9cd4b8d7f161333b7648ba9"
+   },
+   "made": "2026-12-10T18:13:41+00:00",
+   "output": "sha256:25583ced46185aa634f31a975d0c33357fee5de721c320c64e21173e1d8947d9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0037": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:41+00:00",
+   "output": "sha256:603aab61123b52ed5891176bc089f9259d2054f9fb96fe2f3f725ce68ccc434e",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:603aab61123b52ed5891176bc089f9259d2054f9fb96fe2f3f725ce68ccc434e"
+   },
+   "made": "2026-12-10T18:13:42+00:00",
+   "output": "sha256:2ec467a0e8aee3b2141ea55fc64b51b14994fd4033e1f20723af629590e847be",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:603aab61123b52ed5891176bc089f9259d2054f9fb96fe2f3f725ce68ccc434e"
+   },
+   "made": "2026-12-10T18:13:42+00:00",
+   "output": "sha256:0b546f32936a14f12fbc0f88af10c8e92338fdd5de39484bdf21c4a303a6331d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:Games-Magazine-December-1985-images/0038": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -971,6 +2205,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8cf2b27643c438265516330c7ddaa73e86640cb825bbcc7af254f59a0ad82706"
+   },
+   "made": "2026-12-10T18:13:43+00:00",
+   "output": "sha256:cdc377b7820e01d02df2a19ec14a435249e91f79fdb35c72eaeb1b82de14a175",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1052,6 +2299,86 @@
    "version": "keysearch/2"
   }
  },
+ "ia:Games-Magazine-December-1985-images/0039": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:43+00:00",
+   "output": "sha256:a09489357e62ddf8090f5a38455ea4a6061e0d631e68b5f8049d9c4a16c161c1",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a09489357e62ddf8090f5a38455ea4a6061e0d631e68b5f8049d9c4a16c161c1"
+   },
+   "made": "2026-12-10T18:13:43+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a09489357e62ddf8090f5a38455ea4a6061e0d631e68b5f8049d9c4a16c161c1"
+   },
+   "made": "2026-12-10T18:13:44+00:00",
+   "output": "sha256:0c2de39bafd776fe89833421b10387444759b23de7f7dc81523043fe2ed73f3a",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0040": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:44+00:00",
+   "output": "sha256:66457dcf8eae930fe4aa13f45b392414e4f317405836abba1545a5f433dd1ceb",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:66457dcf8eae930fe4aa13f45b392414e4f317405836abba1545a5f433dd1ceb"
+   },
+   "made": "2026-12-10T18:13:44+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:66457dcf8eae930fe4aa13f45b392414e4f317405836abba1545a5f433dd1ceb"
+   },
+   "made": "2026-12-10T18:13:45+00:00",
+   "output": "sha256:778d5541c8083535b9d5a85dc6581c53e4fbba78ae24d6fb855f5e711a464d35",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:Games-Magazine-December-1985-images/0041": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -1077,6 +2404,34 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ed7e12197ec4263a755087553d94c4f4f5aeac486572c5374969556fdaf25d60"
+   },
+   "made": "2026-12-10T18:13:45+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ed7e12197ec4263a755087553d94c4f4f5aeac486572c5374969556fdaf25d60"
+   },
+   "made": "2026-12-10T18:13:45+00:00",
+   "note": "adopted leaf0041.ocr.json",
+   "output": "sha256:35d4ff0ca02cb7f5dd784c11f66feebe20b993167b2bfd132b6eb7a18c44a170",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0042": {
@@ -1105,6 +2460,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:39e8777a1acb02ad37e4c447efd8585c2c182068ad81c9a5b9ca4c902e029478"
+   },
+   "made": "2026-12-10T18:13:46+00:00",
+   "output": "sha256:abcb7cbb4afd752fe0e8df99bc6eab6cb3e7f6f0d6bcc799a68f2923115d9dc6",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1213,6 +2581,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:18d59823cf86e35b41298485a57c0a72118388ee2e7a4474bb53f2a6cc688aa5"
+   },
+   "made": "2026-12-10T18:13:46+00:00",
+   "output": "sha256:5300046b14be0adaa8501b01b40deecc0e11a99a453933ebcbc7f988a268dc3a",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1320,6 +2701,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:bb45c48298928e00dda6b610fa7e7f1a19ae5fa668558a3c007c08e3468f5944"
+   },
+   "made": "2026-12-10T18:13:46+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1362,6 +2756,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7c7e6e838752af2e843dab886261cd9bddda229db5ee30c08cf5247b62bbdea0"
+   },
+   "made": "2026-12-10T18:13:46+00:00",
+   "output": "sha256:d3ac836fa1c337f6208882ac50787b0e83ec26465a84d6f1a6c4c6a6d2ecb5b6",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1470,6 +2877,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d155f1f49e690b7d08f305a26508c1d17b602616b3bb29488abfcf007a0a3e47"
+   },
+   "made": "2026-12-10T18:13:47+00:00",
+   "output": "sha256:3273ff10a26b5c4c58dc3348bb71ec8e2ca21c8027a32f8ac8cd92542bb5016c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1576,6 +2996,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:500946125fcd30af82c68d1b6e4e62085937459063f851f2e3fb84968162e107"
+   },
+   "made": "2026-12-10T18:13:47+00:00",
+   "output": "sha256:7080bac27834f5af7cf3e62d1b120b920030ba37729d11071a98a0c10092f1df",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1684,6 +3117,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:9b283d5fd1a2d62a8ed3b7452c434b1cc1b430ed656a36325a856194801e47b3"
+   },
+   "made": "2026-12-10T18:13:47+00:00",
+   "output": "sha256:a10a6ee65ea1516d69db9132f2d38ece3761660016f0c05e4ca83276a7c944ff",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1790,6 +3236,19 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:43cd6de91e6146abd87241e191647594800232a8b34c3d4286cf4686d97682b3"
+   },
+   "made": "2026-12-10T18:13:48+00:00",
+   "output": "sha256:c5b771fa4214603148fa410e92ffab73dc318e178e96b78593026b2a8d14a733",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
   },
   "ocr": {
    "code": "xword-ocr 0.1.0",
@@ -1898,6 +3357,19 @@
    "stage": "image",
    "version": "image/1"
   },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:915f049d404b3c60b9ac5386039b5f63873f024c2ca0a2288f1cfec91085b264"
+   },
+   "made": "2026-12-10T18:13:48+00:00",
+   "output": "sha256:bd6fe645eee8d0958047c822b1a297657c48653fc1f88e7e1b258e08dadbac4e",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
   "ocr": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -1978,6 +3450,939 @@
    "version": "keysearch/2"
   }
  },
+ "ia:Games-Magazine-December-1985-images/0051": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:48+00:00",
+   "output": "sha256:d7684c2ca13fa010a00750bc5c2f4c7c63cc64f66c0ebfec31cd78f1d0269a6e",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d7684c2ca13fa010a00750bc5c2f4c7c63cc64f66c0ebfec31cd78f1d0269a6e"
+   },
+   "made": "2026-12-10T18:13:48+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d7684c2ca13fa010a00750bc5c2f4c7c63cc64f66c0ebfec31cd78f1d0269a6e"
+   },
+   "made": "2026-12-10T18:13:49+00:00",
+   "output": "sha256:36bec37e976691e9842b84061db7f8b7962459680f54719f5a47fa9dc1e4bc5c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0052": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:49+00:00",
+   "output": "sha256:a1cf8f5df08805505f81272abd53c873e9401675d89af5aa19cb86efbb404555",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a1cf8f5df08805505f81272abd53c873e9401675d89af5aa19cb86efbb404555"
+   },
+   "made": "2026-12-10T18:13:49+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a1cf8f5df08805505f81272abd53c873e9401675d89af5aa19cb86efbb404555"
+   },
+   "made": "2026-12-10T18:13:50+00:00",
+   "output": "sha256:3ecca276c1a2b2bb66a7b785b8aac93dbfd45ebc58bd1d56db18b3dfbb8a0ef5",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0053": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:50+00:00",
+   "output": "sha256:74326772a715dec960bb0a56d2d0cf19c47d8e3808c7dca242f6719245972100",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:74326772a715dec960bb0a56d2d0cf19c47d8e3808c7dca242f6719245972100"
+   },
+   "made": "2026-12-10T18:13:50+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:74326772a715dec960bb0a56d2d0cf19c47d8e3808c7dca242f6719245972100"
+   },
+   "made": "2026-12-10T18:13:51+00:00",
+   "output": "sha256:fd3c49b6c248231574cea2dd89f8ea868e6566cae622334e98cdc08b737ed03d",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0054": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:51+00:00",
+   "output": "sha256:b98262724b2374ac86f3eabf9cb6567c129aea1fe5cd490f33b3f8c0840d98a3",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b98262724b2374ac86f3eabf9cb6567c129aea1fe5cd490f33b3f8c0840d98a3"
+   },
+   "made": "2026-12-10T18:13:51+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b98262724b2374ac86f3eabf9cb6567c129aea1fe5cd490f33b3f8c0840d98a3"
+   },
+   "made": "2026-12-10T18:13:52+00:00",
+   "output": "sha256:6fe0d16b78627c595dbe18971f5705da57bef7a5956fe36a12f11d10bcb34dd0",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0055": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:52+00:00",
+   "output": "sha256:25895a5850b34688fee6e64d9f021f9ffced8a861006cdbf82fb9b28037d6228",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:25895a5850b34688fee6e64d9f021f9ffced8a861006cdbf82fb9b28037d6228"
+   },
+   "made": "2026-12-10T18:13:53+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:25895a5850b34688fee6e64d9f021f9ffced8a861006cdbf82fb9b28037d6228"
+   },
+   "made": "2026-12-10T18:13:54+00:00",
+   "output": "sha256:e0e360c3ab14ef20ba932849db0f59ae5e5e8881bf56827added45337bf8121b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0056": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:54+00:00",
+   "output": "sha256:a69ebd4b9d284085ec15458ad10137d1e101fcd4bab817fa47c7b8b327cc7a3e",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a69ebd4b9d284085ec15458ad10137d1e101fcd4bab817fa47c7b8b327cc7a3e"
+   },
+   "made": "2026-12-10T18:13:55+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a69ebd4b9d284085ec15458ad10137d1e101fcd4bab817fa47c7b8b327cc7a3e"
+   },
+   "made": "2026-12-10T18:13:56+00:00",
+   "output": "sha256:4121ac7ab81f6811e24b67798a111e5a8071e33e6e38775ba58049ac5045191f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0057": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:56+00:00",
+   "output": "sha256:0820c725f8d0fcb0cfa76c7101066149f89b639b49ac477786ecab85bb45592f",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0820c725f8d0fcb0cfa76c7101066149f89b639b49ac477786ecab85bb45592f"
+   },
+   "made": "2026-12-10T18:13:57+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0820c725f8d0fcb0cfa76c7101066149f89b639b49ac477786ecab85bb45592f"
+   },
+   "made": "2026-12-10T18:13:58+00:00",
+   "output": "sha256:565a2b39909647d6ba4455b1a22a79b6a9211d79c70e0c0992f208223703c7a2",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0058": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:13:58+00:00",
+   "output": "sha256:b1afa5d33e63be50a6557ff45a659eb25d9212b30c3e1f4ecaa3d40ed15546a5",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b1afa5d33e63be50a6557ff45a659eb25d9212b30c3e1f4ecaa3d40ed15546a5"
+   },
+   "made": "2026-12-10T18:13:58+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:b1afa5d33e63be50a6557ff45a659eb25d9212b30c3e1f4ecaa3d40ed15546a5"
+   },
+   "made": "2026-12-10T18:14:01+00:00",
+   "output": "sha256:f7c5d0ffe10b9105d8711a616646727d333dc11072067614d712c008cc52dab1",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0059": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:01+00:00",
+   "output": "sha256:22b9d7756226e02ff3bccbcb720b2c5ad2632f950e50be514463b654b069c3b4",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:22b9d7756226e02ff3bccbcb720b2c5ad2632f950e50be514463b654b069c3b4"
+   },
+   "made": "2026-12-10T18:14:01+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:22b9d7756226e02ff3bccbcb720b2c5ad2632f950e50be514463b654b069c3b4"
+   },
+   "made": "2026-12-10T18:14:03+00:00",
+   "output": "sha256:2adcc1a5f450fc07b3a55ca8e39ba3bb78ebc830be3db36706597ef28aed2698",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0060": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:03+00:00",
+   "output": "sha256:1303a65012d9d8f37913f262404f17dd8cd3d42a374ef51d091cf8f46e5b9ec4",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1303a65012d9d8f37913f262404f17dd8cd3d42a374ef51d091cf8f46e5b9ec4"
+   },
+   "made": "2026-12-10T18:14:03+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1303a65012d9d8f37913f262404f17dd8cd3d42a374ef51d091cf8f46e5b9ec4"
+   },
+   "made": "2026-12-10T18:14:04+00:00",
+   "output": "sha256:9dff849b03a366326470b7643b847b60a4d95a813a72b85175065b8d4ad1853b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0061": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:04+00:00",
+   "output": "sha256:2156afe3564a8cb4cb74bc7f41940dc4a43da3604e0ec67567a6c5889f314e9f",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2156afe3564a8cb4cb74bc7f41940dc4a43da3604e0ec67567a6c5889f314e9f"
+   },
+   "made": "2026-12-10T18:14:05+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:2156afe3564a8cb4cb74bc7f41940dc4a43da3604e0ec67567a6c5889f314e9f"
+   },
+   "made": "2026-12-10T18:14:06+00:00",
+   "output": "sha256:876c0f15f444b2546128fc93e5a46062619ce937498c38ff4edfa821144b3637",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0062": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:06+00:00",
+   "output": "sha256:552147934730567354d9fe1bce1b2303dd115e867c5bb232e1eaa490abbc5489",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:552147934730567354d9fe1bce1b2303dd115e867c5bb232e1eaa490abbc5489"
+   },
+   "made": "2026-12-10T18:14:06+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:552147934730567354d9fe1bce1b2303dd115e867c5bb232e1eaa490abbc5489"
+   },
+   "made": "2026-12-10T18:14:08+00:00",
+   "output": "sha256:f16362eeadd3b40a278231fe1b38a3e9994147917cbeca479b63f3cca958677b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0063": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:08+00:00",
+   "output": "sha256:d0354e125de982da62efcc7c2f32e4faa5cb1946a7c40929305a0a68bcdb6fc1",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d0354e125de982da62efcc7c2f32e4faa5cb1946a7c40929305a0a68bcdb6fc1"
+   },
+   "made": "2026-12-10T18:14:09+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:d0354e125de982da62efcc7c2f32e4faa5cb1946a7c40929305a0a68bcdb6fc1"
+   },
+   "made": "2026-12-10T18:14:11+00:00",
+   "output": "sha256:3086bba7a01e7fb8adc63a1ad28208360cb3772351711521bfd151d8e68e38d1",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0064": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:12+00:00",
+   "output": "sha256:34d586a920c3889c857b04350f2cbec352bcf4c6f8afe576410596f588d35882",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:34d586a920c3889c857b04350f2cbec352bcf4c6f8afe576410596f588d35882"
+   },
+   "made": "2026-12-10T18:14:12+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:34d586a920c3889c857b04350f2cbec352bcf4c6f8afe576410596f588d35882"
+   },
+   "made": "2026-12-10T18:14:12+00:00",
+   "output": "sha256:486cfc0b0e4a12170a2501a32ce692b614eab16ee68321a5978bbf2f95bb8bad",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0065": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:12+00:00",
+   "output": "sha256:cb403b49dba8c55b20729417002b3b5f84ff85553461068c1f0ba763653c4e23",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cb403b49dba8c55b20729417002b3b5f84ff85553461068c1f0ba763653c4e23"
+   },
+   "made": "2026-12-10T18:14:13+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:cb403b49dba8c55b20729417002b3b5f84ff85553461068c1f0ba763653c4e23"
+   },
+   "made": "2026-12-10T18:14:14+00:00",
+   "output": "sha256:6ccbb57ccc70e7cf717de43d0ec7f45eb082ac5f36254e2484f9085e70aa3545",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0066": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:14+00:00",
+   "output": "sha256:8867759576d938620d0a5577c9e2f0d6fe534fe8015bfd6690524d05e2f282a7",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8867759576d938620d0a5577c9e2f0d6fe534fe8015bfd6690524d05e2f282a7"
+   },
+   "made": "2026-12-10T18:14:14+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8867759576d938620d0a5577c9e2f0d6fe534fe8015bfd6690524d05e2f282a7"
+   },
+   "made": "2026-12-10T18:14:15+00:00",
+   "output": "sha256:d09dc8cd0e9222031ae425c5a67a9ff77786e91e9d0fe93edf1bb6721caed2e9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0067": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:15+00:00",
+   "output": "sha256:5edcc9136502c43cbe3d7a656d8b8f15c3ebddd03ee26d111fb22480d5645a24",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5edcc9136502c43cbe3d7a656d8b8f15c3ebddd03ee26d111fb22480d5645a24"
+   },
+   "made": "2026-12-10T18:14:16+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:5edcc9136502c43cbe3d7a656d8b8f15c3ebddd03ee26d111fb22480d5645a24"
+   },
+   "made": "2026-12-10T18:14:17+00:00",
+   "output": "sha256:6e62f247f9c48f2ef1bd39ecec1455da570d64c732247de30a9149767b2badd9",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0068": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:17+00:00",
+   "output": "sha256:080fe2e2f68a45dc70b4a195d9663b6e54719d2c477c52c97fdb633c344a57a3",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:080fe2e2f68a45dc70b4a195d9663b6e54719d2c477c52c97fdb633c344a57a3"
+   },
+   "made": "2026-12-10T18:14:17+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:080fe2e2f68a45dc70b4a195d9663b6e54719d2c477c52c97fdb633c344a57a3"
+   },
+   "made": "2026-12-10T18:14:18+00:00",
+   "output": "sha256:7bd3436faf711f1d1c36b0e3243c8bff4a874291024feddad948e3d8ec2adc16",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0069": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:18+00:00",
+   "output": "sha256:7c004b83da9288ca996b842884f4043c1c138677cd6aeed4206162a02e00a10e",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7c004b83da9288ca996b842884f4043c1c138677cd6aeed4206162a02e00a10e"
+   },
+   "made": "2026-12-10T18:14:18+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7c004b83da9288ca996b842884f4043c1c138677cd6aeed4206162a02e00a10e"
+   },
+   "made": "2026-12-10T18:14:20+00:00",
+   "output": "sha256:b3e779fd4785bbc998df5d235a40b1c11ecbe7d1a0cc875e53a13725ecdcb9fe",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0070": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:20+00:00",
+   "output": "sha256:edd8988266e0c2bb94aa8f86a4fe347b78192d6cd4df0556fb28175a59fd1623",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:edd8988266e0c2bb94aa8f86a4fe347b78192d6cd4df0556fb28175a59fd1623"
+   },
+   "made": "2026-12-10T18:14:20+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:edd8988266e0c2bb94aa8f86a4fe347b78192d6cd4df0556fb28175a59fd1623"
+   },
+   "made": "2026-12-10T18:14:22+00:00",
+   "output": "sha256:3cd64f55345519191023302531f74332cd480d3f10073cd04306046cd116a6b2",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0071": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1a82e8aad398e983133c12ce34940e11e76cd887374729c6c652972378ed5054"
+   },
+   "made": "2026-12-10T18:14:22+00:00",
+   "output": "sha256:d101371e8ca6f343dc349b539ffc594c4c4660b0763e582143c4796d3943bdd8",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:22+00:00",
+   "output": "sha256:1a82e8aad398e983133c12ce34940e11e76cd887374729c6c652972378ed5054",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1a82e8aad398e983133c12ce34940e11e76cd887374729c6c652972378ed5054"
+   },
+   "made": "2026-12-10T18:14:22+00:00",
+   "output": "sha256:d101371e8ca6f343dc349b539ffc594c4c4660b0763e582143c4796d3943bdd8",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1a82e8aad398e983133c12ce34940e11e76cd887374729c6c652972378ed5054"
+   },
+   "made": "2026-12-10T18:14:23+00:00",
+   "output": "sha256:3a6ce496b307f216b3371ca00c798142791a315266c485b7101553d2f66fc11f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0072": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:23+00:00",
+   "output": "sha256:003d96e743450ef55cddc4694440b781151135c2d71be4561645c128e4b103f0",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:003d96e743450ef55cddc4694440b781151135c2d71be4561645c128e4b103f0"
+   },
+   "made": "2026-12-10T18:14:23+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:003d96e743450ef55cddc4694440b781151135c2d71be4561645c128e4b103f0"
+   },
+   "made": "2026-12-10T18:14:25+00:00",
+   "output": "sha256:8b69e2e68eec37f8d39a93e28ed02b956e44b2c0f50b48ffaa001eb1c417111c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0073": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:25+00:00",
+   "output": "sha256:55fba0a771fd2fa0d504b9edf520b4083fd7f3ab21d669e4d2c86de781925992",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:55fba0a771fd2fa0d504b9edf520b4083fd7f3ab21d669e4d2c86de781925992"
+   },
+   "made": "2026-12-10T18:14:25+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:55fba0a771fd2fa0d504b9edf520b4083fd7f3ab21d669e4d2c86de781925992"
+   },
+   "made": "2026-12-10T18:14:26+00:00",
+   "output": "sha256:bdff994521f8e2f1b33928f4d4990c4b626bf44670ddee59cfc3ca54ef80021b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:Games-Magazine-December-1985-images/0074": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -2003,6 +4408,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7b9d1b951d7678fbc819ef1289a289ce2d621c0f3631209e04855448ff03b433"
+   },
+   "made": "2026-12-10T18:14:26+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:7b9d1b951d7678fbc819ef1289a289ce2d621c0f3631209e04855448ff03b433"
+   },
+   "made": "2026-12-10T18:14:27+00:00",
+   "output": "sha256:c52019700c4c1a3119bf259e2b0898aa4d3193bc7a7cf4f5cf2089ce97b36577",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0075": {
@@ -2030,6 +4462,33 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:114cc42191c34c76545fbf7700221fadc5e91c2f21b857ef65d21e6f43f015ee"
+   },
+   "made": "2026-12-10T18:14:27+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:114cc42191c34c76545fbf7700221fadc5e91c2f21b857ef65d21e6f43f015ee"
+   },
+   "made": "2026-12-10T18:14:29+00:00",
+   "output": "sha256:3b73611d41aaba1669d27701c5fe09e9ca1ca03d95ccd909ec786a2ca951980c",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0075#key-293b076c1c7a": {
@@ -2097,6 +4556,19 @@
   }
  },
  "ia:Games-Magazine-December-1985-images/0076": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f569e1eb07587ded1920fb1c932aadd108c8c676141f9b2ad8f7e12b0ec8cad1"
+   },
+   "made": "2026-12-10T18:14:30+00:00",
+   "output": "sha256:418c25fe63b50b5d38f7a2f4805ed2073160fbf9bf9fc02a8d3894e788370133",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -2121,6 +4593,84 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f569e1eb07587ded1920fb1c932aadd108c8c676141f9b2ad8f7e12b0ec8cad1"
+   },
+   "made": "2026-12-10T18:14:30+00:00",
+   "output": "sha256:418c25fe63b50b5d38f7a2f4805ed2073160fbf9bf9fc02a8d3894e788370133",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f569e1eb07587ded1920fb1c932aadd108c8c676141f9b2ad8f7e12b0ec8cad1"
+   },
+   "made": "2026-12-10T18:14:31+00:00",
+   "output": "sha256:71f91d555dd96b2bf7c2583c7fec3922b5070a5c384f8158d233733ac7a73d1a",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0076#fit-68f0b458bf166fb8": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:a09474a2b01faf5db7e89f3b303cc4c78edf8b02199bd84c808f4382b4318424",
+    "image": "sha256:f569e1eb07587ded1920fb1c932aadd108c8c676141f9b2ad8f7e12b0ec8cad1"
+   },
+   "made": "2026-12-10T18:26:27+00:00",
+   "output": "sha256:77f62c35ce1ae7c3919f883c44fd21fd92dd6e27a1f11a0268b8745045a76896",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 10.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0076#fit-930c9d03841ab149": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:a10060216235eb4d65b31c94229bee7ec1e2975d8d07746a5189838831e803fc",
+    "image": "sha256:f569e1eb07587ded1920fb1c932aadd108c8c676141f9b2ad8f7e12b0ec8cad1"
+   },
+   "made": "2026-12-10T18:26:27+00:00",
+   "output": "sha256:1eadadc246b2042ba49b7dea106dbe8f708639e7a0b6b5ce27998fe2d8246b35",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 10.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0076#fit-b105d4a048416187": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:7264b8bf2d1a9d800cc58a1340a4b43c4420d98a861818f6ea30cb0b82768b07",
+    "image": "sha256:f569e1eb07587ded1920fb1c932aadd108c8c676141f9b2ad8f7e12b0ec8cad1"
+   },
+   "made": "2026-12-10T18:26:27+00:00",
+   "output": "sha256:065df3d5bf4b6553fd97a2809c4fa55580ba756f287b54bedd94471889841f30",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 10.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
   }
  },
  "ia:Games-Magazine-December-1985-images/0076#key-293b076c1c7a": {
@@ -2187,6 +4737,46 @@
    "version": "keysearch/2"
   }
  },
+ "ia:Games-Magazine-December-1985-images/0077": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:31+00:00",
+   "output": "sha256:75dba594aeee032691d2536de8ef19649554ca0e5710cd6735e80a16957b0dea",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:75dba594aeee032691d2536de8ef19649554ca0e5710cd6735e80a16957b0dea"
+   },
+   "made": "2026-12-10T18:14:31+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:75dba594aeee032691d2536de8ef19649554ca0e5710cd6735e80a16957b0dea"
+   },
+   "made": "2026-12-10T18:14:33+00:00",
+   "output": "sha256:e35c141fa4ce94fb014470789b24edd4e36548e50cac0e43adbf89470e6b3126",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
  "ia:Games-Magazine-December-1985-images/0078": {
   "extract": {
    "code": "xword-ocr 0.1.0",
@@ -2212,9 +4802,49 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0e44062188ed5714629901fd7b0cd34a5de87fcad18cce836194e2e54f529a53"
+   },
+   "made": "2026-12-10T18:14:33+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:0e44062188ed5714629901fd7b0cd34a5de87fcad18cce836194e2e54f529a53"
+   },
+   "made": "2026-12-10T18:14:34+00:00",
+   "output": "sha256:732de7e79c6ba4abc74c34a789ae05aedddb6c21467d303f2fb088f4c3bf0d6b",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "ia:Games-Magazine-December-1985-images/0079": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1eef24c97a5d193050e2354b0ae4ba04861af59d61ca0f051bfd3caff48c8c84"
+   },
+   "made": "2026-12-10T18:14:34+00:00",
+   "output": "sha256:385e2e728e0460367c5462e69b01b1a0911e984963c4cf11ea48f429aa87f233",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -2239,6 +4869,67 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1eef24c97a5d193050e2354b0ae4ba04861af59d61ca0f051bfd3caff48c8c84"
+   },
+   "made": "2026-12-10T18:14:34+00:00",
+   "output": "sha256:385e2e728e0460367c5462e69b01b1a0911e984963c4cf11ea48f429aa87f233",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1eef24c97a5d193050e2354b0ae4ba04861af59d61ca0f051bfd3caff48c8c84"
+   },
+   "made": "2026-12-10T18:14:36+00:00",
+   "output": "sha256:cb7c8a24f9ec4c8e69171253e54c7dc2c0e82ba602be67af9401e7cb9d8020da",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0079#fit-60093d9df5656eda": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:27b36ac133238ac89d74d41b1856cf7b91ca69af896a6f6492e616425146289c",
+    "image": "sha256:1eef24c97a5d193050e2354b0ae4ba04861af59d61ca0f051bfd3caff48c8c84"
+   },
+   "made": "2026-12-10T18:26:26+00:00",
+   "output": "sha256:e101d0cdf250d6565e6834dde530039346e8d4bf35c0e9e2602dc9701c68940a",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 10.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0079#fit-7b6571e1a4deeb1c": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:7a4c79d25ec7540a7ac6c6a00c170a6cac1f350372ab5c54727a3095b961e331",
+    "image": "sha256:1eef24c97a5d193050e2354b0ae4ba04861af59d61ca0f051bfd3caff48c8c84"
+   },
+   "made": "2026-12-10T18:26:26+00:00",
+   "output": "sha256:c2f6bedc074d17edfe07da0ff7ebefe50fdb79985bf320fb661f86f2a45c39e4",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 10.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
   }
  },
  "ia:Games-Magazine-December-1985-images/0079#key-293b076c1c7a": {
@@ -2330,6 +5021,153 @@
    },
    "stage": "image",
    "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6be6948c6d5ff59bb750d8bebe5edc1a63d88a1ae55bb93a61f966d2194e3401"
+   },
+   "made": "2026-12-10T18:14:36+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6be6948c6d5ff59bb750d8bebe5edc1a63d88a1ae55bb93a61f966d2194e3401"
+   },
+   "made": "2026-12-10T18:14:38+00:00",
+   "output": "sha256:69792e03cce7d9320a01cc7d3071f2a268082ab407d5440be4b0e66286c34672",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0081": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:38+00:00",
+   "output": "sha256:a176f65af5b722fd52f0bdc6072f5e2b26afdd3ca3e5abbae04a650e68d7d868",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a176f65af5b722fd52f0bdc6072f5e2b26afdd3ca3e5abbae04a650e68d7d868"
+   },
+   "made": "2026-12-10T18:14:38+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:a176f65af5b722fd52f0bdc6072f5e2b26afdd3ca3e5abbae04a650e68d7d868"
+   },
+   "made": "2026-12-10T18:14:38+00:00",
+   "output": "sha256:9a2b7a387850cf8c41c567fe6d87d5402fac7735169eb7e4186f609c8be79f96",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0082": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:38+00:00",
+   "output": "sha256:c0cc991b509cf5aac5c429aacfee7c86c94b65c78084a7c15285576823713c85",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c0cc991b509cf5aac5c429aacfee7c86c94b65c78084a7c15285576823713c85"
+   },
+   "made": "2026-12-10T18:14:39+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c0cc991b509cf5aac5c429aacfee7c86c94b65c78084a7c15285576823713c85"
+   },
+   "made": "2026-12-10T18:14:39+00:00",
+   "output": "sha256:dfc7de21de5435414f1529a6e6760fabdfe0dcc8b358d5618d4a5764381bbd2f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "ia:Games-Magazine-December-1985-images/0083": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-10T18:14:39+00:00",
+   "output": "sha256:4645abefcdfb4f33ceddb02e5c542212231baf08339075712424c85d3bdb5381",
+   "settings": {
+    "source": "ia"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4645abefcdfb4f33ceddb02e5c542212231baf08339075712424c85d3bdb5381"
+   },
+   "made": "2026-12-10T18:14:40+00:00",
+   "output": "sha256:9f64bed43b7854946be2f74540eb3053c1617508c6cf7df1a8e29bfed88e460c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4645abefcdfb4f33ceddb02e5c542212231baf08339075712424c85d3bdb5381"
+   },
+   "made": "2026-12-10T18:14:41+00:00",
+   "output": "sha256:4d2d3bbfb41e1824242884bbcd2049cd0411c5666ff5f1e5c88bcfb1e217bc3f",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  }
 }

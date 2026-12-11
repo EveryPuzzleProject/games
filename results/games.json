@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-10T17:49:24Z",
+ "made": "2026-12-11T15:35:22Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -5122,15 +5122,7 @@
     "seed": 3161337433,
     "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
     "made": "2026-12-08T05:10:16Z",
-    "how": {
-     "grids": {
-      "part": "grids",
-      "method": "spot check",
-      "said": "it's not really feasible for me to review the grids letter by letter in this tool... i spot checked and what i saw looked good",
-      "source": "the owner, relayed by the PM session, 2026-12-10",
-      "at": "2026-12-10T14:59:49Z"
-     }
-    },
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
     "auditor": "oops6498",
     "replaces": {
      "seed": 19830101,
@@ -5310,6 +5302,15 @@
        "checks_failed": 0
       }
      ]
+    },
+    "methods": {
+     "grids": {
+      "part": "grids",
+      "method": "spot check",
+      "said": "it's not really feasible for me to review the grids letter by letter in this tool... i spot checked and what i saw looked good",
+      "source": "the owner, relayed by the PM session, 2026-12-10",
+      "at": "2026-12-10T14:59:49Z"
+     }
     },
     "others": {
      "marks": 0,
@@ -9967,7 +9968,7 @@
     "seed": 1595297494,
     "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
     "made": "2026-12-10T16:50:40Z",
-    "how": {},
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
     "auditor": "oops6498",
     "replaces": {
      "seed": 3549497975,
@@ -10061,6 +10062,7 @@
      "backed": "the two readings agreed on every square in 0 of 0, and every check passed in 0 of 0 (compare.json, checks.json)",
      "rows": []
     },
+    "methods": {},
     "others": {
      "marks": 0,
      "wrong": 0,
@@ -10371,6 +10373,3668 @@
      "games-1984": null
     }
    }
+  },
+  {
+   "batch": "games-1985",
+   "puzzles": 52,
+   "missing": [],
+   "began": "2026-12-10",
+   "issues": [
+    {
+     "issue": "1985-01-01",
+     "printed": 10,
+     "in_scope": 4,
+     "out": 6,
+     "map_tokens": 155129,
+     "map_seconds": 110.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-02-01",
+     "printed": 11,
+     "in_scope": 4,
+     "out": 7,
+     "map_tokens": 194141,
+     "map_seconds": 136.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-03-01",
+     "printed": 9,
+     "in_scope": 4,
+     "out": 5,
+     "map_tokens": 146481,
+     "map_seconds": 88.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-04-01",
+     "printed": 10,
+     "in_scope": 5,
+     "out": 5,
+     "map_tokens": 169992,
+     "map_seconds": 131.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-05-01",
+     "printed": 9,
+     "in_scope": 3,
+     "out": 6,
+     "map_tokens": 145810,
+     "map_seconds": 77.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-06-01",
+     "printed": 9,
+     "in_scope": 5,
+     "out": 4,
+     "map_tokens": 140216,
+     "map_seconds": 87.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-07-01",
+     "printed": 13,
+     "in_scope": 4,
+     "out": 9,
+     "map_tokens": 216118,
+     "map_seconds": 181.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-08-01",
+     "printed": 11,
+     "in_scope": 4,
+     "out": 7,
+     "map_tokens": 161439,
+     "map_seconds": 101.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-09-01",
+     "printed": 11,
+     "in_scope": 4,
+     "out": 7,
+     "map_tokens": 151884,
+     "map_seconds": 90.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-10-01",
+     "printed": 13,
+     "in_scope": 4,
+     "out": 9,
+     "map_tokens": 162295,
+     "map_seconds": 104.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-11-01",
+     "printed": 10,
+     "in_scope": 4,
+     "out": 6,
+     "map_tokens": 206751,
+     "map_seconds": 174.0,
+     "counted": true
+    },
+    {
+     "issue": "1985-12-01",
+     "printed": 15,
+     "in_scope": 7,
+     "out": 8,
+     "map_tokens": 157927,
+     "map_seconds": 84.0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 12,
+    "printed": 131,
+    "in_scope": 52,
+    "out": 79
+   },
+   "states": {
+    "counted": 2,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 26,
+    "waiting": 13,
+    "held": 11,
+    "out": 0
+   },
+   "shipped_by_grade": {
+    "clean": 25,
+    "unsolved": 1
+   },
+   "held_by_reason": {
+    "shape": 5
+   },
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 10140293,
+     "seconds": 10294.0,
+     "readings": 88,
+     "adjudicator_tokens": 369379,
+     "dollars": 13.69,
+     "hours": 2.86,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication"
+    },
+    "harvest_map": {
+     "tokens": 2008183,
+     "seconds": 1363.0,
+     "hours": 0.38,
+     "dollars": 2.71,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 43078028,
+     "hours": 0.77,
+     "owner_messages": 0,
+     "rows": [
+      {
+       "at": "2026-12-11",
+       "kind": "operating",
+       "what": "GAMES 1985: the download (16 scans, prefetch 8 at a time from the start), the scan, 12 map agents, count and pairing, 88 reader tasks run 20 at a time, driving collect/compare/trace/checks/decide, adjudication of 5 puzzles, 1985-11 re-mapped and counted again after the split-key fix, the ship, results and the audit draw",
+       "tokens": "42877590",
+       "hours": "0.73",
+       "owner_messages": "0",
+       "dollars": "12.97",
+       "by": "claude-opus-5-5 (games-1985 run session)",
+       "note": "42.16M cache read, 0.65M cache write, 0.06M output, 348 input, from the session transcript, 2026-12-10 18:00:19Z to 2026-12-11 15:25Z less the two development windows below; the session sat idle from 18:48Z to 15:20Z the next day waiting for one map agent's usage notice (it had arrived; nothing was lost); the map agents, readers and adjudicators are counted in the issue records and puzzle folders, not here"
+      },
+      {
+       "at": "2026-12-10",
+       "kind": "operating",
+       "what": "the first map of 1985-11, superseded when the split-key fix changed that issue's pages.json and the issue was mapped again",
+       "tokens": "200438",
+       "hours": "0.04",
+       "owner_messages": "0",
+       "dollars": "0.27",
+       "by": "claude-opus-5-5 (map agent)",
+       "note": "200,438 tokens and 141 s from the agent's usage notice (runs/harvest/games/agents-1985.tsv); the new map.json records only the second map, so this row keeps the first one counted; dollars at the results page's blended $1.35/M"
+      }
+     ],
+     "dollars": 13.24,
+     "from": "batches/games-1985.cost.tsv"
+    },
+    "development": {
+     "tokens": 10592341,
+     "hours": 0.16,
+     "owner_messages": 0,
+     "dollars": 3.24,
+     "rows": [
+      {
+       "at": "2026-12-10",
+       "kind": "development",
+       "what": "inside the run: harvest pages joins a blank grid the finder split in two (blitz 5d2bb2e), checked over every 1983-85 issue",
+       "tokens": "4124205",
+       "hours": "0.09",
+       "owner_messages": "0",
+       "dollars": "1.24",
+       "by": "claude-opus-5-5 (games-1985 run session)",
+       "note": "4.08M cache read, 0.03M cache write, 0.01M output, 34 input, 18:15:00Z to 18:20:10Z; the PM's ask: fix the grid finder's splits in the stage"
+      },
+      {
+       "at": "2026-12-10",
+       "kind": "development",
+       "what": "inside the run: a filled answer key split in two is joined too, when neither half is square and together they make a square key at least 13 wide (blitz 5b1612d, af2f14a)",
+       "tokens": "6468136",
+       "hours": "0.07",
+       "owner_messages": "0",
+       "dollars": "2.00",
+       "by": "claude-opus-5-5 (games-1985 run session)",
+       "note": "6.37M cache read, 0.08M cache write, 0.02M output, 60 input, 18:35:30Z to 18:39:30Z; the 1985-11 re-map it caused (one map agent, 206,751 tokens) is in that issue's map.json and counted as operating"
+      }
+     ],
+     "from": "batches/games-1985.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
+    },
+    "tokens": 55226504,
+    "hours": 4.01,
+    "owner_messages": 0,
+    "dollars": 29.64,
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
+    "per_shipped": {
+     "tokens": 2124096.0,
+     "hours": 0.15,
+     "owner_messages": 0.0,
+     "dollars": 1.14
+    }
+   },
+   "boxes": {
+    "puzzles": 44,
+    "values": {
+     "clues": {
+      "tight": 6573,
+      "loose": 110,
+      "page": 7
+     },
+     "headers": {
+      "tight": 154,
+      "loose": 33,
+      "page": 2
+     }
+    },
+    "tight": 6727,
+    "of": 6879,
+    "share": 0.9779,
+    "squares": {
+     "grid": {
+      "tight": 43,
+      "loose": 1
+     },
+     "solution": {
+      "tight": 32,
+      "loose": 11,
+      "none": 1
+     }
+    },
+    "difficulty": {
+     "tight": 18,
+     "loose": 25,
+     "page": 1,
+     "not traced": 0
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
+   },
+   "waits": [
+    {
+     "pid": "games1985-01-01-L034",
+     "title": "Auto-Suggestion",
+     "value": "clue:A25",
+     "why": "reading 1 proposes 'e.g' be corrected to 'e.g.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-January-1985-images",
+      "leaf": 34,
+      "area": [
+       1222,
+       685,
+       4483,
+       3959
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2b84cba8fea7): its quad's bounding box, grid s0-L034-g1 21x21"
+     },
+     "link": "/review/puzzle/?p=games1985-01-01-L034&v=clue:A25",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-02-01-L030",
+     "title": "Science Flick-tion",
+     "value": "clue:D55",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 30,
+      "area": [
+       2496,
+       747,
+       4629,
+       2897
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2ccc1d1f0a42): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-02-01-L030&v=clue:D55",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1985-02-01-L046",
+     "title": "Cues and Clues",
+     "value": "clue:A152^Easy",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 46,
+      "area": [
+       453,
+       188,
+       4352,
+       4108
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ed9ab6bd07b2): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-02-01-L046&v=clue:A152^Easy",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1985-02-01-L046",
+     "title": "Cues and Clues",
+     "value": "clue:D47^Easy",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 46,
+      "area": [
+       453,
+       188,
+       4352,
+       4108
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ed9ab6bd07b2): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-02-01-L046&v=clue:D47^Easy",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1985-03-01-L032",
+     "title": "Letter Drops",
+     "value": "",
+     "why": "held: shape: reading 1: puzzle also has a separate 2x17 answer strip below the grid (the Letter Drops quote) that the format cannot hold; quote given in notes.md; reading 2: second diagram: a 2x17 quote box below the grid (answer WASTINGTIMEISANIMPORTANTPARTOFLIFE) has no place in the xd",
+     "link": "/review/puzzle/?p=games1985-03-01-L032",
+     "thumb": {
+      "scan": "Games-Magazine-March-1985-images",
+      "leaf": 32,
+      "area": [
+       1119,
+       1012,
+       3807,
+       4144
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8005185d3e7e): its quad's bounding box, grid s0-L032-g1 20x17"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1985-04-01-L005",
+     "title": "Oh Yes",
+     "value": "",
+     "why": "counted, not located: clues-text: 1 of 18 OCR lines start with a clue number; an ACROSS/DOWN heading",
+     "link": "/review/count/?pub=games&issue=1985-04-01&page=s0-L005",
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 5,
+      "area": [
+       424,
+       1996,
+       1645,
+       3232
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7dab9b5d007d): its quad's bounding box, grid s0-L005-g1 11x11"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1985-04-01-L005",
+     "title": "Oh Yes",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 1 of the grid's 21 clue numbers start OCR lines in the areas named (5%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1985-04-01&page=s0-L005",
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 5,
+      "area": [
+       424,
+       1996,
+       1645,
+       3232
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7dab9b5d007d): its quad's bounding box, grid s0-L005-g1 11x11"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1985-04-01-L030",
+     "title": "Funny Business",
+     "value": "clue:D50",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 30,
+      "area": [
+       2521,
+       690,
+       4657,
+       2838
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d967b5ab0e3c): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-04-01-L030&v=clue:D50",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1985-04-01-L030",
+     "title": "Funny Business",
+     "value": "clue:D56",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 30,
+      "area": [
+       2521,
+       690,
+       4657,
+       2838
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d967b5ab0e3c): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-04-01-L030&v=clue:D56",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1985-04-01-L030",
+     "title": "Funny Business",
+     "value": "clue:D28",
+     "why": "reading 1 proposes 'Gary Trudeau's political comic strip' be corrected to 'Garry' (a space removed, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 30,
+      "area": [
+       2521,
+       690,
+       4657,
+       2838
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d967b5ab0e3c): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-04-01-L030&v=clue:D28",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-04-01-L046",
+     "title": "Grab Bag",
+     "value": "clue:D97^Easy",
+     "why": "reading 1 proposes 'Astronomical distances (SCRAPES anag.' be corrected to '(SCRAPES anag.)' (a space removed, a word removed, other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 46,
+      "area": [
+       376,
+       162,
+       4414,
+       4224
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:210701b0de3d): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-04-01-L046&v=clue:D97^Easy",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-05-01-L044",
+     "title": "Smorgasbord",
+     "value": "clue:D162^Easy",
+     "why": "reading 2 proposes 'Not' be corrected to 'Nct' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-May-1985-images",
+      "leaf": 44,
+      "area": [
+       442,
+       164,
+       4407,
+       4145
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bcc4290f2179): its quad's bounding box, grid s0-L044-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-05-01-L044&v=clue:D162^Easy",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-06-01-L028",
+     "title": "Through the Hoops",
+     "value": "",
+     "why": "held: shape: reading 1: every square of the grid (letter and black) is drawn as a circle as the theme style (\"Through the Hoops\"); no individual squares are singled out, so not treated as circled squares; reading 2: every square of the grid is printed as a circle (the title's hoops); no square is set apart, so none is marked as circled",
+     "link": "/review/puzzle/?p=games1985-06-01-L028",
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 28,
+      "area": [
+       2533,
+       613,
+       4652,
+       2823
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cb5d600e4f03): its quad's bounding box, grid s0-L028-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1985-06-01-L044",
+     "title": "Chinese Menu Puzzle",
+     "value": "clue:D33",
+     "why": "reading 1 proposes 'millenia' be corrected to 'millennia' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 44,
+      "area": [
+       1729,
+       1735,
+       4445,
+       4476
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c254255997f7): its quad's bounding box, grid s0-L044-g1 19x19"
+     },
+     "link": "/review/puzzle/?p=games1985-06-01-L044&v=clue:D33",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-07-01-L046",
+     "title": "On a First-Name Basis",
+     "value": "clue:D58^Easy",
+     "why": "reading 1 proposes 'd'___' be corrected to 'd'___,' (a comma): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-July-1985-images",
+      "leaf": 46,
+      "area": [
+       514,
+       214,
+       4308,
+       4033
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d66cee1936a9): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-07-01-L046&v=clue:D58^Easy",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-08-01-L034",
+     "title": "Pundemonium",
+     "value": "clue:D8",
+     "why": "reading 1 proposes 'Wayfarer'' be corrected to 'Wayfarers'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-August-1985-images",
+      "leaf": 34,
+      "area": [
+       2494,
+       631,
+       4623,
+       2785
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:6d8f99b403d8): its quad's bounding box, grid s0-L034-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-08-01-L034&v=clue:D8",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-08-01-L036",
+     "title": "Double Occupancy",
+     "value": "",
+     "why": "held: shape: reading 1: 34 rebus squares each hold two identical letters (RR, EE, LL, ...); the file holds one letter per square, so each is written as its first letter and answers read short (e.g. CARIE for CARRIE); reading 2: Double Occupancy: 34 squares hold a doubled letter (RR, EE, LL, OO, SS, PP, FF, GG, DD, TT, MM, ZZ) in the printed key; written as the first letter only; full list in notes.md",
+     "link": "/review/puzzle/?p=games1985-08-01-L036",
+     "thumb": {
+      "scan": "Games-Magazine-August-1985-images",
+      "leaf": 36,
+      "area": [
+       1123,
+       615,
+       4476,
+       4019
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5b6d00344dc0): its quad's bounding box, grid s0-L036-g1 21x21"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1985-09-01-L034",
+     "title": "Get the Point?",
+     "value": "",
+     "why": "held: shape: reading 1: four squares hold a drawn pin (rebus PIN), not a letter; written as P, first letter of PIN; reading 2: four squares in the answer key (r2c1, r2c10, r13c14, r14c2) hold a drawn pin standing for the letters PIN (rebus); written as P, the first letter",
+     "link": "/review/puzzle/?p=games1985-09-01-L034",
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 34,
+      "area": [
+       2537,
+       613,
+       4680,
+       2781
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a1aaca11b80b): its quad's bounding box, grid s0-L034-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1985-09-01-L046",
+     "title": "Word Mosaic",
+     "value": "clue:D4",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 46,
+      "area": [
+       481,
+       177,
+       4337,
+       4042
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:00444f75d8a5): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-09-01-L046&v=clue:D4",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1985-09-01-L046",
+     "title": "Word Mosaic",
+     "value": "clue:A11^Easy",
+     "why": "reading 1 proposes 'The whole scale' be corrected to '(printed under number 12)' (other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 46,
+      "area": [
+       481,
+       177,
+       4337,
+       4042
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:00444f75d8a5): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-09-01-L046&v=clue:A11^Easy",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1985-10-01-L058",
+     "title": "Paint Job",
+     "value": "clue:A164^Easy",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-October-1985-images",
+      "leaf": 58,
+      "area": [
+       419,
+       174,
+       4397,
+       4170
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9cdec3deab77): its quad's bounding box, grid s0-L058-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1985-10-01-L058&v=clue:A164^Easy",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1985-11-01-L030",
+     "title": "Crypto-Cross",
+     "value": "",
+     "why": "held: shape: reading 1: second part (cryptogram blanks keyed to row-letter/column-number grid coordinates, bonus message from shaded diagonal) cannot be held in xd; not transcribed; reading 2: puzzle has a second part (cryptogram blanks keyed to grid coordinates, plus a bonus message from the shaded diagonal) that the xd form cannot hold",
+     "link": "/review/puzzle/?p=games1985-11-01-L030",
+     "thumb": {
+      "scan": "Games-Magazine-November-1985-images",
+      "leaf": 30,
+      "area": [
+       1971,
+       1380,
+       4415,
+       3830
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:94d9a0989ce1): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1985-12-01-L046",
+     "title": "Two-Act Shows",
+     "value": "",
+     "why": "counted, not located: repeat unchecked: the map says it repeats s0-L048-g1; counted on its own",
+     "link": "/review/count/?pub=games&issue=1985-12-01&page=s0-L046",
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 46,
+      "area": [
+       1778,
+       2599,
+       4448,
+       5294
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3273ff10a26b): its quad's bounding box, grid s0-L046-g1 15x15"
+     },
+     "repeat": {
+      "pub": "games",
+      "issue": "1985-12-01",
+      "grid": "s0-L046-g1",
+      "same_as": "s0-L048-g1"
+     },
+     "ask": "is this grid the same printed page as the one named (an insert over the page fails the check)? Press “The same page as …” or “Not the same” here."
+    },
+    {
+     "pid": "games1985-12-01-L046",
+     "title": "Two-Act Shows",
+     "value": "",
+     "why": "counted, not located: repeat-pattern: the 15x15 grid's black squares on the 15x15's: 32 differ (at most 18)",
+     "link": "/review/count/?pub=games&issue=1985-12-01&page=s0-L046",
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 46,
+      "area": [
+       1778,
+       2599,
+       4448,
+       5294
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3273ff10a26b): its quad's bounding box, grid s0-L046-g1 15x15"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1985-12-01-L046",
+     "title": "Two-Act Shows",
+     "value": "",
+     "why": "counted, not located: clues: the map names no clue blocks",
+     "link": "/review/count/?pub=games&issue=1985-12-01&page=s0-L046",
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 46,
+      "area": [
+       1778,
+       2599,
+       4448,
+       5294
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3273ff10a26b): its quad's bounding box, grid s0-L046-g1 15x15"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1985-12-01-L048",
+     "title": "Two-Act Shows",
+     "value": "header:Feature",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 48,
+      "area": [
+       1768,
+       2596,
+       4443,
+       5288
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a10a6ee65ea1): its quad's bounding box, grid s0-L048-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-12-01-L048&v=header:Feature",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1985-12-01-L050",
+     "title": "For the Title",
+     "value": "header:Feature",
+     "why": "reading 1 guessed “U.S. Open Crossword Championship” (page heading of the championship article, set in capitals; may not be a feature name; key page labels it \"U.S. Open\")",
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 50,
+      "area": [
+       1740,
+       2918,
+       4426,
+       5619
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bd6fe645eee8): its quad's bounding box, grid s0-L050-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-12-01-L050&v=header:Feature",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "games1985-12-01-L050",
+     "title": "For the Title",
+     "value": "clue:A59",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 50,
+      "area": [
+       1740,
+       2918,
+       4426,
+       5619
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bd6fe645eee8): its quad's bounding box, grid s0-L050-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1985-12-01-L050&v=clue:A59",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    }
+   ],
+   "rows": [
+    {
+     "pid": "games1985-01-01-L030",
+     "issue": "1985-01-01",
+     "title": "Land Sakes!",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-January-1985-images",
+      "leaf": 30,
+      "area": [
+       2482,
+       690,
+       4612,
+       2829
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:077b859e953a): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-01-01-L032",
+     "issue": "1985-01-01",
+     "title": "Deep Freeze",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-January-1985-images",
+      "leaf": 32,
+      "area": [
+       2507,
+       683,
+       4641,
+       2824
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:242ef5d195de): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-01-01-L034",
+     "issue": "1985-01-01",
+     "title": "Auto-Suggestion",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A25",
+       "why": "reading 1 proposes 'e.g' be corrected to 'e.g.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:A25: reading 1 proposes 'e.g' be corrected to 'e.g.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 223765,
+      "seconds": 234.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-January-1985-images",
+      "leaf": 34,
+      "area": [
+       1222,
+       685,
+       4483,
+       3959
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2b84cba8fea7): its quad's bounding box, grid s0-L034-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-01-01-L042",
+     "issue": "1985-01-01",
+     "title": "Words to the Wise",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-01-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 311438,
+      "seconds": 449.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-January-1985-images",
+      "leaf": 42,
+      "area": [
+       374,
+       439,
+       4458,
+       4543
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b2d3358d525d): its quad's bounding box, grid s0-L042-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-02-01-L030",
+     "issue": "1985-02-01",
+     "title": "Science Flick-tion",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D55",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): D55"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 199565,
+      "seconds": 162.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 30,
+      "area": [
+       2496,
+       747,
+       4629,
+       2897
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2ccc1d1f0a42): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-02-01-L034",
+     "issue": "1985-02-01",
+     "title": "Beastly!",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-02-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 201179,
+      "seconds": 169.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 34,
+      "area": [
+       2435,
+       690,
+       4572,
+       2843
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:63a49610001e): its quad's bounding box, grid s0-L034-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-02-01-L036",
+     "issue": "1985-02-01",
+     "title": "Typecasting",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-02-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 286056,
+      "seconds": 228.0,
+      "adjudicator_tokens": 74359
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 36,
+      "area": [
+       1094,
+       693,
+       4469,
+       4089
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:06c52a7d8fc2): its quad's bounding box, grid s0-L036-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-02-01-L046",
+     "issue": "1985-02-01",
+     "title": "Cues and Clues",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A152^Easy",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D47^Easy",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 2 clue(s): A152^Easy, D47^Easy"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 299816,
+      "seconds": 442.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1985-images",
+      "leaf": 46,
+      "area": [
+       453,
+       188,
+       4352,
+       4108
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ed9ab6bd07b2): its quad's bounding box, grid s0-L046-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-03-01-L028",
+     "issue": "1985-03-01",
+     "title": "From Beginning to End",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-03-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 202321,
+      "seconds": 206.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-March-1985-images",
+      "leaf": 28,
+      "area": [
+       2500,
+       655,
+       4635,
+       2800
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:735515b86647): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-03-01-L030",
+     "issue": "1985-03-01",
+     "title": "Marx Time",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-04-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 200081,
+      "seconds": 169.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-March-1985-images",
+      "leaf": 30,
+      "area": [
+       2479,
+       633,
+       4621,
+       2783
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:395e80d2b53e): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-03-01-L032",
+     "issue": "1985-03-01",
+     "title": "Letter Drops",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: puzzle also has a separate 2x17 answer strip below the grid (the Letter Drops quote) that the format cannot hold; quote given in notes.md; reading 2: second diagram: a 2x17 quote box below the grid (answer WASTINGTIMEISANIMPORTANTPARTOFLIFE) has no place in the xd"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 213771,
+      "seconds": 222.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-March-1985-images",
+      "leaf": 32,
+      "area": [
+       1119,
+       1012,
+       3807,
+       4144
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8005185d3e7e): its quad's bounding box, grid s0-L032-g1 20x17"
+     }
+    },
+    {
+     "pid": "games1985-03-01-L040",
+     "issue": "1985-03-01",
+     "title": "Circular Reasoning",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-March-1985-images",
+      "leaf": 40,
+      "area": [
+       492,
+       467,
+       4332,
+       4315
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ee7374f997a9): its quad's bounding box, grid s0-L040-g1 27x27"
+     }
+    },
+    {
+     "pid": "games1985-04-01-L005",
+     "issue": "1985-04-01",
+     "title": "Oh Yes",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 5,
+      "area": [
+       424,
+       1996,
+       1645,
+       3232
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7dab9b5d007d): its quad's bounding box, grid s0-L005-g1 11x11"
+     },
+     "not_located": {
+      "doubts": [
+       "clues-text: 1 of 18 OCR lines start with a clue number; an ACROSS/DOWN heading",
+       "numbers-fit: 1 of the grid's 21 clue numbers start OCR lines in the areas named (5%, at least 40%); 1 of the 1 numbers read are start squares of the grid (100%, at least 90%)"
+      ],
+      "grid": "s0-L005-g1",
+      "page": "s0-L005",
+      "link": "/review/count/?pub=games&issue=1985-04-01&page=s0-L005"
+     }
+    },
+    {
+     "pid": "games1985-04-01-L028",
+     "issue": "1985-04-01",
+     "title": "Scavenger Hunt",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-04-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 278131,
+      "seconds": 181.0,
+      "adjudicator_tokens": 72792
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 28,
+      "area": [
+       2555,
+       3024,
+       4660,
+       5142
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5209a0d578e6): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-04-01-L030",
+     "issue": "1985-04-01",
+     "title": "Funny Business",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D50",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D56",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D28",
+       "why": "reading 1 proposes 'Gary Trudeau's political comic strip' be corrected to 'Garry' (a space removed, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "no box on the page for 2 clue(s): D50, D56",
+      "clue:D28: reading 1 proposes 'Gary Trudeau's political comic strip' be corrected to 'Garry' (a space removed, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 181566,
+      "seconds": 157.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 30,
+      "area": [
+       2521,
+       690,
+       4657,
+       2838
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d967b5ab0e3c): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-04-01-L036",
+     "issue": "1985-04-01",
+     "title": "Filling in the Blanks",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-04-01g",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 212474,
+      "seconds": 248.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 36,
+      "area": [
+       1227,
+       615,
+       4504,
+       3915
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bb33eff5c834): its quad's bounding box, grid s0-L036-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-04-01-L046",
+     "issue": "1985-04-01",
+     "title": "Grab Bag",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D97^Easy",
+       "why": "reading 1 proposes 'Astronomical distances (SCRAPES anag.' be corrected to '(SCRAPES anag.)' (a space removed, a word removed, other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D97^Easy: reading 1 proposes 'Astronomical distances (SCRAPES anag.' be corrected to '(SCRAPES anag.)' (a space removed, a word removed, other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 368576,
+      "seconds": 453.0,
+      "adjudicator_tokens": 73765
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1985-images",
+      "leaf": 46,
+      "area": [
+       376,
+       162,
+       4414,
+       4224
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:210701b0de3d): its quad's bounding box, grid s0-L046-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-05-01-L032",
+     "issue": "1985-05-01",
+     "title": "Freshening Up",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-05-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:D62",
+       "printed": "Perservere,",
+       "meant": "Persevere,",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 204529,
+      "seconds": 155.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-May-1985-images",
+      "leaf": 32,
+      "area": [
+       2480,
+       636,
+       4574,
+       2742
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a7cc28db313d): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-05-01-L034",
+     "issue": "1985-05-01",
+     "title": "Household Words",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-05-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 216426,
+      "seconds": 222.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-May-1985-images",
+      "leaf": 34,
+      "area": [
+       1101,
+       593,
+       4511,
+       4030
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d526e0990225): its quad's bounding box, grid s0-L034-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-05-01-L044",
+     "issue": "1985-05-01",
+     "title": "Smorgasbord",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D162^Easy",
+       "why": "reading 2 proposes 'Not' be corrected to 'Nct' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D162^Easy: reading 2 proposes 'Not' be corrected to 'Nct' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 299578,
+      "seconds": 460.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-May-1985-images",
+      "leaf": 44,
+      "area": [
+       442,
+       164,
+       4407,
+       4145
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bcc4290f2179): its quad's bounding box, grid s0-L044-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-06-01-L028",
+     "issue": "1985-06-01",
+     "title": "Through the Hoops",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: every square of the grid (letter and black) is drawn as a circle as the theme style (\"Through the Hoops\"); no individual squares are singled out, so not treated as circled squares; reading 2: every square of the grid is printed as a circle (the title's hoops); no square is set apart, so none is marked as circled"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 198813,
+      "seconds": 155.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 28,
+      "area": [
+       2533,
+       613,
+       4652,
+       2823
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cb5d600e4f03): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-06-01-L032",
+     "issue": "1985-06-01",
+     "title": "Minor Alterations",
+     "state": "shipped",
+     "grade": "unsolved",
+     "xdid": "games1985-06-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 197711,
+      "seconds": 133.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 32,
+      "area": [
+       2504,
+       643,
+       4648,
+       2796
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:baf8b6d5b5c4): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-06-01-L042",
+     "issue": "1985-06-01",
+     "title": "Now You See It...",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-06-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 200140,
+      "seconds": 155.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 42,
+      "area": [
+       2488,
+       3627,
+       4631,
+       5780
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:49b99eaf2fcf): its quad's bounding box, grid s0-L042-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-06-01-L043",
+     "issue": "1985-06-01",
+     "title": "Headlines",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-06-01f",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 211516,
+      "seconds": 213.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 43,
+      "area": [
+       1734,
+       631,
+       4487,
+       3397
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c21ed8fe56e1): its quad's bounding box, grid s0-L043-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1985-06-01-L044",
+     "issue": "1985-06-01",
+     "title": "Chinese Menu Puzzle",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D33",
+       "why": "reading 1 proposes 'millenia' be corrected to 'millennia' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D33: reading 1 proposes 'millenia' be corrected to 'millennia' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 211133,
+      "seconds": 181.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1985-images",
+      "leaf": 44,
+      "area": [
+       1729,
+       1735,
+       4445,
+       4476
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c254255997f7): its quad's bounding box, grid s0-L044-g1 19x19"
+     }
+    },
+    {
+     "pid": "games1985-07-01-L030",
+     "issue": "1985-07-01",
+     "title": "Inside Information",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-07-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 199768,
+      "seconds": 145.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-July-1985-images",
+      "leaf": 30,
+      "area": [
+       2481,
+       692,
+       4624,
+       2843
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c1c05e17173b): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-07-01-L034",
+     "issue": "1985-07-01",
+     "title": "Up to Scratch",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-07-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 198472,
+      "seconds": 169.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-July-1985-images",
+      "leaf": 34,
+      "area": [
+       2482,
+       654,
+       4612,
+       2801
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:4d5eac51891c): its quad's bounding box, grid s0-L034-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-07-01-L036",
+     "issue": "1985-07-01",
+     "title": "What a Racket!",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-07-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 204613,
+      "seconds": 224.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-July-1985-images",
+      "leaf": 36,
+      "area": [
+       1083,
+       632,
+       4486,
+       4056
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d2f1b2cc84bd): its quad's bounding box, grid s0-L036-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-07-01-L046",
+     "issue": "1985-07-01",
+     "title": "On a First-Name Basis",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D58^Easy",
+       "why": "reading 1 proposes 'd'___' be corrected to 'd'___,' (a comma): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D58^Easy: reading 1 proposes 'd'___' be corrected to 'd'___,' (a comma): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 289414,
+      "seconds": 422.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-July-1985-images",
+      "leaf": 46,
+      "area": [
+       514,
+       214,
+       4308,
+       4033
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d66cee1936a9): its quad's bounding box, grid s0-L046-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-08-01-L030",
+     "issue": "1985-08-01",
+     "title": "Mined Reading",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1985-images",
+      "leaf": 30,
+      "area": [
+       2485,
+       613,
+       4620,
+       2771
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f687ac472357): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-08-01-L034",
+     "issue": "1985-08-01",
+     "title": "Pundemonium",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D8",
+       "why": "reading 1 proposes 'Wayfarer'' be corrected to 'Wayfarers'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D8: reading 1 proposes 'Wayfarer'' be corrected to 'Wayfarers'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 203277,
+      "seconds": 158.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1985-images",
+      "leaf": 34,
+      "area": [
+       2494,
+       631,
+       4623,
+       2785
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:6d8f99b403d8): its quad's bounding box, grid s0-L034-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-08-01-L036",
+     "issue": "1985-08-01",
+     "title": "Double Occupancy",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: 34 rebus squares each hold two identical letters (RR, EE, LL, ...); the file holds one letter per square, so each is written as its first letter and answers read short (e.g. CARIE for CARRIE); reading 2: Double Occupancy: 34 squares hold a doubled letter (RR, EE, LL, OO, SS, PP, FF, GG, DD, TT, MM, ZZ) in the printed key; written as the first letter only; full list in notes.md"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 225363,
+      "seconds": 264.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1985-images",
+      "leaf": 36,
+      "area": [
+       1123,
+       615,
+       4476,
+       4019
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5b6d00344dc0): its quad's bounding box, grid s0-L036-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-08-01-L046",
+     "issue": "1985-08-01",
+     "title": "Refuse Collection",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-08-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 277508,
+      "seconds": 483.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1985-images",
+      "leaf": 46,
+      "area": [
+       453,
+       163,
+       4391,
+       4122
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3198cb171837): its quad's bounding box, grid s0-L046-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-09-01-L030",
+     "issue": "1985-09-01",
+     "title": "Tooling Along",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-09-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 199064,
+      "seconds": 135.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 30,
+      "area": [
+       2501,
+       665,
+       4646,
+       2827
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:70020fee2914): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-09-01-L034",
+     "issue": "1985-09-01",
+     "title": "Get the Point?",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: four squares hold a drawn pin (rebus PIN), not a letter; written as P, first letter of PIN; reading 2: four squares in the answer key (r2c1, r2c10, r13c14, r14c2) hold a drawn pin standing for the letters PIN (rebus); written as P, the first letter"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:D12",
+       "printed": "Motocycle",
+       "meant": "Motorcycle",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 201978,
+      "seconds": 172.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 34,
+      "area": [
+       2537,
+       613,
+       4680,
+       2781
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a1aaca11b80b): its quad's bounding box, grid s0-L034-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-09-01-L038",
+     "issue": "1985-09-01",
+     "title": "*O*O",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-09-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:D54",
+       "printed": "Pharoah's",
+       "meant": "Pharaoh's",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 295329,
+      "seconds": 254.0,
+      "adjudicator_tokens": 72704
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 38,
+      "area": [
+       1079,
+       571,
+       4434,
+       3942
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b2805eed6681): its quad's bounding box, grid s0-L038-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-09-01-L046",
+     "issue": "1985-09-01",
+     "title": "Word Mosaic",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D4",
+       "why": "the readings differ (the text's box is loose)"
+      },
+      {
+       "value": "clue:A11^Easy",
+       "why": "reading 1 proposes 'The whole scale' be corrected to '(printed under number 12)' (other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D4: the readings differ (the text's box is loose)",
+      "clue:A11^Easy: reading 1 proposes 'The whole scale' be corrected to '(printed under number 12)' (other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [
+      {
+       "value": "clue:D4^Easy",
+       "printed": "seaon",
+       "meant": "season",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 369905,
+      "seconds": 434.0,
+      "adjudicator_tokens": 75759
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-September-1985-images",
+      "leaf": 46,
+      "area": [
+       481,
+       177,
+       4337,
+       4042
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:00444f75d8a5): its quad's bounding box, grid s0-L046-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-10-01-L030",
+     "issue": "1985-10-01",
+     "title": "Getting Around",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-10-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 195367,
+      "seconds": 127.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1985-images",
+      "leaf": 30,
+      "area": [
+       2513,
+       632,
+       4660,
+       2796
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ee983b280651): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-10-01-L034",
+     "issue": "1985-10-01",
+     "title": "Funny Papers",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-10-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 192100,
+      "seconds": 131.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1985-images",
+      "leaf": 34,
+      "area": [
+       2498,
+       655,
+       4649,
+       2824
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:83113ca2fa0a): its quad's bounding box, grid s0-L034-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-10-01-L050",
+     "issue": "1985-10-01",
+     "title": "Omnium-Gatherum",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-10-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 215910,
+      "seconds": 227.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1985-images",
+      "leaf": 50,
+      "area": [
+       1035,
+       573,
+       4495,
+       4051
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ee93f0d2359d): its quad's bounding box, grid s0-L050-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-10-01-L058",
+     "issue": "1985-10-01",
+     "title": "Paint Job",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A164^Easy",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): A164^Easy"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 289535,
+      "seconds": 421.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1985-images",
+      "leaf": 58,
+      "area": [
+       419,
+       174,
+       4397,
+       4170
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9cdec3deab77): its quad's bounding box, grid s0-L058-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-11-01-L026",
+     "issue": "1985-11-01",
+     "title": "The Who",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-11-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 200435,
+      "seconds": 172.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-November-1985-images",
+      "leaf": 26,
+      "area": [
+       2452,
+       576,
+       4602,
+       2736
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:674d68d7b8b7): its quad's bounding box, grid s0-L026-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-11-01-L030",
+     "issue": "1985-11-01",
+     "title": "Crypto-Cross",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: second part (cryptogram blanks keyed to row-letter/column-number grid coordinates, bonus message from shaded diagonal) cannot be held in xd; not transcribed; reading 2: puzzle has a second part (cryptogram blanks keyed to grid coordinates, plus a bonus message from the shaded diagonal) that the xd form cannot hold"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 200846,
+      "seconds": 131.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-November-1985-images",
+      "leaf": 30,
+      "area": [
+       1971,
+       1380,
+       4415,
+       3830
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:94d9a0989ce1): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-11-01-L058",
+     "issue": "1985-11-01",
+     "title": "Animal Fare",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-11-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 210487,
+      "seconds": 214.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-November-1985-images",
+      "leaf": 58,
+      "area": [
+       1072,
+       598,
+       4412,
+       3963
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:481e8e65d13c): its quad's bounding box, grid s0-L058-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-11-01-L066",
+     "issue": "1985-11-01",
+     "title": "Formidable Interlock",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-11-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 250222,
+      "seconds": 388.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-November-1985-images",
+      "leaf": 66,
+      "area": [
+       460,
+       164,
+       4271,
+       3981
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:943a7f4301af): its quad's bounding box, grid s0-L066-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1985-12-01-L034",
+     "issue": "1985-12-01",
+     "title": "Bake-Off",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 34,
+      "area": [
+       2484,
+       669,
+       4641,
+       2826
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f3b8d80a28a3): its quad's bounding box, grid s0-L034-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-12-01-L038",
+     "issue": "1985-12-01",
+     "title": "Border Disorder",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-12-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 202838,
+      "seconds": 131.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 38,
+      "area": [
+       2479,
+       690,
+       4624,
+       2843
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cdc377b7820e): its quad's bounding box, grid s0-L038-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-12-01-L042",
+     "issue": "1985-12-01",
+     "title": "Christmas Party",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 42,
+      "area": [
+       1117,
+       656,
+       4447,
+       4005
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:abcb7cbb4afd): its quad's bounding box, grid s0-L042-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-12-01-L046",
+     "issue": "1985-12-01",
+     "title": "Two-Act Shows",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 46,
+      "area": [
+       1778,
+       2599,
+       4448,
+       5294
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3273ff10a26b): its quad's bounding box, grid s0-L046-g1 15x15"
+     },
+     "not_located": {
+      "doubts": [
+       "repeat unchecked: the map says it repeats s0-L048-g1; counted on its own",
+       "repeat-pattern: the 15x15 grid's black squares on the 15x15's: 32 differ (at most 18)",
+       "clues: the map names no clue blocks"
+      ],
+      "grid": "s0-L046-g1",
+      "page": "s0-L046",
+      "link": "/review/count/?pub=games&issue=1985-12-01&page=s0-L046",
+      "repeat": {
+       "pub": "games",
+       "issue": "1985-12-01",
+       "grid": "s0-L046-g1",
+       "same_as": "s0-L048-g1"
+      }
+     }
+    },
+    {
+     "pid": "games1985-12-01-L048",
+     "issue": "1985-12-01",
+     "title": "Two-Act Shows",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Feature",
+       "why": "the readings differ (not adjudicated)"
+      }
+     ],
+     "waits": [
+      "header:Feature: the readings differ (not adjudicated)"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 194061,
+      "seconds": 141.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 48,
+      "area": [
+       1768,
+       2596,
+       4443,
+       5288
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a10a6ee65ea1): its quad's bounding box, grid s0-L048-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1985-12-01-L049",
+     "issue": "1985-12-01",
+     "title": "Drop Me a Letter",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1985-12-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 209611,
+      "seconds": 215.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 49,
+      "area": [
+       1173,
+       623,
+       4473,
+       3951
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c5b771fa4214): its quad's bounding box, grid s0-L049-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1985-12-01-L050",
+     "issue": "1985-12-01",
+     "title": "For the Title",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Feature",
+       "why": "reading 1 guessed “U.S. Open Crossword Championship” (page heading of the championship article, set in capitals; may not be a feature name; key page labels it \"U.S. Open\")"
+      },
+      {
+       "value": "clue:A59",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "header:Feature: reading 1 guessed “U.S. Open Crossword Championship” (page heading of the championship article, set in capitals; may not be a feature name; key page labels it \"U.S. Open\")",
+      "no box on the page for 1 clue(s): A59"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 195605,
+      "seconds": 142.0,
+      "adjudicator_tokens": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1985-images",
+      "leaf": 50,
+      "area": [
+       1740,
+       2918,
+       4426,
+       5619
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bd6fe645eee8): its quad's bounding box, grid s0-L050-g1 15x15"
+     }
+    }
+   ],
+   "line": "52 puzzles: 26 shipped (25 clean, 1 unsolved), 13 waiting, 11 held, $1.14 and 2,124,096 tokens per shipped puzzle",
+   "repeats_out": [],
+   "parts_out": [],
+   "audit": {
+    "task": {
+     "auditor": "oops6498",
+     "puzzles": 25,
+     "marks": 254,
+     "marked": 0,
+     "left": 254,
+     "names": [
+      "alex"
+     ],
+     "says": "The audit is oops6498's (also marking as alex): open each of the 25 puzzles below; each opens in check mode; mark every drawn value Right or Wrong (on Wrong, say what kind of error). 254 of 254 marks left, as of the marks taken into the puzzles (each puzzle's page counts the marks made since, recorded and not yet taken in)."
+    },
+    "taken_in": {},
+    "drawn_values": {
+     "games1985-01-01-L042": [
+      "clue:A17^Easy",
+      "clue:A23",
+      "clue:A45^Easy",
+      "clue:A53",
+      "clue:A86^Easy",
+      "clue:A138",
+      "clue:A150^Easy",
+      "clue:D12^Easy",
+      "clue:D39^Easy",
+      "clue:D82^Easy",
+      "clue:D136^Easy",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-02-01-L034": [
+      "clue:A26",
+      "clue:A38",
+      "clue:D11",
+      "clue:D36",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-02-01-L036": [
+      "clue:A36",
+      "clue:A83",
+      "clue:A88",
+      "clue:A112",
+      "clue:D15",
+      "clue:D33",
+      "clue:D42",
+      "clue:D53",
+      "clue:D78",
+      "clue:D90",
+      "clue:D100",
+      "clue:D101",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-03-01-L030": [
+      "clue:A26",
+      "clue:A62",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-04-01-L028": [
+      "clue:A1",
+      "clue:A7",
+      "clue:A18",
+      "clue:A35",
+      "clue:A36",
+      "clue:D6",
+      "clue:D8",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-04-01-L036": [
+      "clue:A49",
+      "clue:A55",
+      "clue:A103",
+      "clue:A120",
+      "clue:A123",
+      "clue:D103",
+      "clue:D105",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-05-01-L032": [
+      "clue:A50",
+      "clue:D36",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-05-01-L034": [
+      "clue:A19",
+      "clue:A42",
+      "clue:A74",
+      "clue:D102",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-06-01-L032": [
+      "clue:D30",
+      "clue:D52",
+      "clue:D53",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-06-01-L042": [
+      "clue:A19",
+      "clue:A41",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-06-01-L043": [
+      "clue:A6",
+      "clue:A23",
+      "clue:A35",
+      "clue:A69",
+      "clue:D7",
+      "clue:D57",
+      "clue:D65",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-07-01-L030": [
+      "clue:A14",
+      "clue:A56",
+      "clue:D3",
+      "clue:D44",
+      "clue:D51",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-07-01-L034": [
+      "clue:A71",
+      "clue:D58",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-07-01-L036": [
+      "clue:A30",
+      "clue:A57",
+      "clue:A58",
+      "clue:A98",
+      "clue:A116",
+      "clue:D59",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-08-01-L046": [
+      "clue:A99",
+      "clue:A121",
+      "clue:A122",
+      "clue:A154",
+      "clue:D2",
+      "clue:D9",
+      "clue:D15",
+      "clue:D18",
+      "clue:D38",
+      "clue:D43",
+      "clue:D64^Easy",
+      "clue:D72^Easy",
+      "clue:D73^Easy",
+      "clue:D106",
+      "clue:D152^Easy",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-09-01-L030": [
+      "clue:D46",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-09-01-L038": [
+      "clue:A64",
+      "clue:A114",
+      "clue:D1",
+      "clue:D75",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-10-01-L030": [
+      "clue:A30",
+      "clue:D32",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-10-01-L034": [
+      "clue:D4",
+      "clue:D32",
+      "clue:D56",
+      "clue:D57",
+      "clue:D58",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-10-01-L050": [
+      "clue:A58",
+      "clue:A90",
+      "clue:A98",
+      "clue:D1",
+      "clue:D14",
+      "clue:D59",
+      "clue:D97",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-11-01-L026": [
+      "clue:A32",
+      "clue:A34",
+      "clue:A39",
+      "clue:A63",
+      "clue:D10",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-11-01-L058": [
+      "clue:D9",
+      "clue:D92",
+      "clue:D95",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-11-01-L066": [
+      "clue:A29",
+      "clue:A37^Easy",
+      "clue:A82",
+      "clue:A84^Easy",
+      "clue:A87^Easy",
+      "clue:D4^Easy",
+      "clue:D12^Easy",
+      "clue:D17^Easy",
+      "clue:D18",
+      "clue:D25^Easy",
+      "clue:D44^Easy",
+      "clue:D50",
+      "clue:D57^Easy",
+      "clue:D63",
+      "clue:D64",
+      "clue:D64^Easy",
+      "clue:D80",
+      "clue:D105^Easy",
+      "clue:D117^Easy",
+      "clue:D131^Easy",
+      "clue:D145^Easy",
+      "clue:D149^Easy",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-12-01-L038": [
+      "clue:A6",
+      "clue:D5",
+      "clue:D19",
+      "clue:D47",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1985-12-01-L049": [
+      "clue:A14",
+      "clue:A20",
+      "clue:A29",
+      "clue:D3",
+      "clue:D4",
+      "clue:D23",
+      "clue:D27",
+      "clue:D85",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ]
+    },
+    "whose": {
+     "auditor": "oops6498",
+     "names": [
+      "alex"
+     ],
+     "accounts": []
+    },
+    "sample": "batches/games-1985.audit.json",
+    "seed": 3197693951,
+    "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
+    "made": "2026-12-11T15:25:10Z",
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
+    "auditor": "oops6498",
+    "replaces": null,
+    "population": {
+     "puzzles": 26,
+     "lines": 3378,
+     "headers": 108,
+     "puzzles_with_grid": 26
+    },
+    "drawn": {
+     "headers": 104,
+     "items": 254,
+     "lines": 150,
+     "grids": 0,
+     "adjudicated_lines": 1
+    },
+    "lines": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet",
+     "by_fault": {
+      "words": 0,
+      "punctuation": 0,
+      "missing": 0,
+      "header": 0,
+      "grid": 0,
+      "other": 0,
+      "unstated": 0
+     },
+     "verdict": "not marked yet",
+     "met": null,
+     "against": "the old pipeline: about 1 in 70 lines, header errors among them (B section 2)"
+    },
+    "clue_lines": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "headers": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "not_adjudicated": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "adjudicated": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet",
+     "drawn": 1
+    },
+    "grids": {
+     "drawn": 0,
+     "marked": 0,
+     "wrong": 0,
+     "says": "none marked yet",
+     "how": null,
+     "backed": "the two readings agreed on every square in 0 of 0, and every check passed in 0 of 0 (compare.json, checks.json)",
+     "rows": []
+    },
+    "methods": {},
+    "others": {
+     "marks": 0,
+     "wrong": 0,
+     "people": [],
+     "says": "marks by people other than the auditor: shown here, never scored"
+    },
+    "wrong_lines": [],
+    "puzzles": [
+     {
+      "pid": "games1985-01-01-L042",
+      "lines": 11,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-01-01-L042&check=1"
+     },
+     {
+      "pid": "games1985-02-01-L034",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-02-01-L034&check=1"
+     },
+     {
+      "pid": "games1985-02-01-L036",
+      "lines": 12,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-02-01-L036&check=1"
+     },
+     {
+      "pid": "games1985-03-01-L030",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-03-01-L030&check=1"
+     },
+     {
+      "pid": "games1985-04-01-L028",
+      "lines": 7,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-04-01-L028&check=1"
+     },
+     {
+      "pid": "games1985-04-01-L036",
+      "lines": 7,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-04-01-L036&check=1"
+     },
+     {
+      "pid": "games1985-05-01-L032",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-05-01-L032&check=1"
+     },
+     {
+      "pid": "games1985-05-01-L034",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-05-01-L034&check=1"
+     },
+     {
+      "pid": "games1985-06-01-L032",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-06-01-L032&check=1"
+     },
+     {
+      "pid": "games1985-06-01-L042",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-06-01-L042&check=1"
+     },
+     {
+      "pid": "games1985-06-01-L043",
+      "lines": 7,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-06-01-L043&check=1"
+     },
+     {
+      "pid": "games1985-07-01-L030",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-07-01-L030&check=1"
+     },
+     {
+      "pid": "games1985-07-01-L034",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-07-01-L034&check=1"
+     },
+     {
+      "pid": "games1985-07-01-L036",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-07-01-L036&check=1"
+     },
+     {
+      "pid": "games1985-08-01-L046",
+      "lines": 15,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-08-01-L046&check=1"
+     },
+     {
+      "pid": "games1985-09-01-L030",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-09-01-L030&check=1"
+     },
+     {
+      "pid": "games1985-09-01-L038",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-09-01-L038&check=1"
+     },
+     {
+      "pid": "games1985-10-01-L030",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-10-01-L030&check=1"
+     },
+     {
+      "pid": "games1985-10-01-L034",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-10-01-L034&check=1"
+     },
+     {
+      "pid": "games1985-10-01-L050",
+      "lines": 7,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-10-01-L050&check=1"
+     },
+     {
+      "pid": "games1985-11-01-L026",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-11-01-L026&check=1"
+     },
+     {
+      "pid": "games1985-11-01-L058",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-11-01-L058&check=1"
+     },
+     {
+      "pid": "games1985-11-01-L066",
+      "lines": 22,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-11-01-L066&check=1"
+     },
+     {
+      "pid": "games1985-12-01-L038",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-12-01-L038&check=1"
+     },
+     {
+      "pid": "games1985-12-01-L049",
+      "lines": 8,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1985-12-01-L049&check=1"
+     }
+    ]
+   },
+   "stop_rules": [
+    {
+     "rule": "any grid error in the audit",
+     "value": "this audit draws no grids (clue lines and headers only)",
+     "threshold": "0 grids wrong",
+     "met": null,
+     "on": "0 grids drawn"
+    },
+    {
+     "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
+     "value": "not marked yet",
+     "threshold": "the bound's low end above 1 in 70",
+     "met": null,
+     "on": "254 items drawn, 0 marked"
+    },
+    {
+     "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
+     "value": "39 of 47 = 83%",
+     "threshold": "4 in 5 (80%)",
+     "met": false,
+     "on": "26 shipped + 13 waiting on at most 3 calls, of 52 counted less 5 held for shape"
+    },
+    {
+     "rule": "tight boxes under 90% of the clues",
+     "value": "97.8%",
+     "threshold": "90%",
+     "met": false,
+     "on": "6727 tight of 6879 clue lines and headers, as the traces recorded them"
+    },
+    {
+     "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
+     "value": "$1.14",
+     "threshold": "$15",
+     "met": false,
+     "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
+    },
+    {
+     "rule": "more than one owner message per five shipped puzzles",
+     "value": "0 for 26 shipped: 0.00 per five",
+     "threshold": "1 per five",
+     "met": false,
+     "on": "the operating rows' owner_messages"
+    }
+   ],
+   "unconfirmed": [
+    {
+     "pid": "games1985-05-01-L032",
+     "title": "Freshening Up",
+     "state": "shipped",
+     "value": "clue:D62",
+     "printed": "Perservere,",
+     "meant": "Persevere,",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1985-05-01-L032&v=clue:D62"
+    },
+    {
+     "pid": "games1985-09-01-L034",
+     "title": "Get the Point?",
+     "state": "held",
+     "value": "clue:D12",
+     "printed": "Motocycle",
+     "meant": "Motorcycle",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1985-09-01-L034&v=clue:D12"
+    },
+    {
+     "pid": "games1985-09-01-L038",
+     "title": "*O*O",
+     "state": "shipped",
+     "value": "clue:D54",
+     "printed": "Pharoah's",
+     "meant": "Pharaoh's",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1985-09-01-L038&v=clue:D54"
+    },
+    {
+     "pid": "games1985-09-01-L046",
+     "title": "Word Mosaic",
+     "state": "waiting",
+     "value": "clue:D4^Easy",
+     "printed": "seaon",
+     "meant": "season",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1985-09-01-L046&v=clue:D4^Easy"
+    }
+   ],
+   "editions": {
+    "published": null,
+    "rows": {
+     "held": 26
+    },
+    "shipped_in": [
+     "games-1985"
+    ],
+    "shipped_in_published": {
+     "games-1985": null
+    }
+   }
   }
  ],
  "over_time": [
@@ -10412,26 +14076,39 @@
    "dollars_per_shipped": 1.3,
    "owner_messages": 2,
    "accuracy": "no audit yet"
+  },
+  {
+   "batch": "games-1985",
+   "began": "2026-12-10",
+   "puzzles": 52,
+   "shipped": 26,
+   "waiting": 13,
+   "held": 11,
+   "tokens": 55226504,
+   "dollars": 29.64,
+   "dollars_per_shipped": 1.14,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
   }
  ],
  "whole": {
-  "puzzles": 586,
+  "puzzles": 717,
   "states": {
-   "counted": 19,
+   "counted": 21,
    "located": 74,
    "read": 0,
    "settled": 0,
-   "shipped": 59,
-   "waiting": 25,
-   "held": 28,
-   "out": 381
+   "shipped": 85,
+   "waiting": 38,
+   "held": 39,
+   "out": 460
   },
   "shipped_by_grade": {
-   "clean": 58,
-   "unsolved": 1
+   "clean": 83,
+   "unsolved": 2
   },
   "held_by_reason": {
-   "shape": 16
+   "shape": 21
   },
   "reopened": [
    "games1984-03-01-L048"
@@ -10442,16 +14119,16 @@
    "puzzles": 28,
    "says": "1 wrong of 726 values audited"
   },
-  "line": "586 puzzles: 59 shipped (58 clean, 1 unsolved), 25 waiting, 28 held, $1.12 and 828,976 tokens per shipped puzzle",
+  "line": "717 puzzles: 85 shipped (83 clean, 2 unsolved), 38 waiting, 39 held, $1.02 and 756,209 tokens per shipped puzzle",
   "cost": {
-   "tokens": 48909575,
-   "hours": 13.42,
-   "dollars": 66.03,
+   "tokens": 64277736,
+   "hours": 17.27,
+   "dollars": 86.77,
    "per_shipped": {
-    "tokens": 828976.0,
-    "hours": 0.23,
+    "tokens": 756209.0,
+    "hours": 0.2,
     "owner_messages": 0.0,
-    "dollars": 1.12
+    "dollars": 1.02
    }
   }
  }

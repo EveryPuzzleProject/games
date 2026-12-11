@@ -1,0 +1,305 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1985-04-01-L030",
+ "publication": "games",
+ "issue": "1985-04-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Funny Business",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-April-1985-images",
+   "scan": "Games-Magazine-April-1985-images",
+   "leaf": 30,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    2521,
+    690,
+    4657,
+    2838
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:d967b5ab0e3c): its quad's bounding box, grid s0-L030-g1 15x15",
+   "grid": "s0-L030-g1",
+   "twins": [
+    "s1-L028-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-April-1985-images",
+   "scan": "Games-Magazine-April-1985-images",
+   "leaf": 30,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    410,
+    372,
+    4543,
+    6038
+   ],
+   "area_from": "OCR text blocks b1, b2, b3, b7, b6 of s0-L030 (issue-pages/3)",
+   "blocks": [
+    "b1",
+    "b2",
+    "b3",
+    "b7",
+    "b6"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:games-62-1985-april",
+   "scan": "games-62-1985-april",
+   "leaf": 60,
+   "role": "solution",
+   "area": [
+    758,
+    2017,
+    1304,
+    2576
+   ],
+   "area_from": "the grid finder (s1-L060-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:1bbddb42b4f0788afd9c24b9040dcc64f3942b7c45a554e00c9752fdd3395406",
+  "map_json": "sha256:fa7c5fa877a7fab5b919b048502800723c411075fbb954c927fef785bfa7d689",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 59",
+   "page": "s0-L068",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1985-04-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T18:24:57Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T18:26:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-62-1985-april leaf 60"
+  },
+  {
+   "at": "2026-12-10T18:40:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:40:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:40:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:40:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 75, loose 1, page only 2; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:40:56Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:40:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T18:46:19Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 0 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): D50, D56",
+   "clue:D28: reading 1 proposes 'Gary Trudeau's political comic strip' be corrected to 'Garry' (a space removed, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D28",
+    "printed": "Gary Trudeau's political comic strip",
+    "meant": "Garry",
+    "by": "reading 1",
+    "why": "misprint? (cartoonist is Garry Trudeau); written as printed",
+    "class": "a space removed, an apostrophe",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D28",
+    "reading": 1,
+    "where": "D28",
+    "wrote": "Gary Trudeau's political comic strip",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Garry",
+    "why": "misprint? (cartoonist is Garry Trudeau); written as printed"
+   },
+   {
+    "value": "cell:r11c7",
+    "reading": 1,
+    "where": "cell r11c7",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "speck/apostrophe-like mark beside the L in the answer key"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 2,
+    "where": "D28",
+    "wrote": "Gary Trudeau's political comic strip",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Garry Trudeau's political comic strip",
+    "why": "misprint? (cartoonist is Garry); written as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D50",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D28",
+    "why": "reading 1 proposes 'Gary Trudeau's political comic strip' be corrected to 'Garry' (a space removed, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c7": 14,
+   "r2c13": 15,
+   "r3c1": 16,
+   "r3c6": 17,
+   "r3c13": 18,
+   "r4c1": 19,
+   "r4c8": 20,
+   "r4c13": 21,
+   "r5c4": 22,
+   "r5c7": 23,
+   "r5c11": 24,
+   "r5c12": 25,
+   "r6c1": 26,
+   "r6c2": 27,
+   "r6c3": 28,
+   "r6c7": 29,
+   "r6c11": 30,
+   "r7c1": 31,
+   "r7c5": 32,
+   "r7c6": 33,
+   "r7c10": 34,
+   "r8c1": 35,
+   "r8c4": 36,
+   "r8c9": 37,
+   "r8c14": 38,
+   "r8c15": 39,
+   "r9c3": 40,
+   "r9c8": 41,
+   "r9c13": 42,
+   "r10c1": 43,
+   "r10c2": 44,
+   "r10c7": 45,
+   "r10c12": 46,
+   "r11c1": 47,
+   "r11c7": 48,
+   "r11c10": 49,
+   "r11c11": 50,
+   "r12c1": 51,
+   "r12c5": 52,
+   "r12c6": 53,
+   "r12c10": 54,
+   "r12c13": 55,
+   "r12c14": 56,
+   "r12c15": 57,
+   "r13c1": 58,
+   "r13c5": 59,
+   "r13c9": 60,
+   "r14c1": 61,
+   "r14c5": 62,
+   "r14c11": 63,
+   "r15c1": 64,
+   "r15c5": 65,
+   "r15c11": 66
+  },
+  "transcription": "sha256:1f421117492751571ad0b781c963c0c8bb132f7fa71a931dd9472cbad1319653",
+  "inputs": {
+   "readings/1.xd": "sha256:1f421117492751571ad0b781c963c0c8bb132f7fa71a931dd9472cbad1319653",
+   "readings/1.doubts.tsv": "sha256:20e22cc12bcdb22222105ea07139940fa41bf36a07ab22f3ac0131e77ea058a7",
+   "readings/2.xd": "sha256:1f421117492751571ad0b781c963c0c8bb132f7fa71a931dd9472cbad1319653",
+   "readings/2.doubts.tsv": "sha256:21b61fdfd2077aa65290dec8a9c1c0466e391c1bcf7c40ed20c4dd84ee92baea",
+   "compare.json": "sha256:9484624cc763df9593db1552436c7b62d7ae34c2964a758dcdf89293dcdb68e1",
+   "trace.json": "sha256:8713276c932e269ba12332e193782a44fcabda97e854fa63ca970c67340da5e6",
+   "checks.json": "sha256:cd566a5b811e15bbe0f7f59038555272704199b0ac438f7cdd404da2a8210ed7",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1985-03-01-L032",
+ "publication": "games",
+ "issue": "1985-03-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 20
+ },
+ "title_printed": "Letter Drops",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-March-1985-images",
+   "scan": "Games-Magazine-March-1985-images",
+   "leaf": 32,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1119,
+    1012,
+    3807,
+    4144
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:8005185d3e7e): its quad's bounding box, grid s0-L032-g1 20x17",
+   "grid": "s0-L032-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-March-1985-images",
+   "scan": "Games-Magazine-March-1985-images",
+   "leaf": 32,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    394,
+    4243,
+    4504,
+    6080
+   ],
+   "area_from": "OCR text blocks b2, b3, b5, b6, b7, b9 of s0-L032 (issue-pages/3)",
+   "blocks": [
+    "b2",
+    "b3",
+    "b5",
+    "b6",
+    "b7",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-March-1985-images",
+   "scan": "Games-Magazine-March-1985-images",
+   "leaf": 65,
+   "role": "solution",
+   "area": [
+    408,
+    2744,
+    1687,
+    4249
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:31f7708883da): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:c2d8fd210e501f4dd19e9e498614e3834eb47eaa8df214321c3d7f9cfed71006",
+  "map_json": "sha256:585ea3a13edeb08574610f89832a24e2e4ac54f8164159d58e948287b13f35e3",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 64",
+   "page": "s0-L065",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1985-03-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-10T18:24:16Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T18:26:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-March-1985-images leaf 65"
+  },
+  {
+   "at": "2026-12-10T18:34:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:34:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:34:10Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "386 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:34:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 91, loose 1, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:34:14Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:34:14Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle also has a separate 2x17 answer strip below the grid (the Letter Drops quote) that the format cannot hold; quote given in notes.md; reading 2: second diagram: a 2x17 quote box below the grid (answer WASTINGTIMEISANIMPORTANTPARTOFLIFE) has no place in the xd",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: puzzle also has a separate 2x17 answer strip below the grid (the Letter Drops quote) that the format cannot hold; quote given in notes.md; reading 2: second diagram: a 2x17 quote box below the grid (answer WASTINGTIMEISANIMPORTANTPARTOFLIFE) has no place in the xd"
+  ],
+  "waits": [
+   "header:Special: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Special"
+  ],
+  "doubts": [
+   {
+    "value": "header:Special",
+    "reading": 1,
+    "where": "Special",
+    "wrote": "shaded",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "circle",
+    "why": "grey-filled circles in the squares; instructions call them \"shaded spaces\""
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "17x17 grid only",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "puzzle also has a separate 2x17 answer strip below the grid (the Letter Drops quote) that the format cannot hold; quote given in notes.md"
+   },
+   {
+    "value": "clue:D14",
+    "reading": 1,
+    "where": "D14",
+    "wrote": "1977 Huygen-Poortvliet bestseller",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1977 HuygenPoortvliet bestseller",
+    "why": "hyphen at a line end, kept as part of the two-author name"
+   },
+   {
+    "value": "header:Special",
+    "reading": 2,
+    "where": "Special",
+    "wrote": "circle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "shaded",
+    "why": "gray-filled discs in squares; instructions call them \"shaded spaces\""
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "grid only",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second diagram: a 2x17 quote box below the grid (answer WASTINGTIMEISANIMPORTANTPARTOFLIFE) has no place in the xd"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Special",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r1c16": 11,
+   "r1c17": 12,
+   "r2c1": 13,
+   "r2c7": 14,
+   "r2c13": 15,
+   "r3c1": 16,
+   "r3c7": 17,
+   "r3c12": 18,
+   "r4c1": 19,
+   "r4c6": 20,
+   "r4c11": 21,
+   "r5c2": 22,
+   "r5c6": 23,
+   "r5c12": 24,
+   "r6c2": 25,
+   "r6c5": 26,
+   "r6c10": 27,
+   "r6c11": 28,
+   "r7c4": 29,
+   "r7c9": 30,
+   "r7c15": 31,
+   "r7c16": 32,
+   "r7c17": 33,
+   "r8c1": 34,
+   "r8c2": 35,
+   "r8c3": 36,
+   "r8c8": 37,
+   "r8c14": 38,
+   "r9c1": 39,
+   "r9c7": 40,
+   "r9c12": 41,
+   "r9c13": 42,
+   "r10c1": 43,
+   "r10c7": 44,
+   "r10c12": 45,
+   "r11c1": 46,
+   "r11c5": 47,
+   "r11c6": 48,
+   "r11c11": 49,
+   "r12c4": 50,
+   "r12c10": 51,
+   "r12c15": 52,
+   "r12c16": 53,
+   "r13c1": 54,
+   "r13c2": 55,
+   "r13c3": 56,
+   "r13c9": 57,
+   "r13c14": 58,
+   "r14c1": 59,
+   "r14c7": 60,
+   "r14c9": 61,
+   "r14c14": 62,
+   "r14c17": 63,
+   "r15c1": 64,
+   "r15c8": 65,
+   "r15c13": 66,
+   "r16c1": 67,
+   "r16c7": 68,
+   "r16c13": 69,
+   "r17c1": 70,
+   "r17c7": 71,
+   "r17c13": 72
+  },
+  "transcription": "sha256:c47faf1feb20aa3a8709d616225e65661ac8970a9f9af427acafdca08fcfed09",
+  "inputs": {
+   "readings/1.xd": "sha256:c47faf1feb20aa3a8709d616225e65661ac8970a9f9af427acafdca08fcfed09",
+   "readings/1.doubts.tsv": "sha256:97c6ea361f3778d8a56d5c1a6bb1f41de16bd29a67aefcb6d0fb6599f24225a7",
+   "readings/2.xd": "sha256:7ed0153bb82b217b3d5544d57f605a6c23e2b83a40c72dd00edcdbe57e939fc0",
+   "readings/2.doubts.tsv": "sha256:fb9730d592d08882a9b2bc9565fac119c5f0866efd0c00cb7b1396b4061376a9",
+   "compare.json": "sha256:6c9eb765f593767192ebf7c24e60a89491713c766bcc7e9e61bf60c494379552",
+   "trace.json": "sha256:06577bcc032854bb5fdbe48f670700704becb9735b0dbd597797a42472ad03a9",
+   "checks.json": "sha256:0d9739fbf601162cabcc95bfaa2968c8a2543b99fbed038b8bd7f26dd9144a2f",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

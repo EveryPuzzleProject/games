@@ -1,0 +1,290 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1985-08-01-L034",
+ "publication": "games",
+ "issue": "1985-08-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Pundemonium",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-August-1985-images",
+   "scan": "Games-Magazine-August-1985-images",
+   "leaf": 34,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    2494,
+    631,
+    4623,
+    2785
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:6d8f99b403d8): its quad's bounding box, grid s0-L034-g1 15x15",
+   "grid": "s0-L034-g1",
+   "twins": [
+    "s0-L032-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-August-1985-images",
+   "scan": "Games-Magazine-August-1985-images",
+   "leaf": 34,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    363,
+    336,
+    4500,
+    4091
+   ],
+   "area_from": "OCR text blocks b1, b6, b8, b14, b7 of s0-L034 (issue-pages/3)",
+   "blocks": [
+    "b1",
+    "b6",
+    "b8",
+    "b14",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-August-1985-images",
+   "scan": "Games-Magazine-August-1985-images",
+   "leaf": 73,
+   "role": "solution",
+   "area": [
+    449,
+    1112,
+    1731,
+    2412
+   ],
+   "area_from": "the grid finder (s0-L073-g3): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:3a2ff359f1112786c9f6ab55a723c1e34563f8d76005b23d54b560e301e7fb40",
+  "map_json": "sha256:29b8aea8f62391418ebea6dbb5683eaecc5c67519431f0c4447e08ad35aae48b",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 64",
+   "page": "s0-L073",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1985-08-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T18:24:26Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T18:26:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-August-1985-images leaf 73"
+  },
+  {
+   "at": "2026-12-10T18:42:49Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:42:50Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:42:51Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "298 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:42:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 67, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:42:54Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:42:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T18:46:23Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 0 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D8: reading 1 proposes 'Wayfarer'' be corrected to 'Wayfarers'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D8",
+    "printed": "Wayfarer'",
+    "meant": "Wayfarers'",
+    "by": "reading 1",
+    "why": "misprint? apostrophe printed with no s",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D8",
+    "reading": 1,
+    "where": "D8",
+    "wrote": "Wayfarer' stopovers",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Wayfarers' stopovers",
+    "why": "misprint? apostrophe printed with no s"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 2,
+    "where": "D8",
+    "wrote": "Wayfarer' stopovers",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Wayfarers' stopovers",
+    "why": "misprint? apostrophe with no s printed"
+   },
+   {
+    "value": "clue:A60",
+    "reading": 2,
+    "where": "A60",
+    "wrote": "Writes \"heiroglyphics,\" e.g.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misspelling is intended by the clue (answer MISSPELLS); written as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D8",
+    "why": "reading 1 proposes 'Wayfarer'' be corrected to 'Wayfarers'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c7": 7,
+   "r1c8": 8,
+   "r1c9": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c11": 15,
+   "r3c1": 16,
+   "r3c10": 17,
+   "r4c1": 18,
+   "r4c5": 19,
+   "r4c10": 20,
+   "r5c1": 21,
+   "r5c9": 22,
+   "r6c1": 23,
+   "r6c4": 24,
+   "r6c6": 25,
+   "r6c7": 26,
+   "r6c8": 27,
+   "r7c1": 28,
+   "r7c6": 29,
+   "r8c1": 30,
+   "r8c6": 31,
+   "r8c10": 32,
+   "r8c12": 33,
+   "r8c13": 34,
+   "r8c14": 35,
+   "r8c15": 36,
+   "r9c7": 37,
+   "r9c12": 38,
+   "r10c1": 39,
+   "r10c2": 40,
+   "r10c3": 41,
+   "r10c4": 42,
+   "r10c5": 43,
+   "r10c6": 44,
+   "r10c12": 45,
+   "r11c1": 46,
+   "r11c13": 47,
+   "r12c1": 48,
+   "r12c8": 49,
+   "r12c9": 50,
+   "r12c10": 51,
+   "r12c11": 52,
+   "r12c13": 53,
+   "r13c1": 54,
+   "r13c7": 55,
+   "r13c12": 56,
+   "r14c1": 57,
+   "r14c7": 58,
+   "r15c1": 59,
+   "r15c7": 60
+  },
+  "transcription": "sha256:6c9cff1efa57df4fc0cef97f290741af40fbeee04c6c18f79aea5a942039b6a5",
+  "inputs": {
+   "readings/1.xd": "sha256:6c9cff1efa57df4fc0cef97f290741af40fbeee04c6c18f79aea5a942039b6a5",
+   "readings/1.doubts.tsv": "sha256:c4758e0088fb9f755c14f164791880a445e5540c532a432eb9be3bb124e02765",
+   "readings/2.xd": "sha256:6c9cff1efa57df4fc0cef97f290741af40fbeee04c6c18f79aea5a942039b6a5",
+   "readings/2.doubts.tsv": "sha256:fafce5d13d242382f4a0835423d24c4b7242386295ff1c3fe0ab0380573c4139",
+   "compare.json": "sha256:9a9fe88e19e069a25399b485a502b1dcd8a1bd6f7baa3e5990c7060026ac1dde",
+   "trace.json": "sha256:75b343cd279b876b1c72f37799130a09676237db138c4dd26750bc8572678770",
+   "checks.json": "sha256:bf5cd5a925b801c320f675e2aa9e7aa1e0d7aa6984dc3283b1b18fe55a8a9a21",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

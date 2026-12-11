@@ -1,0 +1,333 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1985-06-01-L044",
+ "publication": "games",
+ "issue": "1985-06-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 19,
+  "rows": 19
+ },
+ "title_printed": "Chinese Menu Puzzle",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-June-1985-images",
+   "scan": "Games-Magazine-June-1985-images",
+   "leaf": 44,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1729,
+    1735,
+    4445,
+    4476
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:c254255997f7): its quad's bounding box, grid s0-L044-g1 19x19",
+   "grid": "s0-L044-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-June-1985-images",
+   "scan": "Games-Magazine-June-1985-images",
+   "leaf": 44,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    242,
+    844,
+    4446,
+    6044
+   ],
+   "area_from": "OCR text blocks b1, b3, b4, b6, b7 of s0-L044 (issue-pages/3)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b4",
+    "b6",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-June-1985-images",
+   "scan": "Games-Magazine-June-1985-images",
+   "leaf": 67,
+   "role": "solution",
+   "area": [
+    1843,
+    3575,
+    3112,
+    4844
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:98aafc2369ec): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:081a510ad08dfc1bc9b3638c8039a9940a29bd75952bda6ae2dbcd3cd3f21d83",
+  "map_json": "sha256:dcfaf96b89f017c6e57e2bd4062f5ab274eae366850f0cc980fee0fb5a7a01a1",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "Answer Drawer, page 62",
+   "page": "s0-L067",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1985-06-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-10T18:24:12Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-10T18:26:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-June-1985-images leaf 67"
+  },
+  {
+   "at": "2026-12-10T18:42:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-10T18:42:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-10T18:42:12Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "488 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-10T18:42:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 119, loose 3, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-10T18:42:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-10T18:42:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-10T18:46:21Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 0 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D33: reading 1 proposes 'millenia' be corrected to 'millennia' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D33",
+    "printed": "millenia",
+    "meant": "millennia",
+    "by": "reading 1",
+    "why": "misprint? (millenia as printed)",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D33",
+    "reading": 1,
+    "where": "D33",
+    "wrote": "Many millenia",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Many millennia",
+    "why": "misprint? (millenia as printed)"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "Many millenia",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Many millennia",
+    "why": "misprint? (millenia spelled with one n, as printed)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D33",
+    "why": "reading 1 proposes 'millenia' be corrected to 'millennia' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c17": 13,
+   "r1c18": 14,
+   "r1c19": 15,
+   "r2c1": 16,
+   "r2c6": 17,
+   "r2c10": 18,
+   "r2c12": 19,
+   "r2c17": 20,
+   "r3c1": 21,
+   "r3c6": 22,
+   "r3c12": 23,
+   "r3c17": 24,
+   "r4c1": 25,
+   "r4c5": 26,
+   "r4c12": 27,
+   "r4c16": 28,
+   "r5c3": 29,
+   "r5c7": 30,
+   "r5c11": 31,
+   "r6c1": 32,
+   "r6c2": 33,
+   "r6c6": 34,
+   "r6c8": 35,
+   "r6c13": 36,
+   "r7c1": 37,
+   "r7c7": 38,
+   "r7c10": 39,
+   "r7c12": 40,
+   "r7c15": 41,
+   "r7c17": 42,
+   "r7c18": 43,
+   "r7c19": 44,
+   "r8c1": 45,
+   "r8c6": 46,
+   "r8c8": 47,
+   "r8c9": 48,
+   "r8c11": 49,
+   "r8c13": 50,
+   "r8c14": 51,
+   "r8c16": 52,
+   "r9c3": 53,
+   "r9c5": 54,
+   "r9c7": 55,
+   "r9c10": 56,
+   "r9c12": 57,
+   "r9c15": 58,
+   "r9c17": 59,
+   "r10c1": 60,
+   "r10c2": 61,
+   "r10c5": 62,
+   "r10c6": 63,
+   "r10c11": 64,
+   "r10c17": 65,
+   "r11c1": 66,
+   "r11c5": 67,
+   "r11c10": 68,
+   "r11c15": 69,
+   "r11c16": 70,
+   "r12c1": 71,
+   "r12c4": 72,
+   "r12c6": 73,
+   "r12c9": 74,
+   "r12c11": 75,
+   "r12c14": 76,
+   "r12c16": 77,
+   "r12c18": 78,
+   "r12c19": 79,
+   "r13c1": 80,
+   "r13c5": 81,
+   "r13c8": 82,
+   "r13c10": 83,
+   "r13c13": 84,
+   "r13c15": 85,
+   "r14c4": 86,
+   "r14c6": 87,
+   "r14c7": 88,
+   "r14c9": 89,
+   "r14c11": 90,
+   "r14c12": 91,
+   "r14c14": 92,
+   "r15c1": 93,
+   "r15c2": 94,
+   "r15c3": 95,
+   "r15c8": 96,
+   "r15c13": 97,
+   "r15c15": 98,
+   "r16c1": 99,
+   "r16c10": 100,
+   "r16c14": 101,
+   "r16c18": 102,
+   "r16c19": 103,
+   "r17c1": 104,
+   "r17c5": 105,
+   "r17c10": 106,
+   "r17c16": 107,
+   "r18c1": 108,
+   "r18c5": 109,
+   "r18c10": 110,
+   "r18c16": 111,
+   "r19c1": 112,
+   "r19c5": 113,
+   "r19c11": 114,
+   "r19c16": 115
+  },
+  "transcription": "sha256:ea944e743cd780e7267fd87dc7c437f295ee0a5dfaefe617223e218f2b420d64",
+  "inputs": {
+   "readings/1.xd": "sha256:ea944e743cd780e7267fd87dc7c437f295ee0a5dfaefe617223e218f2b420d64",
+   "readings/1.doubts.tsv": "sha256:b50c00104043dfb01c140d40af22129101ddaf131d889cd780be4772d2f1c759",
+   "readings/2.xd": "sha256:ea944e743cd780e7267fd87dc7c437f295ee0a5dfaefe617223e218f2b420d64",
+   "readings/2.doubts.tsv": "sha256:e5d1ab5cf402c19b78652ff0a62c04db9838c5935fcb27ae988b6bcf591b20da",
+   "compare.json": "sha256:38318db7c9f802157e2d4c5eaa4bde52c508248c166c43ba36232703c1236d3d",
+   "trace.json": "sha256:9399907fa3a872bfca69abef5eb4046cd6db9dd72ee6393486873232c980f95d",
+   "checks.json": "sha256:9e34c494a78fcf049e0d1c36137b5f2565ba28a47fd830e6b1202916044a4dce",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}
