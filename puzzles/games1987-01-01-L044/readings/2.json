@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0044": "sha256:6f8afbfec90688e35def721a5148485ca1333de5d2e0db614120d994551e8e6b",
+  "leaf0042": "sha256:d8b62b72137066f0a3d18ba8dfe10e5b4a08b8cc5950867745434c5b273bc488",
+  "leaf0043": "sha256:51d2560c462d4f0f89006d629c8e32c1b635d6038cfa95a97424b547d065d7a0",
+  "s2-leaf0057": "sha256:a858927c74ae9736b346f227c858621e452413abb62b519a516b1a9e0c1ed0a9"
+ },
+ "tokens": 2146858,
+ "seconds": 153.7,
+ "made": "2026-12-12T04:11:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4cf9503f21cbf33722fcbef1ed7fc1221c67536b7b692ff83088e6d70de7f681",
+ "doubts": "sha256:5cf0377d6322cdae6ee0f3b0c33c9d1600af4bd4bb1f5a28588a82b36a2822cf",
+ "notes": "GRID: 25x25 (across by down), counted on leaf0044; 88 across and 94 down slots.\n\nSolution: the key under \"37 OLLA PODRIDA\" on s2-leaf0057 (the outlined one). Its black-square pattern matches the puzzle grid exactly (checked cell by cell against a pattern sampled from the leaf0044 grid), and its answers fit the clues (CIDERPRESS / McIntosh masher, HOMEMAKER / \"Hints from Heloise\" reader).\n\nHeaders: title \"Olla Podrida\", printed under the feature heading THE WORLD'S MOST ORNERY CROSSWORD, BY MIKE SHENK (all caps). Two clue sets: HARD CLUES ★★★ (across on leaf0042, down 1-14 on leaf0042, down 15-156 on leaf0044 as \"HARD CLUES (CONT'D)\") and EASY CLUES ★ (leaf0043). The Hard set is primary; the Easy set is written as ^Easy lines.\n\nNo circled or shaded squares. No unclued words. Nothing unreadable; no `?` squares.\n\nHyphens at line ends kept where they belong to the word (get-together, co-star); removed in \"Disrespectful-ness\" (Easy A23).\n\nSELF-CHECK: script over out.xd: every answer's length equals its slot; clue numbers match the grid numbering (88 across, 94 down, Hard and Easy sets each complete, no missing or extra numbers); grid pattern matches the printed puzzle grid.\n",
+ "usage": {
+  "input": 44,
+  "output": 16885,
+  "cache_read": 2047153,
+  "cache_write": 82776
+ },
+ "dollars": 1.1612,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6c5ddb81a38b47f3.jsonl): every model call's usage, at list prices"
+}

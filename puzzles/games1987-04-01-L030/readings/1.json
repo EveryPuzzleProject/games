@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:f63d20945b627cc0bb9a836502dba386fdb8b0c99d4eac4de329e5e217d48e27",
+  "leaf0060": "sha256:462458165cc78d1d2f6b17dbb0ffe62a6df4b6fb6a16386668ec043ca184c197"
+ },
+ "tokens": 1190148,
+ "seconds": 62.7,
+ "made": "2026-12-12T04:11:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:56660effbfa170b071ac9c9cca040fe46119fd1a4e05ca539863243400e4bc98",
+ "doubts": "sha256:de34d45088cacad4e96177cf2b5688112a91dcab07f9c3ef7916caebbcd67d5c",
+ "notes": "GRID: 15x15 (counted on leaf0030 puzzle grid; matches the key's 15x15).\n\n- Key used: \"27 QUARTER NOTES\" on leaf0060 (top-left, the outlined one). Title number and name match this puzzle; its black-square pattern and numbering match the puzzle grid on leaf0030.\n- Title \"QUARTER NOTES\" with difficulty ★★; byline \"BY STANLEY NEWMAN\" in the header bar (printed in caps).\n- No circled or shaded letter squares; the grid shows only faint bleed-through from the reverse page.\n- Clues: Across and Down in the left two columns, Down continues in four columns under the grid. All legible.\n- A43 \"of Two Cities\" and D58 \"Buona ___, Mrs. Campbell\" are italic in print (not marked).\n- D55 \"Pseudo-\" is split at a line end; kept the hyphen as part of the compound.\n- No unclued words, nothing unreadable, no ? squares.\n\nSELF-CHECK: script work/check.py: grid 15x15 rectangular; 37 across clues = 37 across slots, 41 down clues = 41 down slots; clue numbers match grid numbering; every answer matches its slot length and letters.\n",
+ "usage": {
+  "input": 30,
+  "output": 6528,
+  "cache_read": 1120668,
+  "cache_write": 62922
+ },
+ "dollars": 0.6694,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aeee74c546793a533.jsonl): every model call's usage, at list prices"
+}
