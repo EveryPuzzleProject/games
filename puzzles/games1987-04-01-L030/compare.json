@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:12:02Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:56660effbfa170b071ac9c9cca040fe46119fd1a4e05ca539863243400e4bc98",
+  "readings/2.xd": "sha256:5d8d89b9591c1b445e38a00bba633e15c0ebb909c4e74a715525a9a4d8a59211"
+ },
+ "counts": {
+  "values": 308,
+  "agreed": 307,
+  "differ": 1,
+  "agreement": 0.9968,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 78,
+    "agreed": 78
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "STANLEY NEWMAN",
+    "2": "Stanley Newman"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "STANLEY NEWMAN",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:38bd3aefe4efa7161d5baa6cdb678b3e9cf79bd026101da74d7fb2815025908e"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 282565,
+  "seconds": 6.4,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 498,
+   "cache_read": 244430,
+   "cache_write": 37629
+  },
+  "dollars": 0.247,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-ab2123832c4f8517a.jsonl): every model call's usage, at list prices"
+ }
+}

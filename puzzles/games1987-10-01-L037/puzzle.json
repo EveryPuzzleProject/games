@@ -1,0 +1,315 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1987-10-01-L037",
+ "publication": "games",
+ "issue": "1987-10-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 19,
+  "rows": 19
+ },
+ "title_printed": "Holding Pattern",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-October_November-1987-images",
+   "scan": "Games-Magazine-October_November-1987-images",
+   "leaf": 37,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1814,
+    2062,
+    4497,
+    4757
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:e030387558db): its quad's bounding box, grid s0-L037-g1 19x19",
+   "grid": "s0-L037-g1",
+   "twins": [
+    "s1-L035-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-October_November-1987-images",
+   "scan": "Games-Magazine-October_November-1987-images",
+   "leaf": 37,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    401,
+    1468,
+    4529,
+    6067
+   ],
+   "area_from": "OCR text blocks b2, b4, b5, b7, b9 of s0-L037 (issue-pages/5)",
+   "blocks": [
+    "b2",
+    "b4",
+    "b5",
+    "b7",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-October_November-1987-images",
+   "scan": "Games-Magazine-October_November-1987-images",
+   "leaf": 65,
+   "role": "solution",
+   "area": [
+    1835,
+    585,
+    3119,
+    1869
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:708265eb8aae): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2f1761c80bcee2d7f69abe37e74da82a7fdc49d00124f55c313a91587a6e528b",
+  "map_json": "sha256:e0065c766c4cd3bbd684cf8018b28d539918525f94a81f1f91db4358b144d999",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 58",
+   "page": "s0-L065",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1987-10-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T03:40:57Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-12T03:41:15Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-October_November-1987-images leaf 65"
+  },
+  {
+   "at": "2026-12-12T04:11:40Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:11:40Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:12:36Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "486 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:12:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 120, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:12:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:12:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D52: reading 2 proposes 'victor,' be corrected to 'victcr,' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D52"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D52",
+    "printed": "victor,",
+    "meant": "victcr,",
+    "by": "reading 2",
+    "why": "the o of 'victor' is printed broken, looks like c; misprint? or ink break",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D52",
+    "reading": 2,
+    "where": "D52",
+    "wrote": "Stereotypical surprise bridge-table victor, for short",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Stereotypical surprise bridge-table victcr, for short",
+    "why": "the o of 'victor' is printed broken, looks like c; misprint? or ink break"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "\"Whatever Lola ___ ...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"Whatever Lola ___...\"",
+    "why": "closing quote printed on the line above the blank and ellipsis; spacing unclear"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D52",
+    "why": "reading 2 proposes 'victor,' be corrected to 'victcr,' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r1c18": 15,
+   "r2c1": 16,
+   "r2c7": 17,
+   "r2c12": 18,
+   "r2c14": 19,
+   "r2c19": 20,
+   "r3c1": 21,
+   "r3c6": 22,
+   "r3c14": 23,
+   "r4c1": 24,
+   "r4c6": 25,
+   "r4c12": 26,
+   "r4c13": 27,
+   "r4c16": 28,
+   "r5c1": 29,
+   "r5c5": 30,
+   "r5c10": 31,
+   "r5c11": 32,
+   "r5c15": 33,
+   "r6c2": 34,
+   "r6c4": 35,
+   "r6c9": 36,
+   "r6c14": 37,
+   "r7c3": 38,
+   "r7c8": 39,
+   "r7c14": 40,
+   "r8c1": 41,
+   "r8c2": 42,
+   "r8c7": 43,
+   "r8c11": 44,
+   "r8c12": 45,
+   "r8c13": 46,
+   "r8c17": 47,
+   "r8c18": 48,
+   "r8c19": 49,
+   "r9c1": 50,
+   "r9c7": 51,
+   "r9c10": 52,
+   "r9c12": 53,
+   "r9c17": 54,
+   "r10c1": 55,
+   "r10c6": 56,
+   "r10c11": 57,
+   "r10c16": 58,
+   "r11c1": 59,
+   "r11c5": 60,
+   "r11c10": 61,
+   "r11c15": 62,
+   "r12c1": 63,
+   "r12c5": 64,
+   "r12c9": 65,
+   "r12c11": 66,
+   "r12c15": 67,
+   "r13c4": 68,
+   "r13c9": 69,
+   "r13c10": 70,
+   "r13c14": 71,
+   "r14c1": 72,
+   "r14c2": 73,
+   "r14c3": 74,
+   "r14c7": 75,
+   "r14c8": 76,
+   "r14c13": 77,
+   "r14c18": 78,
+   "r15c1": 79,
+   "r15c7": 80,
+   "r15c12": 81,
+   "r15c17": 82,
+   "r15c19": 83,
+   "r16c1": 84,
+   "r16c6": 85,
+   "r16c10": 86,
+   "r16c11": 87,
+   "r16c16": 88,
+   "r17c1": 89,
+   "r17c5": 90,
+   "r17c8": 91,
+   "r17c9": 92,
+   "r17c15": 93,
+   "r18c1": 94,
+   "r18c8": 95,
+   "r18c15": 96,
+   "r19c2": 97,
+   "r19c9": 98,
+   "r19c15": 99
+  },
+  "transcription": "sha256:ce1ee379dee3ab6cf1fb5bc1daab587b062f976e85c5bf0d8338db5861122216",
+  "inputs": {
+   "readings/1.xd": "sha256:92550d502d13b8e181ce713aee11e56ddf0d84c8aca4335e09613b4f76de3ecc",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:92550d502d13b8e181ce713aee11e56ddf0d84c8aca4335e09613b4f76de3ecc",
+   "readings/2.doubts.tsv": "sha256:a7cb85b016964926e4b2dc18adc7c8fca6e5419283a687a64a3d4182733e4cb6",
+   "compare.json": "sha256:220446cbec8d5c7a4f9e4fac8d709c3eb3672eaa8b14c0e47fb77b8df11b50d8",
+   "trace.json": "sha256:af2172059264eb7bb80a5f6c7c59f8c401dbc630388fce2b151437f4f64afd0d",
+   "checks.json": "sha256:813dc58e0c2f95b6c299403d455e4e33c51e553f8a1d60a59c8f4c8c885c0b53",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

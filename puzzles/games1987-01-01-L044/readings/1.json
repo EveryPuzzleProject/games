@@ -1,0 +1,30 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0044": "sha256:6f8afbfec90688e35def721a5148485ca1333de5d2e0db614120d994551e8e6b",
+  "leaf0042": "sha256:d8b62b72137066f0a3d18ba8dfe10e5b4a08b8cc5950867745434c5b273bc488",
+  "leaf0043": "sha256:51d2560c462d4f0f89006d629c8e32c1b635d6038cfa95a97424b547d065d7a0",
+  "s2-leaf0057": "sha256:a858927c74ae9736b346f227c858621e452413abb62b519a516b1a9e0c1ed0a9"
+ },
+ "tokens": 3932292,
+ "seconds": 205.4,
+ "made": "2026-12-12T04:11:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a1945bd2aca25457ac98d011752c9cca1201e2ba57b8496913f73969e1de4a2f",
+ "doubts": "sha256:d78b1952d42109cdd6519f1306481f33bf4ea7e54d74a8ea98ae4a373e617fe1",
+ "notes": "# Olla Podrida (The World's Most Ornery Crossword, GAMES January 1987)\n\n- GRID: 25x25 (25 across by 25 down), counted on leaf0044; numbers run 1-162.\n- Solution: the key headed \"37 OLLA PODRIDA\" on s2-leaf0057 (the outlined one). Its title matches the\n  puzzle's subtitle \"Olla Podrida\", it is 25x25, and its black-square pattern matches the puzzle grid\n  (the numbering computed from it gives exactly the 88 across and 94 down numbers printed in both clue lists).\n  The key is small but sharply printed; no letter was hard to read.\n- Two clue sets: \"HARD CLUES ★★★\" (leaf0042, Down continued under the grid on leaf0044) are the main\n  A/D lines; \"EASY CLUES ★\" (leaf0043) are the `^Easy` lines.\n- Headers: Title is the printed subtitle \"Olla Podrida\"; Feature is the heading \"The World's Most Ornery\n  Crossword\"; byline printed in capitals \"BY MIKE SHENK\".\n- No circled or shaded squares; no unclued words.\n- Line-break hyphen removed in Easy A23 (Disrespectful-/ness). Kept word hyphens: Hard A28 \"get-together\",\n  Hard D96 \"co-star\".\n- Nothing unreadable.\n\nSELF-CHECK: script over out.xd/grid: 88 across and 94 down slots; both clue sets have exactly 88 across\nand 94 down clues with numbers equal to the grid numbering (max 162); every answer is taken from its slot\nin the grid, so lengths match.\n",
+ "usage": {
+  "input": 68,
+  "output": 22691,
+  "cache_read": 3789165,
+  "cache_write": 120368
+ },
+ "dollars": 1.8138,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2c5aec1ab8290951.jsonl): every model call's usage, at list prices"
+}

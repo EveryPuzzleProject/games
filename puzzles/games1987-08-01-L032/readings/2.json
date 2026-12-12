@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:408e08b8de3f9976ddae795ba169b7e384a9e562f17f591d64ac59d50348b9a7",
+  "leaf0055": "sha256:62d80783064b104889e9d9d41597fd57c780b615dc5186cb1591391d1a9191c7"
+ },
+ "tokens": 1593501,
+ "seconds": 104.3,
+ "made": "2026-12-12T04:11:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c04e2546821b353faab87526141028a6e9e3ec2154595999c0b4055802aa4d43",
+ "doubts": "sha256:3a04491b26bdaece09f557867d6a046e879b54635e8c3671af6d304fee54a00d",
+ "notes": "GRID: 21x21 (across by down), counted on the puzzle grid on leaf0032 and on the key.\n\n- Answer key: the \"31 WHAT'S MY LINE?\" grid on leaf0055 (page 54), the one outlined in leaf0055_where.jpg; its title matches, its 21x21 black-square pattern matches the puzzle grid, and its words fit all 138 clue numbers. The puzzle page says \"ANSWER, PAGE 54\".\n- No circled or shaded letter squares.\n- Every grid word has a printed clue; 65 across, 73 down.\n- Title, difficulty (three stars) and byline from the header bar; the byline is printed in capitals (\"BY CATHY MILLHAUSER\") and is kept that way.\n- Italics (Beverly Hillbillies, Easy Street, Moonlighting, Animal House, Dies, TV Guide, I in A120) not marked.\n- A32 and D76: the closing quotation mark sits above the ellipsis on the wrapped line; written as \"... ...\" with the quote after the ellipsis.\n\nSELF-CHECK: script over out.xd: grid 21 rows x 21 columns, all rows equal length; numbering computed from the grid gives 65 across and 73 down slots, exactly the printed clue numbers (no missing or extra); every answer equals its slot's letters, lengths match. No ? squares, no [unreadable].\n",
+ "usage": {
+  "input": 38,
+  "output": 10493,
+  "cache_read": 1505331,
+  "cache_write": 77639
+ },
+ "dollars": 0.8993,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a28c60ccea0ac84d1.jsonl): every model call's usage, at list prices"
+}
