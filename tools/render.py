@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-"""Render the GAMES status page, site/index.html (plus a copy of puzzles.tsv),
-from puzzles.tsv. Runs in CI on every push to main; locally:
+"""Render the GAMES status page, site/index.html, from puzzles.tsv (the index: every
+crossword the tools found, by issue) and shipped.tsv (which of them are transcribed and
+which are published). Also writes site/status.tsv, one row per square on the page, which
+the project's home page counts, and a copy of puzzles.tsv. Runs in CI on every push to
+main; locally:
 
     python tools/render.py
 
@@ -24,8 +27,11 @@ RECORD = "https://blitz.xwordapp.com/view.html?p=games/"
 ISSUES = "https://github.com/EveryPuzzleProject/blitz/issues"
 XD = "https://github.com/century-arcade/xdformat"
 # puzzles.tsv state -> (label, colour), in display order. Same states and
-# colours as blitz's home page. Only restored counts toward done.
+# colours as blitz's home page. "published" and "read" come from shipped.tsv, not
+# puzzles.tsv. Only published counts toward done.
 STATES = {
+    "published": ("Published", "#2f6f4f"),
+    "read": ("Transcribed, not yet published", "#8fc3a2"),
     "restored": ("Restored", "#3f8f5f"),
     "needs-person": ("Needs a person", "#d9822b"),
     "review": ("In review", "#3b6fb6"),
@@ -34,6 +40,7 @@ STATES = {
     "missing": ("Missing", "transparent"),
 }
 LINKED = {"restored", "review", "needs-person"}  # states with a record page
+SHIPPED = {"published", "read"}  # states from shipped.tsv; their rows carry their own link
 REASONS = {  # blitz's reason codes (docs/puzzle.js)
     "scan-missing": "Part of the scan is missing",
     "no-key": "Answer key not found",
@@ -54,15 +61,58 @@ def issue(date: str) -> str:
     return f"{d:%B} {d.year}"
 
 
+def read_tsv(name: str) -> list[dict]:
+    path = ROOT / name
+    if not path.exists():
+        return []
+    return list(csv.DictReader(open(path, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
+
+
+def shipped_state(r: dict) -> str:
+    """A shipped.tsv row's state on this page, or '' if the row says nothing the page shows.
+    A row is 'held: not-published' from the day its puzzle is transcribed until its batch's
+    edition is published; other holds and withdrawals leave the index's own state standing."""
+    if r["status"] == "published":
+        return "published"
+    if r["status"] == "held" and r["why"].startswith("not-published"):
+        return "read"
+    return ""
+
+
+def merge(index: list[dict], shipped: list[dict]) -> list[dict]:
+    """One row per crossword: the index's rows, with shipped.tsv's laid over them issue by
+    issue. The two tables letter an issue's puzzles separately, so the same puzzle can carry
+    a different letter in each. A shipped row takes the index row with its own id if there is
+    one, otherwise the issue's next index row not yet taken, and is added only when the issue
+    has none left. So an issue shows as many squares as the larger of the two counts."""
+    by_issue = collections.defaultdict(list)
+    for r in index:
+        by_issue[r["date"]].append(dict(r, link=""))
+    done = collections.defaultdict(list)
+    for s in sorted(shipped, key=lambda s: s["xdid"]):
+        state = shipped_state(s)
+        if not state:
+            continue
+        left = by_issue[s["date"]]
+        same = [r for r in left if r["xdid"] == s["xdid"]]
+        free = same or [r for r in left if r["state"] != "restored"]
+        if free:
+            left.remove(free[0])
+        done[s["date"]].append({"xdid": s["xdid"], "date": s["date"], "number": s["number"], "state": state,
+                                "reason": "", "link": s.get("record_url") or s.get("page_url") or s.get("proof_url") or ""})
+    rows = [r for d in set(by_issue) | set(done) for r in done[d] + by_issue[d]]
+    rows.sort(key=lambda r: (r["date"], r["state"] not in SHIPPED, r["xdid"]))
+    return rows
+
+
 def main() -> None:
-    rows = list(csv.DictReader(open(ROOT / "puzzles.tsv", encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
-    rows = [r for r in rows if r.get("date")]
-    rows.sort(key=lambda r: (r["date"], r["xdid"]))
+    index = [r for r in read_tsv("puzzles.tsv") if r.get("date")]
+    rows = merge(index, read_tsv("shipped.tsv"))
     count = collections.Counter(r["state"] for r in rows)
     order = list(STATES) + sorted(s for s in count if s not in STATES)  # unknown states last, grey
     label = lambda s: STATES.get(s, (s, ""))[0]
     colour = lambda s: STATES.get(s, ("", "#999"))[1]
-    total, done = len(rows), count["restored"]
+    total, done = len(rows), count["published"]
 
     def title(r) -> str:
         bits = [f"{issue(r['date'])} issue"]
@@ -77,8 +127,9 @@ def main() -> None:
     def tile(r) -> str:
         cls = f'tile st-{e(r["state"])}'
         t = e(title(r))
-        if r["state"] in LINKED:
-            return f'<a class="{cls}" href="{RECORD}{e(r["xdid"])}" title="{t}" aria-label="{t}"></a>'
+        href = r["link"] if r["state"] in SHIPPED else f'{RECORD}{r["xdid"]}' if r["state"] in LINKED else ""
+        if href:
+            return f'<a class="{cls}" href="{e(href)}" title="{t}" aria-label="{t}"></a>'
         return f'<span class="{cls}" title="{t}"></span>'
 
     bar = "".join(f'<span class="st-{s}" style="width:{100 * count[s] / total:.3f}%" title="{e(label(s))}: {count[s]}"></span>'
@@ -89,7 +140,7 @@ def main() -> None:
     for r in rows:
         years[r["date"][:4]].append(r)
     year_rows = "\n".join(
-        f'<div class="yr">{y}<small>{sum(r["state"] == "restored" for r in rs)} of {len(rs)}</small></div>'
+        f'<div class="yr">{y}<small>{sum(r["state"] == "published" for r in rs)} of {len(rs)}</small></div>'
         f'<div class="tiles">{"".join(tile(r) for r in rs)}</div>'
         for y, rs in sorted(years.items()))
 
@@ -171,13 +222,14 @@ scans from the Internet Archive, as an <a href="{XD}">xd</a> file, so the puzzle
 got: no clues, grids or page images.</p>
 
 <h2>Progress</h2>
-<div class="big">{done}<small>of {total} crosswords restored</small></div>
+<div class="big">{done}<small>of {total} crosswords published</small></div>
 <div class="bar">{bar}</div>
 <div class="legend">{legend}</div>
 
 <h2>Year by year, {first}–{last}</h2>
-<p class="muted sans" style="font-size:14px;margin:0">Every crossword found so far, one square each, by issue. Hover a square for its issue
-and state; click a filled one to see its record. The scans thin out after 1989.</p>
+<p class="muted sans" style="font-size:14px;margin:0">Every crossword found so far, one square each, by issue. Under each year: published, of
+those found. Hover a square for its issue and state; click a filled one to see its record. A transcribed puzzle is published
+when its year's edition is. The scans thin out after 1989.</p>
 <div class="years">
 {year_rows}
 </div>
@@ -191,19 +243,22 @@ a cleaner scan or an answer key, <a href="{ISSUES}">open an issue</a> (please do
 
 <h2>How you can help</h2>
 <div class="cta sans"><ul>
-<li><b>Check puzzles against the scan</b> on the <a href="{REVIEW_SITE}">review site</a>, once reviewed puzzles are posted there. No account needed.</li>
+<li><b>Check puzzles against the scan</b> on the <a href="{REVIEW_SITE}">review site</a>. No account needed.</li>
 <li><b>Review puzzles with your AI agent.</b> From a <a href="{BLITZ}">blitz</a> checkout, <code>uv run blitz start 3 games</code> forks this repo,
 claims three open puzzles with a draft pull request, and downloads their scans; see <a href="{VOLUNTEER}">VOLUNTEER.md</a>.</li>
 </ul></div>
 
 <footer>Part of the <a href="{HOME}">Every Puzzle Project</a>. Data: <a href="{REPO}">EveryPuzzleProject/games</a>
-(<a href="puzzles.tsv">puzzles.tsv</a>), written by the <a href="{BLITZ}">blitz</a> tools. Generated {dt.date.today().isoformat()}.</footer>
+(<a href="puzzles.tsv">puzzles.tsv</a>, shipped.tsv; this page's rows: <a href="status.tsv">status.tsv</a>), written by the <a href="{BLITZ}">blitz</a> tools. Generated {dt.date.today().isoformat()}.</footer>
 </main></body></html>
 """
     out = ROOT / "site"
     out.mkdir(exist_ok=True)
     (out / "index.html").write_text(page, encoding="utf-8", newline="\n")
     shutil.copy(ROOT / "puzzles.tsv", out / "puzzles.tsv")
+    with open(out / "status.tsv", "w", encoding="utf-8", newline="\n") as f:
+        f.write("xdid\tdate\tstate\n")
+        f.writelines(f'{r["xdid"]}\t{r["date"]}\t{r["state"]}\n' for r in rows)
     print(f"site/index.html: {total} puzzles, {dict(count)}, {len(wanted_rows)} wanted")
 
 
