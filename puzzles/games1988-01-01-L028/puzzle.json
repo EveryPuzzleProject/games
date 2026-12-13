@@ -1,0 +1,286 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-01-01-L028",
+ "publication": "games",
+ "issue": "1988-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "A to Z",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-January-1988-images",
+   "scan": "Games-Magazine-January-1988-images",
+   "leaf": 28,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1315,
+    3769,
+    3494,
+    5950
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:23ab4d6e5160): its quad's bounding box, grid s0-L028-g1 13x13",
+   "grid": "s0-L028-g1",
+   "twins": [
+    "s1-L024-g1",
+    "s0-L026-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1988-images",
+   "scan": "Games-Magazine-January-1988-images",
+   "leaf": 28,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    321,
+    2500,
+    4408,
+    5915
+   ],
+   "area_from": "OCR text blocks b1, b5 of s0-L028 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1988-images",
+   "scan": "Games-Magazine-January-1988-images",
+   "leaf": 63,
+   "role": "solution",
+   "area": [
+    327,
+    4036,
+    3141,
+    6068
+   ],
+   "area_from": "the grid finder (s0-L063-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:a7d0d618e86dd455024ce1063edda3c203728e8cfdebbd5bbbf37d5350c35064",
+  "map_json": "sha256:b441474b3e7f997a08711679d18270c9fcf89f5be2934094584ec3e50c003088",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "answer, page 54",
+   "page": "s0-L063",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1988-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1988-images leaf 63"
+  },
+  {
+   "at": "2026-12-13T21:16:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T21:16:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T21:17:10Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "200 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T21:17:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 4, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T21:17:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:17:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: A-to-Z puzzle: clues printed as one list numbered 1-26 with no Across/Down; each answer goes in the slot whose square number equals its clue initial, so the printed clue number is not the slot number (mapping in notes.md, from the answer key); reading 2: A-to-Z puzzle: the 26 clues are numbered 1-26 in one list (not Across/Down); a clue's number is the square that gets its missing initial letter, and its answer goes in another slot. Each clue is filed under the slot its printed answer occupies (from the key's answer list); printed numbers are in notes.md; reading 2: clue initial letters are printed as blanks by design; clues 1 and 19 show the example letters F and V written on the blank, kept as ___",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: A-to-Z puzzle: clues printed as one list numbered 1-26 with no Across/Down; each answer goes in the slot whose square number equals its clue initial, so the printed clue number is not the slot number (mapping in notes.md, from the answer key); reading 2: A-to-Z puzzle: the 26 clues are numbered 1-26 in one list (not Across/Down); a clue's number is the square that gets its missing initial letter, and its answer goes in another slot. Each clue is filed under the slot its printed answer occupies (from the key's answer list); printed numbers are in notes.md; reading 2: clue initial letters are printed as blanks by design; clues 1 and 19 show the example letters F and V written on the blank, kept as ___"
+  ],
+  "waits": [
+   "header:Feature: the readings differ (not adjudicated)",
+   "no box on the page for 1 clue(s): D19"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "clues labelled by the slot their answer fills",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "label by printed clue number 1-26",
+    "why": "A-to-Z puzzle: clues printed as one list numbered 1-26 with no Across/Down; each answer goes in the slot whose square number equals its clue initial, so the printed clue number is not the slot number (mapping in notes.md, from the answer key)"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "___urrowed",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Furrowed",
+    "why": "the blank is printed with a handwritten example F in it"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "___iking harbors",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Viking harbors",
+    "why": "the blank is printed with a handwritten example V in it"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "Pencilwise",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "PENCILWISE",
+    "why": "section banner above the puzzle, printed in display capitals; may be a section head not a feature"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "clues placed by answer slot",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "label each clue by its printed number 1-26",
+    "why": "A-to-Z puzzle: the 26 clues are numbered 1-26 in one list (not Across/Down); a clue's number is the square that gets its missing initial letter, and its answer goes in another slot. Each clue is filed under the slot its printed answer occupies (from the key's answer list); printed numbers are in notes.md"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "clues begin with ___",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "___ followed by a space; or the example letters F (clue 1) and V (clue 19) handwritten on their blanks",
+    "why": "clue initial letters are printed as blanks by design; clues 1 and 19 show the example letters F and V written on the blank, kept as ___"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D19",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c5": 3,
+   "r1c7": 4,
+   "r1c11": 5,
+   "r2c1": 6,
+   "r2c7": 7,
+   "r2c9": 8,
+   "r2c13": 9,
+   "r3c1": 10,
+   "r4c11": 11,
+   "r5c1": 12,
+   "r7c1": 13,
+   "r7c3": 14,
+   "r7c5": 15,
+   "r7c8": 16,
+   "r7c13": 17,
+   "r8c7": 18,
+   "r9c1": 19,
+   "r9c3": 20,
+   "r9c9": 21,
+   "r9c11": 22,
+   "r10c1": 23,
+   "r11c7": 24,
+   "r12c1": 25,
+   "r13c7": 26
+  },
+  "rule_applied": [
+   {
+    "rule": "not_features",
+    "said": "Pencilwise",
+    "name": "Pencilwise",
+    "why": "Pencilwise is the name of the GAMES section that the pencil puzzles run under, not a feature of this puzzle",
+    "source": "the owner's audit mark on games1983-11-01-L050 and his decision \"Fix L050, then publish\", 2026-12-10, relayed by the PM session"
+   }
+  ],
+  "transcription": "sha256:d6e95770a552cd7b22e06170ad7e4146b5efb0e2095236db2c8d9fda129fd617",
+  "inputs": {
+   "readings/1.xd": "sha256:a1b8d457910fc0fd67376f383e059969f1fd9ef4ae030d71bfb4ac9d379a0186",
+   "readings/1.doubts.tsv": "sha256:3c5575be51dccab62b704d922fb2a3370c89cba707b522ff319f446bb5479a12",
+   "readings/2.xd": "sha256:9ba5e81305add3b37a77d7c10df6d99b8124007146984a19ffaf99529dc774aa",
+   "readings/2.doubts.tsv": "sha256:4834ee323bc457977b6c5643ffef0e0d1f351b1eb6bfe72c0c9016fb86fc9449",
+   "compare.json": "sha256:767a618d95f785f1da1e2f9cbe2c0cdf6c2ea83fd75c0ff694bcccc0aad441e0",
+   "trace.json": "sha256:e87793f5c5a083d6afef696105b2b6cd80e98b765f490b8da1cae34c6cad33cb",
+   "checks.json": "sha256:9ae1cd0d165c412d7b556b854623cd3cf11e330d0ffcf81069b2655affa33d60",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T21:17:26Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:734e25c0add32cf51fecae55a8ac09decd8367bc6a734876d664f6e15332a907",
+  "readings/2.xd": "sha256:bdd64070e3d9c64107897b7ae4eece9e9566bc1cd88d1d6788173b52c53a0690"
+ },
+ "counts": {
+  "values": 310,
+  "agreed": 309,
+  "differ": 1,
+  "agreement": 0.9968,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 80,
+    "agreed": 80
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "Mark Bickham",
+    "2": "MARK BICKHAM"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "MARK BICKHAM",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:9b2cac7fc1e36e47c94ff94b337c63feeb1e952c32209cc024c73d787532e55b"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 278997,
+  "seconds": 9.4,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 591,
+   "cache_read": 241661,
+   "cache_write": 36737
+  },
+  "dollars": 0.2439,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-ab414dd0cb21e3b43.jsonl): every model call's usage, at list prices"
+ }
+}
