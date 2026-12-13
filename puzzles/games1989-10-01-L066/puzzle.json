@@ -1,0 +1,375 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1989-10-01-L066",
+ "publication": "games",
+ "issue": "1989-10-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 19
+ },
+ "title_printed": "Stepquote",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-Deluxe-October_November-1989-images",
+   "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+   "leaf": 66,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1672,
+    537,
+    4386,
+    3583
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:810a92a067cd): its quad's bounding box, grid s0-L066-g1 19x17",
+   "grid": "s0-L066-g1",
+   "twins": [
+    "s1-L064-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-October_November-1989-images",
+   "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+   "leaf": 66,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    269,
+    3593,
+    4402,
+    6025
+   ],
+   "area_from": "OCR text blocks b3, b5, b6, b7, b9, b11 of s0-L066 (issue-pages/5)",
+   "blocks": [
+    "b3",
+    "b5",
+    "b6",
+    "b7",
+    "b9",
+    "b11"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-October_November-1989-images",
+   "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+   "leaf": 90,
+   "role": "solution",
+   "area": [
+    3104,
+    4546,
+    4417,
+    6017
+   ],
+   "area_from": "the grid finder (s0-L090-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:ae4eabbb7013b9caa0aa596b318a2508f3c1615c9c442ac09fe6b034759a7d26",
+  "map_json": "sha256:e9ce9daf37965d4a1c5009a561b3a45fc42397dc40209f72c9d0a9795b6a10a7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER,PAGE 53",
+   "page": "s0-L090",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1989-10-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T21:52:47Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T21:53:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-Deluxe-October_November-1989-images leaf 90"
+  },
+  {
+   "at": "2026-12-13T23:37:23Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:37:24Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:39:06Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "431 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:39:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 101, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:39:08Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:39:08Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: stepquote runs (RYISAW down c5, WAYOF, FTAKINGLI down c9, IFEBY, YTHETH down c13, HROAT) are grid words with no number or clue; printed numbering skips them, standard xd numbering would not; reading 2: The shaded quotation steps through the grid; six runs of it (down r1c5 RYISAW, across r6c5 WAYOF, down r6c9 FTAKINGLI, across r14c9 IFEBY, down r14c13 YTHETH, across r19c13 HROAT) have no printed number or clue of their own; only A1 is clued \"Stepquote\"",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: stepquote runs (RYISAW down c5, WAYOF, FTAKINGLI down c9, IFEBY, YTHETH down c13, HROAT) are grid words with no number or clue; printed numbering skips them, standard xd numbering would not; reading 2: The shaded quotation steps through the grid; six runs of it (down r1c5 RYISAW, across r6c5 WAYOF, down r6c9 FTAKINGLI, across r14c9 IFEBY, down r14c13 YTHETH, across r19c13 HROAT) have no printed number or clue of their own; only A1 is clued \"Stepquote\""
+  ],
+  "waits": [
+   "check labels-match: 102 clues for 108 slots; no clue for A6, A10, A21, A23, A25, A28, A31, A34, A36, A38, A43, A47; no slot for A5, A9, A14, A22, A24, A26, A30, A33, A35, A37, A39, A44",
+   "check answers-fit: reading 1: answer not the slot's: A15, A16, A17, A18, A19, A20, A27, A40, A42, A45, A48, A49; reading 2: answer not the slot's: A15, A16, A17, A18, A19, A20, A27, A40, A42, A45, A48, A49"
+  ],
+  "solved_not_read": [
+   "clue:A1"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(shaded stepquote cells)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "stepquote runs (RYISAW down c5, WAYOF, FTAKINGLI down c9, IFEBY, YTHETH down c13, HROAT) are grid words with no number or clue; printed numbering skips them, standard xd numbering would not"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "POETR",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "whole quote POETRY IS A WAY OF TAKING LIFE BY THE THROAT",
+    "why": "clue 1 Stepquote covers the whole stepped quote, not just this 5-letter run"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "ALARY",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ALAR",
+    "why": "slot runs into shaded quote square Y; printed answer is ALAR plus quote letter"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "\"Vive ___ ! \" (old French cry)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"Vive ___!\" (old French cry)",
+    "why": "spacing around ! and closing quote as printed"
+   },
+   {
+    "value": "clue:A88",
+    "reading": 1,
+    "where": "A88",
+    "wrote": "First all-electronic computer",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "First all- electronic computer",
+    "why": "hyphen at line end kept as part of all-electronic"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "EUGENE T. MALESKA",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Eugene T. Maleska",
+    "why": "printed in all caps in the header band"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "STEPQUOTE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Stepquote",
+    "why": "printed in all caps in the header band"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "stepquote runs unnumbered",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "The shaded quotation steps through the grid; six runs of it (down r1c5 RYISAW, across r6c5 WAYOF, down r6c9 FTAKINGLI, across r14c9 IFEBY, down r14c13 YTHETH, across r19c13 HROAT) have no printed number or clue of their own; only A1 is clued \"Stepquote\""
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "\"Vive ___ ! \" (old French cry)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"Vive ___!\" (old French cry)",
+    "why": "spaces before ! and closing quote as printed; may be typesetting only"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c7": 16,
+   "r2c13": 17,
+   "r3c1": 18,
+   "r3c7": 19,
+   "r3c13": 20,
+   "r4c2": 21,
+   "r4c6": 22,
+   "r4c9": 23,
+   "r4c12": 24,
+   "r5c5": 25,
+   "r5c8": 26,
+   "r5c10": 27,
+   "r5c14": 28,
+   "r5c16": 29,
+   "r5c17": 30,
+   "r6c1": 31,
+   "r6c2": 32,
+   "r6c3": 33,
+   "r6c5": 34,
+   "r6c9": 35,
+   "r6c11": 36,
+   "r6c13": 37,
+   "r7c1": 38,
+   "r7c4": 39,
+   "r7c6": 40,
+   "r7c10": 41,
+   "r7c12": 42,
+   "r8c1": 43,
+   "r8c5": 44,
+   "r8c7": 45,
+   "r8c11": 46,
+   "r8c15": 47,
+   "r9c1": 48,
+   "r9c9": 49,
+   "r9c14": 50,
+   "r10c1": 51,
+   "r10c7": 52,
+   "r10c8": 53,
+   "r10c13": 54,
+   "r10c15": 55,
+   "r10c16": 56,
+   "r10c17": 57,
+   "r11c4": 58,
+   "r11c6": 59,
+   "r11c13": 60,
+   "r12c1": 61,
+   "r12c2": 62,
+   "r12c3": 63,
+   "r12c5": 64,
+   "r12c10": 65,
+   "r12c11": 66,
+   "r12c13": 67,
+   "r13c1": 68,
+   "r13c4": 69,
+   "r13c8": 70,
+   "r13c12": 71,
+   "r13c14": 72,
+   "r14c1": 73,
+   "r14c7": 74,
+   "r14c9": 75,
+   "r14c13": 76,
+   "r14c15": 77,
+   "r15c1": 78,
+   "r15c6": 79,
+   "r15c8": 80,
+   "r15c10": 81,
+   "r16c3": 82,
+   "r16c5": 83,
+   "r16c9": 84,
+   "r16c11": 85,
+   "r16c14": 86,
+   "r16c15": 87,
+   "r16c16": 88,
+   "r17c1": 89,
+   "r17c2": 90,
+   "r17c7": 91,
+   "r17c10": 92,
+   "r17c13": 93,
+   "r17c17": 94,
+   "r18c1": 95,
+   "r18c7": 96,
+   "r18c13": 97,
+   "r19c1": 98,
+   "r19c7": 99,
+   "r19c13": 100
+  },
+  "transcription": "sha256:ac919c512c416e003c0aea2d5c5b165d02489e867bdb89d75cbbfc6ee7c86e71",
+  "inputs": {
+   "readings/1.xd": "sha256:14d0b84d53df5d0be1958864a0da0745cfa31e55a1ac8dd31fb0bdc997ecbec3",
+   "readings/1.doubts.tsv": "sha256:3780e9181a3f92759e0060b2e6b440ac24b69816dcd24d65f7ea352160fabde2",
+   "readings/2.xd": "sha256:14d0b84d53df5d0be1958864a0da0745cfa31e55a1ac8dd31fb0bdc997ecbec3",
+   "readings/2.doubts.tsv": "sha256:21a24b1355121ab813138ab95180bea08d7d82b19c084caee2280a236bde38d1",
+   "compare.json": "sha256:2d6458ad9664a4da4a03fd3700f93ff118f69cbfc0ae1e8681927e75cd05b091",
+   "trace.json": "sha256:1e7436653f17229559dcaee97fb4acc8d14dbd3379e19b752e1fd90fbed160f5",
+   "checks.json": "sha256:84b246349e76fb9a062a7c884fe36717916824daac97500076501acf900312cd",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

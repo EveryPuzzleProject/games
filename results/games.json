@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-13T22:13:34Z",
+ "made": "2026-12-13T23:45:04Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -22191,12 +22191,24 @@
      "from": "batches/games-1988.cost.tsv"
     },
     "development": {
-     "tokens": 0,
-     "hours": 0,
+     "tokens": 32380656,
+     "hours": 0.41,
      "owner_messages": 0,
-     "dollars": 0,
-     "rows": [],
-     "from": "no development rows"
+     "dollars": 10.91,
+     "rows": [
+      {
+       "at": "2026-12-13",
+       "kind": "development",
+       "what": "GAMES 1988 locate fixes from the review of games #74: diagramless grid from the key (blitz #193), Quizword's nearest key of another size (blitz #194), a features rule and arrowword for Pencil Pointers (blitz #196), a reprint of a gxd puzzle for FUN's Word-Cross (blitz #197), and this PR's decisions and rule",
+       "tokens": "32380656",
+       "hours": "0.41",
+       "owner_messages": "0",
+       "dollars": "10.91",
+       "by": "claude-opus-5-5 (blitz games-locate-fixes session)",
+       "note": "31.97M cache read, 0.31M cache write (1h), 0.10M output, 262 input, from the session transcript, 21:33Z to 21:57Z (list prices, blitz drive PRICES); no subagents; the sandbox count/pair runs are scripts (fit-keys on the GPU, about 10 s each)"
+      }
+     ],
+     "from": "batches/games-1988.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
     "tokens": 204188874,
     "hours": 4.81,
@@ -26023,6 +26035,4888 @@
    }
   },
   {
+   "batch": "games-1989",
+   "puzzles": 64,
+   "missing": [],
+   "began": "2026-12-13",
+   "issues": [
+    {
+     "issue": "1989-01-01",
+     "printed": 23,
+     "in_scope": 10,
+     "out": 13,
+     "map_tokens": 3438963,
+     "map_seconds": 154.6,
+     "map_dollars": 2.0473,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1989-02-01",
+     "printed": 27,
+     "in_scope": 10,
+     "out": 17,
+     "map_tokens": 5751489,
+     "map_seconds": 237.5,
+     "map_dollars": 2.8859,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1989-04-01",
+     "printed": 20,
+     "in_scope": 10,
+     "out": 10,
+     "map_tokens": 5163238,
+     "map_seconds": 219.6,
+     "map_dollars": 2.6119,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1989-06-01",
+     "printed": 28,
+     "in_scope": 8,
+     "out": 20,
+     "map_tokens": 4767138,
+     "map_seconds": 222.3,
+     "map_dollars": 2.3915,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1989-08-01",
+     "printed": 19,
+     "in_scope": 8,
+     "out": 11,
+     "map_tokens": 3092702,
+     "map_seconds": 179.8,
+     "map_dollars": 1.7816,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1989-10-01",
+     "printed": 23,
+     "in_scope": 8,
+     "out": 15,
+     "map_tokens": 4774571,
+     "map_seconds": 212.2,
+     "map_dollars": 2.3817,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1989-12-01",
+     "printed": 24,
+     "in_scope": 10,
+     "out": 14,
+     "map_tokens": 2208435,
+     "map_seconds": 131.2,
+     "map_dollars": 1.4948,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 7,
+    "printed": 164,
+    "in_scope": 64,
+    "out": 100
+   },
+   "states": {
+    "counted": 12,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 34,
+    "waiting": 12,
+    "held": 6,
+    "out": 0
+   },
+   "shipped_by_grade": {
+    "unsolved": 2,
+    "clean": 32
+   },
+   "held_by_reason": {
+    "shape": 6
+   },
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 155319599,
+     "seconds": 13662.1,
+     "readings": 104,
+     "adjudicator_tokens": 6823810,
+     "dollars": 90.9,
+     "measured": 127,
+     "hours": 3.8,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
+    },
+    "harvest_map": {
+     "tokens": 29196536,
+     "seconds": 1357.2,
+     "hours": 0.38,
+     "dollars": 15.59,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 97218012,
+     "hours": 2.19,
+     "owner_messages": 0,
+     "rows": [
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "games 1989-01-01 1989-02-01 1989-04-01 1989-06-01 1989-08-01 1989-10-01 1989-12-01: blitz drive, stages harvest, map, pair, batch, read",
+       "tokens": "0",
+       "hours": "0.05",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 7 map the session ran as subagents ($15.59 from their transcripts, counted in their records, not here); wall clock 2.8 min; 0 exception(s); summary games-1989-20261213T165518.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "games 1989-01-01 1989-02-01 1989-04-01 1989-06-01 1989-08-01 1989-10-01 1989-12-01: blitz drive, stages harvest, map, pair, batch, read, settle, adjudicate",
+       "tokens": "0",
+       "hours": "0.07",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 104 read the session ran as subagents ($84.68 from their transcripts, counted in their records, not here); wall clock 4.0 min; 1 exception(s); summary games-1989-20261213T183933.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "games 1989-01-01 1989-02-01 1989-04-01 1989-06-01 1989-08-01 1989-10-01 1989-12-01: blitz drive, stages harvest, map, pair, batch, read, settle, adjudicate, ship, results",
+       "tokens": "0",
+       "hours": "0.02",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 1 read, 23 adjudicate the session ran as subagents ($7.12 from their transcripts, counted in their records, not here); wall clock 1.0 min; 0 exception(s); summary games-1989-20261213T184327.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "games 1989: the driving session's own share (launching and collecting 7 maps, 104 readings, 23 adjudications; settling, ship, audit draw, merge of main)",
+       "tokens": "97218012",
+       "hours": "2.05",
+       "owner_messages": "0",
+       "dollars": "25.19",
+       "by": "the driving session (claude-opus-5-5)",
+       "note": "measured from the session transcript: $8.26 / 31,390,000 tokens before the 22:22Z wind-down (65.1% of the 21:24:10Z-22:13:16Z span shared with 1990 by model tasks started, plus 22:13:16Z-22:22:16Z), and $16.93 / 65,827,012 tokens for 22:22:16Z-23:44:47Z (the resumed readings, adjudication, ship); the upload and PR after 23:44:47Z are not in this row"
+      }
+     ],
+     "dollars": 25.19,
+     "from": "batches/games-1989.cost.tsv"
+    },
+    "development": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "dollars": 0,
+     "rows": [],
+     "from": "no development rows"
+    },
+    "tokens": 281734147,
+    "hours": 6.36,
+    "owner_messages": 0,
+    "dollars": 131.69,
+    "measured": {
+     "tasks": 134,
+     "measured": 134,
+     "unmeasured_attempts": 0,
+     "floor": false,
+     "says": "dollars measured for all 134 model tasks (from each task's own usage)"
+    },
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
+    "per_shipped": {
+     "tokens": 8286298.0,
+     "hours": 0.19,
+     "owner_messages": 0.0,
+     "dollars": 3.87
+    }
+   },
+   "boxes": {
+    "puzzles": 52,
+    "values": {
+     "clues": {
+      "tight": 6310,
+      "loose": 140,
+      "page": 48
+     },
+     "headers": {
+      "tight": 154,
+      "loose": 60,
+      "page": 1
+     }
+    },
+    "tight": 6464,
+    "of": 6713,
+    "share": 0.9629,
+    "squares": {
+     "grid": {
+      "tight": 51,
+      "loose": 1
+     },
+     "solution": {
+      "none": 4,
+      "tight": 32,
+      "loose": 16
+     }
+    },
+    "difficulty": {
+     "tight": 2,
+     "loose": 50,
+     "page": 0,
+     "not traced": 0
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
+   },
+   "waits": [
+    {
+     "pid": "games1989-01-01-L035",
+     "title": "BRRR!",
+     "value": "clue:A60",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 35,
+      "area": [
+       1057,
+       934,
+       3754,
+       3661
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fcf270445d2f): its quad's bounding box, grid s0-L035-g1 17x17"
+     },
+     "link": "/review/puzzle/?p=games1989-01-01-L035&v=clue:A60",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1989-01-01-L043",
+     "title": "Fall Guys",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 36 of the grid's 37 clue numbers start OCR lines in the areas named (97%, at least 40%); 36 of the 84 numbers read are start squares of the grid (43%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-01-01&page=s0-L043",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 43,
+      "area": [
+       1077,
+       1126,
+       3634,
+       3706
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:81101114cc66): its quad's bounding box, grid s0-L043-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-01-01-L043",
+     "title": "Fall Guys",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s0-L043 (best 0.435)",
+     "link": "/review/count/?pub=games&issue=1989-01-01&page=s0-L043",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 43,
+      "area": [
+       1077,
+       1126,
+       3634,
+       3706
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:81101114cc66): its quad's bounding box, grid s0-L043-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-01-01-L050",
+     "title": "Sleepwriting",
+     "value": "",
+     "why": "held: shape: reading 1: rebus: six squares hold two letters (ZZ, printed small \"Zz\" in the key) at r3c3, r3c8, r4c12, r7c4, r13c15, r14c2; written as first letter Z; reading 2: rebus: key prints a small ZZ in one square in 6 squares (r3c3, r3c8, r4c12, r7c4, r13c15, r14c2); xd cannot hold two letters per square",
+     "link": "/review/puzzle/?p=games1989-01-01-L050",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 50,
+      "area": [
+       299,
+       3183,
+       3007,
+       5907
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1e9ff8ef5465): its quad's bounding box, grid s0-L050-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1989-01-01-L053",
+     "title": "DREAMS",
+     "value": "header:Feature",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 53,
+      "area": [
+       1761,
+       3257,
+       4434,
+       5949
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0a1326cb5043): its quad's bounding box, grid s0-L053-g1 19x19"
+     },
+     "link": "/review/puzzle/?p=games1989-01-01-L053&v=header:Feature",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-01-01-L056",
+     "title": "Flights of Fancy",
+     "value": "header:Title",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 56,
+      "area": [
+       1138,
+       558,
+       4315,
+       3755
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8bf9e44b3b02): its quad's bounding box, grid s0-L056-g1 21x21"
+     },
+     "link": "/review/puzzle/?p=games1989-01-01-L056&v=header:Title",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-01-01-L056",
+     "title": "Flights of Fancy",
+     "value": "clue:A112",
+     "why": "reading 1 proposes 'then' be corrected to 'Then' (a case change): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 56,
+      "area": [
+       1138,
+       558,
+       4315,
+       3755
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8bf9e44b3b02): its quad's bounding box, grid s0-L056-g1 21x21"
+     },
+     "link": "/review/puzzle/?p=games1989-01-01-L056&v=clue:A112",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1989-02-01-L026",
+     "title": "Love Letters",
+     "value": "",
+     "why": "counted, not located: repeat unchecked: the map says it repeats s0-L028-g1; counted on its own",
+     "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L026",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 26,
+      "area": [
+       1927,
+       2540,
+       4263,
+       5073
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5334184dd7f7): its quad's bounding box, grid s0-L026-g1 15x14"
+     },
+     "repeat": {
+      "pub": "games",
+      "issue": "1989-02-01",
+      "grid": "s0-L026-g1",
+      "same_as": "s0-L028-g1"
+     },
+     "ask": "is this grid the same printed page as the one named (an insert over the page fails the check)? Press “The same page as …” or “Not the same” here."
+    },
+    {
+     "pid": "games1989-02-01-L026",
+     "title": "Love Letters",
+     "value": "",
+     "why": "counted, not located: repeat-pattern: the 15x14 grid's black squares on the 15x17's: 82 differ (at most 17)",
+     "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L026",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 26,
+      "area": [
+       1927,
+       2540,
+       4263,
+       5073
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5334184dd7f7): its quad's bounding box, grid s0-L026-g1 15x14"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-02-01-L026",
+     "title": "Love Letters",
+     "value": "",
+     "why": "counted, not located: clues: the map names no clue blocks",
+     "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L026",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 26,
+      "area": [
+       1927,
+       2540,
+       4263,
+       5073
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5334184dd7f7): its quad's bounding box, grid s0-L026-g1 15x14"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-02-01-L028",
+     "title": "Love Letters",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 23 of the grid's 27 clue numbers start OCR lines in the areas named (85%, at least 40%); 23 of the 57 numbers read are start squares of the grid (40%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L028",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 28,
+      "area": [
+       1405,
+       2548,
+       4250,
+       5072
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8c8afa15d99d): its quad's bounding box, grid s0-L028-g1 15x17"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-02-01-L045",
+     "title": "Military Physical",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 36 of the grid's 37 clue numbers start OCR lines in the areas named (97%, at least 40%); 36 of the 68 numbers read are start squares of the grid (53%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L045",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 45,
+      "area": [
+       1142,
+       1148,
+       3691,
+       3721
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1807d42c29e2): its quad's bounding box, grid s0-L045-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-02-01-L045",
+     "title": "Military Physical",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s0-L045 (best 0.413)",
+     "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L045",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 45,
+      "area": [
+       1142,
+       1148,
+       3691,
+       3721
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1807d42c29e2): its quad's bounding box, grid s0-L045-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-02-01-L052",
+     "title": "SLOTS OF LUCK",
+     "value": "",
+     "why": "held: shape: reading 1: answer key prints slot-machine symbols (BAR, bell, plum, lemon, cherries, 7) in 19 squares, each standing for a whole word; xd holds one letter per square; reading 2: answer key prints slot-machine symbols (bar, bell, plum, lemon, cherries, 7) in 19 squares as rebuses; a square cannot hold a picture or a word; see notes",
+     "link": "/review/puzzle/?p=games1989-02-01-L052",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 52,
+      "area": [
+       967,
+       577,
+       4358,
+       3996
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0c3d9138b307): its quad's bounding box, grid s0-L052-g1 21x21"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1989-02-01-L058",
+     "title": "Think About It",
+     "value": "clue:D107",
+     "why": "reading 2 proposes 'It' be corrected to 'it' (a case change): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 58,
+      "area": [
+       439,
+       214,
+       4171,
+       3979
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:db4c69b4d11a): its quad's bounding box, grid s0-L058-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-02-01-L058&v=clue:D107",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1989-04-01-L039",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s0-L039 (best 0.478)",
+     "link": "/review/count/?pub=games&issue=1989-04-01&page=s0-L039",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 39,
+      "area": [
+       345,
+       1079,
+       4449,
+       6064
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0bdea85cad68): its quad's bounding box, grid s0-L039-g1 23x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-04-01-L039",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "counted, not located: clues: the map names no clue blocks",
+     "link": "/review/count/?pub=games&issue=1989-04-01&page=s0-L039",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 39,
+      "area": [
+       345,
+       1079,
+       4449,
+       6064
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0bdea85cad68): its quad's bounding box, grid s0-L039-g1 23x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-04-01-L040",
+     "title": "OFF WITH THEIR HEADS!",
+     "value": "clue:D44",
+     "why": "the readings differ (a pick by context)",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 40,
+      "area": [
+       1095,
+       916,
+       3777,
+       3616
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:418bed7997e6): its quad's bounding box, grid s0-L040-g1 17x17"
+     },
+     "link": "/review/puzzle/?p=games1989-04-01-L040&v=clue:D44",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-04-01-L042",
+     "title": "Sports Kitchen",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 36 of the grid's 37 clue numbers start OCR lines in the areas named (97%, at least 40%); 36 of the 80 numbers read are start squares of the grid (45%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-04-01&page=s0-L042",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 42,
+      "area": [
+       1126,
+       1170,
+       3688,
+       3746
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ff020e47f253): its quad's bounding box, grid s0-L042-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-04-01-L042",
+     "title": "Sports Kitchen",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s0-L042 (best 0.414)",
+     "link": "/review/count/?pub=games&issue=1989-04-01&page=s0-L042",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 42,
+      "area": [
+       1126,
+       1170,
+       3688,
+       3746
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ff020e47f253): its quad's bounding box, grid s0-L042-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-04-01-L059",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: Bi-Words: clues printed in unlabeled pairs numbered by the crossing square (1-65), not by word start; which clue of each pair is Across vs Down was decided by matching to the printed solution; standard numbering does not give the printed numbers; reading 2: Bi-Words: clues printed in 65 unlabeled pairs (one Across, one Down, either order) numbered by the square where the two answers cross; grid numbers mark quotation letters, not word starts. Each clue was assigned to its slot by matching it to the printed answers.",
+     "link": "/review/puzzle/?p=games1989-04-01-L059",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 59,
+      "area": [
+       1049,
+       1048,
+       4425,
+       4442
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:923f351274bf): its quad's bounding box, grid s0-L059-g1 19x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1989-04-01-L065",
+     "title": "Kit and Caboodle",
+     "value": "clue:A116",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 65,
+      "area": [
+       496,
+       269,
+       4201,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9ff428facb4d): its quad's bounding box, grid s0-L065-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-04-01-L065&v=clue:A116",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-04-01-L065",
+     "title": "Kit and Caboodle",
+     "value": "clue:A115^Easy",
+     "why": "the readings differ (the text's box is page)",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 65,
+      "area": [
+       496,
+       269,
+       4201,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9ff428facb4d): its quad's bounding box, grid s0-L065-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-04-01-L065&v=clue:A115^Easy",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-04-01-L065",
+     "title": "Kit and Caboodle",
+     "value": "clue:D5",
+     "why": "reading 1 proposes 'Amydos temple deity' be corrected to 'Abydos' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 65,
+      "area": [
+       496,
+       269,
+       4201,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9ff428facb4d): its quad's bounding box, grid s0-L065-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-04-01-L065&v=clue:D5",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1989-04-01-L065",
+     "title": "Kit and Caboodle",
+     "value": "",
+     "why": "check labels-match: 187 clues for 186 slots; no slot for A115",
+     "link": "/review/puzzle/?p=games1989-04-01-L065",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 65,
+      "area": [
+       496,
+       269,
+       4201,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9ff428facb4d): its quad's bounding box, grid s0-L065-g1 25x25"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "games1989-04-01-L065",
+     "title": "Kit and Caboodle",
+     "value": "",
+     "why": "check no-text-twice: text twice: “Like this number” (not every reading has it in the same slots)",
+     "link": "/review/puzzle/?p=games1989-04-01-L065",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 65,
+      "area": [
+       496,
+       269,
+       4201,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9ff428facb4d): its quad's bounding box, grid s0-L065-g1 25x25"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "games1989-06-01-L045",
+     "title": "Oops!",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 35 of the grid's 37 clue numbers start OCR lines in the areas named (95%, at least 40%); 35 of the 58 numbers read are start squares of the grid (60%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-06-01&page=s0-L045",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 45,
+      "area": [
+       915,
+       1187,
+       3878,
+       4023
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e287e8775230): its quad's bounding box, grid s0-L045-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-06-01-L045",
+     "title": "Oops!",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s0-L045 (best 0.413)",
+     "link": "/review/count/?pub=games&issue=1989-06-01&page=s0-L045",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 45,
+      "area": [
+       915,
+       1187,
+       3878,
+       4023
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e287e8775230): its quad's bounding box, grid s0-L045-g1 19x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-06-01-L058",
+     "title": "Far and Wide",
+     "value": "clue:A163",
+     "why": "reading 1 proposes 'Connor's Stars & Stripes, e.g.' be corrected to 'Conner's' (a comma, a period, a space removed, other: '&'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 58,
+      "area": [
+       584,
+       273,
+       4101,
+       3816
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cda1cb256219): its quad's bounding box, grid s0-L058-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-06-01-L058&v=clue:A163",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1989-08-01-L030",
+     "title": "POSITIVE REINFORCEMENT",
+     "value": "clue:D44",
+     "why": "reading 1 proposes 'Heart's' be corrected to 'Hearts'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 30,
+      "area": [
+       1766,
+       543,
+       4467,
+       3262
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e152033c3829): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=games1989-08-01-L030&v=clue:D44",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1989-08-01-L034",
+     "title": "A WAY WITH WORDS",
+     "value": "",
+     "why": "check no-clue-inside-clue: a later clue's number inside: D8",
+     "link": "/review/puzzle/?p=games1989-08-01-L034",
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 34,
+      "area": [
+       1039,
+       558,
+       4434,
+       3980
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:373b47537099): its quad's bounding box, grid s0-L034-g1 21x21"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    },
+    {
+     "pid": "games1989-08-01-L040",
+     "title": "Sit on It!",
+     "value": "header:Feature",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 40,
+      "area": [
+       542,
+       194,
+       4231,
+       3905
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cf974325294f): its quad's bounding box, grid s0-L040-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-08-01-L040&v=header:Feature",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-08-01-L040",
+     "title": "Sit on It!",
+     "value": "clue:D72^Easy",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 40,
+      "area": [
+       542,
+       194,
+       4231,
+       3905
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cf974325294f): its quad's bounding box, grid s0-L040-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-08-01-L040&v=clue:D72^Easy",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1989-08-01-L040",
+     "title": "Sit on It!",
+     "value": "clue:D72^Easy",
+     "why": "reading 1 proposes 'said\"' be corrected to 'said'\"' (an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 40,
+      "area": [
+       542,
+       194,
+       4231,
+       3905
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cf974325294f): its quad's bounding box, grid s0-L040-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1989-08-01-L040&v=clue:D72^Easy",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1989-08-01-L041-s1",
+     "title": "About Face",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 39 of the grid's 41 clue numbers start OCR lines in the areas named (95%, at least 40%); 39 of the 86 numbers read are start squares of the grid (45%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-08-01&page=s1-L041",
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 41,
+      "area": [
+       396,
+       558,
+       1503,
+       1681
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9db3d3f29c64): its quad's bounding box, grid s1-L041-g1 21x21"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-08-01-L041-s1",
+     "title": "About Face",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s1-L041 (best 0.391)",
+     "link": "/review/count/?pub=games&issue=1989-08-01&page=s1-L041",
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 41,
+      "area": [
+       396,
+       558,
+       1503,
+       1681
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9db3d3f29c64): its quad's bounding box, grid s1-L041-g1 21x21"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-08-01-L043-s1",
+     "title": "IT'S ALL GREEK TO ME",
+     "value": "clue:A64",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 43,
+      "area": [
+       400,
+       628,
+       1521,
+       1769
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:abf8c8b22b1b): its quad's bounding box, grid s1-L043-g1 17x17"
+     },
+     "link": "/review/puzzle/?p=games1989-08-01-L043-s1&v=clue:A64",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "games1989-10-01-L030",
+     "title": "Clef Notes",
+     "value": "",
+     "why": "held: shape: reading 1: key prints seven squares holding two letters (solfege notes); grid holds one character per square; reading 2: seven squares hold two-letter solfege notes (FA r1c12, MI r2c1, SO r4c15, LA r5c6, DO r10c2, RE r13c1, TI r13c11); the grid holds one letter per square",
+     "link": "/review/puzzle/?p=games1989-10-01-L030",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 30,
+      "area": [
+       1696,
+       528,
+       4409,
+       3261
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:442d69c4fd05): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1989-10-01-L059",
+     "title": "For Members Only",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 41 of the grid's 41 clue numbers start OCR lines in the areas named (100%, at least 40%); 41 of the 75 numbers read are start squares of the grid (55%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-10-01&page=s0-L059",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 59,
+      "area": [
+       1120,
+       1168,
+       3913,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:41ee94a0c886): its quad's bounding box, grid s0-L059-g1 21x21"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-10-01-L059",
+     "title": "For Members Only",
+     "value": "",
+     "why": "counted, not located: solution-quote: not found in the OCR of s0-L059 (best 0.413)",
+     "link": "/review/count/?pub=games&issue=1989-10-01&page=s0-L059",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 59,
+      "area": [
+       1120,
+       1168,
+       3913,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:41ee94a0c886): its quad's bounding box, grid s0-L059-g1 21x21"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-10-01-L066",
+     "title": "STEPQUOTE",
+     "value": "",
+     "why": "held: shape: reading 1: stepquote runs (RYISAW down c5, WAYOF, FTAKINGLI down c9, IFEBY, YTHETH down c13, HROAT) are grid words with no number or clue; printed numbering skips them, standard xd numbering would not; reading 2: The shaded quotation steps through the grid; six runs of it (down r1c5 RYISAW, across r6c5 WAYOF, down r6c9 FTAKINGLI, across r14c9 IFEBY, down r14c13 YTHETH, across r19c13 HROAT) have no printed number or clue of their own; only A1 is clued \"Stepquote\"",
+     "link": "/review/puzzle/?p=games1989-10-01-L066",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 66,
+      "area": [
+       1672,
+       537,
+       4386,
+       3583
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:810a92a067cd): its quad's bounding box, grid s0-L066-g1 19x17"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1989-10-01-L072",
+     "title": "MARATHON CROSSWORD",
+     "value": "",
+     "why": "held: shape: reading 1: puzzle is one section of a team puzzle: printed letters above and below the grid continue Down answers outside the grid (e.g. D1 E+RASES, D8 DERE+K, D169 S+OARS); answers here hold only the in-grid letters, some only 1 letter (D8, D13, D18, D169, D170, D171); the given geographical column (col 11: RALOVE, LIMINKA, VRSAR, BAK, LU) has no numbers or clues, so standard numbering does not give the printed numbers; reading 2: Down answers continue outside the grid: printed letters above and below the grid (part of a larger construction) complete many Down answers (e.g. D1 = E+RASES, D8 = DERE+K, D169 = S+OARS); the xd answers hold only the in-grid letters, and printed numbering counts these extended words. Column 11 (geographical names RALOVE/LIMINKA/VRSAR/BAK/LU) is filled in on the puzzle grid and has no Down numbers or clues",
+     "link": "/review/puzzle/?p=games1989-10-01-L072",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 72,
+      "area": [
+       199,
+       1011,
+       4380,
+       5539
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:509afef61ade): its quad's bounding box, grid s0-L072-g1 27x25"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1989-12-01-L024",
+     "title": "Going Too Far",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 25 of the grid's 25 clue numbers start OCR lines in the areas named (100%, at least 40%); 25 of the 59 numbers read are start squares of the grid (42%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-12-01&page=s0-L024",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 24,
+      "area": [
+       2043,
+       2659,
+       4442,
+       5077
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5cc5e889d990): its quad's bounding box, grid s0-L024-g1 13x13"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-12-01-L036",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "counted, not located: clues: the map names no clue blocks",
+     "link": "/review/count/?pub=games&issue=1989-12-01&page=s0-L036",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 36,
+      "area": [
+       387,
+       1141,
+       4423,
+       6050
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7aa89d20e5c4): its quad's bounding box, grid s0-L036-g1 23x19"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-12-01-L045",
+     "title": "Dirty Words",
+     "value": "",
+     "why": "counted, not located: numbers-fit: 41 of the grid's 41 clue numbers start OCR lines in the areas named (100%, at least 40%); 41 of the 80 numbers read are start squares of the grid (51%, at least 90%)",
+     "link": "/review/count/?pub=games&issue=1989-12-01&page=s0-L045",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 45,
+      "area": [
+       1031,
+       1235,
+       3826,
+       4057
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:759b33b805eb): its quad's bounding box, grid s0-L045-g1 21x21"
+     },
+     "ask": "count found this puzzle but could not place its clues. Open the count page at its page and look: the gate named failed there."
+    },
+    {
+     "pid": "games1989-12-01-L047",
+     "title": "A RIDDLE FROM THE HOBBIT",
+     "value": "clue:A24",
+     "why": "reading 1 proposes 'Declaration of Independence signer Guinnett' be corrected to 'Gwinnett' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 47,
+      "area": [
+       1007,
+       1078,
+       3860,
+       3957
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:4fe93341366c): its quad's bounding box, grid s0-L047-g1 17x17"
+     },
+     "link": "/review/puzzle/?p=games1989-12-01-L047&v=clue:A24",
+     "ask": "open it and choose the value that matches the scan."
+    }
+   ],
+   "rows": [
+    {
+     "pid": "games1989-01-01-L028",
+     "issue": "1989-01-01",
+     "title": "SHAPE UP!",
+     "state": "shipped",
+     "grade": "unsolved",
+     "xdid": "games1989-01-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1933002,
+      "seconds": 129.2,
+      "adjudicator_tokens": 280062,
+      "dollars": 1.3556,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 28,
+      "area": [
+       1673,
+       613,
+       4407,
+       3364
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f767ef556bb7): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L030",
+     "issue": "1989-01-01",
+     "title": "JUST A PUT-ON",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-01-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2469438,
+      "seconds": 136.3,
+      "adjudicator_tokens": 281913,
+      "dollars": 1.5339,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 30,
+      "area": [
+       1765,
+       3314,
+       4456,
+       6009
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fd58ccb55d76): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L035",
+     "issue": "1989-01-01",
+     "title": "BRRR!",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A60",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): A60"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2932706,
+      "seconds": 160.0,
+      "adjudicator_tokens": 0,
+      "dollars": 1.529,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 35,
+      "area": [
+       1057,
+       934,
+       3754,
+       3661
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fcf270445d2f): its quad's bounding box, grid s0-L035-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L039",
+     "issue": "1989-01-01",
+     "title": "ORATORY ADVICE",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-01-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2507412,
+      "seconds": 154.9,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4401,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 39,
+      "area": [
+       1007,
+       949,
+       3857,
+       3824
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:df08fdcb597e): its quad's bounding box, grid s0-L039-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L043",
+     "issue": "1989-01-01",
+     "title": "Fall Guys",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 43,
+      "area": [
+       1077,
+       1126,
+       3634,
+       3706
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:81101114cc66): its quad's bounding box, grid s0-L043-g1 19x19"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 36 of the grid's 37 clue numbers start OCR lines in the areas named (97%, at least 40%); 36 of the 84 numbers read are start squares of the grid (43%, at least 90%)",
+       "solution-quote: not found in the OCR of s0-L043 (best 0.435)"
+      ],
+      "grid": "s0-L043-g1",
+      "page": "s0-L043",
+      "link": "/review/count/?pub=games&issue=1989-01-01&page=s0-L043"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L045",
+     "issue": "1989-01-01",
+     "title": "PARAPHRASING",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-01-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2550104,
+      "seconds": 148.2,
+      "adjudicator_tokens": 280494,
+      "dollars": 1.5743,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 45,
+      "area": [
+       977,
+       970,
+       3824,
+       3838
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5887cf63d886): its quad's bounding box, grid s0-L045-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L050",
+     "issue": "1989-01-01",
+     "title": "Sleepwriting",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: rebus: six squares hold two letters (ZZ, printed small \"Zz\" in the key) at r3c3, r3c8, r4c12, r7c4, r13c15, r14c2; written as first letter Z; reading 2: rebus: key prints a small ZZ in one square in 6 squares (r3c3, r3c8, r4c12, r7c4, r13c15, r14c2); xd cannot hold two letters per square"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2348284,
+      "seconds": 144.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.356,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 50,
+      "area": [
+       299,
+       3183,
+       3007,
+       5907
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1e9ff8ef5465): its quad's bounding box, grid s0-L050-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L053",
+     "issue": "1989-01-01",
+     "title": "DREAMS",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Feature",
+       "why": "the readings differ (not adjudicated)"
+      }
+     ],
+     "waits": [
+      "header:Feature: the readings differ (not adjudicated)"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2804252,
+      "seconds": 193.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5541,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 53,
+      "area": [
+       1761,
+       3257,
+       4434,
+       5949
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0a1326cb5043): its quad's bounding box, grid s0-L053-g1 19x19"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L055",
+     "issue": "1989-01-01",
+     "title": "T PARTY",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-01-01h",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2181430,
+      "seconds": 131.0,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2672,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 55,
+      "area": [
+       1757,
+       2867,
+       4450,
+       5586
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:38e89b22574f): its quad's bounding box, grid s0-L055-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-01-01-L056",
+     "issue": "1989-01-01",
+     "title": "Flights of Fancy",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "the readings differ (the text's box is loose)"
+      },
+      {
+       "value": "clue:A112",
+       "why": "reading 1 proposes 'then' be corrected to 'Then' (a case change): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "header:Title: the readings differ (the text's box is loose)",
+      "clue:A112: reading 1 proposes 'then' be corrected to 'Then' (a case change): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3180619,
+      "seconds": 201.1,
+      "adjudicator_tokens": 280429,
+      "dollars": 1.884,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-January-1989-images",
+      "leaf": 56,
+      "area": [
+       1138,
+       558,
+       4315,
+       3755
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8bf9e44b3b02): its quad's bounding box, grid s0-L056-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L026",
+     "issue": "1989-02-01",
+     "title": "Love Letters",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 26,
+      "area": [
+       1927,
+       2540,
+       4263,
+       5073
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5334184dd7f7): its quad's bounding box, grid s0-L026-g1 15x14"
+     },
+     "not_located": {
+      "doubts": [
+       "repeat unchecked: the map says it repeats s0-L028-g1; counted on its own",
+       "repeat-pattern: the 15x14 grid's black squares on the 15x17's: 82 differ (at most 17)",
+       "clues: the map names no clue blocks"
+      ],
+      "grid": "s0-L026-g1",
+      "page": "s0-L026",
+      "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L026",
+      "repeat": {
+       "pub": "games",
+       "issue": "1989-02-01",
+       "grid": "s0-L026-g1",
+       "same_as": "s0-L028-g1"
+      }
+     }
+    },
+    {
+     "pid": "games1989-02-01-L028",
+     "issue": "1989-02-01",
+     "title": "Love Letters",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 28,
+      "area": [
+       1405,
+       2548,
+       4250,
+       5072
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8c8afa15d99d): its quad's bounding box, grid s0-L028-g1 15x17"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 23 of the grid's 27 clue numbers start OCR lines in the areas named (85%, at least 40%); 23 of the 57 numbers read are start squares of the grid (40%, at least 90%)"
+      ],
+      "grid": "s0-L028-g1",
+      "page": "s0-L028",
+      "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L028"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L030",
+     "issue": "1989-02-01",
+     "title": "WALK-ONS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-02-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1672654,
+      "seconds": 121.2,
+      "adjudicator_tokens": 0,
+      "dollars": 1.0758,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 30,
+      "area": [
+       1749,
+       597,
+       4427,
+       3292
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:23631c9badb4): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L032",
+     "issue": "1989-02-01",
+     "title": "HALF-BAKED ALASKA",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-02-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2547914,
+      "seconds": 150.7,
+      "adjudicator_tokens": 282930,
+      "dollars": 1.5491,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 32,
+      "area": [
+       1751,
+       597,
+       4449,
+       3318
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:4c4242acf104): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L037",
+     "issue": "1989-02-01",
+     "title": "LOOSE CHANGE",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-02-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2541607,
+      "seconds": 155.9,
+      "adjudicator_tokens": 280604,
+      "dollars": 1.552,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 37,
+      "area": [
+       1018,
+       939,
+       3869,
+       3818
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cde8f6e00b46): its quad's bounding box, grid s0-L037-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L041",
+     "issue": "1989-02-01",
+     "title": "B LEAGUERS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-02-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2108461,
+      "seconds": 149.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3152,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 41,
+      "area": [
+       1014,
+       984,
+       3799,
+       3798
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d0a72663f478): its quad's bounding box, grid s0-L041-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L045",
+     "issue": "1989-02-01",
+     "title": "Military Physical",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 45,
+      "area": [
+       1142,
+       1148,
+       3691,
+       3721
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1807d42c29e2): its quad's bounding box, grid s0-L045-g1 19x19"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 36 of the grid's 37 clue numbers start OCR lines in the areas named (97%, at least 40%); 36 of the 68 numbers read are start squares of the grid (53%, at least 90%)",
+       "solution-quote: not found in the OCR of s0-L045 (best 0.413)"
+      ],
+      "grid": "s0-L045-g1",
+      "page": "s0-L045",
+      "link": "/review/count/?pub=games&issue=1989-02-01&page=s0-L045"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L047",
+     "issue": "1989-02-01",
+     "title": "THIS 'N' THAT",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-02-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2559710,
+      "seconds": 165.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4344,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 47,
+      "area": [
+       1048,
+       991,
+       3890,
+       3863
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:4b35cc8e4ab7): its quad's bounding box, grid s0-L047-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L052",
+     "issue": "1989-02-01",
+     "title": "SLOTS OF LUCK",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: answer key prints slot-machine symbols (BAR, bell, plum, lemon, cherries, 7) in 19 squares, each standing for a whole word; xd holds one letter per square; reading 2: answer key prints slot-machine symbols (bar, bell, plum, lemon, cherries, 7) in 19 squares as rebuses; a square cannot hold a picture or a word; see notes"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3459140,
+      "seconds": 310.2,
+      "adjudicator_tokens": 0,
+      "dollars": 2.0483,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 52,
+      "area": [
+       967,
+       577,
+       4358,
+       3996
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0c3d9138b307): its quad's bounding box, grid s0-L052-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1989-02-01-L058",
+     "issue": "1989-02-01",
+     "title": "Think About It",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D107",
+       "why": "reading 2 proposes 'It' be corrected to 'it' (a case change): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D107: reading 2 proposes 'It' be corrected to 'it' (a case change): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 6358555,
+      "seconds": 417.0,
+      "adjudicator_tokens": 0,
+      "dollars": 3.0945,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-February_March-1989-images",
+      "leaf": 58,
+      "area": [
+       439,
+       214,
+       4171,
+       3979
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:db4c69b4d11a): its quad's bounding box, grid s0-L058-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L029",
+     "issue": "1989-04-01",
+     "title": "SPEECH! SPEECH!",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-04-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2230824,
+      "seconds": 145.4,
+      "adjudicator_tokens": 282217,
+      "dollars": 1.6532,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 29,
+      "area": [
+       1770,
+       652,
+       4459,
+       3365
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cef23765de2f): its quad's bounding box, grid s0-L029-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L031",
+     "issue": "1989-04-01",
+     "title": "SHOWY NUMBERS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-04-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1930384,
+      "seconds": 132.2,
+      "adjudicator_tokens": 281187,
+      "dollars": 1.7261,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 31,
+      "area": [
+       1771,
+       640,
+       4469,
+       3341
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d00ba690a686): its quad's bounding box, grid s0-L031-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L036",
+     "issue": "1989-04-01",
+     "title": "IMAGINARY ATLAS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-04-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2166383,
+      "seconds": 161.5,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3782,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 36,
+      "area": [
+       1032,
+       1009,
+       3852,
+       3837
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a8eabcc064d4): its quad's bounding box, grid s0-L036-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L039",
+     "issue": "1989-04-01",
+     "title": "Pencil Pointers",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 39,
+      "area": [
+       345,
+       1079,
+       4449,
+       6064
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0bdea85cad68): its quad's bounding box, grid s0-L039-g1 23x19"
+     },
+     "not_located": {
+      "doubts": [
+       "solution-quote: not found in the OCR of s0-L039 (best 0.478)",
+       "clues: the map names no clue blocks"
+      ],
+      "grid": "s0-L039-g1",
+      "page": "s0-L039",
+      "link": "/review/count/?pub=games&issue=1989-04-01&page=s0-L039"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L040",
+     "issue": "1989-04-01",
+     "title": "OFF WITH THEIR HEADS!",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D44",
+       "why": "the readings differ (a pick by context)"
+      }
+     ],
+     "waits": [
+      "clue:D44: the readings differ (a pick by context)"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3128845,
+      "seconds": 210.5,
+      "adjudicator_tokens": 280790,
+      "dollars": 1.8881,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 40,
+      "area": [
+       1095,
+       916,
+       3777,
+       3616
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:418bed7997e6): its quad's bounding box, grid s0-L040-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L042",
+     "issue": "1989-04-01",
+     "title": "Sports Kitchen",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 42,
+      "area": [
+       1126,
+       1170,
+       3688,
+       3746
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ff020e47f253): its quad's bounding box, grid s0-L042-g1 19x19"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 36 of the grid's 37 clue numbers start OCR lines in the areas named (97%, at least 40%); 36 of the 80 numbers read are start squares of the grid (45%, at least 90%)",
+       "solution-quote: not found in the OCR of s0-L042 (best 0.414)"
+      ],
+      "grid": "s0-L042-g1",
+      "page": "s0-L042",
+      "link": "/review/count/?pub=games&issue=1989-04-01&page=s0-L042"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L052",
+     "issue": "1989-04-01",
+     "title": "THE LONG OF THE SHORT OF IT",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-04-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2208995,
+      "seconds": 160.8,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3442,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 52,
+      "area": [
+       999,
+       959,
+       3792,
+       3767
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:46671e1f36fd): its quad's bounding box, grid s0-L052-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L059",
+     "issue": "1989-04-01",
+     "title": "",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: Bi-Words: clues printed in unlabeled pairs numbered by the crossing square (1-65), not by word start; which clue of each pair is Across vs Down was decided by matching to the printed solution; standard numbering does not give the printed numbers; reading 2: Bi-Words: clues printed in 65 unlabeled pairs (one Across, one Down, either order) numbered by the square where the two answers cross; grid numbers mark quotation letters, not word starts. Each clue was assigned to its slot by matching it to the printed answers."
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:A37",
+       "printed": "heirarchy",
+       "meant": "hierarchy",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 3593205,
+      "seconds": 3012.8,
+      "adjudicator_tokens": 0,
+      "dollars": 2.4352,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 59,
+      "area": [
+       1049,
+       1048,
+       4425,
+       4442
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:923f351274bf): its quad's bounding box, grid s0-L059-g1 19x19"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L063",
+     "issue": "1989-04-01",
+     "title": "VOWEL PLAY",
+     "state": "shipped",
+     "grade": "unsolved",
+     "xdid": "games1989-04-01f",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1421379,
+      "seconds": 86.6,
+      "adjudicator_tokens": 282981,
+      "dollars": 1.1347,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 63,
+      "area": [
+       470,
+       1166,
+       2100,
+       2799
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:cf8c5ae7c3f9): its quad's bounding box, grid s0-L063-g1 6x6"
+     }
+    },
+    {
+     "pid": "games1989-04-01-L065",
+     "issue": "1989-04-01",
+     "title": "Kit and Caboodle",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A116",
+       "why": "the readings differ (the text's box is loose)"
+      },
+      {
+       "value": "clue:A115^Easy",
+       "why": "the readings differ (the text's box is page)"
+      },
+      {
+       "value": "clue:D5",
+       "why": "reading 1 proposes 'Amydos temple deity' be corrected to 'Abydos' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:A116: the readings differ (the text's box is loose)",
+      "clue:A115^Easy: the readings differ (the text's box is page)",
+      "check labels-match: 187 clues for 186 slots; no slot for A115",
+      "check no-text-twice: text twice: “Like this number” (not every reading has it in the same slots)",
+      "clue:D5: reading 1 proposes 'Amydos temple deity' be corrected to 'Abydos' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 6930607,
+      "seconds": 448.0,
+      "adjudicator_tokens": 281859,
+      "dollars": 3.5229,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+      "leaf": 65,
+      "area": [
+       496,
+       269,
+       4201,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9ff428facb4d): its quad's bounding box, grid s0-L065-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L030",
+     "issue": "1989-06-01",
+     "title": "HARDBODIES",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-06-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2101070,
+      "seconds": 134.4,
+      "adjudicator_tokens": 280134,
+      "dollars": 1.4182,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 30,
+      "area": [
+       1713,
+       640,
+       4426,
+       3361
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d7c1f4db9d4c): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L032",
+     "issue": "1989-06-01",
+     "title": "HOW SWEET!",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-06-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1888190,
+      "seconds": 123.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2016,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 32,
+      "area": [
+       1749,
+       664,
+       4440,
+       3382
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d12902ad616c): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L037",
+     "issue": "1989-06-01",
+     "title": "Y'S GUYS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-06-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2494066,
+      "seconds": 168.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4544,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 37,
+      "area": [
+       910,
+       898,
+       3855,
+       3860
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:761cb6445935): its quad's bounding box, grid s0-L037-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L041",
+     "issue": "1989-06-01",
+     "title": "POWER PLAY",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-06-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2573899,
+      "seconds": 174.8,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4533,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 41,
+      "area": [
+       946,
+       930,
+       3798,
+       3811
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:8410dd9e0b3a): its quad's bounding box, grid s0-L041-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L045",
+     "issue": "1989-06-01",
+     "title": "Oops!",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 45,
+      "area": [
+       915,
+       1187,
+       3878,
+       4023
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e287e8775230): its quad's bounding box, grid s0-L045-g1 19x19"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 35 of the grid's 37 clue numbers start OCR lines in the areas named (95%, at least 40%); 35 of the 58 numbers read are start squares of the grid (60%, at least 90%)",
+       "solution-quote: not found in the OCR of s0-L045 (best 0.413)"
+      ],
+      "grid": "s0-L045-g1",
+      "page": "s0-L045",
+      "link": "/review/count/?pub=games&issue=1989-06-01&page=s0-L045"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L047",
+     "issue": "1989-06-01",
+     "title": "WHAT'S BLACK AND WHITE AND RED ALL OVER?",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-06-01f",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3135659,
+      "seconds": 209.1,
+      "adjudicator_tokens": 279482,
+      "dollars": 1.8382,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 47,
+      "area": [
+       1065,
+       879,
+       3767,
+       3609
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3d3e8e064d3a): its quad's bounding box, grid s0-L047-g1 19x19"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L052",
+     "issue": "1989-06-01",
+     "title": "AMAZEMENT 2",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-06-01h",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2715289,
+      "seconds": 226.5,
+      "adjudicator_tokens": 280190,
+      "dollars": 1.8857,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 52,
+      "area": [
+       1080,
+       1025,
+       4444,
+       4252
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b3377dcb7ac3): its quad's bounding box, grid s0-L052-g1 19x20"
+     }
+    },
+    {
+     "pid": "games1989-06-01-L058",
+     "issue": "1989-06-01",
+     "title": "Far and Wide",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A163",
+       "why": "reading 1 proposes 'Connor's Stars & Stripes, e.g.' be corrected to 'Conner's' (a comma, a period, a space removed, other: '&'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:A163: reading 1 proposes 'Connor's Stars & Stripes, e.g.' be corrected to 'Conner's' (a comma, a period, a space removed, other: '&'): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 7198839,
+      "seconds": 432.4,
+      "adjudicator_tokens": 280062,
+      "dollars": 3.4368,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+      "leaf": 58,
+      "area": [
+       584,
+       273,
+       4101,
+       3816
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cda1cb256219): its quad's bounding box, grid s0-L058-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L028",
+     "issue": "1989-08-01",
+     "title": "AS EASY AS ...",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-08-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2190199,
+      "seconds": 130.9,
+      "adjudicator_tokens": 280532,
+      "dollars": 1.4436,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 28,
+      "area": [
+       1741,
+       570,
+       4453,
+       3297
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:19f2695f7011): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L030",
+     "issue": "1989-08-01",
+     "title": "POSITIVE REINFORCEMENT",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:D44",
+       "why": "reading 1 proposes 'Heart's' be corrected to 'Hearts'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:D44: reading 1 proposes 'Heart's' be corrected to 'Hearts'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2077921,
+      "seconds": 157.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2551,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 30,
+      "area": [
+       1766,
+       543,
+       4467,
+       3262
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e152033c3829): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L034",
+     "issue": "1989-08-01",
+     "title": "A WAY WITH WORDS",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [
+      "check no-clue-inside-clue: a later clue's number inside: D8"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3206649,
+      "seconds": 264.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.8652,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 34,
+      "area": [
+       1039,
+       558,
+       4434,
+       3980
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:373b47537099): its quad's bounding box, grid s0-L034-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L040",
+     "issue": "1989-08-01",
+     "title": "Sit on It!",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Feature",
+       "why": "the readings differ (the text's box is loose)"
+      },
+      {
+       "value": "clue:D72^Easy",
+       "why": "the readings differ (the text's box is loose)"
+      },
+      {
+       "value": "clue:D72^Easy",
+       "why": "reading 1 proposes 'said\"' be corrected to 'said'\"' (an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "header:Feature: the readings differ (the text's box is loose)",
+      "clue:D72^Easy: the readings differ (the text's box is loose)",
+      "clue:D72^Easy: reading 1 proposes 'said\"' be corrected to 'said'\"' (an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [
+      {
+       "value": "clue:A92",
+       "printed": "alway",
+       "meant": "always",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 7255494,
+      "seconds": 689.4,
+      "adjudicator_tokens": 429494,
+      "dollars": 3.5679,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August_September-1989-images",
+      "leaf": 40,
+      "area": [
+       542,
+       194,
+       4231,
+       3905
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:cf974325294f): its quad's bounding box, grid s0-L040-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L033-s1",
+     "issue": "1989-08-01",
+     "title": "SPREAD SHEET",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-08-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2769426,
+      "seconds": 176.5,
+      "adjudicator_tokens": 279786,
+      "dollars": 1.6621,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 33,
+      "area": [
+       317,
+       395,
+       1550,
+       1651
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c19e843f16b0): its quad's bounding box, grid s1-L033-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L037-s1",
+     "issue": "1989-08-01",
+     "title": "EVASIVE ACTION",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-08-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2435358,
+      "seconds": 186.3,
+      "adjudicator_tokens": 279976,
+      "dollars": 1.5596,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 37,
+      "area": [
+       328,
+       362,
+       1568,
+       1607
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c5efd730096d): its quad's bounding box, grid s1-L037-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L041-s1",
+     "issue": "1989-08-01",
+     "title": "About Face",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 41,
+      "area": [
+       396,
+       558,
+       1503,
+       1681
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9db3d3f29c64): its quad's bounding box, grid s1-L041-g1 21x21"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 39 of the grid's 41 clue numbers start OCR lines in the areas named (95%, at least 40%); 39 of the 86 numbers read are start squares of the grid (45%, at least 90%)",
+       "solution-quote: not found in the OCR of s1-L041 (best 0.391)"
+      ],
+      "grid": "s1-L041-g1",
+      "page": "s1-L041",
+      "link": "/review/count/?pub=games&issue=1989-08-01&page=s1-L041"
+     }
+    },
+    {
+     "pid": "games1989-08-01-L043-s1",
+     "issue": "1989-08-01",
+     "title": "IT'S ALL GREEK TO ME",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A64",
+       "why": "no box on the page"
+      }
+     ],
+     "waits": [
+      "no box on the page for 1 clue(s): A64"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2633282,
+      "seconds": 319.5,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4998,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "games-99-1989-august",
+      "leaf": 43,
+      "area": [
+       400,
+       628,
+       1521,
+       1769
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:abf8c8b22b1b): its quad's bounding box, grid s1-L043-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L028",
+     "issue": "1989-10-01",
+     "title": "IN THE RED",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-10-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2154477,
+      "seconds": 145.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3038,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 28,
+      "area": [
+       1703,
+       477,
+       4426,
+       3214
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b481b4995a62): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L030",
+     "issue": "1989-10-01",
+     "title": "Clef Notes",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: key prints seven squares holding two letters (solfege notes); grid holds one character per square; reading 2: seven squares hold two-letter solfege notes (FA r1c12, MI r2c1, SO r4c15, LA r5c6, DO r10c2, RE r13c1, TI r13c11); the grid holds one letter per square"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2330787,
+      "seconds": 163.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3391,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 30,
+      "area": [
+       1696,
+       528,
+       4409,
+       3261
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:442d69c4fd05): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L035",
+     "issue": "1989-10-01",
+     "title": "COMMAND PERFORMANCES",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-10-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2710718,
+      "seconds": 159.0,
+      "adjudicator_tokens": 496605,
+      "dollars": 1.6228,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 35,
+      "area": [
+       1006,
+       919,
+       3845,
+       3798
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:52e43db94dfc): its quad's bounding box, grid s0-L035-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L041",
+     "issue": "1989-10-01",
+     "title": "POETIC PAIRS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-10-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3086549,
+      "seconds": 189.4,
+      "adjudicator_tokens": 280502,
+      "dollars": 1.7895,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 41,
+      "area": [
+       948,
+       937,
+       3813,
+       3848
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5861fad433fa): its quad's bounding box, grid s0-L041-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L059",
+     "issue": "1989-10-01",
+     "title": "For Members Only",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 59,
+      "area": [
+       1120,
+       1168,
+       3913,
+       3995
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:41ee94a0c886): its quad's bounding box, grid s0-L059-g1 21x21"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 41 of the grid's 41 clue numbers start OCR lines in the areas named (100%, at least 40%); 41 of the 75 numbers read are start squares of the grid (55%, at least 90%)",
+       "solution-quote: not found in the OCR of s0-L059 (best 0.413)"
+      ],
+      "grid": "s0-L059-g1",
+      "page": "s0-L059",
+      "link": "/review/count/?pub=games&issue=1989-10-01&page=s0-L059"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L061",
+     "issue": "1989-10-01",
+     "title": "EXPANSION TEAMS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-10-01e",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2449772,
+      "seconds": 160.0,
+      "adjudicator_tokens": 280859,
+      "dollars": 1.5944,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 61,
+      "area": [
+       1018,
+       998,
+       3857,
+       3873
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f0eb05a452e0): its quad's bounding box, grid s0-L061-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L066",
+     "issue": "1989-10-01",
+     "title": "STEPQUOTE",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: stepquote runs (RYISAW down c5, WAYOF, FTAKINGLI down c9, IFEBY, YTHETH down c13, HROAT) are grid words with no number or clue; printed numbering skips them, standard xd numbering would not; reading 2: The shaded quotation steps through the grid; six runs of it (down r1c5 RYISAW, across r6c5 WAYOF, down r6c9 FTAKINGLI, across r14c9 IFEBY, down r14c13 YTHETH, across r19c13 HROAT) have no printed number or clue of their own; only A1 is clued \"Stepquote\""
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3624066,
+      "seconds": 334.2,
+      "adjudicator_tokens": 0,
+      "dollars": 2.1778,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 66,
+      "area": [
+       1672,
+       537,
+       4386,
+       3583
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:810a92a067cd): its quad's bounding box, grid s0-L066-g1 19x17"
+     }
+    },
+    {
+     "pid": "games1989-10-01-L072",
+     "issue": "1989-10-01",
+     "title": "MARATHON CROSSWORD",
+     "state": "held",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: puzzle is one section of a team puzzle: printed letters above and below the grid continue Down answers outside the grid (e.g. D1 E+RASES, D8 DERE+K, D169 S+OARS); answers here hold only the in-grid letters, some only 1 letter (D8, D13, D18, D169, D170, D171); the given geographical column (col 11: RALOVE, LIMINKA, VRSAR, BAK, LU) has no numbers or clues, so standard numbering does not give the printed numbers; reading 2: Down answers continue outside the grid: printed letters above and below the grid (part of a larger construction) complete many Down answers (e.g. D1 = E+RASES, D8 = DERE+K, D169 = S+OARS); the xd answers hold only the in-grid letters, and printed numbering counts these extended words. Column 11 (geographical names RALOVE/LIMINKA/VRSAR/BAK/LU) is filled in on the puzzle grid and has no Down numbers or clues"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 5351094,
+      "seconds": 492.7,
+      "adjudicator_tokens": 0,
+      "dollars": 3.0838,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+      "leaf": 72,
+      "area": [
+       199,
+       1011,
+       4380,
+       5539
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:509afef61ade): its quad's bounding box, grid s0-L072-g1 27x25"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L024",
+     "issue": "1989-12-01",
+     "title": "Going Too Far",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 24,
+      "area": [
+       2043,
+       2659,
+       4442,
+       5077
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5cc5e889d990): its quad's bounding box, grid s0-L024-g1 13x13"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 25 of the grid's 25 clue numbers start OCR lines in the areas named (100%, at least 40%); 25 of the 59 numbers read are start squares of the grid (42%, at least 90%)"
+      ],
+      "grid": "s0-L024-g1",
+      "page": "s0-L024",
+      "link": "/review/count/?pub=games&issue=1989-12-01&page=s0-L024"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L026",
+     "issue": "1989-12-01",
+     "title": "PARTING SHOTS",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-12-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1556573,
+      "seconds": 100.0,
+      "adjudicator_tokens": 0,
+      "dollars": 1.0877,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 26,
+      "area": [
+       1735,
+       599,
+       4432,
+       3313
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d53df9b2baac): its quad's bounding box, grid s0-L026-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L028",
+     "issue": "1989-12-01",
+     "title": "EIGHT PLUS ONE",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-12-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1686208,
+      "seconds": 121.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.1556,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 28,
+      "area": [
+       1756,
+       598,
+       4457,
+       3324
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:244643d50c19): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L033",
+     "issue": "1989-12-01",
+     "title": "PASSING FANCIES",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-12-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2625487,
+      "seconds": 169.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4439,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 33,
+      "area": [
+       1071,
+       950,
+       3874,
+       3780
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:c958b0bae944): its quad's bounding box, grid s0-L033-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L036",
+     "issue": "1989-12-01",
+     "title": "Pencil Pointers",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 36,
+      "area": [
+       387,
+       1141,
+       4423,
+       6050
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7aa89d20e5c4): its quad's bounding box, grid s0-L036-g1 23x19"
+     },
+     "not_located": {
+      "doubts": [
+       "clues: the map names no clue blocks"
+      ],
+      "grid": "s0-L036-g1",
+      "page": "s0-L036",
+      "link": "/review/count/?pub=games&issue=1989-12-01&page=s0-L036"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L037",
+     "issue": "1989-12-01",
+     "title": "PENCIL Y'S",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-12-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2444924,
+      "seconds": 160.8,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4437,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 37,
+      "area": [
+       1052,
+       811,
+       3901,
+       3686
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:26269c08336f): its quad's bounding box, grid s0-L037-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L045",
+     "issue": "1989-12-01",
+     "title": "Dirty Words",
+     "state": "counted",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 45,
+      "area": [
+       1031,
+       1235,
+       3826,
+       4057
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:759b33b805eb): its quad's bounding box, grid s0-L045-g1 21x21"
+     },
+     "not_located": {
+      "doubts": [
+       "numbers-fit: 41 of the grid's 41 clue numbers start OCR lines in the areas named (100%, at least 40%); 41 of the 80 numbers read are start squares of the grid (51%, at least 90%)"
+      ],
+      "grid": "s0-L045-g1",
+      "page": "s0-L045",
+      "link": "/review/count/?pub=games&issue=1989-12-01&page=s0-L045"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L047",
+     "issue": "1989-12-01",
+     "title": "A RIDDLE FROM THE HOBBIT",
+     "state": "waiting",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A24",
+       "why": "reading 1 proposes 'Declaration of Independence signer Guinnett' be corrected to 'Gwinnett' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "clue:A24: reading 1 proposes 'Declaration of Independence signer Guinnett' be corrected to 'Gwinnett' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2929964,
+      "seconds": 190.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.646,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 47,
+      "area": [
+       1007,
+       1078,
+       3860,
+       3957
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:4fe93341366c): its quad's bounding box, grid s0-L047-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L052",
+     "issue": "1989-12-01",
+     "title": "ADDLING",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-12-01f",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3184526,
+      "seconds": 207.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.6827,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 52,
+      "area": [
+       1025,
+       589,
+       4393,
+       3978
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:19cbcacf453b): its quad's bounding box, grid s0-L052-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1989-12-01-L058",
+     "issue": "1989-12-01",
+     "title": "Variety Pack",
+     "state": "shipped",
+     "grade": "clean",
+     "xdid": "games1989-12-01g",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:A93^Easy",
+       "printed": "Turners's",
+       "meant": "Turner's",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 6743203,
+      "seconds": 449.0,
+      "adjudicator_tokens": 280722,
+      "dollars": 3.3429,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-Deluxe-December_January-1990-images",
+      "leaf": 58,
+      "area": [
+       480,
+       281,
+       4173,
+       4004
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:6ee61260638f): its quad's bounding box, grid s0-L058-g1 25x25"
+     }
+    }
+   ],
+   "line": "64 puzzles: 34 shipped (32 clean, 2 unsolved), 12 waiting, 6 held, $3.87 and 8,286,298 tokens per shipped puzzle",
+   "repeats_out": [],
+   "parts_out": [],
+   "audit": {
+    "task": {
+     "auditor": "oops6498",
+     "puzzles": 34,
+     "marks": 287,
+     "marked": 0,
+     "left": 287,
+     "names": [],
+     "says": "The audit is oops6498's: open each of the 34 puzzles below; each opens in check mode; mark every drawn value Right or Wrong (on Wrong, say what kind of error). 287 of 287 marks left, as of the marks taken into the puzzles (each puzzle's page counts the marks made since, recorded and not yet taken in)."
+    },
+    "taken_in": {},
+    "drawn_values": {
+     "games1989-01-01-L028": [
+      "clue:A48",
+      "clue:A59",
+      "clue:D28",
+      "clue:D44",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-01-01-L030": [
+      "clue:A14",
+      "clue:A16",
+      "clue:A39",
+      "clue:A51",
+      "clue:D47",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-01-01-L039": [
+      "clue:A14",
+      "clue:A55",
+      "clue:A66",
+      "clue:A81",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-01-01-L045": [
+      "clue:A5",
+      "clue:A90",
+      "clue:D1",
+      "clue:D14",
+      "clue:D35",
+      "clue:D41",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-01-01-L055": [
+      "clue:A33",
+      "clue:A49",
+      "clue:A67",
+      "clue:D13",
+      "clue:D32",
+      "clue:D59",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-02-01-L030": [
+      "clue:A41",
+      "clue:A42",
+      "clue:D3",
+      "clue:D4",
+      "clue:D27",
+      "clue:D56",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-02-01-L032": [
+      "clue:A15",
+      "clue:A67",
+      "clue:A68",
+      "clue:D35",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-02-01-L037": [
+      "clue:A27",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-02-01-L041": [
+      "clue:A1",
+      "clue:A29",
+      "clue:A48",
+      "clue:D33",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-02-01-L047": [
+      "clue:A17",
+      "clue:A46",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-04-01-L029": [
+      "clue:A16",
+      "clue:D11",
+      "clue:D51",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-04-01-L031": [
+      "clue:A24",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-04-01-L036": [
+      "clue:D9",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-04-01-L052": [
+      "clue:A32",
+      "clue:D38",
+      "clue:D39",
+      "clue:D73",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-04-01-L063": [
+      "clue:A5",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-06-01-L030": [
+      "clue:A40",
+      "clue:D4",
+      "clue:D22",
+      "clue:D49",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-06-01-L032": [
+      "clue:A48",
+      "clue:A62",
+      "clue:A63",
+      "clue:D10",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-06-01-L037": [
+      "clue:A69",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-06-01-L041": [
+      "clue:A30",
+      "clue:D42",
+      "clue:D61",
+      "clue:D80",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-06-01-L047": [
+      "clue:A39",
+      "clue:A50",
+      "clue:A62",
+      "clue:D47",
+      "clue:D66",
+      "clue:D67",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-06-01-L052": [
+      "clue:A105",
+      "clue:A113",
+      "clue:D9",
+      "clue:D10",
+      "clue:D31",
+      "clue:D77",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-08-01-L028": [
+      "clue:A32",
+      "clue:A42",
+      "clue:D8",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-08-01-L033-s1": [
+      "clue:D41",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-08-01-L037-s1": [
+      "clue:A30",
+      "clue:A35",
+      "clue:A54",
+      "clue:A83",
+      "clue:D6",
+      "clue:D63",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-10-01-L028": [
+      "clue:A6",
+      "clue:A35",
+      "clue:D1",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-10-01-L035": [
+      "clue:A26",
+      "clue:A32",
+      "clue:D6",
+      "clue:D55",
+      "clue:D78",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-10-01-L041": [
+      "clue:A22",
+      "clue:A35",
+      "clue:A43",
+      "clue:A44",
+      "clue:A58",
+      "clue:A71",
+      "clue:D3",
+      "clue:D31",
+      "clue:D57",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-10-01-L061": [
+      "clue:A9",
+      "clue:D11",
+      "clue:D30",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-12-01-L026": [
+      "clue:A24",
+      "clue:D2",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-12-01-L028": [
+      "clue:A14",
+      "clue:A16",
+      "clue:A66",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-12-01-L033": [
+      "clue:A16",
+      "clue:A39",
+      "clue:D6",
+      "clue:D12",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-12-01-L037": [
+      "clue:A19",
+      "clue:A40",
+      "clue:A42",
+      "clue:D23",
+      "clue:D74",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-12-01-L052": [
+      "clue:A17",
+      "clue:A20",
+      "clue:A26",
+      "clue:A47",
+      "clue:A108",
+      "clue:D36",
+      "clue:D38",
+      "clue:D48",
+      "clue:D65",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1989-12-01-L058": [
+      "clue:A42",
+      "clue:A47",
+      "clue:A71",
+      "clue:A86^Easy",
+      "clue:A90",
+      "clue:A93^Easy",
+      "clue:A112",
+      "clue:A128^Easy",
+      "clue:A139",
+      "clue:A149",
+      "clue:D3",
+      "clue:D12",
+      "clue:D25",
+      "clue:D66",
+      "clue:D81^Easy",
+      "clue:D91",
+      "clue:D118",
+      "clue:D124^Easy",
+      "clue:D133^Easy",
+      "clue:D162",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ]
+    },
+    "whose": {
+     "auditor": "oops6498",
+     "names": [],
+     "accounts": []
+    },
+    "sample": "batches/games-1989.audit.json",
+    "seed": 3308576088,
+    "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
+    "made": "2026-12-13T23:43:55Z",
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
+    "auditor": "oops6498",
+    "replaces": null,
+    "population": {
+     "puzzles": 34,
+     "lines": 3319,
+     "headers": 137,
+     "puzzles_with_grid": 34
+    },
+    "drawn": {
+     "headers": 137,
+     "items": 287,
+     "lines": 150,
+     "grids": 0,
+     "adjudicated_lines": 22
+    },
+    "lines": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet",
+     "by_fault": {
+      "words": 0,
+      "punctuation": 0,
+      "missing": 0,
+      "header": 0,
+      "grid": 0,
+      "other": 0,
+      "unstated": 0
+     },
+     "verdict": "not marked yet",
+     "met": null,
+     "against": "the old pipeline: about 1 in 70 lines, header errors among them (B section 2)"
+    },
+    "clue_lines": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "headers": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "not_adjudicated": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "adjudicated": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet",
+     "drawn": 22
+    },
+    "grids": {
+     "drawn": 0,
+     "marked": 0,
+     "wrong": 0,
+     "says": "none marked yet",
+     "how": null,
+     "backed": "the two readings agreed on every square in 0 of 0, and every check passed in 0 of 0 (compare.json, checks.json)",
+     "rows": []
+    },
+    "methods": {},
+    "others": {
+     "marks": 0,
+     "wrong": 0,
+     "people": [],
+     "says": "marks by people other than the auditor: shown here, never scored"
+    },
+    "wrong_lines": [],
+    "puzzles": [
+     {
+      "pid": "games1989-01-01-L028",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-01-01-L028&check=1"
+     },
+     {
+      "pid": "games1989-01-01-L030",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-01-01-L030&check=1"
+     },
+     {
+      "pid": "games1989-01-01-L039",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-01-01-L039&check=1"
+     },
+     {
+      "pid": "games1989-01-01-L045",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-01-01-L045&check=1"
+     },
+     {
+      "pid": "games1989-01-01-L055",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-01-01-L055&check=1"
+     },
+     {
+      "pid": "games1989-02-01-L030",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-02-01-L030&check=1"
+     },
+     {
+      "pid": "games1989-02-01-L032",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-02-01-L032&check=1"
+     },
+     {
+      "pid": "games1989-02-01-L037",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-02-01-L037&check=1"
+     },
+     {
+      "pid": "games1989-02-01-L041",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-02-01-L041&check=1"
+     },
+     {
+      "pid": "games1989-02-01-L047",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-02-01-L047&check=1"
+     },
+     {
+      "pid": "games1989-04-01-L029",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-04-01-L029&check=1"
+     },
+     {
+      "pid": "games1989-04-01-L031",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-04-01-L031&check=1"
+     },
+     {
+      "pid": "games1989-04-01-L036",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-04-01-L036&check=1"
+     },
+     {
+      "pid": "games1989-04-01-L052",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-04-01-L052&check=1"
+     },
+     {
+      "pid": "games1989-04-01-L063",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-04-01-L063&check=1"
+     },
+     {
+      "pid": "games1989-06-01-L030",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-06-01-L030&check=1"
+     },
+     {
+      "pid": "games1989-06-01-L032",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-06-01-L032&check=1"
+     },
+     {
+      "pid": "games1989-06-01-L037",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-06-01-L037&check=1"
+     },
+     {
+      "pid": "games1989-06-01-L041",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-06-01-L041&check=1"
+     },
+     {
+      "pid": "games1989-06-01-L047",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-06-01-L047&check=1"
+     },
+     {
+      "pid": "games1989-06-01-L052",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-06-01-L052&check=1"
+     },
+     {
+      "pid": "games1989-08-01-L028",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-08-01-L028&check=1"
+     },
+     {
+      "pid": "games1989-08-01-L033-s1",
+      "lines": 1,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-08-01-L033-s1&check=1"
+     },
+     {
+      "pid": "games1989-08-01-L037-s1",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-08-01-L037-s1&check=1"
+     },
+     {
+      "pid": "games1989-10-01-L028",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-10-01-L028&check=1"
+     },
+     {
+      "pid": "games1989-10-01-L035",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-10-01-L035&check=1"
+     },
+     {
+      "pid": "games1989-10-01-L041",
+      "lines": 9,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-10-01-L041&check=1"
+     },
+     {
+      "pid": "games1989-10-01-L061",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-10-01-L061&check=1"
+     },
+     {
+      "pid": "games1989-12-01-L026",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-12-01-L026&check=1"
+     },
+     {
+      "pid": "games1989-12-01-L028",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-12-01-L028&check=1"
+     },
+     {
+      "pid": "games1989-12-01-L033",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-12-01-L033&check=1"
+     },
+     {
+      "pid": "games1989-12-01-L037",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-12-01-L037&check=1"
+     },
+     {
+      "pid": "games1989-12-01-L052",
+      "lines": 9,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-12-01-L052&check=1"
+     },
+     {
+      "pid": "games1989-12-01-L058",
+      "lines": 20,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1989-12-01-L058&check=1"
+     }
+    ]
+   },
+   "stop_rules": [
+    {
+     "rule": "any grid error in the audit",
+     "value": "this audit draws no grids (clue lines and headers only)",
+     "threshold": "0 grids wrong",
+     "met": null,
+     "on": "0 grids drawn"
+    },
+    {
+     "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
+     "value": "not marked yet",
+     "threshold": "the bound's low end above 1 in 70",
+     "met": null,
+     "on": "287 items drawn, 0 marked"
+    },
+    {
+     "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
+     "value": "45 of 58 = 78%",
+     "threshold": "4 in 5 (80%)",
+     "met": true,
+     "on": "34 shipped + 11 waiting on at most 3 calls, of 64 counted less 6 held for shape; waiting on more than 3: games1989-04-01-L065"
+    },
+    {
+     "rule": "tight boxes under 90% of the clues",
+     "value": "96.3%",
+     "threshold": "90%",
+     "met": false,
+     "on": "6464 tight of 6713 clue lines and headers, as the traces recorded them"
+    },
+    {
+     "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
+     "value": "$3.87",
+     "threshold": "$15",
+     "met": false,
+     "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
+    },
+    {
+     "rule": "more than one owner message per five shipped puzzles",
+     "value": "0 for 34 shipped: 0.00 per five",
+     "threshold": "1 per five",
+     "met": false,
+     "on": "the operating rows' owner_messages"
+    }
+   ],
+   "unconfirmed": [
+    {
+     "pid": "games1989-04-01-L059",
+     "title": "",
+     "state": "held",
+     "value": "clue:A37",
+     "printed": "heirarchy",
+     "meant": "hierarchy",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1989-04-01-L059&v=clue:A37"
+    },
+    {
+     "pid": "games1989-08-01-L040",
+     "title": "Sit on It!",
+     "state": "waiting",
+     "value": "clue:A92",
+     "printed": "alway",
+     "meant": "always",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1989-08-01-L040&v=clue:A92"
+    },
+    {
+     "pid": "games1989-12-01-L058",
+     "title": "Variety Pack",
+     "state": "shipped",
+     "value": "clue:A93^Easy",
+     "printed": "Turners's",
+     "meant": "Turner's",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1989-12-01-L058&v=clue:A93^Easy"
+    }
+   ],
+   "editions": {
+    "published": null,
+    "rows": {
+     "held": 34
+    },
+    "shipped_in": [
+     "games-1989"
+    ],
+    "shipped_in_published": {
+     "games-1989": null
+    }
+   }
+  },
+  {
    "batch": "games-1990",
    "puzzles": 6,
    "missing": [],
@@ -27003,6 +31897,20 @@
    "accuracy": "no audit yet"
   },
   {
+   "batch": "games-1989",
+   "began": "2026-12-13",
+   "puzzles": 64,
+   "shipped": 34,
+   "waiting": 12,
+   "held": 6,
+   "tokens": 281734147,
+   "dollars": 131.69,
+   "dollars_per_shipped": 3.87,
+   "dollars_floor": false,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
+  },
+  {
    "batch": "games-1990",
    "began": "2026-12-13",
    "puzzles": 6,
@@ -27018,24 +31926,24 @@
   }
  ],
  "whole": {
-  "puzzles": 1098,
+  "puzzles": 1262,
   "states": {
-   "counted": 40,
+   "counted": 52,
    "located": 74,
    "read": 0,
    "settled": 0,
-   "shipped": 164,
-   "waiting": 66,
-   "held": 60,
-   "out": 694
+   "shipped": 198,
+   "waiting": 78,
+   "held": 66,
+   "out": 794
   },
   "shipped_by_grade": {
-   "clean": 160,
-   "unsolved": 4
+   "clean": 192,
+   "unsolved": 6
   },
   "held_by_reason": {
    "pages (solution)": 23,
-   "shape": 37
+   "shape": 43
   },
   "reopened": [
    "games1984-03-01-L048"
@@ -27046,23 +31954,23 @@
    "puzzles": 28,
    "says": "1 wrong of 726 values audited"
   },
-  "line": "1098 puzzles: 164 shipped (160 clean, 4 unsolved), 66 waiting, 60 held, $2.23 and 2,948,900 tokens per shipped puzzle",
+  "line": "1262 puzzles: 198 shipped (192 clean, 6 unsolved), 78 waiting, 66 held, $2.52 and 3,614,958 tokens per shipped puzzle",
   "cost": {
-   "tokens": 483619597,
-   "hours": 30.38,
-   "dollars": 366.37,
+   "tokens": 715761593,
+   "hours": 35.16,
+   "dollars": 498.04,
    "per_shipped": {
-    "tokens": 2948900.0,
-    "hours": 0.19,
+    "tokens": 3614958.0,
+    "hours": 0.18,
     "owner_messages": 0.0,
-    "dollars": 2.23
+    "dollars": 2.52
    },
    "measured": {
-    "tasks": 706,
-    "measured": 323,
+    "tasks": 840,
+    "measured": 457,
     "unmeasured_attempts": 0,
     "floor": true,
-    "says": "dollars measured for 323 of 706 model tasks; for the other 383, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
+    "says": "dollars measured for 457 of 840 model tasks; for the other 383, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
    }
   }
  }

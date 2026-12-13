@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0061": "sha256:a937ee97e72c0a12046c8e7854d36e1f5072f083e3d82c8d11b1613d486d232b",
+  "leaf0064": "sha256:ba1c2b4deb8c906db086fce57d2dc845c16a1b2084f4f2e3a4c8ccc208b91936"
+ },
+ "tokens": 1024252,
+ "seconds": 71.1,
+ "made": "2026-12-13T23:37:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:42579e5b2188e6e103db0dc76886340748cb7dd9b101907f6ed9c0477b6fb07b",
+ "doubts": "sha256:84db1a2264208ca3d2750e9c83acb0c086fef985ace98b9773c8fb4f03696e6a",
+ "notes": "GRID: 17x17 (counted on the puzzle grid on leaf0061; 17 squares across row 2, 17 rows).\n\n- Answer key used: \"A12 EXPANSION TEAMS\" on leaf0064 (lower left, the one outlined in leaf0064_where.jpg). Its title and page number (A12) match the puzzle page, and its black-square pattern matches the puzzle grid square for square.\n- No circled or shaded letter squares; the grey patches on the puzzle page are bleed-through from the reverse side.\n- Every grid word has a printed clue. No feature/series name printed above the title.\n- Key is clean and fully legible; clues are clean. Italics in A44, A68, A71, D3, D5, D63 not marked.\n\nSELF-CHECK: script over out.xd: grid 17x17, all rows equal length; numbering from the grid gives 42 across and 48 down slots, exactly matching the printed clue numbers (42 A, 48 D); each answer is taken from its slot, so lengths match.\n",
+ "usage": {
+  "input": 24,
+  "output": 6800,
+  "cache_read": 952529,
+  "cache_write": 64899
+ },
+ "dollars": 0.6511,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a672f952af24baa0b.jsonl): every model call's usage, at list prices"
+}

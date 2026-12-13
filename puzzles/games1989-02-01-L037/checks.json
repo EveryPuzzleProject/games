@@ -1,0 +1,69 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:42:44Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0b0db61a07708020b9882f26d1644eed33c6be7e50131b956f3b02ed18bff9f7",
+  "readings/2.xd": "sha256:1b2d6def2d463e282f205666c4cbc2c6ec36efa089dfa97d2c1d8406908cdb91",
+  "compare.json": "sha256:a777f26d6c491894f3cfe0292b2bd0cf93f3eebaa6d08a26083e1f2e46307168",
+  "calls.jsonl": "sha256:7a03942cb621036e92d182d563df6912ad0d48cae9cb816fad771d3debe92cd7",
+  "puzzle.json#pages": "sha256:73d94480378b116bdaf615c7730fcd9a28198da26ef84331985384e006248bb2",
+  "trace.json": "sha256:28984d0d033243090f04b77c2781b7e059b9c4959f004f145fd9140f4c78d569"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "17x17"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "94 clues for 94 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [],
+  "2": []
+ }
+}

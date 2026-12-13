@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:d78a4fc78f1f28193b2a6e0733bd3e9185d76e75535d7222eb8134426254e975",
+  "leaf0091": "sha256:be2bd6dd36b6ca7edcbc9f5dc712c63ffb29c29f07d5dcf2b5fa4dc1372a9ead"
+ },
+ "tokens": 1174828,
+ "seconds": 71.6,
+ "made": "2026-12-13T23:37:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:532a1be1c81b21e77bd71169baef75731d5429b85aabe60013100245206ba348",
+ "doubts": "sha256:ed179f1c91f5cb526761cf1a12c1b4033395f0f342f865723052340b4e7edf05",
+ "notes": "# Clef Notes (GAMES Oct/Nov 1989, p. 27)\n\nGRID: 15x15 (counted on the puzzle grid on leaf0030; black squares match the key).\n\nKey: \"27 CLEF NOTES\" on leaf0091 (p. 54), the left grid inside the red outline. The outline also takes in \"25 IN THE RED\" on the right; that one is a different puzzle and was not used. The Clef Notes heading, its 15x15 size and its black squares all match this grid.\n\nRebus squares: the key prints a solfege note in small type in seven squares: FA r1c12 (WELFARE / FALK), MI r2c1 (MINARETS / MISTREAT), SO r4c15 (SOS + SO = \"SO-SO\" / ESSO), LA r5c6 (LATER / STELLAR), DO r10c2 (DOOR / DOODLED), RE r13c1 (RELATIVE / DRED), TI r13c11 (ESTIMATE / TINA). out.xd gives each one its first letter only, so these answers are short by one letter (e.g. A6 WELFRE). This is listed as a shape doubt.\n\nEvery word in the grid has a printed clue. There is a stain on the puzzle grid near r4c4 to r4c5, but the letters were read from the key, so it did not matter.\n\nSELF-CHECK: script work/build.py numbered the grid and found 35 across and 35 down slots, the same as the 35 + 35 printed clues. Each answer is read from its slot, so every length matches.\n",
+ "usage": {
+  "input": 32,
+  "output": 6108,
+  "cache_read": 1105640,
+  "cache_write": 63048
+ },
+ "dollars": 0.6587,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9bf37f80d0c2c3a8.jsonl): every model call's usage, at list prices"
+}

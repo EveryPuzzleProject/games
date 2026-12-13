@@ -1,0 +1,351 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1989-04-01-L052",
+ "publication": "games",
+ "issue": "1989-04-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 17
+ },
+ "title_printed": "The Long of the Short of It",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-Deluxe-April_May-1989-images",
+   "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+   "leaf": 52,
+   "role": "grid",
+   "folio": 22,
+   "area": [
+    999,
+    959,
+    3792,
+    3767
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:46671e1f36fd): its quad's bounding box, grid s0-L052-g1 17x17",
+   "grid": "s0-L052-g1",
+   "twins": [
+    "s1-L049-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-April_May-1989-images",
+   "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+   "leaf": 52,
+   "role": "clues",
+   "folio": 22,
+   "area": [
+    341,
+    4198,
+    4449,
+    5963
+   ],
+   "area_from": "OCR text blocks b1, b4, b5, b6, b7, b8 of s0-L052 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-April_May-1989-images",
+   "scan": "Games-Magazine-Deluxe-April_May-1989-images",
+   "leaf": 56,
+   "role": "solution",
+   "area": [
+    456,
+    4221,
+    1576,
+    5348
+   ],
+   "area_from": "the grid finder (s0-L056-g4): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:fc7e32b1e24dbd76a4261dcd60540ad1f586b303731b356dcacbe6961d0f8c3a",
+  "map_json": "sha256:b759380b90696fd20955a62df7395db5d55b5cfd0c86b26f5dc5f9471fe71f41",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "PENCILWISE PLUS ANSWERS BEGIN ON PAGE A14.",
+   "page": "s0-L056",
+   "where": "page"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L052 (best 0.413)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1989-04-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T21:52:47Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L052 (best 0.413)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T21:53:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-Deluxe-April_May-1989-images leaf 56"
+  },
+  {
+   "at": "2026-12-13T23:36:46Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:47Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:38:17Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "390 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:38:18Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 96, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:38:18Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:38:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:04Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-04-01e (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 4 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "clue:D2"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "Stand for a portrait",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "ink blot covers \"d f\" in \"Stand for\"; traces of d and f visible, answer EASEL"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "Stand for a portrait",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "ink blot covers \"d fo\" in \"Stand for\"; read with help of the answer EASEL"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r2c1": 16,
+   "r2c7": 17,
+   "r2c13": 18,
+   "r3c1": 19,
+   "r3c7": 20,
+   "r3c13": 21,
+   "r4c1": 22,
+   "r4c6": 23,
+   "r4c10": 24,
+   "r4c12": 25,
+   "r5c1": 26,
+   "r5c6": 27,
+   "r5c9": 28,
+   "r5c11": 29,
+   "r6c5": 30,
+   "r6c10": 31,
+   "r6c12": 32,
+   "r6c14": 33,
+   "r6c15": 34,
+   "r6c16": 35,
+   "r7c1": 36,
+   "r7c2": 37,
+   "r7c3": 38,
+   "r7c4": 39,
+   "r7c9": 40,
+   "r7c11": 41,
+   "r7c14": 42,
+   "r7c17": 43,
+   "r8c1": 44,
+   "r8c7": 45,
+   "r8c8": 46,
+   "r8c14": 47,
+   "r9c1": 48,
+   "r9c6": 49,
+   "r9c10": 50,
+   "r9c13": 51,
+   "r10c1": 52,
+   "r10c6": 53,
+   "r10c9": 54,
+   "r10c13": 55,
+   "r11c1": 56,
+   "r11c6": 57,
+   "r11c12": 58,
+   "r12c2": 59,
+   "r12c5": 60,
+   "r12c8": 61,
+   "r12c10": 62,
+   "r12c11": 63,
+   "r13c5": 64,
+   "r13c7": 65,
+   "r13c9": 66,
+   "r13c14": 67,
+   "r13c15": 68,
+   "r13c16": 69,
+   "r13c17": 70,
+   "r14c1": 71,
+   "r14c2": 72,
+   "r14c3": 73,
+   "r14c4": 74,
+   "r14c8": 75,
+   "r14c10": 76,
+   "r14c13": 77,
+   "r15c1": 78,
+   "r15c7": 79,
+   "r15c9": 80,
+   "r15c13": 81,
+   "r16c1": 82,
+   "r16c7": 83,
+   "r16c13": 84,
+   "r17c1": 85,
+   "r17c7": 86,
+   "r17c13": 87
+  },
+  "transcription": "sha256:9fa83d6b40f7df6bdf784687e7a822b91e6346192720d8c7f5e29883c7379b97",
+  "inputs": {
+   "readings/1.xd": "sha256:890281a291a63146842b1554181666442dae722d66dc9d1c297999434db81819",
+   "readings/1.doubts.tsv": "sha256:7a3eb29b150b05169f74f95326bda56c8b6fcb0640f864d4da6650624669a6fd",
+   "readings/2.xd": "sha256:890281a291a63146842b1554181666442dae722d66dc9d1c297999434db81819",
+   "readings/2.doubts.tsv": "sha256:607d2dd01fb204f96b8173c65bdd8932126dd3b34fc1982cf7f49a23287b79fd",
+   "compare.json": "sha256:2c1d72d1d3d00c56178ed9b34f3679c4fd8bdee901f8dfe98ef5c6312c3fce75",
+   "trace.json": "sha256:4f41a8c0b6e33b128557116c257aad4f4b91dd45095b61d0a95bb7f47e90f5ce",
+   "checks.json": "sha256:57c424cadc537ba2d4dc4a40228a765a58f09080f68ab4aaabcc3f3816f08e51",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:04Z",
+  "xdid": "games1989-04-01e",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-04-01e.xd",
+  "xd_sha256": "sha256:2333ec12af69eddf08331592ed1936a855ee88dcbc1bc96ae63da1520ab83532",
+  "xd_fp": "6d99e26270ce",
+  "transcription": "sha256:9fa83d6b40f7df6bdf784687e7a822b91e6346192720d8c7f5e29883c7379b97",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-04-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-April_May-1989-images/page/n52/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-April_May-1989-images leaf 52)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-April_May-1989-images/page/n56/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-April_May-1989-images leaf 56)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-04-01e.xd",
+   "sha256": "2333ec12af69eddf08331592ed1936a855ee88dcbc1bc96ae63da1520ab83532",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
+}
