@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0050": "sha256:edce4577601bd0248c7366d0494ea54af1ac2f360b06da7d45d6f8a3965ed0ea",
+  "leaf0078": "sha256:b5f76376a08834921ebd5036397b742c7ae52ec9fc7cf799bdeeb788ea03d920"
+ },
+ "tokens": 1992084,
+ "seconds": 121.5,
+ "made": "2026-12-13T21:16:52Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6b48949c3fb792f122141806ae007e9e7e5a35a1409ca5dc2ed5891a4e3844bb",
+ "doubts": "sha256:4fed5bf21adf4e16ee2526333604cffb962580e9a8c95f26afb10a6f4b36ad96",
+ "notes": "GRID: 21x21 (counted on the puzzle grid on leaf0050 and on the key; 21 squares per row, 21 rows).\n\nSolution used: \"31 THE BIG QUEST\" on leaf0078 (bottom left, the outlined one); its title and number match, and its pattern of black squares gives exactly the printed clue numbers (A1-A122, D1-D114). Key is clearly printed; all letters read by sight.\n\nHeaders: title printed \"THE BIG QUEST\" with ★★★; credit line \"BY CALISTA LUMINATI\" in capitals, right of the title.\n\nNo circled or shaded squares. Every grid word has a printed clue.\n\nD8 is a Morse-code clue (three dots, three short dashes, three dots); written as \"••• -- -- -- •••\" (see doubts). Italic titles in A31, A43, A50, D39 are not marked.\n\nSELF-CHECK: script over out.xd: 71 across slots / 71 across clues, 69 down slots / 69 down clues; numbers match the grid's numbering exactly; every answer matches its slot length (answers generated from the grid).\n",
+ "usage": {
+  "input": 44,
+  "output": 12123,
+  "cache_read": 1894198,
+  "cache_write": 85719
+ },
+ "dollars": 1.0501,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5a2603b78b9ac984.jsonl): every model call's usage, at list prices"
+}

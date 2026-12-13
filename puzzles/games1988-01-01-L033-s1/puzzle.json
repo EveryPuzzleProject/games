@@ -1,0 +1,328 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-01-01-L033-s1",
+ "publication": "games",
+ "issue": "1988-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 17
+ },
+ "title_printed": "Winging It",
+ "pages": [
+  {
+   "source": "ia:games-89-1988-january",
+   "scan": "games-89-1988-january",
+   "leaf": 33,
+   "role": "grid",
+   "folio": 60,
+   "area": [
+    352,
+    441,
+    1537,
+    1622
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:2cd5bf397abe): its quad's bounding box, grid s1-L033-g1 17x17",
+   "grid": "s1-L033-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-89-1988-january",
+   "scan": "games-89-1988-january",
+   "leaf": 33,
+   "role": "clues",
+   "folio": 60,
+   "area": [
+    103,
+    1742,
+    1863,
+    2659
+   ],
+   "area_from": "OCR text blocks b1, b5 of s1-L033 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:games-89-1988-january",
+   "scan": "games-89-1988-january",
+   "leaf": 46,
+   "role": "solution",
+   "area": [
+    105,
+    1475,
+    701,
+    2043
+   ],
+   "area_from": "the grid finder (s1-L046-g2): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:a7d0d618e86dd455024ce1063edda3c203728e8cfdebbd5bbbf37d5350c35064",
+  "map_json": "sha256:b441474b3e7f997a08711679d18270c9fcf89f5be2934094584ec3e50c003088",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "PENCILWISE PLUS ANSWERS BEGIN ON PAGE A14.",
+   "page": "s1-L045",
+   "where": "page"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s1-L033 (best 0.37)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1988-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s1-L033 (best 0.37)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-89-1988-january leaf 46"
+  },
+  {
+   "at": "2026-12-13T21:16:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T21:16:23Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T21:17:14Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "389 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T21:17:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 95, loose 0, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T21:17:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:17:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:18:31Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:20:04Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:20:04Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:20:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 1 clue(s): D26"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Title"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "Water, above 212° F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Water, above 212°F",
+    "why": "spacing after degree sign is narrow; may be no space"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "Water, above 212° F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Water, above 212°F",
+    "why": "narrow space between degree sign and F"
+   },
+   {
+    "value": "header:Difficulty",
+    "reading": 2,
+    "where": "Difficulty",
+    "wrote": "★",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "single star under byline, taken as difficulty mark"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Winging It",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WINGING IT",
+    "why": "printed in display capitals; case normalised"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c8": 16,
+   "r2c13": 17,
+   "r3c1": 18,
+   "r3c7": 19,
+   "r3c12": 20,
+   "r4c1": 21,
+   "r4c7": 22,
+   "r4c12": 23,
+   "r5c1": 24,
+   "r5c6": 25,
+   "r5c11": 26,
+   "r5c15": 27,
+   "r6c4": 28,
+   "r6c5": 29,
+   "r6c10": 30,
+   "r6c14": 31,
+   "r7c1": 32,
+   "r7c2": 33,
+   "r7c3": 34,
+   "r7c5": 35,
+   "r7c9": 36,
+   "r7c15": 37,
+   "r7c16": 38,
+   "r7c17": 39,
+   "r8c1": 40,
+   "r8c4": 41,
+   "r8c9": 42,
+   "r8c14": 43,
+   "r9c1": 44,
+   "r9c7": 45,
+   "r9c8": 46,
+   "r9c13": 47,
+   "r10c1": 48,
+   "r10c6": 49,
+   "r10c12": 50,
+   "r11c1": 51,
+   "r11c5": 52,
+   "r11c10": 53,
+   "r11c11": 54,
+   "r11c15": 55,
+   "r12c4": 56,
+   "r12c10": 57,
+   "r12c14": 58,
+   "r13c1": 59,
+   "r13c2": 60,
+   "r13c3": 61,
+   "r13c5": 62,
+   "r13c9": 63,
+   "r13c14": 64,
+   "r13c15": 65,
+   "r13c16": 66,
+   "r13c17": 67,
+   "r14c1": 68,
+   "r14c4": 69,
+   "r14c8": 70,
+   "r14c13": 71,
+   "r15c1": 72,
+   "r15c7": 73,
+   "r15c12": 74,
+   "r16c1": 75,
+   "r16c7": 76,
+   "r16c12": 77,
+   "r17c1": 78,
+   "r17c7": 79,
+   "r17c12": 80
+  },
+  "transcription": "sha256:e7596c2513a087b012cf563ab5d9a20dff905f91f679a1d289fd0b43c7b28f71",
+  "inputs": {
+   "readings/1.xd": "sha256:b92f4a16b124b8bcb26d38151bec440da2c0694e7194ac59edd24e8f9e47e2c2",
+   "readings/1.doubts.tsv": "sha256:aca76a4d7883b02b6809b2b0bf59ee9af53b75b191eed641c9dadc66e0aef853",
+   "readings/2.xd": "sha256:22f25d53b902c8960b7ef52f2e87ee055886730e30b59ea1dc6413498cfc32b5",
+   "readings/2.doubts.tsv": "sha256:f0ba8d9a60cec6c22f2222982165881919c2bd8d1f89913b7f17d069de7f66aa",
+   "compare.json": "sha256:54e54db6f0f91b4c5ebf1a2347ad809c5891d093674bdcf6ee8e710a107ba92e",
+   "trace.json": "sha256:7c08f1c1da55cd23d7b26bc170ec33c00e92ee03e35fdd1daabfd650b97af254",
+   "checks.json": "sha256:a21b5fb12025ccc5a4f029ec6a187a3c50324c1f96d807c91121b97826fa6f1a",
+   "calls.jsonl": "sha256:c872ad0235fcd9c830ae3e6288bd2479d7e9e28ae0f3a17870fc3de49453033e",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

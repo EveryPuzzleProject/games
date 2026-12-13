@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:625b58a7478ebe66372ebc92726c39c44c934344b1ac27c2bb8815169b395e6b",
+  "leaf0069": "sha256:303c9f2092e0bb5e8cfd72385457da8a6aba66888c1fa1abd3c50a1d5acfecd0"
+ },
+ "tokens": 1039463,
+ "seconds": 78.6,
+ "made": "2026-12-13T22:09:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bd06e1ee0fa3f0bdd9eefe5fa010e9b87dab5d149137848dc06eeddfbae5af09",
+ "doubts": "sha256:4cb36dc28ea71c2c6907587fe490d806a3c8852d77387a9ef05161de0366e9d3",
+ "notes": "GRID: 15x15 (counted from the puzzle grid on leaf0030; matches the key).\n\nKey used: the \"25 RIDDLE ME THIS\" solution on leaf0069 (page 60), the one outlined in leaf0069_where.jpg. Its title and page number match the puzzle (page 25, \"ANSWER, PAGE 60\"), its black squares match the puzzle grid exactly, and its shaded letters spell the printed riddle answer (A RECEDING HARE LINE).\n\nSpecial squares: 17 letter squares carry a gray stippled circle in the puzzle grid (r1c2, r1c14, r3c4, r4c11, r6c4, r6c9, r6c10, r6c11, r7c4, r7c8, r8c13, r10c2, r10c14, r11c11, r13c13, r15c3, r15c12); written lower case with Special: circle. The key shades the same squares. They are shaded circles, so \"shaded\" is the alternative header.\n\nIntro note printed above the grid (not in out.xd): shaded-circle letters, read left to right line by line from the top, spell the answer to the riddle at 20-, 37-, and 49-Across.\n\nDifficulty: one star after the title. Every grid word has a clue; key and clues fully legible.\n\nSELF-CHECK: script over out.xd grid: 37 across slots / 37 across clues, 41 down slots / 41 down clues, numbering matches every printed clue number, all answers taken from the grid slots (lengths match by construction).\n",
+ "usage": {
+  "input": 28,
+  "output": 7610,
+  "cache_read": 963915,
+  "cache_write": 67910
+ },
+ "dollars": 0.6846,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6c4bb15f28a6a899.jsonl): every model call's usage, at list prices"
+}

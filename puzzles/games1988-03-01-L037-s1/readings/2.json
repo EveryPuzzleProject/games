@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0037": "sha256:21079d3fc752c8650b4b6ecaeb57aa49bfd8d240e587e8575aba8eb5b0c3d66c",
+  "leaf0046": "sha256:a3f8ec5e4a1cce915f9eae62f8142cdb28971d097b718b206a18823637005e81"
+ },
+ "tokens": 1340304,
+ "seconds": 86.5,
+ "made": "2026-12-13T21:16:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:606347a7b270ffc34c4108443718a1963c430983c9fdac83d3f1bdda41dc2b47",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 17x17 (counted on the puzzle grid on leaf0037 and on the key).\n\n- Solution used: the \"A8 FOOD STOP!\" key, top right of leaf0046 (the red outline in leaf0046_where.jpg also takes in the neighbouring \"CHANCE ENCOUNTERS\" key; the FOOD STOP! one is this puzzle). Its black-square pattern matches the puzzle grid exactly, and every answer fits its clue's slot.\n- No circled or shaded squares. Every grid word has a printed clue.\n- Titled \"FOOD STOP!\", By Stanley Newman, difficulty ★★, page A6, March 1988 GAMES.\n- Clue 33 Down prints the ellipsis as spaced dots (\". . .\"), written as \"...\".\n- Print and key are clean; nothing unreadable.\n\nSELF-CHECK: work/build.py computes numbering from the grid: 49 across and 51 down slots, numbers identical to the printed clue numbers, 49 + 51 clues, every answer length taken from its slot. All pass.\n",
+ "usage": {
+  "input": 32,
+  "output": 8457,
+  "cache_read": 1268313,
+  "cache_write": 63502
+ },
+ "dollars": 0.7404,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a517959d5b64e3b86.jsonl): every model call's usage, at list prices"
+}

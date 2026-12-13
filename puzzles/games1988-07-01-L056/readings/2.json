@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0056": "sha256:318cc9dd5066c613de2c5d3554b7fdb4ecb314ef097d8ea2903074fa7764474c",
+  "leaf0054": "sha256:6e48d6e47bacc8112dc0939776d3078e1504ed077c901510cd2dc08eb68c18a6",
+  "leaf0055": "sha256:211c8d81a48cf022595da0890f3d30b70f633b7a0a57bb37d9e6df4f9fb72343",
+  "leaf0078": "sha256:b5f76376a08834921ebd5036397b742c7ae52ec9fc7cf799bdeeb788ea03d920"
+ },
+ "tokens": 3225408,
+ "seconds": 213.0,
+ "made": "2026-12-13T21:16:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3fad99233819095d533454f8de8c4f49c79a86e7e93f2e865604567ede617599",
+ "doubts": "sha256:06dbfe98df68599cf3b33b5f1508f7adca5d7c49bccd43fd1130e174d53d7ba5",
+ "notes": "# Notes\n\n- GRID: 25x25 (across by down), counted on the puzzle grid on leaf0056 (page 37): 157 numbered squares, rotationally symmetric.\n- Puzzle: \"Grand Design\", under the feature heading THE WORLD'S MOST ORNERY CROSSWORD, BY MIKE SHENK (leaf0054, page 35).\n- Solution: leaf0078 (page 57), the grid headed \"35 GRAND DESIGN\" (outlined in leaf0078_where.jpg). It is this puzzle's: title matches, same 25x25 black-square pattern, and its slots reproduce the printed clue numbering exactly.\n- Two clue sets: Hard (★★★; Across and Down 1 on leaf0054, Down 2-151 under the grid on leaf0056) is the main set; Easy (★; leaf0055, page 36) is written as `^Easy:` lines.\n- Difficulty header uses the printed set names: Hard ★★★, Easy ★.\n- No circled or shaded letter squares; no unclued words. Nothing unreadable; no `?` squares.\n- Clue line-break hyphens kept where they belong to the word (Clothes-making, San Diego-to-L.A., full-bodied, old-style, Spirit-summoning, go-between). D17 Hard keeps \"Would-be-banker's\" as printed (see doubts).\n- A94 answer is PURREE as printed in the key (Gay Purr-ee).\n\nSELF-CHECK: grid 25x25, every row 25 wide; 95 across and 91 down clues match the 95/91 slots of the grid's numbering, each with an Easy alternative; every answer equals its slot's letters (0 mismatches).\n",
+ "usage": {
+  "input": 54,
+  "output": 21335,
+  "cache_read": 3074686,
+  "cache_write": 129333
+ },
+ "dollars": 1.6885,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aae83fcb9787ef6cf.jsonl): every model call's usage, at list prices"
+}
