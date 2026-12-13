@@ -1,0 +1,86 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T21:18:18Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0bcaf5f379ba211595220a3a8182428d8aca1adbf0f34b75aacb32d246dc7395",
+  "readings/2.xd": "sha256:74cf0442ac40104af32d54642e2292c8ca4d13f253096f9936fc7d9b15b5b06b",
+  "compare.json": "sha256:6aa69e2714103ae73df2f1234838f89f2af5923fdfb65de50f629f73771da410",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:095f0c3d6a6486bd06c2b82dbeed17da9f41980537d6a3cc39aa918bbc149984",
+  "trace.json": "sha256:a20808c2bea4080d83a8b9b35f673528ef990518395a565e6c5c1e83069ec193"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 10,
+ "failed": 0,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "186 clues for 186 slots"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": true,
+   "says": "^Easy 186 clues for 186 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Battler for a rattle” at A12, A159"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Battler for a rattle”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Battler for a rattle”"
+   }
+  ]
+ }
+}
