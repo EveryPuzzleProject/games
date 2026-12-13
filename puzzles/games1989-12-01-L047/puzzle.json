@@ -85,7 +85,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -99,6 +99,199 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-December_January-1990-images leaf 50"
+  },
+  {
+   "at": "2026-12-13T23:37:34Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:37:34Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:39:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "391 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:39:17Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 95, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:39:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:39:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A24: reading 1 proposes 'Declaration of Independence signer Guinnett' be corrected to 'Gwinnett' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A24",
+    "printed": "Declaration of Independence signer Guinnett",
+    "meant": "Gwinnett",
+    "by": "reading 1",
+    "why": "misprint? (signer is Button Gwinnett); printed clearly as Guinnett",
+    "class": "a space removed",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "Declaration of Independence signer Guinnett",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Gwinnett",
+    "why": "misprint? (signer is Button Gwinnett); printed clearly as Guinnett"
+   },
+   {
+    "value": "cell:r8c7",
+    "reading": 2,
+    "where": "cell r8c7",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small speck beside the S in the key; letter itself clear"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A24",
+    "why": "reading 1 proposes 'Declaration of Independence signer Guinnett' be corrected to 'Gwinnett' (a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r2c1": 16,
+   "r2c8": 17,
+   "r2c13": 18,
+   "r3c1": 19,
+   "r3c7": 20,
+   "r3c13": 21,
+   "r4c1": 22,
+   "r4c7": 23,
+   "r4c12": 24,
+   "r5c1": 25,
+   "r5c6": 26,
+   "r5c11": 27,
+   "r5c15": 28,
+   "r6c4": 29,
+   "r6c5": 30,
+   "r6c10": 31,
+   "r6c14": 32,
+   "r7c1": 33,
+   "r7c2": 34,
+   "r7c3": 35,
+   "r7c10": 36,
+   "r8c1": 37,
+   "r8c7": 38,
+   "r8c8": 39,
+   "r8c9": 40,
+   "r8c14": 41,
+   "r8c15": 42,
+   "r8c16": 43,
+   "r8c17": 44,
+   "r9c1": 45,
+   "r9c6": 46,
+   "r9c8": 47,
+   "r9c12": 48,
+   "r9c13": 49,
+   "r10c1": 50,
+   "r10c6": 51,
+   "r10c7": 52,
+   "r10c11": 53,
+   "r10c13": 54,
+   "r11c4": 55,
+   "r11c5": 56,
+   "r11c11": 57,
+   "r11c12": 58,
+   "r12c1": 59,
+   "r12c2": 60,
+   "r12c3": 61,
+   "r12c9": 62,
+   "r12c10": 63,
+   "r13c1": 64,
+   "r13c5": 65,
+   "r13c9": 66,
+   "r13c15": 67,
+   "r13c16": 68,
+   "r13c17": 69,
+   "r14c1": 70,
+   "r14c4": 71,
+   "r14c8": 72,
+   "r14c13": 73,
+   "r14c14": 74,
+   "r15c1": 75,
+   "r15c7": 76,
+   "r15c12": 77,
+   "r16c1": 78,
+   "r16c7": 79,
+   "r16c12": 80,
+   "r17c1": 81,
+   "r17c7": 82,
+   "r17c12": 83
+  },
+  "transcription": "sha256:b4173de9b60d63ef2388fd18dd3dafb946ca8686a9fcbc99121f9cdda69514ef",
+  "inputs": {
+   "readings/1.xd": "sha256:b4173de9b60d63ef2388fd18dd3dafb946ca8686a9fcbc99121f9cdda69514ef",
+   "readings/1.doubts.tsv": "sha256:4e54300ff039629a8a4f24903a7a47d184dd30412ca764485c710c7804dd84af",
+   "readings/2.xd": "sha256:b4173de9b60d63ef2388fd18dd3dafb946ca8686a9fcbc99121f9cdda69514ef",
+   "readings/2.doubts.tsv": "sha256:d9f87b5ca9b6e77758724d8117e2ebf6a6733728b93ad6c32474287ce20eec35",
+   "compare.json": "sha256:d234d8432be489e2f2a8f0620a14904657fe9c0e76036ac55f55a83a408cb577",
+   "trace.json": "sha256:f6b3224b07439890b4cff3c13c178c6fe48bbebe88d30ac569509812b467e266",
+   "checks.json": "sha256:32f3094f6d8e3da64964ee9cacea4b67a83ccf8bc9a9e01d58320148ccd4f662",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }

@@ -1,0 +1,123 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T23:38:52Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:e38fb06088e408c2291cd1bb2d2718085f3a7de34fe08abf8618d857a066312a",
+  "readings/2.xd": "sha256:aab23dd1fc707e540059b175694c7f17d5d3f3e0b67b968ac9967f84cf5fa1b1"
+ },
+ "counts": {
+  "values": 1023,
+  "agreed": 1019,
+  "differ": 4,
+  "agreement": 0.9961,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 392,
+    "agreed": 390
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "THE WORLD'S MOST ORNERY CROSSWORD",
+    "2": "The World's Most Ornery Crossword"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "HENRY HOOK",
+    "2": "Henry Hook"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "HENRY HOOK",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:d84ba4ef45539f345579032f41d2116d658ab51a57ccac1faf0f57c68e75252c"
+   }
+  },
+  {
+   "id": "clue:D43^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "C & W singer Lynn",
+    "2": "C&W singer Lynn"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "C & W singer Lynn",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:96984f520c10633622f25ec18789d40e58cba355e975aaf43d28944841a30059"
+   }
+  },
+  {
+   "id": "clue:D72^Easy",
+   "kind": "clue",
+   "values": {
+    "1": "\"'March ___ said\" (\"Barbara Frietchie\"): 2 wds.",
+    "2": "\" 'March ___ said\" (\"Barbara Frietchie\"): 2 wds."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 429494,
+  "seconds": 16.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 12,
+   "output": 1174,
+   "cache_read": 389378,
+   "cache_write": 38930
+  },
+  "dollars": 0.2961,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-aa4933f3fea8a1734.jsonl): every model call's usage, at list prices"
+ }
+}

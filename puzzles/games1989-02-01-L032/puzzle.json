@@ -86,7 +86,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -100,6 +100,250 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-February_March-1989-images leaf 81"
+  },
+  {
+   "at": "2026-12-13T23:36:23Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:24Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:37:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "305 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:37:59Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:37:59Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:37:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T23:39:27Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:43Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:42:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:02Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-02-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 4 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Title",
+   "header:Author",
+   "header:Byline"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "HALF-BAKED ALASKA",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Half-Baked Alaska",
+    "why": "printed all caps; case kept as printed"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r5c1": 23,
+   "r5c7": 24,
+   "r5c13": 25,
+   "r5c14": 26,
+   "r5c15": 27,
+   "r6c4": 28,
+   "r6c6": 29,
+   "r6c9": 30,
+   "r6c11": 31,
+   "r6c12": 32,
+   "r7c1": 33,
+   "r7c2": 34,
+   "r7c3": 35,
+   "r7c5": 36,
+   "r7c8": 37,
+   "r7c11": 38,
+   "r8c1": 39,
+   "r8c4": 40,
+   "r8c9": 41,
+   "r8c10": 42,
+   "r9c1": 43,
+   "r9c8": 44,
+   "r9c13": 45,
+   "r10c1": 46,
+   "r10c6": 47,
+   "r10c7": 48,
+   "r10c9": 49,
+   "r10c12": 50,
+   "r11c1": 51,
+   "r11c6": 52,
+   "r11c8": 53,
+   "r11c11": 54,
+   "r11c13": 55,
+   "r11c14": 56,
+   "r11c15": 57,
+   "r12c4": 58,
+   "r12c5": 59,
+   "r12c10": 60,
+   "r13c1": 61,
+   "r13c2": 62,
+   "r13c3": 63,
+   "r13c7": 64,
+   "r13c12": 65,
+   "r14c1": 66,
+   "r14c7": 67,
+   "r14c12": 68,
+   "r15c1": 69,
+   "r15c7": 70,
+   "r15c12": 71
+  },
+  "transcription": "sha256:edfceaf96798b833a7056d3a6caf09a3ecf45f1f8b448ff461abb2061c163bb4",
+  "inputs": {
+   "readings/1.xd": "sha256:2794c5c0557e7cef86f49cae3e0f423068a4cab05a7814fac9416dbd8f4db530",
+   "readings/1.doubts.tsv": "sha256:6977807c33c2c5bb67bc7c3c55d1f081d13927028014fc574b20beeb3f8b6df0",
+   "readings/2.xd": "sha256:8e80ec90edaa40c74c314b16dce5a9ada871ffea08e0b494363665001990b22f",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:662d6edcd7c198979cef20bdc37d202a2e8ce6eaf3be14d7d583b3b76bc70484",
+   "trace.json": "sha256:a794bbaeb939b9346f4591801f618f9d52997a52e1f7b3838ceb5fb2c4c9ba85",
+   "checks.json": "sha256:e3780d272357e09a7fc82d118bb17ef46798b670c2b3d2c75f2bde81794ba3dd",
+   "calls.jsonl": "sha256:3675a7b41d69a2eccd7ff9bc44583587541776956e704756ba7adf5ab03560b7",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:02Z",
+  "xdid": "games1989-02-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-02-01.xd",
+  "xd_sha256": "sha256:c2188a7e478863a6bbee808c2b08fb3e4d410313813bde6e468b2cb56b683a6d",
+  "xd_fp": "ce0a92c5c916",
+  "transcription": "sha256:edfceaf96798b833a7056d3a6caf09a3ecf45f1f8b448ff461abb2061c163bb4",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-02-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-February_March-1989-images/page/n32/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-February_March-1989-images leaf 32)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-February_March-1989-images/page/n81/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-February_March-1989-images leaf 81)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-02-01.xd",
+   "sha256": "c2188a7e478863a6bbee808c2b08fb3e4d410313813bde6e468b2cb56b683a6d",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
 }

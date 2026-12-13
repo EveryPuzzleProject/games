@@ -87,7 +87,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -101,6 +101,288 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: games-99-1989-august leaf 45"
+  },
+  {
+   "at": "2026-12-13T23:37:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:37:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:38:50Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "393 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:38:52Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 100, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:38:52Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:38:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T23:39:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:52Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:52Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:42:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:08Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-08-01e (pinned for its place: games-99-1989-august leaf 37, 17x17), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 6 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "clue:D34"
+  ],
+  "settled_by_model": [
+   "header:Title"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Evasive Action",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "EVASIVE ACTION",
+    "why": "printed in all-capital display type; case is a style choice"
+   },
+   {
+    "value": "clue:D34",
+    "reading": 2,
+    "where": "D34",
+    "wrote": "Spain's second-longest river",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Spain's secondlongest river",
+    "why": "hyphen falls at a line end; kept as part of the compound word"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "EVASIVE ACTION",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Evasive Action",
+    "why": "printed in display capitals; case may be typographic only"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c6": 16,
+   "r2c11": 17,
+   "r2c15": 18,
+   "r3c1": 19,
+   "r3c5": 20,
+   "r3c10": 21,
+   "r3c14": 22,
+   "r4c2": 23,
+   "r4c10": 24,
+   "r5c4": 25,
+   "r5c9": 26,
+   "r5c15": 27,
+   "r5c16": 28,
+   "r5c17": 29,
+   "r6c1": 30,
+   "r6c2": 31,
+   "r6c3": 32,
+   "r6c5": 33,
+   "r6c8": 34,
+   "r6c13": 35,
+   "r7c1": 36,
+   "r7c4": 37,
+   "r7c8": 38,
+   "r7c11": 39,
+   "r7c12": 40,
+   "r7c15": 41,
+   "r8c1": 42,
+   "r8c6": 43,
+   "r8c7": 44,
+   "r8c11": 45,
+   "r8c14": 46,
+   "r9c1": 47,
+   "r9c5": 48,
+   "r9c10": 49,
+   "r9c15": 50,
+   "r9c16": 51,
+   "r9c17": 52,
+   "r10c4": 53,
+   "r10c9": 54,
+   "r10c14": 55,
+   "r11c1": 56,
+   "r11c2": 57,
+   "r11c3": 58,
+   "r11c5": 59,
+   "r11c8": 60,
+   "r11c13": 61,
+   "r12c1": 62,
+   "r12c4": 63,
+   "r12c8": 64,
+   "r12c11": 65,
+   "r12c12": 66,
+   "r12c15": 67,
+   "r13c1": 68,
+   "r13c6": 69,
+   "r13c7": 70,
+   "r13c11": 71,
+   "r13c14": 72,
+   "r14c4": 73,
+   "r14c10": 74,
+   "r14c15": 75,
+   "r14c16": 76,
+   "r15c1": 77,
+   "r15c2": 78,
+   "r15c3": 79,
+   "r15c9": 80,
+   "r15c17": 81,
+   "r16c1": 82,
+   "r16c5": 83,
+   "r16c9": 84,
+   "r16c14": 85,
+   "r17c1": 86,
+   "r17c5": 87,
+   "r17c9": 88,
+   "r17c14": 89
+  },
+  "transcription": "sha256:927007764127b0de2b0f6a93f17857cf6507c0f0783287c62405a67821f379b8",
+  "inputs": {
+   "readings/1.xd": "sha256:1a7bc0503ffedf6ffc00cca90180eff022c8cf314d79179dc1d3484186ddc58b",
+   "readings/1.doubts.tsv": "sha256:c85d021ec243709d01492b0ddec59adead9fb4d79f7ae8e9557c607ec459503c",
+   "readings/2.xd": "sha256:ced8e60ccccb9fd7f372e0cad0f13c2d81ffc8d3ca05e690a47c90cf403c8b56",
+   "readings/2.doubts.tsv": "sha256:563d5e728b5aac53860e25ca54b47780b8e780a8671f363936c4faa14bf7023c",
+   "compare.json": "sha256:aa87a532d7f18976b5910ffb107b9db9d4fb98747c88be198a0d1975f2946954",
+   "trace.json": "sha256:23b0e4094caca4579e84776685ca6f9d47de587d5d1f4e07d823b3b6da0fe369",
+   "checks.json": "sha256:9f839290f5cf5e129204de0d53615d8fb160f3defebc8d7816f8fa6eade0ee2b",
+   "calls.jsonl": "sha256:432c985748cab78f5380681a2185f8310819b0b4f8578867845e0ec0288693ac",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:08Z",
+  "xdid": "games1989-08-01e",
+  "xdid_from": "pinned for its place: games-99-1989-august leaf 37, 17x17",
+  "batch": "games-1989",
+  "xd": "xd/games1989-08-01e.xd",
+  "xd_sha256": "sha256:7f03886542456854b1ea2d44b61ed36bcbfad5919c2acf5d50eda375eda25880",
+  "xd_fp": "087dddcd759a",
+  "transcription": "sha256:927007764127b0de2b0f6a93f17857cf6507c0f0783287c62405a67821f379b8",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-08-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-99-1989-august/page/n37/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-99-1989-august leaf 37)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-99-1989-august/page/n45/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-99-1989-august leaf 45)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-08-01e.xd",
+   "sha256": "7f03886542456854b1ea2d44b61ed36bcbfad5919c2acf5d50eda375eda25880",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
 }

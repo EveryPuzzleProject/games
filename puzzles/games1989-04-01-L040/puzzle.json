@@ -89,7 +89,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -103,6 +103,236 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-April_May-1989-images leaf 56"
+  },
+  {
+   "at": "2026-12-13T23:36:44Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:45Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:38:16Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "395 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:38:17Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 101, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:38:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:38:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T23:39:28Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:46Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 settled from sight, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:42:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D44: the readings differ (a pick by context)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D44"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D44",
+    "reading": 1,
+    "where": "D44",
+    "wrote": "Act antimagnetically",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Act anti-magnetically",
+    "why": "hyphen at line end (\"anti-/magnetically\"): line-break hyphen or part of the word?"
+   },
+   {
+    "value": "clue:D71",
+    "reading": 1,
+    "where": "D71",
+    "wrote": "Babbled baby-talk",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Babbled babytalk",
+    "why": "hyphen at line end (\"baby-/talk\"): kept as part of the word"
+   },
+   {
+    "value": "clue:D85",
+    "reading": 2,
+    "where": "D85",
+    "wrote": "\"Born in the ___\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"Born in the\" ___",
+    "why": "closing quote printed above the blank on a wrapped line; order of quote and blank ambiguous"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D44",
+    "why": "the readings differ (a pick by context)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c7": 16,
+   "r2c13": 17,
+   "r3c1": 18,
+   "r3c6": 19,
+   "r3c13": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c9": 23,
+   "r4c12": 24,
+   "r4c15": 25,
+   "r5c1": 26,
+   "r5c4": 27,
+   "r5c6": 28,
+   "r5c8": 29,
+   "r5c11": 30,
+   "r5c14": 31,
+   "r6c4": 32,
+   "r6c5": 33,
+   "r6c8": 34,
+   "r6c10": 35,
+   "r6c12": 36,
+   "r7c1": 37,
+   "r7c2": 38,
+   "r7c3": 39,
+   "r7c8": 40,
+   "r7c11": 41,
+   "r7c15": 42,
+   "r7c16": 43,
+   "r7c17": 44,
+   "r8c1": 45,
+   "r8c7": 46,
+   "r8c14": 47,
+   "r9c1": 48,
+   "r9c5": 49,
+   "r9c6": 50,
+   "r9c11": 51,
+   "r9c13": 52,
+   "r9c15": 53,
+   "r10c1": 54,
+   "r10c4": 55,
+   "r10c6": 56,
+   "r10c8": 57,
+   "r10c9": 58,
+   "r10c10": 59,
+   "r10c13": 60,
+   "r10c14": 61,
+   "r11c1": 62,
+   "r11c5": 63,
+   "r11c12": 64,
+   "r12c4": 65,
+   "r12c8": 66,
+   "r12c12": 67,
+   "r13c1": 68,
+   "r13c2": 69,
+   "r13c3": 70,
+   "r13c7": 71,
+   "r13c9": 72,
+   "r13c11": 73,
+   "r13c14": 74,
+   "r13c15": 75,
+   "r13c16": 76,
+   "r13c17": 77,
+   "r14c1": 78,
+   "r14c5": 79,
+   "r14c8": 80,
+   "r14c11": 81,
+   "r14c13": 82,
+   "r14c15": 83,
+   "r15c1": 84,
+   "r15c4": 85,
+   "r15c7": 86,
+   "r15c10": 87,
+   "r15c14": 88,
+   "r16c1": 89,
+   "r16c7": 90,
+   "r16c13": 91,
+   "r17c1": 92,
+   "r17c7": 93,
+   "r17c13": 94
+  },
+  "transcription": "sha256:25dc5535d047c41863c9b2894126c0ab87171763f355ff866e11a0d399ba26dc",
+  "inputs": {
+   "readings/1.xd": "sha256:25dc5535d047c41863c9b2894126c0ab87171763f355ff866e11a0d399ba26dc",
+   "readings/1.doubts.tsv": "sha256:51957fbb235aa8373256caeee18082f55c71ea62107149b8122c7e977b12914c",
+   "readings/2.xd": "sha256:697e3cdf35819405af087599f4b59ab1d79e15a3178e923bafc384e7446894ed",
+   "readings/2.doubts.tsv": "sha256:2cd4effcf3dfaca8bc1cff13a7881c610968ba9e16e282ab6102550951e0b892",
+   "compare.json": "sha256:d4f4049c9e2fe722cf34e0d9c333fe56714832a9e5bf66662560fb457d479f81",
+   "trace.json": "sha256:636311e69f7a283efbf264a8ffc7e42c41a710825d9d342fd70a38584c9e5b74",
+   "checks.json": "sha256:ba6a34b037bb87c30672a3c1227ef6a16c308aee5c7906f37dbe31de51d35693",
+   "calls.jsonl": "sha256:e2641aeb1e0a9a42981c3d277e72892a47202e470071cfa0ebe3a884941b06ea",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }

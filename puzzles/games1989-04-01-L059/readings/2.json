@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0059": "sha256:ca15afca3e942a13e1442a7dc8e6f9d170867f1162b6bbc6b5a9b246505ec43f",
+  "leaf0090": "sha256:0c0ac218ad041eacf3833b90f4db5bbf1d312b1bb5e1b89b094c87d1f70f05e0"
+ },
+ "tokens": 1526363,
+ "seconds": 2849.1,
+ "made": "2026-12-13T23:42:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4519d33bc07a5b8fdeaf21aa338a74068a667981edf42c8a377e8e706da4bc4c",
+ "doubts": "sha256:f0481aebec9c6bf45c57742d1279baa54d2586087387dd9866f261cc51be1034",
+ "notes": "# GAMES Apr/May 1989, p. 31: BI-WORDS by Henry Hook\n\nGRID: 19x19 (across by down), 130 slots (65 across, 65 down). Black squares on the puzzle grid match the key.\n\nSolution used: the \"31 BI-WORDS\" key on leaf0090 (Answers page 60), the grid outlined in leaf0090_where.jpg. Its heading names this puzzle (page 31, BI-WORDS), its black-square pattern matches the puzzle grid, and its letters in the 65 numbered squares spell the quotation printed beneath it (\"I figure you have the same chance of winning the lottery whether you play or not\").\n\nForm: the puzzle is a Bi-Words. Clues are printed in 65 numbered pairs; the two answers of pair N cross in the grid square numbered N, and the clue order within a pair does not say which is Across. The numbers printed in the grid (1-65) are the quotation's letter positions, not word starts. In out.xd the clues carry standard xd numbering; each pair was split into its Across and Down clue by matching each clue to the printed answers through square N. Printed pair number -> square (row, col): 1 r1c17, 2 r19c16, 3 r13c12, 4 r2c12, 5 r13c7, 6 r5c5, 7 r17c1, 8 r13c19, 9 r8c14, 10 r19c2, 11 r2c6, 12 r16c9, 13 r12c17, 14 r12c3, 15 r19c7, 16 r7c3, 17 r11c9, 18 r9c11, 19 r1c8, 20 r12c5, 21 r8c18, 22 r10c6, 23 r19c13, 24 r6c9, 25 r5c16, 26 r18c3, 27 r14c8, 28 r17c8, 29 r5c12, 30 r16c5, 31 r7c8, 32 r3c18, 33 r17c19, 34 r12c13, 35 r3c4, 36 r6c17, 37 r14c18, 38 r14c1, 39 r4c2, 40 r9c7, 41 r18c17, 42 r11c15, 43 r8c1, 44 r1c3, 45 r13c2, 46 r9c16, 47 r16c18, 48 r2c1, 49 r8c10, 50 r1c14, 51 r18c6, 52 r11c4, 53 r15c11, 54 r7c19, 55 r4c15, 56 r15c15, 57 r3c13, 58 r2c19, 59 r6c2, 60 r15c4, 61 r4c11, 62 r18c12, 63 r3c7, 64 r7c13, 65 r17c14.\n\nHeader: title, byline and stars printed in capitals: \"BI-WORDS ★★★ ... BY HENRY HOOK\". The intro text (pairs instruction, Fran Lebowitz quotation) is not a clue and is not transcribed.\n\nSpecial squares: none (no circles or shading). Words with no printed clue: none. Unreadable: none.\nItalics in print (not marked): \"pro nobis\", \"The NeverEnding Story\", \"familia\", \"numero\", \"La Cage aux Folles\".\nA37 \"Karate heirarchy\" is printed so (misprint?).\n\nSELF-CHECK: script over out.xd: 130 slots, 130 clues (65 A, 65 D); every clue number matches a slot in the grid's standard numbering, every answer equals its slot's letters (lengths match); puzzle-scan black squares match the grid at all 361 cells; 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 36,
+  "output": 15986,
+  "cache_read": 1367256,
+  "cache_write": 143085
+ },
+ "dollars": 1.3087,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae2eb1b0717f7ba26.jsonl): every model call's usage, at list prices"
+}

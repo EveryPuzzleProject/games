@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:42:48Z",
+ "inputs": {
+  "readings/1.xd": "sha256:bc58e765e78caea0c24e18db2b4716367ed74366751f9acae7a1bc28303f66e0",
+  "readings/2.xd": "sha256:85e54e7adea67a7388e10ea6143cb6d80851b5b1cf7c1fc68a44997910b0d7a6",
+  "compare.json": "sha256:8ba3813c39654ca6671be08874f5bcc0eca99f59d674de29a0eeb312612dc528",
+  "calls.jsonl": "sha256:a780a532a7cfd3f7fd63e7499dd17a452fdadd53ea6e7a741dec0a6081b52f20",
+  "puzzle.json#pages": "sha256:d1e25a22749a6d9c0fa67bf0831d66b7248ef1fa604953b0fc85121bec51cd96",
+  "trace.json": "sha256:158cba2c9d1dd2b711b17e7db4f35f1a3b9b78ad402b711a369d4431a3b01877"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "19x19"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "120 clues for 120 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Answer to the title” at A25, A89, D13, D34"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Answer to the title”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Answer to the title”"
+   }
+  ]
+ }
+}

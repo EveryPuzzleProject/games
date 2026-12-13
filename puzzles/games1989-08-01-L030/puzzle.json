@@ -86,7 +86,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -100,6 +100,180 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-August_September-1989-images leaf 63"
+  },
+  {
+   "at": "2026-12-13T23:37:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:37:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:38:44Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "304 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:38:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:38:45Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:38:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D44: reading 1 proposes 'Heart's' be corrected to 'Hearts'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D44",
+    "printed": "Heart's",
+    "meant": "Hearts'",
+    "by": "reading 1",
+    "why": "misprint? apostrophe placement as printed",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D44",
+    "reading": 1,
+    "where": "D44",
+    "wrote": "Queen of Heart's pastries",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Queen of Hearts' pastries",
+    "why": "misprint? apostrophe placement as printed"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 2,
+    "where": "D44",
+    "wrote": "Queen of Heart's pastries",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Queen of Hearts' pastries",
+    "why": "misprint? apostrophe placement as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D44",
+    "why": "reading 1 proposes 'Heart's' be corrected to 'Hearts'' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c5": 15,
+   "r2c10": 16,
+   "r3c1": 17,
+   "r4c1": 18,
+   "r4c5": 19,
+   "r4c9": 20,
+   "r4c13": 21,
+   "r5c2": 22,
+   "r5c4": 23,
+   "r5c8": 24,
+   "r5c12": 25,
+   "r6c4": 26,
+   "r6c6": 27,
+   "r6c7": 28,
+   "r6c12": 29,
+   "r6c13": 30,
+   "r6c14": 31,
+   "r6c15": 32,
+   "r7c2": 33,
+   "r7c3": 34,
+   "r7c10": 35,
+   "r7c11": 36,
+   "r8c1": 37,
+   "r8c9": 38,
+   "r9c1": 39,
+   "r9c8": 40,
+   "r10c1": 41,
+   "r10c7": 42,
+   "r11c4": 43,
+   "r11c5": 44,
+   "r11c6": 45,
+   "r11c11": 46,
+   "r11c13": 47,
+   "r11c14": 48,
+   "r12c1": 49,
+   "r12c2": 50,
+   "r12c3": 51,
+   "r12c5": 52,
+   "r12c9": 53,
+   "r12c10": 54,
+   "r12c13": 55,
+   "r12c15": 56,
+   "r13c1": 57,
+   "r13c4": 58,
+   "r13c8": 59,
+   "r13c12": 60,
+   "r14c1": 61,
+   "r15c1": 62,
+   "r15c7": 63,
+   "r15c12": 64
+  },
+  "transcription": "sha256:d02ceedcf4406a18d78a1e32dd6ad96cc486f41358ebfa4a230a8ff440b697f9",
+  "inputs": {
+   "readings/1.xd": "sha256:d02ceedcf4406a18d78a1e32dd6ad96cc486f41358ebfa4a230a8ff440b697f9",
+   "readings/1.doubts.tsv": "sha256:91bdda612a1ad6e25a101076655fb63e96cfd18c90207b8a723d0e651bea1399",
+   "readings/2.xd": "sha256:d02ceedcf4406a18d78a1e32dd6ad96cc486f41358ebfa4a230a8ff440b697f9",
+   "readings/2.doubts.tsv": "sha256:91bdda612a1ad6e25a101076655fb63e96cfd18c90207b8a723d0e651bea1399",
+   "compare.json": "sha256:5de036cd4ab3638aefc903e4029942fda4bf4e7dc477feb1755c43ccd8f68209",
+   "trace.json": "sha256:9a15eaa23c9fb5cec97c1eb7648596394b40ce332e5a10b4cd03d903501c8a32",
+   "checks.json": "sha256:2582475b836027112841c83640ece367c08cc54575d358071379a7f32097ae9e",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }

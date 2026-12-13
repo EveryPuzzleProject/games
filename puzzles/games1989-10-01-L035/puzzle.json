@@ -88,7 +88,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -102,6 +102,284 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-October_November-1989-images leaf 63"
+  },
+  {
+   "at": "2026-12-13T23:37:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:37:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:39:02Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "393 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:39:04Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 99, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:39:04Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:39:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T23:39:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:53Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T23:42:53Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:42:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:09Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-10-01c (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 5 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "clue:A55"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A55",
+    "reading": 1,
+    "where": "A55",
+    "wrote": "The Iliad, e.g.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The Iliad,e.g.",
+    "why": "space after the comma following the italic title is very narrow"
+   },
+   {
+    "value": "clue:A55",
+    "reading": 2,
+    "where": "A55",
+    "wrote": "The Iliad,e.g.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The Iliad, e.g.",
+    "why": "no visible space after comma (italic kerning)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "COMMAND PERFORMANCES",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Command Performances",
+    "why": "printed in all-caps display type"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r2c1": 16,
+   "r2c6": 17,
+   "r2c14": 18,
+   "r3c1": 19,
+   "r3c6": 20,
+   "r3c13": 21,
+   "r4c1": 22,
+   "r4c5": 23,
+   "r4c7": 24,
+   "r4c13": 25,
+   "r5c4": 26,
+   "r5c6": 27,
+   "r5c10": 28,
+   "r5c11": 29,
+   "r5c12": 30,
+   "r5c15": 31,
+   "r6c1": 32,
+   "r6c2": 33,
+   "r6c3": 34,
+   "r6c8": 35,
+   "r6c9": 36,
+   "r6c14": 37,
+   "r7c1": 38,
+   "r7c7": 39,
+   "r7c13": 40,
+   "r8c1": 41,
+   "r8c7": 42,
+   "r8c11": 43,
+   "r8c15": 44,
+   "r8c16": 45,
+   "r8c17": 46,
+   "r9c1": 47,
+   "r9c5": 48,
+   "r9c6": 49,
+   "r9c10": 50,
+   "r9c15": 51,
+   "r10c1": 52,
+   "r10c4": 53,
+   "r10c9": 54,
+   "r10c14": 55,
+   "r11c4": 56,
+   "r11c8": 57,
+   "r11c12": 58,
+   "r11c13": 59,
+   "r12c1": 60,
+   "r12c2": 61,
+   "r12c3": 62,
+   "r12c6": 63,
+   "r12c12": 64,
+   "r13c1": 65,
+   "r13c5": 66,
+   "r13c11": 67,
+   "r14c1": 68,
+   "r14c4": 69,
+   "r14c8": 70,
+   "r14c9": 71,
+   "r14c10": 72,
+   "r14c13": 73,
+   "r14c15": 74,
+   "r14c16": 75,
+   "r14c17": 76,
+   "r15c1": 77,
+   "r15c6": 78,
+   "r15c7": 79,
+   "r15c12": 80,
+   "r15c14": 81,
+   "r16c1": 82,
+   "r16c6": 83,
+   "r16c14": 84,
+   "r17c1": 85,
+   "r17c6": 86,
+   "r17c14": 87
+  },
+  "transcription": "sha256:d879ee3e2aa01c1335ad52a504eae9cebecac23fcd2cce67ae77995d32fb95f2",
+  "inputs": {
+   "readings/1.xd": "sha256:82d8ed89f00e1bb13f5a7b3fd343ec07cad12e288ff21b8d1111c3543401e272",
+   "readings/1.doubts.tsv": "sha256:5209e70764f06e74a8b71aec73ba3fd5f5ae30748897b72ce70cff0b0b7e5661",
+   "readings/2.xd": "sha256:3c6488b528ff0a0ebbff980d1e8b31fece0d26cdbf09ea5ace13e5bcb3fa2c82",
+   "readings/2.doubts.tsv": "sha256:f5fb18351ff9a6af5102cc748c694fb87e348061b8b139ae914b1ae6976427b8",
+   "compare.json": "sha256:ad5ed3381b44b2e38343900132256fae459e2d71bd9b7a90d5a59017db44b1a3",
+   "trace.json": "sha256:b03963154c11490db3589c59b3c520c4cecc4e51364ed9ac8e9e53ab50939753",
+   "checks.json": "sha256:4caaed447f9bd770db2a92eeb207e56e3c324fc7f229eab04a5ebd66ae5adf44",
+   "calls.jsonl": "sha256:af91656d612452cca59f21168d9ef8198081c7102ce23a731c46bf885e1a6ae5",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:09Z",
+  "xdid": "games1989-10-01c",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-10-01c.xd",
+  "xd_sha256": "sha256:77ea51df37af77e4c2351e6a87df9610ac8c5c21371a24f19b885b4e7a9901bb",
+  "xd_fp": "4709f8b7d89b",
+  "transcription": "sha256:d879ee3e2aa01c1335ad52a504eae9cebecac23fcd2cce67ae77995d32fb95f2",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-10-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-October_November-1989-images/page/n35/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-October_November-1989-images leaf 35)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-October_November-1989-images/page/n63/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-October_November-1989-images leaf 63)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-10-01c.xd",
+   "sha256": "77ea51df37af77e4c2351e6a87df9610ac8c5c21371a24f19b885b4e7a9901bb",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
 }

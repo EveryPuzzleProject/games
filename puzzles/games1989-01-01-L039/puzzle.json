@@ -89,7 +89,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T21:52:46Z",
@@ -103,6 +103,225 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-January-1989-images leaf 47"
+  },
+  {
+   "at": "2026-12-13T23:36:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:37:45Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "390 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:37:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 94, loose 2, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:37:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:37:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:01Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-01-01d (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 4 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c13": 9,
+   "r1c14": 10,
+   "r1c15": 11,
+   "r1c16": 12,
+   "r1c17": 13,
+   "r2c1": 14,
+   "r2c5": 15,
+   "r2c7": 16,
+   "r2c11": 17,
+   "r2c13": 18,
+   "r3c1": 19,
+   "r3c6": 20,
+   "r3c12": 21,
+   "r4c1": 22,
+   "r4c9": 23,
+   "r4c14": 24,
+   "r5c1": 25,
+   "r5c6": 26,
+   "r5c8": 27,
+   "r5c10": 28,
+   "r5c14": 29,
+   "r6c4": 30,
+   "r6c5": 31,
+   "r6c8": 32,
+   "r6c9": 33,
+   "r6c13": 34,
+   "r7c1": 35,
+   "r7c2": 36,
+   "r7c3": 37,
+   "r7c7": 38,
+   "r7c11": 39,
+   "r7c15": 40,
+   "r7c16": 41,
+   "r8c1": 42,
+   "r8c7": 43,
+   "r8c10": 44,
+   "r8c12": 45,
+   "r9c1": 46,
+   "r9c5": 47,
+   "r9c6": 48,
+   "r9c11": 49,
+   "r9c15": 50,
+   "r9c17": 51,
+   "r10c2": 52,
+   "r10c4": 53,
+   "r10c8": 54,
+   "r10c13": 55,
+   "r10c14": 56,
+   "r11c2": 57,
+   "r11c7": 58,
+   "r11c9": 59,
+   "r11c13": 60,
+   "r12c4": 61,
+   "r12c8": 62,
+   "r12c12": 63,
+   "r13c2": 64,
+   "r13c3": 65,
+   "r13c6": 66,
+   "r13c10": 67,
+   "r13c11": 68,
+   "r13c15": 69,
+   "r13c16": 70,
+   "r13c17": 71,
+   "r14c1": 72,
+   "r14c6": 73,
+   "r14c9": 74,
+   "r14c11": 75,
+   "r14c13": 76,
+   "r14c14": 77,
+   "r15c1": 78,
+   "r15c5": 79,
+   "r15c10": 80,
+   "r16c1": 81,
+   "r16c7": 82,
+   "r16c13": 83,
+   "r17c1": 84,
+   "r17c8": 85,
+   "r17c14": 86
+  },
+  "transcription": "sha256:c8949795da1099cc6269bd19a9e4e8e32f378a23100ac57b853877529a55c6de",
+  "inputs": {
+   "readings/1.xd": "sha256:c8949795da1099cc6269bd19a9e4e8e32f378a23100ac57b853877529a55c6de",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:c8949795da1099cc6269bd19a9e4e8e32f378a23100ac57b853877529a55c6de",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:681e6dd5a19c3d60cbd37014e647a9a0d966d3d7bcc2e1cae4600c8fc48014de",
+   "trace.json": "sha256:fef43d14afbc845cf8bbe3ed6091f14a7495470ffe48e8e5b32d36227b271e64",
+   "checks.json": "sha256:5d9d9576db1cccf633a7ec06b11e31bc6268cce534406b1feaeea79b55b807d4",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:00Z",
+  "xdid": "games1989-01-01d",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-01-01d.xd",
+  "xd_sha256": "sha256:952d798d5d77af71e19c5807039e7308fdcfecc690e41741537e6e9150cf51a3",
+  "xd_fp": "71cb424ac12b",
+  "transcription": "sha256:c8949795da1099cc6269bd19a9e4e8e32f378a23100ac57b853877529a55c6de",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-01-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-January-1989-images/page/n39/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-January-1989-images leaf 39)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-January-1989-images/page/n47/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-January-1989-images leaf 47)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-01-01d.xd",
+   "sha256": "952d798d5d77af71e19c5807039e7308fdcfecc690e41741537e6e9150cf51a3",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
 }

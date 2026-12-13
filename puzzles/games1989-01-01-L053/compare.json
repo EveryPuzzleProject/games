@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T23:37:50Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0949210b43a83cd973534db4977a290d7a3e6218c9596f6c4eeada46720023c5",
+  "readings/2.xd": "sha256:4bb5c2d12fdb27cc1fae5b2bb3275eb714192234fff35573dfa9d1c914738fa8"
+ },
+ "counts": {
+  "values": 481,
+  "agreed": 480,
+  "differ": 1,
+  "agreement": 0.9979,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 361,
+    "agreed": 361
+   },
+   "clue": {
+    "values": 114,
+    "agreed": 114
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "STAMFORD",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  }
+ ]
+}

@@ -89,7 +89,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T21:52:47Z",
@@ -103,6 +103,221 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-February_March-1989-images leaf 50"
+  },
+  {
+   "at": "2026-12-13T23:36:30Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:38:02Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "392 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:38:03Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 98, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:38:03Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:38:03Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:03Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-02-01e (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 2 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c5": 16,
+   "r2c10": 17,
+   "r2c14": 18,
+   "r3c1": 19,
+   "r3c4": 20,
+   "r3c9": 21,
+   "r3c14": 22,
+   "r4c1": 23,
+   "r4c8": 24,
+   "r4c14": 25,
+   "r5c1": 26,
+   "r5c7": 27,
+   "r5c9": 28,
+   "r5c13": 29,
+   "r6c4": 30,
+   "r6c9": 31,
+   "r6c12": 32,
+   "r7c1": 33,
+   "r7c2": 34,
+   "r7c3": 35,
+   "r7c7": 36,
+   "r7c8": 37,
+   "r7c12": 38,
+   "r7c16": 39,
+   "r7c17": 40,
+   "r8c1": 41,
+   "r8c6": 42,
+   "r8c11": 43,
+   "r8c15": 44,
+   "r9c1": 45,
+   "r9c5": 46,
+   "r9c10": 47,
+   "r9c15": 48,
+   "r10c1": 49,
+   "r10c5": 50,
+   "r10c9": 51,
+   "r10c14": 52,
+   "r11c1": 53,
+   "r11c4": 54,
+   "r11c8": 55,
+   "r11c13": 56,
+   "r12c3": 57,
+   "r12c7": 58,
+   "r12c11": 59,
+   "r12c12": 60,
+   "r13c1": 61,
+   "r13c2": 62,
+   "r13c7": 63,
+   "r13c11": 64,
+   "r13c15": 65,
+   "r13c16": 66,
+   "r13c17": 67,
+   "r14c1": 68,
+   "r14c6": 69,
+   "r14c10": 70,
+   "r14c12": 71,
+   "r15c1": 72,
+   "r15c6": 73,
+   "r15c11": 74,
+   "r16c1": 75,
+   "r16c6": 76,
+   "r16c10": 77,
+   "r16c15": 78,
+   "r17c1": 79,
+   "r17c6": 80,
+   "r17c10": 81,
+   "r17c15": 82
+  },
+  "transcription": "sha256:cb21ca7b8051f173f6dbd2ad0358b02e19e12d1061afe1f9b563cc54b04e5e78",
+  "inputs": {
+   "readings/1.xd": "sha256:cb21ca7b8051f173f6dbd2ad0358b02e19e12d1061afe1f9b563cc54b04e5e78",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:cb21ca7b8051f173f6dbd2ad0358b02e19e12d1061afe1f9b563cc54b04e5e78",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:04d814f075d9821570af7d8c17f8b9323cdd98025a4628d2250f850bca08a02d",
+   "trace.json": "sha256:1610c40477e5994e864b92a912a11a0c0999061d15e12b2a34aa8453f80fde82",
+   "checks.json": "sha256:1e86dc552f78b07a0584b317bf72da77fd039cfaf442eaec8213087866783094",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:03Z",
+  "xdid": "games1989-02-01e",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-02-01e.xd",
+  "xd_sha256": "sha256:c581b5a2685afc00ea5f69153be2dc98065200a44ff0bb8dc7c749e894858bec",
+  "xd_fp": "658f580ffa9a",
+  "transcription": "sha256:cb21ca7b8051f173f6dbd2ad0358b02e19e12d1061afe1f9b563cc54b04e5e78",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-02-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-February_March-1989-images/page/n47/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-February_March-1989-images leaf 47)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-February_March-1989-images/page/n50/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-February_March-1989-images leaf 50)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-02-01e.xd",
+   "sha256": "c581b5a2685afc00ea5f69153be2dc98065200a44ff0bb8dc7c749e894858bec",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
 }
