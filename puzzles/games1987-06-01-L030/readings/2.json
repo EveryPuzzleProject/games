@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:81074060ebd14e416794a68c3aa3a4478f4640d9e9db3bd444c60ee52fb88d2f",
+  "leaf0062": "sha256:80414ae113509454d8d9c02a7fa291db2a3e735ead4a2a7a3f72bf44377f5e91"
+ },
+ "tokens": 744137,
+ "seconds": 55.9,
+ "made": "2026-12-12T04:11:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:04ab246f787ba0d6b4f7d23ca88c10da0b2bc1ad096b5bd363109b8941a1a9ac",
+ "doubts": "sha256:4dedfb17e540b2c3fef26190785a9605a47006f97d84764ee0db9589fd8ed576",
+ "notes": "GRID: 11x11 (counted on leaf0030; matches the \"single 11 x 11 puzzle\" in the sidebar).\n\n- Solution used: \"27 1924 TEST OF WITS\" on leaf0062 (ANSWERS page 57), the grid outlined in leaf0062_where.jpg. Its heading names this puzzle and page 27, and its black-square pattern matches the puzzle grid square for square.\n- Clues headed HORIZONTAL and VERTICAL; written as A/D.\n- Title printed in all caps with two stars; stars put in Difficulty.\n- Author/Byline come from the page header \"BY F. GREGORY HARTSWICK\", outside the puzzle's outlined box (listed as doubts).\n- No circled or shaded squares. Every grid word has a printed clue.\n- Intro text (not a clue): \"This recently discovered puzzle appeared in the world's first crossword contest (see box). The winner's time was 10 minutes 10 2/5 seconds. How does your time compare? ANSWER, PAGE 57\".\n- Clues split over lines joined: D3, D6 (\"Notwithstand-/ing\" -> Notwithstanding), D12, D18, D26, D37, D38.\n\nSELF-CHECK: script over out.xd grid: 11 rows of 11; standard numbering gives 24 across and 24 down slots whose numbers equal the printed clue numbers exactly (24 A clues, 24 D clues); every answer taken from its slot, lengths match.\n",
+ "usage": {
+  "input": 20,
+  "output": 5652,
+  "cache_read": 677581,
+  "cache_write": 60884
+ },
+ "dollars": 0.5531,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7e4bf26e02d48399.jsonl): every model call's usage, at list prices"
+}

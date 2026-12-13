@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:12:05Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:d55bbeca08f7495be91a586021176f9d8721c594715e54f8eda831c02e1c634e",
+  "readings/2.xd": "sha256:d9b515aad275ad4fa24d77d5b7a77965b9f1ddc1578e9ee00844045c359cd8c6"
+ },
+ "counts": {
+  "values": 1031,
+  "agreed": 1030,
+  "differ": 1,
+  "agreement": 0.999,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 400,
+    "agreed": 400
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "BY RICHARD SILVESTRI",
+    "2": "by Richard Silvestri"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY RICHARD SILVESTRI",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:7a2f8443e75aa6c5363bfc4f1264309e068b7d084f9149b629f8c10ed259e995"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 282717,
+  "seconds": 6.8,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 550,
+   "cache_read": 244494,
+   "cache_write": 37665
+  },
+  "dollars": 0.2483,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a0726e7b3e3c7fdb7.jsonl): every model call's usage, at list prices"
+ }
+}

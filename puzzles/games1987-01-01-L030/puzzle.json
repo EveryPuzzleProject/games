@@ -1,0 +1,337 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1987-01-01-L030",
+ "publication": "games",
+ "issue": "1987-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Screen Play",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-January-1987-images",
+   "scan": "Games-Magazine-January-1987-images",
+   "leaf": 30,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1768,
+    640,
+    4470,
+    3358
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:3beb634d1ada): its quad's bounding box, grid s0-L030-g1 15x15",
+   "grid": "s0-L030-g1",
+   "twins": [
+    "s1-L028-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1987-images",
+   "scan": "Games-Magazine-January-1987-images",
+   "leaf": 30,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    358,
+    349,
+    4514,
+    6028
+   ],
+   "area_from": "OCR text blocks b1, b4, b3, b8, b9 of s0-L030 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b4",
+    "b3",
+    "b8",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-January-1987-images",
+   "scan": "Games-Magazine-January-1987-images",
+   "leaf": 66,
+   "role": "solution",
+   "area": [
+    1781,
+    3385,
+    3068,
+    4683
+   ],
+   "area_from": "the grid finder (s0-L066-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2ef3c631f54220618594982a48657232155b9098de6492ca131592ed0a114d43",
+  "map_json": "sha256:35962c7ab5909e36cc2c962a7b30d2d5c87d01ad08588620974243cbeeea7100",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER,PAGE 57",
+   "page": "s0-L066",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1987-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-12T03:40:57Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-12T03:41:15Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-January-1987-images leaf 66"
+  },
+  {
+   "at": "2026-12-12T04:11:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:11:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:11:44Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "307 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:11:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 77, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:11:45Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:11:45Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T04:12:41Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T04:14:11Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T04:14:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:14:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T04:14:22Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1987-01-01b (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1987; edition made, manifest held (not-published: the edition of the batch games-1987 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-12T04:15:33Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1987 (seed 2775922616): 2 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Author"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "SCREEN PLAY",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Screen Play",
+    "why": "printed in an all-caps display face; case as printed"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c5": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c11": 22,
+   "r5c4": 23,
+   "r5c9": 24,
+   "r5c10": 25,
+   "r6c1": 26,
+   "r6c2": 27,
+   "r6c3": 28,
+   "r6c8": 29,
+   "r7c1": 30,
+   "r7c7": 31,
+   "r7c13": 32,
+   "r7c14": 33,
+   "r7c15": 34,
+   "r8c1": 35,
+   "r8c5": 36,
+   "r8c6": 37,
+   "r8c12": 38,
+   "r9c1": 39,
+   "r9c5": 40,
+   "r9c12": 41,
+   "r10c4": 42,
+   "r10c10": 43,
+   "r10c11": 44,
+   "r11c2": 45,
+   "r11c3": 46,
+   "r11c9": 47,
+   "r12c1": 48,
+   "r12c8": 49,
+   "r12c13": 50,
+   "r12c14": 51,
+   "r12c15": 52,
+   "r13c1": 53,
+   "r13c6": 54,
+   "r13c7": 55,
+   "r13c12": 56,
+   "r14c1": 57,
+   "r14c6": 58,
+   "r14c12": 59,
+   "r15c1": 60,
+   "r15c6": 61,
+   "r15c12": 62
+  },
+  "transcription": "sha256:808a2290b4d46faf0100e430bee89f94991b69666fa6573782c19e3125eed8f1",
+  "inputs": {
+   "readings/1.xd": "sha256:5c792fd4ef3ff4a34ceb9fc86a1837300cfca2e2d067685a3a89b2c91b4052d6",
+   "readings/1.doubts.tsv": "sha256:db0a6d729689c8f6a9f15f6c39bb76f0e7fabc9e1021138e20cad641600f8430",
+   "readings/2.xd": "sha256:93b81e4be6ef26eafcbdc6ffae041e9e62dd405acacaeb2cfaa006b06e3ca1e9",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:e94b0f2fc19a70395642d02669df362b8ac1e05f88fc7852b94d828ffa955ded",
+   "trace.json": "sha256:bfd9e89300a6c4406c315d3ce155955d90284c7fdefe1853fc7435f2fb7e4613",
+   "checks.json": "sha256:f7540015274b68ca679a375407c59d359b40f7116066db23bf2a673bf052dc23",
+   "calls.jsonl": "sha256:d8ce22ae492836a5caedec5fb9dd959508072249c470db4c9e8d85ba7d474c34",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T04:14:22Z",
+  "xdid": "games1987-01-01b",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1987",
+  "xd": "xd/games1987-01-01b.xd",
+  "xd_sha256": "sha256:412ed43a680c4d7eb28562780c33648372303a3928ae085b77264e6254ef4167",
+  "xd_fp": "1eb3b71dafed",
+  "transcription": "sha256:808a2290b4d46faf0100e430bee89f94991b69666fa6573782c19e3125eed8f1",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1987-01-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-January-1987-images/page/n30/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-January-1987-images leaf 30)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-January-1987-images/page/n66/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-January-1987-images leaf 66)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1987-01-01b.xd",
+   "sha256": "412ed43a680c4d7eb28562780c33648372303a3928ae085b77264e6254ef4167",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1987 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g68dffe4",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
+}

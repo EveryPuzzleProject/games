@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0038": "sha256:dbdcbd3b245341f9c2edfebc5d53a0f3f690c666d16cf48ad02babf72e669d1a",
+  "leaf0036": "sha256:2a7db455c46b6b2ca4ed6abff4a064395823081e30a32fb83a15879e702d3726",
+  "leaf0037": "sha256:d77700319bb40e7b40279dec3df8cec84f70017aaea86eae8a0887b7cb492e70",
+  "leaf0055": "sha256:62d80783064b104889e9d9d41597fd57c780b615dc5186cb1591391d1a9191c7"
+ },
+ "tokens": 4391516,
+ "seconds": 263.1,
+ "made": "2026-12-12T04:11:36Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0fe1c42648647795534cbb2321bc5d1b0d8c80de0e177bbf68a62f8ef31b8db0",
+ "doubts": "sha256:685c5898da11587334f3bffeb0d271de09221a59ed9d757b16426b0fedc8a26f",
+ "notes": "# In a Phrase (GAMES Aug/Sep 1987, The World's Most Ornery Crossword)\n\n- GRID: 25x25 (across by down), counted on the puzzle grid on leaf0038; black squares detected per cell on both the puzzle grid and the key and they agree exactly (180-degree symmetric).\n- Solution used: the grid headed \"35 IN A PHRASE\" on leaf0055 (the one outlined in leaf0055_where.jpg). It is this puzzle's: the title matches the puzzle's subtitle \"In a Phrase\", its 25x25 black-square pattern is identical to the puzzle grid, and every answer fits its clue and numbering.\n- Two clue sets: Hard Clues (★★★) on leaf0036 (Across, Down 1-8) continuing under the grid on leaf0038 (Down 9-157); Easy Clues (★) on leaf0037. Hard set is the main `A1.`/`D1.` lines, Easy set is the `^Easy` lines.\n- Header: \"THE WORLD'S MOST ORNERY CROSSWORD\" (feature, display caps), \"BY STANLEY NEWMAN\", subtitle \"In a Phrase\" used as Title.\n- No circled or shaded letter squares. No words without printed clues.\n- Small-caps words inside Easy clues (anagram fodder such as SENT, GET OAR) written in capitals.\n- Easy A59 prints \"Opthalmologist's\" (kept as printed, listed as misprint?).\n- Nothing unreadable; no `?` squares.\n\nSELF-CHECK: script over out.xd: grid 25x25, all rows equal length; across 93 clues for 93 slots, down 97 for 97 slots; clue numbers equal the grid's numbering; every answer equals its slot's letters (0 mismatches); 190 Easy alternates, one per clue.\n",
+ "usage": {
+  "input": 74,
+  "output": 27935,
+  "cache_read": 4225457,
+  "cache_write": 138050
+ },
+ "dollars": 2.0943,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab1c502c501c3b99f.jsonl): every model call's usage, at list prices"
+}

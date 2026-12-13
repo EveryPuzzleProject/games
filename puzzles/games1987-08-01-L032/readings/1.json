@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:408e08b8de3f9976ddae795ba169b7e384a9e562f17f591d64ac59d50348b9a7",
+  "leaf0055": "sha256:62d80783064b104889e9d9d41597fd57c780b615dc5186cb1591391d1a9191c7"
+ },
+ "tokens": 2300932,
+ "seconds": 124.0,
+ "made": "2026-12-12T04:11:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c04e2546821b353faab87526141028a6e9e3ec2154595999c0b4055802aa4d43",
+ "doubts": "sha256:658017d63f8f0bd29748e8a006ac452b30d0054d76f47a99d1702bf4dd6f44bb",
+ "notes": "GRID: 21x21 (across by down), 138 slots (65 across, 73 down).\n\n- Solution used: leaf0055, \"31 WHAT'S MY LINE?\" (the outlined key, top left of the answers page). It matches this puzzle by title and page number (puzzle on page 31, \"ANSWER, PAGE 54\"), and its black-square pattern gives exactly the printed clue numbers 1-124.\n- Key letters are crisp; no unclear squares.\n- No circled or shaded letter squares.\n- All words in the grid have printed clues.\n- Header: \"WHAT'S MY LINE?\" with three stars; credit \"BY CATHY MILLHAUSER\" in capitals, written as printed.\n- Italics in clues (Beverly Hillbillies, Easy Street, Moonlighting, TV Guide, I in \"I, ___\", Animal House, Dies) not marked.\n- A32 and D76: the closing quotes are set on the continuation line, raised over the \". . .\" ; written as \"... ...\" with the quote last.\n\nSELF-CHECK: script over out.xd's grid: every answer equals its slot's letters (lengths match), clue numbers match grid numbering, 65 across clues = 65 across slots, 73 down clues = 73 down slots; all rows 21 wide.\n",
+ "usage": {
+  "input": 52,
+  "output": 11808,
+  "cache_read": 2212777,
+  "cache_write": 76295
+ },
+ "dollars": 1.0604,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a04b918c81973962d.jsonl): every model call's usage, at list prices"
+}

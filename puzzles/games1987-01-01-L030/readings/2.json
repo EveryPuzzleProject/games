@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:4e16552a18b3868576e21653712320ca02fa42a8beb320a7ea34a4596307dc5c",
+  "leaf0066": "sha256:693ca8d726325bbb03cff36ad44adad301029e694474640261fcc5837e52faac"
+ },
+ "tokens": 1317065,
+ "seconds": 61.6,
+ "made": "2026-12-12T04:11:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:93b81e4be6ef26eafcbdc6ffae041e9e62dd405acacaeb2cfaa006b06e3ca1e9",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0030; black-square pattern matches the key).\n\nKey used: \"27 SCREEN PLAY\" on leaf0066 (page 57), the grid outlined in leaf0066_where.jpg. Its number (27 = the puzzle's page), title and black-square pattern match this puzzle, and the puzzle page says \"ANSWER, PAGE 57\". The key is crisp; a glossy smudge sits over black squares in rows 10-11 near column 8 but does not cover any letter.\n\nNo circled or shaded squares. Every grid word has a printed clue. Clues are in the two left columns and a strip of four columns under the grid. Byline printed in capitals as \"BY WILLIAM HENDRICKS\". D54 is printed \"Congressional no\" (no period), written as printed.\n\nTitle and author are printed in capitals (display type); written as printed.\n\nSELF-CHECK: script over out.xd: grid 15 rows x 15 cols, all rows equal; numbering from the grid gives 35 across and 43 down slots, matching the 35 A and 43 D clue numbers exactly; every answer is read from its slot, so lengths match.\n",
+ "usage": {
+  "input": 34,
+  "output": 6274,
+  "cache_read": 1246698,
+  "cache_write": 64059
+ },
+ "dollars": 0.6953,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a45944a7f1953ff41.jsonl): every model call's usage, at list prices"
+}

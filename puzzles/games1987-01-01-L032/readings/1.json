@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:4b9fd044ea882d084f8a3dbe3da475d0a852b5d5258f0597e66dac0e4c1ed480",
+  "leaf0065": "sha256:7fda61d50e40b82028248582c06c32b8cded2f0b92b36cdf7a17dd29ed093ca2"
+ },
+ "tokens": 1855848,
+ "seconds": 163.5,
+ "made": "2026-12-12T04:11:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c4137ffab828c1b9be5c025baa3bb72c359dd44e7d0b628e8f07ea51b6513cb5",
+ "doubts": "sha256:07d439cdbf1b76c324332c902a6553229768a10039c4bd7a5995bb65cdf42153",
+ "notes": "# A Walk Around the Block (GAMES, January 1987, p. 29)\n\nGRID: 21x21 (counted on the puzzle grid on leaf0032; the key on leaf0065 has the same black pattern and the numbering it gives matches every printed clue number).\n\nSolution used: \"29 A WALK AROUND THE BLOCK\" on leaf0065 (answers page 56), the grid outlined in leaf0065_where.jpg; its heading names this puzzle and its fill fits the clues.\n\nPrinted note above the clues (italic): \"Note: This crossword has a hidden message. The title and eight answers in the grid hint at how to find and read it.\" Not a header; kept here.\n\nSpecial form (see `shape` doubt): per the answer page, sixteen answers are one letter too long; the extra letter is written outside the grid border (\"over the line\"). Read clockwise they spell IT'S SO NICE OUTSIDE. The xd holds only the in-grid letters:\n- Top (above cols 5, 9, 13, 17): I, T, S, S -> D5 (I)TSNOT, D8 (T)ILE, D11 (S)AINTS, D14 (S)TIPPLES\n- Right (beside rows 5, 9, 13, 17): O, N, I, C -> A34 FALSETT(O), A55 BRITO(N), A72 OCT(I), A93 ALLERGI(C)\n- Bottom (below cols 5, 9, 13, 17): T, U, O, E -> D81 BRISKES(T), D92 MOREA(U), D101 COM(O), D95 LASSI(E)\n- Left (beside rows 5, 9, 13, 17): E, D, I, S -> A30 (E)SCORTED, A50 (D)ENT, A69 (I)NMIND, A89 (S)ATIRIST\n\nNo circled or shaded squares. Every grid word has a printed clue. Nothing unreadable; key and clues are clean.\nTitle printed in all-caps display type; byline \"BY CHARLES DEBER\" also caps.\n\nSELF-CHECK: script over out.xd: grid 21x21, 140 slots (67 across, 73 down), 140 clues, every answer equals its slot letters, clue numbers match grid numbering, no extra or missing clues.\n",
+ "usage": {
+  "input": 38,
+  "output": 17238,
+  "cache_read": 1744427,
+  "cache_write": 94145
+ },
+ "dollars": 1.1645,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a636a4b30d1a6d50c.jsonl): every model call's usage, at list prices"
+}
