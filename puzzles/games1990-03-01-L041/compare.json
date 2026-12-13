@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T22:10:03Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:6fc26824004a901d5ddf2cf1239702f62a697a4efd104d06f42be57e2216bfa0",
+  "readings/2.xd": "sha256:1795ffed4ebf67c3e3ad4cde4c44678564338ee42f85b6b8b8c9c831556480ad"
+ },
+ "counts": {
+  "values": 310,
+  "agreed": 308,
+  "differ": 2,
+  "agreement": 0.9935,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 80,
+    "agreed": 80
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "BRIEF STATEMENTS",
+    "2": "Brief Statements"
+   },
+   "settled": null
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "MIKE SHENK",
+    "2": "Mike Shenk"
+   },
+   "settled": null
+  }
+ ]
+}
