@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T21:20:11Z",
+ "inputs": {
+  "readings/1.xd": "sha256:79420ac46e63a472175859014b03b9bfc61d9070b92983cdda04091b2ffcab50",
+  "readings/2.xd": "sha256:e47bdd10489ae4a68198536aeab6b262a74b0c7ade68f50c782e4936737ed4b1",
+  "compare.json": "sha256:fc34a7cd275ac106b3c6c9f6840823116231473b6f710dfbef26eded494453ea",
+  "calls.jsonl": "sha256:ffc98ed22e8ad5742073155f85d44a28d0956bf5f80b003a842c9e6f991de6ee",
+  "puzzle.json#pages": "sha256:fe310da27fbfc0750f95512f07bc57407ef2af8f5b78fb470bbd5b100a4ac563",
+  "trace.json": "sha256:faf17c5367aceaf354570453d488924a0b3005070fcfb72c452503a2e8462b0e"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "142 clues for 142 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Who, what, and where... maybe” at A23, A43, A67, A94, A118"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Who, what, and where... maybe”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Who, what, and where... maybe”"
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T21:17:12Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:f319cf1d3ca8a1f96f21aa0f47d485a3b7f97e2f846d96727361e64ce982dd45",
+  "readings/2.xd": "sha256:554b6a2d45d8f40554de39d903b9df0b297745e29632fd5ced5b71f857b6e090"
+ },
+ "counts": {
+  "values": 306,
+  "agreed": 304,
+  "differ": 2,
+  "agreement": 0.9935,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 76,
+    "agreed": 76
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "How Sweet It Is!",
+    "2": "HOW SWEET IT IS!"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "HOW SWEET IT IS!",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:effc3f8c08989e50f7cad2bf5c2485782b4817c569b8e34b116ad52d8d266d09"
+   }
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "by Jane Madden Welch",
+    "2": "BY JANE MADDEN WELCH"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY JANE MADDEN WELCH",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:8eb30b07c5580aa01cf89168fdcb2be87d5d2031458a69ee0fb0ef900a294bce"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 280890,
+  "seconds": 9.5,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 619,
+   "cache_read": 242599,
+   "cache_write": 37664
+  },
+  "dollars": 0.2493,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-aab25b7bfa3a09c50.jsonl): every model call's usage, at list prices"
+ }
+}

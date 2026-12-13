@@ -1,0 +1,356 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-11-01-L041",
+ "publication": "games",
+ "issue": "1988-11-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 17
+ },
+ "title_printed": "Up in the Air",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-Deluxe-November-1988-images",
+   "scan": "Games-Magazine-Deluxe-November-1988-images",
+   "leaf": 41,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    912,
+    853,
+    3821,
+    3798
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:c7f67f7d769e): its quad's bounding box, grid s0-L041-g1 17x17",
+   "grid": "s0-L041-g1",
+   "twins": [
+    "s1-L037-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-November-1988-images",
+   "scan": "Games-Magazine-Deluxe-November-1988-images",
+   "leaf": 41,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    294,
+    3926,
+    4376,
+    5989
+   ],
+   "area_from": "OCR text blocks b1, b6, b5, b7, b8 of s0-L041 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b6",
+    "b5",
+    "b7",
+    "b8"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-November-1988-images",
+   "scan": "Games-Magazine-Deluxe-November-1988-images",
+   "leaf": 49,
+   "role": "solution",
+   "area": [
+    350,
+    2517,
+    1614,
+    3781
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:9a761986bd5c): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:7b73bbc3f892aa4d7f74983d011ca6cf091244ceeaed99fefdb946a30b0d38eb",
+  "map_json": "sha256:882ce37a65eb824e7952ad64b85a6173e079e12b1add426691546de1faf60e58",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "PENCILWISE PLUS ANSWERS BEGIN ON PAGE A14",
+   "page": "s0-L049",
+   "where": "page"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L041 (best 0.435)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1988-11-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:46Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L041 (best 0.435)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-Deluxe-November-1988-images leaf 49"
+  },
+  {
+   "at": "2026-12-13T21:17:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T21:17:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T21:18:23Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "390 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T21:18:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 96, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T21:18:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:18:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:20:24Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1988-11-01d (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1988; edition made, manifest held (not-published: the edition of the batch games-1988 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T21:22:37Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1988 (seed 2526805944): 1 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "Sort of tube-shaped, with pointy wings?: 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sort of tubeshaped, with pointy wings?: 2 wds.",
+    "why": "hyphen falls at a line end; kept as part of the compound word"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 2,
+    "where": "A30",
+    "wrote": "Eliminate gender-biased references in",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Eliminate genderbiased references in",
+    "why": "hyphen falls at a line end; kept as part of the compound word"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 2,
+    "where": "D7",
+    "wrote": "Made a hole-in-one",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Made a hole-inone",
+    "why": "hyphen falls at a line end; kept as part of the compound word"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c15": 11,
+   "r1c16": 12,
+   "r1c17": 13,
+   "r2c1": 14,
+   "r2c8": 15,
+   "r2c15": 16,
+   "r3c1": 17,
+   "r3c7": 18,
+   "r3c15": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c12": 22,
+   "r4c14": 23,
+   "r5c1": 24,
+   "r5c4": 25,
+   "r5c6": 26,
+   "r5c11": 27,
+   "r6c1": 28,
+   "r6c5": 29,
+   "r6c7": 30,
+   "r6c10": 31,
+   "r6c13": 32,
+   "r6c16": 33,
+   "r6c17": 34,
+   "r7c2": 35,
+   "r7c6": 36,
+   "r7c10": 37,
+   "r7c12": 38,
+   "r7c14": 39,
+   "r8c3": 40,
+   "r8c9": 41,
+   "r8c13": 42,
+   "r8c15": 43,
+   "r9c4": 44,
+   "r9c7": 45,
+   "r9c8": 46,
+   "r9c14": 47,
+   "r10c1": 48,
+   "r10c2": 49,
+   "r10c3": 50,
+   "r10c5": 51,
+   "r10c12": 52,
+   "r10c15": 53,
+   "r11c1": 54,
+   "r11c4": 55,
+   "r11c6": 56,
+   "r11c10": 57,
+   "r11c11": 58,
+   "r11c16": 59,
+   "r12c1": 60,
+   "r12c5": 61,
+   "r12c7": 62,
+   "r12c9": 63,
+   "r12c13": 64,
+   "r12c17": 65,
+   "r13c3": 66,
+   "r13c6": 67,
+   "r13c9": 68,
+   "r13c12": 69,
+   "r13c14": 70,
+   "r14c1": 71,
+   "r14c2": 72,
+   "r14c8": 73,
+   "r14c13": 74,
+   "r14c15": 75,
+   "r15c1": 76,
+   "r15c5": 77,
+   "r15c7": 78,
+   "r15c14": 79,
+   "r16c1": 80,
+   "r16c5": 81,
+   "r16c12": 82,
+   "r17c1": 83,
+   "r17c5": 84,
+   "r17c12": 85
+  },
+  "transcription": "sha256:27f77a58cb5bcaad9b4d4fe1b10885f213cffae20aa51ef265f7f97793b5283f",
+  "inputs": {
+   "readings/1.xd": "sha256:27f77a58cb5bcaad9b4d4fe1b10885f213cffae20aa51ef265f7f97793b5283f",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:27f77a58cb5bcaad9b4d4fe1b10885f213cffae20aa51ef265f7f97793b5283f",
+   "readings/2.doubts.tsv": "sha256:9802cce32ccefda4cd6b0359779f950a2ea3daf2c0a36456b1abfd48703cd89f",
+   "compare.json": "sha256:1af512002eb0c8f7285e9b46ab41f3a024f3b9090920bf4a7e85376d45c7f3ab",
+   "trace.json": "sha256:b7a48c1525a097ba57ef8c6b562fef3b0d0414bd7941915d6a5971ebcded4465",
+   "checks.json": "sha256:92c910ba8d42f07b3e5f540c882eaa11d46da054acd898596226fce15891c119",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T21:20:23Z",
+  "xdid": "games1988-11-01d",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1988",
+  "xd": "xd/games1988-11-01d.xd",
+  "xd_sha256": "sha256:e207cc9fa6cda682fb960b377cd142bcdcd289c49492d7c2b001e97175f0f18c",
+  "xd_fp": "9f4348810637",
+  "transcription": "sha256:27f77a58cb5bcaad9b4d4fe1b10885f213cffae20aa51ef265f7f97793b5283f",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1988-11-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-November-1988-images/page/n41/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-November-1988-images leaf 41)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-November-1988-images/page/n49/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-November-1988-images leaf 49)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1988-11-01d.xd",
+   "sha256": "e207cc9fa6cda682fb960b377cd142bcdcd289c49492d7c2b001e97175f0f18c",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1988 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
+}
