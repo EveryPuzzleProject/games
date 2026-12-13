@@ -37,7 +37,7 @@ issue, in the "Answer Drawer". The scans come from the Internet Archive.
 | `reviews/<puzzle>/` | Reviews sent as pull requests: the OCR reading (`ocr.json`) and the review (`review.json`). |
 | `xd/` | The current .xd of every reviewed puzzle (from the OCR plus `fixes/`). |
 | `fixes/fixes.toml` | Hand fixes to the harvest: page hints, typed grids. The corrections ledger (`fixes/corrections.jsonl`) starts with the first import. |
-| `tools/render.py` | Builds the status page (`site/index.html`) from `puzzles.tsv`; CI runs it and publishes the page on every push to main. |
+| `tools/render.py` | Builds the status page (`site/index.html`) from `puzzles.tsv` (every crossword found) and `shipped.tsv` (which are transcribed, which published), and `site/status.tsv`, the page's rows, which the project's home page counts. CI runs it and publishes the page on every push to main. |
 | Releases | Review packets (scan crops + OCR), one `.tar.gz` per puzzle. |
 
 Page images live in the private `games-scans`. The tools are
