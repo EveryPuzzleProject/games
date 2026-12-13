@@ -190,6 +190,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "10 passed, 0 failed, 0 skipped"
+  },
+  {
+   "at": "2026-12-13T21:44:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -198,7 +211,7 @@
   "grade": null,
   "held": [],
   "waits": [
-   "header:Feature: the readings differ (not adjudicated)"
+   "header:Feature: the readings differ (the text's box is loose)"
   ],
   "solved_not_read": [
    "clue:D106",
@@ -321,7 +334,7 @@
   "waits_on": [
    {
     "value": "header:Feature",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    }
   ],
   "numbers": {
@@ -493,9 +506,9 @@
    "readings/1.doubts.tsv": "sha256:7e0c1c752e350800557767380c785ae56461dc2ff1e7ee09c8080887b3ddd370",
    "readings/2.xd": "sha256:74cf0442ac40104af32d54642e2292c8ca4d13f253096f9936fc7d9b15b5b06b",
    "readings/2.doubts.tsv": "sha256:74e9b7982b1f55f9a3109023bf49a972abea996fb5f54be039b6800701edfb2c",
-   "compare.json": "sha256:6aa69e2714103ae73df2f1234838f89f2af5923fdfb65de50f629f73771da410",
+   "compare.json": "sha256:8f941824cfc1d8e47bf0f553d13b67053e20014aabcd8ef1192b5aaca1540f73",
    "trace.json": "sha256:a20808c2bea4080d83a8b9b35f673528ef990518395a565e6c5c1e83069ec193",
-   "checks.json": "sha256:64f3bda903d9dcfee223836089d2e8f8479f342841237f5b71817e54fc3e251a",
+   "checks.json": "sha256:bbe41aaf3c6c254e06e6d8cd5eb23fc025de6cbd686c1d85f369439906ae19d3",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
