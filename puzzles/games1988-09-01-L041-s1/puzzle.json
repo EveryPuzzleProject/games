@@ -104,7 +104,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T20:26:45Z",
@@ -131,6 +131,306 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: games-93-1988-september leaf 46; grid from the answer key (diagramless)"
+  },
+  {
+   "at": "2026-12-14T01:55:23Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T01:55:24Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T01:55:31Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "485 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T01:55:32Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 118, loose 2, page only 0; squares grid loose, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T01:55:32Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T01:55:32Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T01:55:35Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T01:56:05Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T01:56:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T01:56:05Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T01:56:20Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1988-09-01j (its date's next free letter (pinned in fixes/xdids.tsv)), batch games-1988; edition made, manifest held (not-published: the edition of the batch games-1988 has not been published)",
+   "state": "shipped"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Title",
+   "header:Feature"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "DIAGRAMLESS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature line)",
+    "why": "printed as the page section head above the title; may be a section label rather than a feature name"
+   },
+   {
+    "value": "clue:A76",
+    "reading": 1,
+    "where": "A76",
+    "wrote": "Band aid?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Band aid!",
+    "why": "the final punctuation glyph is oddly shaped in the scan"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Diagramless",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "DIAGRAMLESS (as set, spaced caps); or no Feature",
+    "why": "section running head above the title, printed in spaced capitals; unsure it counts as the feature name"
+   },
+   {
+    "value": "clue:A76",
+    "reading": 2,
+    "where": "A76",
+    "wrote": "Band aid?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Band aid",
+    "why": "the question mark glyph is printed oddly (looks bolder/curled)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c4": 1,
+   "r1c5": 2,
+   "r1c6": 3,
+   "r1c7": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r1c16": 11,
+   "r2c4": 12,
+   "r2c12": 13,
+   "r3c1": 14,
+   "r3c2": 15,
+   "r3c3": 16,
+   "r3c11": 17,
+   "r3c17": 18,
+   "r3c18": 19,
+   "r3c19": 20,
+   "r4c1": 21,
+   "r4c6": 22,
+   "r4c10": 23,
+   "r4c15": 24,
+   "r5c1": 25,
+   "r5c5": 26,
+   "r5c9": 27,
+   "r5c14": 28,
+   "r5c16": 29,
+   "r6c1": 30,
+   "r6c4": 31,
+   "r6c8": 32,
+   "r6c13": 33,
+   "r6c15": 34,
+   "r6c17": 35,
+   "r7c4": 36,
+   "r7c7": 37,
+   "r7c11": 38,
+   "r7c12": 39,
+   "r7c16": 40,
+   "r8c1": 41,
+   "r8c2": 42,
+   "r8c3": 43,
+   "r8c7": 44,
+   "r8c10": 45,
+   "r8c15": 46,
+   "r8c17": 47,
+   "r8c18": 48,
+   "r8c19": 49,
+   "r9c1": 50,
+   "r9c5": 51,
+   "r9c6": 52,
+   "r9c10": 53,
+   "r9c14": 54,
+   "r10c1": 55,
+   "r10c4": 56,
+   "r10c6": 57,
+   "r10c9": 58,
+   "r10c13": 59,
+   "r10c16": 60,
+   "r11c1": 61,
+   "r11c5": 62,
+   "r11c8": 63,
+   "r11c12": 64,
+   "r11c15": 65,
+   "r11c17": 66,
+   "r12c1": 67,
+   "r12c7": 68,
+   "r12c11": 69,
+   "r12c15": 70,
+   "r12c16": 71,
+   "r13c4": 72,
+   "r13c6": 73,
+   "r13c11": 74,
+   "r13c14": 75,
+   "r14c1": 76,
+   "r14c2": 77,
+   "r14c3": 78,
+   "r14c5": 79,
+   "r14c9": 80,
+   "r14c10": 81,
+   "r14c14": 82,
+   "r14c17": 83,
+   "r14c18": 84,
+   "r14c19": 85,
+   "r15c1": 86,
+   "r15c4": 87,
+   "r15c6": 88,
+   "r15c8": 89,
+   "r15c13": 90,
+   "r15c17": 91,
+   "r16c1": 92,
+   "r16c5": 93,
+   "r16c7": 94,
+   "r16c12": 95,
+   "r16c16": 96,
+   "r17c1": 97,
+   "r17c6": 98,
+   "r17c11": 99,
+   "r17c15": 100,
+   "r18c4": 101,
+   "r18c11": 102,
+   "r19c4": 103,
+   "r19c11": 104
+  },
+  "transcription": "sha256:ea2cdbd837e02c5d78ca0518e0bc329522b93d5b51487e8ee47913c77f0d65c4",
+  "inputs": {
+   "readings/1.xd": "sha256:a4b4eb07be9f4fd93c52fd686c07bd68b5ff3ee8f704faf611a65ffd89711015",
+   "readings/1.doubts.tsv": "sha256:60b114cc44ec15c8ff05bb7648c40a3dd1db73fb4a163694d52640f354c51b7f",
+   "readings/2.xd": "sha256:aa7793b0ddffc26de37a60ed36099b38aabcf953104eafcee62e6af2bd11edd3",
+   "readings/2.doubts.tsv": "sha256:b828e713f15f9c5d12e81059b31dd2e6fb706cb35c8b79257cb033bebcac4e47",
+   "compare.json": "sha256:acd40e84c32e713a919846dd5f368e421d0cf7c853e6762febfe97e84b5cdce5",
+   "trace.json": "sha256:7ae77c9460fc232a64c531b4382e80e005627fa0b8a6afe1fe16fa3457b32252",
+   "checks.json": "sha256:060d8a91aad675513385b7f7f8044b86db845f5d6c45976823b7c8dd71d99719",
+   "calls.jsonl": "sha256:3297381b33cb56445827942d06c16a2a27bf55a45e3d9dccdb54af9f1b9fb876",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T01:56:20Z",
+  "xdid": "games1988-09-01j",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "games-1988",
+  "xd": "xd/games1988-09-01j.xd",
+  "xd_sha256": "sha256:b6aa114ab32419c70ff2bf7f4a2bdbb46fd667f0ec91964d4f727ca5f59ccdc0",
+  "xd_fp": "d203c78dada6",
+  "transcription": "sha256:ea2cdbd837e02c5d78ca0518e0bc329522b93d5b51487e8ee47913c77f0d65c4",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1988-09-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-93-1988-september/page/n41/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-93-1988-september leaf 41)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-93-1988-september/page/n46/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-93-1988-september leaf 46)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1988-09-01j.xd",
+   "sha256": "b6aa114ab32419c70ff2bf7f4a2bdbb46fd667f0ec91964d4f727ca5f59ccdc0",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1988 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gf512a2d",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
 }

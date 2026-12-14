@@ -106,7 +106,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T20:26:46Z",
@@ -133,6 +133,262 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: games-94-1988-novembers leaf 46; grid from the answer key (diagramless)"
+  },
+  {
+   "at": "2026-12-14T01:55:25Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T01:55:25Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T01:55:32Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "459 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T01:55:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 93, loose 1, page only 0; squares grid loose, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T01:55:34Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T01:55:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T01:55:35Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T01:56:06Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T01:56:06Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T01:56:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T01:56:21Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1988-11-01h (its date's next free letter (pinned in fixes/xdids.tsv)), batch games-1988; edition made, manifest held (not-published: the edition of the batch games-1988 has not been published)",
+   "state": "shipped"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Title",
+   "header:Feature"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "Diagramless",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature line)",
+    "why": "page running head \"DIAGRAMLESS\" may be a section label for the puzzle type, not a series name"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "DIAGRAMLESS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no Feature line)",
+    "why": "page section heading naming the puzzle type; may not count as a series name"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c5": 1,
+   "r1c6": 2,
+   "r1c7": 3,
+   "r1c8": 4,
+   "r1c9": 5,
+   "r2c5": 6,
+   "r2c15": 7,
+   "r2c16": 8,
+   "r2c17": 9,
+   "r2c18": 10,
+   "r3c5": 11,
+   "r3c15": 12,
+   "r4c4": 13,
+   "r4c13": 14,
+   "r4c14": 15,
+   "r5c1": 16,
+   "r5c2": 17,
+   "r5c3": 18,
+   "r5c7": 19,
+   "r5c8": 20,
+   "r5c12": 21,
+   "r6c1": 22,
+   "r6c7": 23,
+   "r6c9": 24,
+   "r6c11": 25,
+   "r6c17": 26,
+   "r6c18": 27,
+   "r6c19": 28,
+   "r7c1": 29,
+   "r7c6": 30,
+   "r7c10": 31,
+   "r7c14": 32,
+   "r8c1": 33,
+   "r8c5": 34,
+   "r8c13": 35,
+   "r8c17": 36,
+   "r9c4": 37,
+   "r9c10": 38,
+   "r9c16": 39,
+   "r10c1": 40,
+   "r10c2": 41,
+   "r10c3": 42,
+   "r10c7": 43,
+   "r10c8": 44,
+   "r10c9": 45,
+   "r10c14": 46,
+   "r10c15": 47,
+   "r11c1": 48,
+   "r11c7": 49,
+   "r11c14": 50,
+   "r12c1": 51,
+   "r12c5": 52,
+   "r12c6": 53,
+   "r12c11": 54,
+   "r12c12": 55,
+   "r12c13": 56,
+   "r12c17": 57,
+   "r12c18": 58,
+   "r12c19": 59,
+   "r13c1": 60,
+   "r13c4": 61,
+   "r13c8": 62,
+   "r13c16": 63,
+   "r14c1": 64,
+   "r14c7": 65,
+   "r14c11": 66,
+   "r14c15": 67,
+   "r15c4": 68,
+   "r15c12": 69,
+   "r15c14": 70,
+   "r16c2": 71,
+   "r16c3": 72,
+   "r16c14": 73,
+   "r17c2": 74,
+   "r17c11": 75,
+   "r17c12": 76,
+   "r17c13": 77,
+   "r18c2": 78,
+   "r18c11": 79,
+   "r19c11": 80
+  },
+  "transcription": "sha256:a04a6bf63170de3f414f64799502c8eb8ea31f7e5bacc6f8f9adc75315196fc6",
+  "inputs": {
+   "readings/1.xd": "sha256:c8d3b46897e4cf5dc65ab39c7d8b9ab1a702c5c3e37083021c0aa071cb1b0bde",
+   "readings/1.doubts.tsv": "sha256:9d097769485a10886f8985920f1f058ce4d650a09888801453669dc941bb059f",
+   "readings/2.xd": "sha256:edd04855e92201fbccd3a9c13be0dd2c621f1e659d9360638e6e2f2aa444f4ea",
+   "readings/2.doubts.tsv": "sha256:4cb68322be94f34b8d273a3cfb4fad2f807a93ab37a6b8c8a46bd77bf9f62f27",
+   "compare.json": "sha256:0f0961abdc85134adbb16fdca30e543079f51a6dcb2f6b899a92e29b74f9e203",
+   "trace.json": "sha256:6910cb38ebfab351a38f6e2bf8c1073901f138df3869a7490d1608213492c2fa",
+   "checks.json": "sha256:c7e51d373ccdc0f7958f8b7f0745783dd3b386b152d862a2facb4530833e6e99",
+   "calls.jsonl": "sha256:1afac5c37dc042d299d816dd168c9700476c9e63f116187e90a62e0d50575725",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T01:56:20Z",
+  "xdid": "games1988-11-01h",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "games-1988",
+  "xd": "xd/games1988-11-01h.xd",
+  "xd_sha256": "sha256:b0ab84d7c1338234fc38cf16c3c435bd1e00a8ee078653de7b6ba61b5f4b5ed0",
+  "xd_fp": "ef3fe4b910ce",
+  "transcription": "sha256:a04a6bf63170de3f414f64799502c8eb8ea31f7e5bacc6f8f9adc75315196fc6",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1988-11-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-November-1988-images/page/n45/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-November-1988-images leaf 45)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-94-1988-novembers/page/n46/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-94-1988-novembers leaf 46)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1988-11-01h.xd",
+   "sha256": "b0ab84d7c1338234fc38cf16c3c435bd1e00a8ee078653de7b6ba61b5f4b5ed0",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1988 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gf512a2d",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
 }
