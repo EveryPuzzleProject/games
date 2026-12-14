@@ -3,11 +3,13 @@
  "version": "count/2",
  "issue": "1988-07-01",
  "publication": "games",
- "made": "2026-12-13T20:26:45Z",
+ "made": "2026-12-14T01:48:40Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:cc0da6ba2f3f620b1f3348c34b2642ee0f51a6ab9805171bc7d9229088492c9c",
-  "map.json": "sha256:d0dd6a4c7980bc8684a7e6b35830efa7cec9d37865fc407ea1cc54d6c7356069"
+  "map.json": "sha256:d0dd6a4c7980bc8684a7e6b35830efa7cec9d37865fc407ea1cc54d6c7356069",
+  "decisions.jsonl": "sha256:4f67dffb26d1bb163bc71699b7b93835136f62d2217cfb816b4b9f24a564c83f",
+  "rules features": "sha256:65be61db957e"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -34,7 +36,8 @@
    },
    "notes": "Spiral puzzle with Inward/Outward clues (numbered ranges), not Across/Down. Page 60 was not given (the code's s0-L061 is not printed page 60).",
    "letter_grid": true,
-   "letters": true
+   "letters": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L028",
@@ -57,7 +60,8 @@
     "where": "page"
    },
    "notes": "b3 also holds the items 8-14 of 'The Sighs of It' below the crossword. Printed page 59 is s0-L080 (the code's folio column is off past leaf 48).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (shipped, located by the harvest's issue map (blitz harvest count)): left as it is"
   },
   {
    "pid": "games1988-07-01-L030",
@@ -80,7 +84,8 @@
     "where": "page"
    },
    "notes": "Ruffled Feathers shares the page below. Printed page 56 is s0-L077.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (shipped, located by the harvest's issue map (blitz harvest count)): left as it is"
   },
   {
    "pid": "games1988-07-01-L035",
@@ -103,7 +108,8 @@
     "where": "not said"
    },
    "notes": "Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (shipped, located by the harvest's issue map (blitz harvest count)): left as it is"
   },
   {
    "pid": "games1988-07-01-L037",
@@ -127,13 +133,14 @@
    },
    "notes": "Crisscross (fill-in) with word lists in b1,b4,b5,b6,b7,b8,b9,b10, no clues. Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
    "letter_grid": true,
-   "letters": true
+   "letters": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L038",
-   "kind": "variety",
-   "in_scope": false,
-   "scope_why": "not a crossword",
+   "kind": "arrowword",
+   "in_scope": true,
+   "scope_why": "an arrow-word is a letter grid (the owner's count rule, 2026-12-07): counted in scope, held for shape until a stage can read clues printed inside the squares",
    "title": "Pencil Pointers",
    "grid": "s0-L038-g1",
    "page": "s0-L038",
@@ -141,17 +148,22 @@
     "s1-L036-g1"
    ],
    "size": "23x19",
-   "state": "out",
-   "held": [],
-   "doubts": [],
+   "state": "held",
+   "held": [
+    "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+   ],
+   "doubts": [
+    "kind arrowword by the publication's rule for the feature “Pencil Pointers” (rules/harvest.json features): GAMES's arrow-word: its clues are printed inside the grid's squares, with arrows, and there are no clue lists (the 1988 maps called it crossword in three issues and variety in three); the map said variety"
+   ],
+   "kind_from": "kind arrowword by the publication's rule for the feature “Pencil Pointers” (rules/harvest.json features): GAMES's arrow-word: its clues are printed inside the grid's squares, with arrows, and there are no clue lists (the 1988 maps called it crossword in three issues and variety in three); the map said variety",
+   "map_kind": "variety",
    "solution_pointer": {
     "quote": "",
     "page": "",
     "where": "not said"
    },
    "notes": "Arrow-word crossword: the clues are printed inside the grid's squares; no clue lists. Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
-   "letter_grid": true,
-   "letters": true
+   "letter_grid": true
   },
   {
    "pid": "games1988-07-01-L039",
@@ -174,7 +186,8 @@
     "where": "not said"
    },
    "notes": "Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (shipped, located by the harvest's issue map (blitz harvest count)): left as it is"
   },
   {
    "pid": "games1988-07-01-L042",
@@ -198,13 +211,14 @@
    },
    "notes": "Rebus boxes (Wacky Wordies) in a 4x4 frame; nothing is written in the squares. Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
    "letter_grid": false,
-   "letters": false
+   "letters": false,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L043",
-   "kind": "crossword",
+   "kind": "diagramless",
    "in_scope": true,
-   "scope_why": "crosswords are imported (fixes/scope.json)",
+   "scope_why": "a crossword printed with no grid: counted, held for shape",
    "title": "!!!",
    "grid": "s0-L043-g1",
    "page": "s0-L043",
@@ -212,11 +226,14 @@
     "s1-L041-g1"
    ],
    "size": "19x19",
-   "state": "counted",
+   "state": "located",
    "held": [],
    "doubts": [
+    "kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-07-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid",
     "numbers-fit: 34 of the grid's 37 clue numbers start OCR lines in the areas named (92%, at least 40%); 34 of the 87 numbers read are start squares of the grid (39%, at least 90%)"
    ],
+   "kind_from": "kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-07-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid",
+   "map_kind": "crossword",
    "solution_pointer": {
     "quote": "",
     "page": "",
@@ -250,7 +267,8 @@
    },
    "notes": "Double-crostic; clues are lettered A-W with numbered answer dashes; directions on page 34 (s0-L053). Answer is text only (s0-L048 b10). Pencilwise Plus page.",
    "letter_grid": true,
-   "letters": true
+   "letters": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L045",
@@ -273,7 +291,8 @@
     "where": "not said"
    },
    "notes": "Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L046",
@@ -298,7 +317,8 @@
     "where": "not said"
    },
    "notes": "Two grids share one clue list: each answer is split in half between s0-L046-g1 and s0-L046-g2. Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L046b",
@@ -323,7 +343,8 @@
     "where": "not said"
    },
    "notes": "Two grids share one clue list: each answer is split in half between s0-L046-g1 and s0-L046-g2. Pencilwise Plus (Games Deluxe) page; no answer pointer printed; its answer is in Answers Plus on s0-L047/s0-L048 (A14-A15).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L050",
@@ -346,7 +367,8 @@
     "where": "page"
    },
    "notes": "Printed page 57 is s0-L078 (the code named s0-L058, an insert).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (waiting, located by the harvest's issue map (blitz harvest count)): left as it is"
   },
   {
    "pid": "games1988-07-01-L052",
@@ -369,7 +391,8 @@
     "where": "page"
    },
    "notes": "Cryptic Crosswords: two puzzles on the page; b2 holds the clues of both Puzzle 1 and Puzzle 2. Printed page 58 was not given (s0-L059 is not it).",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L052b",
@@ -392,7 +415,8 @@
     "where": "page"
    },
    "notes": "Cryptic Crosswords: b2 holds the clues of both puzzles; Puzzle 2's last Down clues sit under its grid inside b2. Printed page 58 was not given.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L053",
@@ -419,7 +443,8 @@
    },
    "notes": "Double-crostic; clues lettered A-W. Answer is text only (s0-L078 b5).",
    "letter_grid": true,
-   "letters": true
+   "letters": true,
+   "kept": "written before from the same inputs"
   },
   {
    "pid": "games1988-07-01-L056",
@@ -442,7 +467,8 @@
     "where": "page"
    },
    "notes": "Feature 'The World's Most Ornery Crossword'; 25x25 grid on page 37, Hard clues start on page 35 and continue under the grid, Easy clues on page 36.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (shipped, located by the harvest's issue map (blitz harvest count)): left as it is"
   }
  ],
  "answer_grids": [
@@ -1238,19 +1264,20 @@
  "counts": {
   "printed": 18,
   "by_kind": {
-   "crossword": 8,
+   "crossword": 7,
    "cryptic": 4,
-   "variety": 6,
-   "diagramless": 0
+   "variety": 5,
+   "diagramless": 1,
+   "arrowword": 1
   },
-  "in_scope": 8,
+  "in_scope": 9,
   "letter_grid": 17,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 7,
-   "counted": 1,
-   "held": 0,
-   "out": 10
+   "located": 8,
+   "counted": 0,
+   "held": 1,
+   "out": 9
   },
   "answer_grids": 20,
   "not_puzzles": 21,
