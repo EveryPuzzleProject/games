@@ -2,9 +2,9 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1993-02-01",
- "made": "2026-12-14T12:40:23Z",
+ "made": "2026-12-14T13:20:37Z",
  "tool": "blitz 0.1.0",
- "pins": "none",
+ "pins": "sha256:d8268d77ff298f3c023749c096a6cd09993306a2a9ef8ab40ebd914ffeba8114",
  "puzzles": [
   {
    "pid": "games1993-02-01-L024",
@@ -90,88 +90,21 @@
     "1993-02-01",
     "1993-04-01"
    ],
-   "candidates": [
-    {
-     "issue": "1993-02-01",
-     "page": "s0-L043",
-     "scan": "Games-Magazine-February-1993-images",
-     "source": "ia",
-     "leaf": 43,
-     "folio": 42,
-     "box": [
-      1781,
-      2639,
-      3061,
-      5381
-     ],
-     "by": "grid finder",
-     "key": "s0-L043-g1",
-     "copy_of": "s0-L043-g1",
-     "window_at": [
-      17,
-      0
-     ],
-     "mismatches": 0,
-     "title": "Sound Effects",
-     "answers": {
-      "quote": "30 SOUND EFFECTS",
-      "title": "Sound Effects",
-      "folio": 30
-     },
-     "relation": "same issue",
-     "era": 0,
-     "distance": 0,
-     "pointer": true,
-     "title_match": false,
-     "rank": [
-      0,
-      0,
-      0,
-      1,
-      0
-     ]
-    },
-    {
-     "issue": "1993-04-01",
-     "page": "s0-L042",
-     "scan": "Games-Magazine-April-1993-images",
-     "source": "ia",
-     "leaf": 42,
-     "folio": 39,
-     "box": [
-      353,
-      747,
-      1632,
-      2037
-     ],
-     "by": "grid finder",
-     "key": "s0-L042-g2",
-     "copy_of": "s0-L042-g2",
-     "window_at": null,
-     "mismatches": 22,
-     "title": "21 Transportation Department",
-     "answers": {
-      "quote": "21 TRANSPORTATION DEPARTMENT",
-      "title": "Transportation Department",
-      "folio": 21
-     },
-     "relation": "next issue",
-     "era": 1,
-     "distance": 1,
-     "pointer": false,
-     "title_match": false,
-     "rank": [
-      1,
-      1,
-      1,
-      1,
-      22
-     ]
-    }
-   ],
-   "decision": "choose",
-   "level": 2,
-   "conflict": "the key 1993-02-01/s0-L043-g1 fits 2 puzzles equally: games1993-02-01-L030, games1993-02-01-L031"
+   "paired": {
+    "issue": "1993-02-01",
+    "source": "ia",
+    "scan": "Games-Magazine-February-1993-images",
+    "leaf": 43,
+    "box": [
+     1781,
+     4096,
+     3061,
+     5381
+    ],
+    "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Count Up's key is the grid headed '29 COUNT UP' (leaf 43, lower left, under '30 SOUND EFFECTS', whose black squares are the same); the grid finder drew one 32x15 box over both. Pairing left it 'choose'; the readers used 29 COUNT UP; box checked by eye on the page",
+    "pinned": true
+   },
+   "decision": "pinned"
   },
   {
    "pid": "games1993-02-01-L031",
@@ -391,9 +324,9 @@
  ],
  "counts": {
   "paired": 4,
-  "pinned": 0,
+  "pinned": 1,
   "unsolved": 0,
-  "choose": 1,
+  "choose": 0,
   "none": 0
  },
  "inputs": {
@@ -402,6 +335,6 @@
   "1993-02-01/pages.json": "sha256:7be9ee3759cf4fd336bc995598fa421e2f30263e5ff8af195c5d6bef68838dea",
   "1993-04-01/pages.json": "sha256:7ad01d6b8f2e1dc3d160e5d7fdc305a01f4503be0bb6aa18f38353d26a9499f1",
   "rules/harvest.json": "sha256:331ac96a83f9f425af475a382598b478ad08fc30c6cd88bedfabedb6d02972a0",
-  "rules/pins.tsv": "none"
+  "rules/pins.tsv": "sha256:d8268d77ff298f3c023749c096a6cd09993306a2a9ef8ab40ebd914ffeba8114"
  }
 }
