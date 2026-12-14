@@ -1,0 +1,30 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0042": "sha256:ca9aaf49de91e559706e9b714e7806a93b20c67e4662c04f895260ecc6c7dc90",
+  "leaf0040": "sha256:3fd95cb336eb48513213c879312ca607288439bdef0783c4fa91844248d2f847",
+  "leaf0041": "sha256:60bbe4b7c508a35c8a466f87191607f7d84d05a86d6ac37a027c0e70e33eb933",
+  "leaf0045": "sha256:32f7ceaed99f5258f8d91402c23f6325007fb9c827d7f04d95aa55b9e96e99b7"
+ },
+ "tokens": 2766825,
+ "seconds": 166.7,
+ "made": "2026-12-14T12:32:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:98063e5be35943fbb6f2aeb9a3a2182c1d4baf30f3c28b968ca336f3c4740c6b",
+ "doubts": "sha256:de0f77a8fb4fa9f15ab8140f1ec2ee384b222594696dc5aa43a65bdb1e5168da",
+ "notes": "GRID: 25x25 (counted on the puzzle grid, leaf0042: row 1 runs 9 squares, black, 5, black, 9; 25 rows). Numbers run 1-165, matching the printed numbers.\n\nAnswer key: \"37 CRAZY NINES\" on leaf0045 (the outlined key, bottom right). Its black-square pattern matches the puzzle grid square for square, and the title matches the intro text (\"Crazy Nines\") on leaf0040. Key letters are clear throughout; no `?`.\n\nHeaders: page headline \"THE WORLD'S MOST ORNERY CROSSWORD / BY ERIC ALBERT\" (written as Feature, Byline); \"Crazy Nines\" heads the intro text (written as Title). Difficulty: HARD CLUES ★★★, EASY CLUES ★.\n\nTwo clue sets: Hard clues (main set) on leaf0040 (Across 1-165, Down 1-7) continuing under the grid on leaf0042 (Down 8-156); Easy clues on leaf0041 (page 38), written as `^Easy` lines. The Easy set prints small-caps anagram hints, e.g. \"(ASPIC anag.)\", written in capitals.\n\nNo circled or shaded squares. No unclued words. Every slot has both a Hard and an Easy clue.\n\nHyphens at line ends kept where they belong to the word: alternating-current, Pre-business-sch., well-done, Mortgage-based, Bottom-of-the-falls, bald-headed, octa-.\n\nSELF-CHECK: script over out.xd: grid 25x25, all rows 25 wide; 85 across + 93 down slots = 178, 178 Hard clues and 178 Easy clues, every clue number matches the grid numbering (last 165), every answer equals its slot's letters (answers generated from the grid), no slot without a clue and no clue without a slot.\n",
+ "usage": {
+  "input": 54,
+  "output": 17768,
+  "cache_read": 2653815,
+  "cache_write": 95188
+ },
+ "dollars": 1.3623,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8da44565360c1993.jsonl): every model call's usage, at list prices"
+}

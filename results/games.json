@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-14T01:56:39Z",
+ "made": "2026-12-14T12:57:38Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -22399,8 +22399,8 @@
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
-     "tokens": 59416668,
-     "hours": 2.23,
+     "tokens": 69602254,
+     "hours": 2.45,
      "owner_messages": 0,
      "rows": [
       {
@@ -22457,9 +22457,31 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 10 read the session ran as subagents ($7.28 from their transcripts, counted in their records, not here); wall clock 0.3 min; 0 exception(s); summary games-1988-20261213T205536.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "games 1988-01-01 1988-03-01 1988-05-01 1988-07-01 1988-09-01 1988-11-01: blitz drive, stages adjudicate, ship, results",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected no model tasks the session ran as subagents ($0.00 from their transcripts, counted in their records, not here); wall clock 0.5 min; 0 exception(s); summary games-1988-20261213T205640.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "games 1988 re-pair on blitz main (#193 #194 #196 #197, xword-ocr 1.1.0): the driving session (Claude Code, Opus 5.5), which ran count and pair on a scratch copy and then here, started the 13 model tasks (10 read, 3 adjudicate) as subagents and ran blitz drive five times (two dry runs)",
+       "tokens": "10185586",
+       "hours": "0.21",
+       "owner_messages": "0",
+       "dollars": "3.68",
+       "by": "the driving session (claude-opus-5-5)",
+       "note": "measured from the session's own transcript with blitz.run.drive.measure at list prices (10,012,164 cache read, 149,135 cache write, 24,135 output, 152 input; 2026-12-14T01:45:16Z to 2026-12-14T01:57:37Z), up to this commit; its subagents are counted in their own records, not here. The 3 adjudications ($0.75, 845,328 tokens) were collected by the --dry-run drive, so no drive row names them: they are in each compare.json's adjudication record"
       }
      ],
-     "dollars": 15.75,
+     "dollars": 19.43,
      "from": "batches/games-1988.cost.tsv"
     },
     "development": {
@@ -22482,10 +22504,10 @@
      ],
      "from": "batches/games-1988.cost.tsv, kind development: building the tools, kept out of the totals and the per-puzzle figures"
     },
-    "tokens": 216884149,
-    "hours": 5.05,
+    "tokens": 227069735,
+    "hours": 5.27,
     "owner_messages": 0,
-    "dollars": 106.53,
+    "dollars": 110.21,
     "measured": {
      "tasks": 115,
      "measured": 115,
@@ -22495,10 +22517,10 @@
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 6572247.0,
-     "hours": 0.15,
+     "tokens": 6880901.0,
+     "hours": 0.16,
      "owner_messages": 0.0,
-     "dollars": 3.23
+     "dollars": 3.34
     }
    },
    "boxes": {
@@ -25454,7 +25476,7 @@
      }
     }
    ],
-   "line": "57 puzzles: 33 shipped (33 clean), 9 waiting, 13 held, $3.23 and 6,572,247 tokens per shipped puzzle",
+   "line": "57 puzzles: 33 shipped (33 clean), 9 waiting, 13 held, $3.34 and 6,880,901 tokens per shipped puzzle",
    "repeats_out": [
     {
      "pid": "games1988-11-01-L057",
@@ -26233,7 +26255,7 @@
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$3.23",
+     "value": "$3.34",
      "threshold": "$15",
      "met": false,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
@@ -32105,6 +32127,2079 @@
      "games-1990": null
     }
    }
+  },
+  {
+   "batch": "games-1992",
+   "puzzles": 32,
+   "missing": [],
+   "began": "2026-12-14",
+   "issues": [
+    {
+     "issue": "1992-02-01",
+     "printed": 12,
+     "in_scope": 5,
+     "out": 7,
+     "map_tokens": 1420547,
+     "map_seconds": 92.3,
+     "map_dollars": 1.2245,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1992-04-01",
+     "printed": 17,
+     "in_scope": 7,
+     "out": 10,
+     "map_tokens": 1281889,
+     "map_seconds": 92.5,
+     "map_dollars": 1.1419,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1992-06-01",
+     "printed": 19,
+     "in_scope": 5,
+     "out": 14,
+     "map_tokens": 1636136,
+     "map_seconds": 98.8,
+     "map_dollars": 1.2919,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1992-08-01",
+     "printed": 15,
+     "in_scope": 5,
+     "out": 10,
+     "map_tokens": 1604830,
+     "map_seconds": 98.1,
+     "map_dollars": 1.1436,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1992-10-01",
+     "printed": 18,
+     "in_scope": 5,
+     "out": 13,
+     "map_tokens": 1696730,
+     "map_seconds": 130.6,
+     "map_dollars": 1.2177,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1992-12-01",
+     "printed": 12,
+     "in_scope": 5,
+     "out": 7,
+     "map_tokens": 1463531,
+     "map_seconds": 89.0,
+     "map_dollars": 1.0957,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 6,
+    "printed": 93,
+    "in_scope": 32,
+    "out": 61
+   },
+   "states": {
+    "counted": 0,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 16,
+    "waiting": 4,
+    "held": 12,
+    "out": 0
+   },
+   "shipped_by_grade": {
+    "clean": 16
+   },
+   "held_by_reason": {
+    "shape": 8,
+    "pages (solution)": 4
+   },
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 75571963,
+     "seconds": 4744.5,
+     "readings": 44,
+     "adjudicator_tokens": 2825962,
+     "dollars": 43.05,
+     "measured": 54,
+     "hours": 1.32,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
+    },
+    "harvest_map": {
+     "tokens": 9103663,
+     "seconds": 601.3,
+     "hours": 0.17,
+     "dollars": 7.12,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 0,
+     "hours": 0.03,
+     "owner_messages": 0,
+     "rows": [
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "games 1992-02-01 1992-04-01 1992-06-01 1992-08-01 1992-10-01 1992-12-01: blitz drive, stages harvest, map, pair, batch, read",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 43 read the session ran as subagents ($39.89 from their transcripts, counted in their records, not here); wall clock 0.7 min; 0 exception(s); summary games-1992-20261214T073223.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "games 1992-02-01 1992-04-01 1992-06-01 1992-08-01 1992-10-01 1992-12-01: blitz drive, stages harvest, map, pair, batch, read, settle, adjudicate",
+       "tokens": "0",
+       "hours": "0.02",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 1 read the session ran as subagents ($0.62 from their transcripts, counted in their records, not here); wall clock 1.3 min; 0 exception(s); summary games-1992-20261214T075526.json"
+      }
+     ],
+     "dollars": 0.0,
+     "from": "batches/games-1992.cost.tsv"
+    },
+    "development": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "dollars": 0,
+     "rows": [],
+     "from": "no development rows"
+    },
+    "tokens": 84675626,
+    "hours": 1.51,
+    "owner_messages": 0,
+    "dollars": 50.17,
+    "measured": {
+     "tasks": 60,
+     "measured": 60,
+     "unmeasured_attempts": 0,
+     "floor": false,
+     "says": "dollars measured for all 60 model tasks (from each task's own usage)"
+    },
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
+    "per_shipped": {
+     "tokens": 5292227.0,
+     "hours": 0.09,
+     "owner_messages": 0.0,
+     "dollars": 3.14
+    }
+   },
+   "boxes": {
+    "puzzles": 22,
+    "values": {
+     "clues": {
+      "tight": 3480,
+      "loose": 46,
+      "page": 0
+     },
+     "headers": {
+      "tight": 69,
+      "loose": 24,
+      "page": 0
+     }
+    },
+    "tight": 3549,
+    "of": 3619,
+    "share": 0.9807,
+    "squares": {
+     "grid": {
+      "tight": 22
+     },
+     "solution": {
+      "loose": 2,
+      "none": 2,
+      "tight": 18
+     }
+    },
+    "difficulty": {
+     "tight": 5,
+     "loose": 17,
+     "page": 0,
+     "not traced": 0
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
+   },
+   "waits": [
+    {
+     "pid": "games1992-02-01-L024",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "held: shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form",
+     "link": "/review/puzzle/?p=games1992-02-01-L024",
+     "thumb": {
+      "scan": "Games-Magazine-February-1992-images",
+      "leaf": 24,
+      "area": [
+       198,
+       841,
+       4506,
+       6075
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e35af9ec06eb): its quad's bounding box, grid s0-L024-g1 23x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-04-01-L026",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "held: shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form",
+     "link": "/review/puzzle/?p=games1992-04-01-L026",
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 26,
+      "area": [
+       216,
+       804,
+       4528,
+       6050
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e1690e77302b): its quad's bounding box, grid s0-L026-g1 23x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-04-01-L039",
+     "title": "Food Fight!",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “38 Food Fight!”, 1992-04-01 Games-Magazine-April-1992-images leaf 43 box [364, 2168, 2003, 3389], answer-layout, read 16x22 against the puzzle's 17x17: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=games1992-04-01-L039",
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 39,
+      "area": [
+       1800,
+       507,
+       4504,
+       3233
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:43fb810c0bef): its quad's bounding box, grid s0-L039-g1 17x17"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "games1992-04-01-L040",
+     "title": "Words Fail Me",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “39 Words Fail Me”, 1992-04-01 Games-Magazine-April-1992-images leaf 43 box [2058, 2177, 3036, 3474], answer-layout, read 21x16 against the puzzle's 21x21; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=games1992-04-01-L040",
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 40,
+      "area": [
+       1002,
+       565,
+       4381,
+       3972
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2400d7922be5): its quad's bounding box, grid s0-L040-g1 21x21"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "games1992-06-01-L026",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "held: shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form",
+     "link": "/review/puzzle/?p=games1992-06-01-L026",
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 26,
+      "area": [
+       232,
+       819,
+       4571,
+       6063
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d083e5120204): its quad's bounding box, grid s0-L026-g1 23x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-06-01-L030",
+     "title": "Tipping Permitted",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “29 TIPPING PERMITTED”, 1992-06-01 Games-Magazine-June-1992-images leaf 42 box [3354, 699, 4386, 1733], answer-layout, read 12x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=games1992-06-01-L030",
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 30,
+      "area": [
+       1733,
+       510,
+       4436,
+       3217
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:39c55dd39000): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "games1992-06-01-L040",
+     "title": "Crossroads",
+     "value": "clue:A77^Easy",
+     "why": "reading 1 proposes 'Me' be corrected to 'Men' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 40,
+      "area": [
+       529,
+       153,
+       4243,
+       3874
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b8a7f85b37f3): its quad's bounding box, grid s0-L040-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1992-06-01-L040&v=clue:A77^Easy",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1992-08-01-L026",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "held: shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form",
+     "link": "/review/puzzle/?p=games1992-08-01-L026",
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 26,
+      "area": [
+       190,
+       863,
+       4506,
+       6111
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:30dd3d6bfc6b): its quad's bounding box, grid s0-L026-g1 23x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-08-01-L030",
+     "title": "Train of Thought",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “29 TRAIN OF THOUGHT”, 1992-08-01 Games-Magazine-August-1992-images leaf 42 box [309, 2245, 1594, 2847], answer-layout, read 7x15 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=games1992-08-01-L030",
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 30,
+      "area": [
+       1717,
+       624,
+       4405,
+       3328
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f7c8eecafd7b): its quad's bounding box, grid s0-L030-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "games1992-10-01-L028",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "held: shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form",
+     "link": "/review/puzzle/?p=games1992-10-01-L028",
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 28,
+      "area": [
+       244,
+       843,
+       4538,
+       6070
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:277c4b06dd92): its quad's bounding box, grid s0-L028-g1 23x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-10-01-L034",
+     "title": "BE SPECIFIC",
+     "value": "",
+     "why": "held: shape: reading 1: square r19c10 holds the digit 4 (A104 THE4HSHILLELAGH, D85 JULY4TH); the grid format allows only letters; reading 2: square r19c10 holds the digit 4 (A104 THE4HSHILLELAGH / D85 JULY4TH); grid format allows only letters, written as 4",
+     "link": "/review/puzzle/?p=games1992-10-01-L034",
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 34,
+      "area": [
+       1039,
+       594,
+       4409,
+       3992
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:33fed3ea430e): its quad's bounding box, grid s0-L034-g1 21x21"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-10-01-L042",
+     "title": "Crazy Nines",
+     "value": "clue:A71",
+     "why": "reading 2 proposes 'Columbian' be corrected to 'Columbus' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 42,
+      "area": [
+       499,
+       158,
+       4196,
+       3874
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:dabcd7800d80): its quad's bounding box, grid s0-L042-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1992-10-01-L042&v=clue:A71",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1992-12-01-L031",
+     "title": "Pencil Pointers",
+     "value": "",
+     "why": "held: shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form",
+     "link": "/review/puzzle/?p=games1992-12-01-L031",
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 31,
+      "area": [
+       255,
+       835,
+       4539,
+       6057
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1be9915d5446): its quad's bounding box, grid s0-L031-g1 23x19"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-12-01-L036",
+     "title": "BY THE DOZENS",
+     "value": "",
+     "why": "held: shape: reading 1: five key squares print \"12\" (two digits) in one square: r1c8, r1c10, r5c1, r10c12, r11c4; the grid holds one character per square, so each is written as \"1\"; reading 2: five rebus squares print the digits \"12\" (r1c8, r1c10, r5c1, r10c12, r11c4); a square holding two digits cannot be written in the grid, written as its first character 1",
+     "link": "/review/puzzle/?p=games1992-12-01-L036",
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 36,
+      "area": [
+       1725,
+       613,
+       4399,
+       3307
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:53053ca46c06): its quad's bounding box, grid s0-L036-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "games1992-12-01-L038",
+     "title": "DÉJÀ VU ALL OVER AGAIN",
+     "value": "clue:A40",
+     "why": "reading 1 proposes 'Cl-' be corrected to 'CI-' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 38,
+      "area": [
+       1039,
+       588,
+       4412,
+       3981
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d95e8e82e3e5): its quad's bounding box, grid s0-L038-g1 21x21"
+     },
+     "link": "/review/puzzle/?p=games1992-12-01-L038&v=clue:A40",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1992-12-01-L046",
+     "title": "Wordly-Wise",
+     "value": "header:Feature",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 46,
+      "area": [
+       516,
+       160,
+       4207,
+       3878
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:246c44c58bb5): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1992-12-01-L046&v=header:Feature",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "games1992-12-01-L046",
+     "title": "Wordly-Wise",
+     "value": "clue:D147",
+     "why": "reading 2 proposes '\"DONT\"' be corrected to '\"DON'T\"' (an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 46,
+      "area": [
+       516,
+       160,
+       4207,
+       3878
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:246c44c58bb5): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "link": "/review/puzzle/?p=games1992-12-01-L046&v=clue:D147",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "games1992-12-01-L046",
+     "title": "Wordly-Wise",
+     "value": "",
+     "why": "check no-clue-inside-clue: a later clue's number inside: A61^Easy",
+     "link": "/review/puzzle/?p=games1992-12-01-L046",
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 46,
+      "area": [
+       516,
+       160,
+       4207,
+       3878
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:246c44c58bb5): its quad's bounding box, grid s0-L046-g1 25x25"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
+    }
+   ],
+   "rows": [
+    {
+     "pid": "games1992-02-01-L022",
+     "issue": "1992-02-01",
+     "title": "Funny Duos",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-02-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2005452,
+      "seconds": 127.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5617,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1992-images",
+      "leaf": 22,
+      "area": [
+       1691,
+       606,
+       4375,
+       3306
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ad421261f200): its quad's bounding box, grid s0-L022-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-02-01-L024",
+     "issue": "1992-02-01",
+     "title": "Pencil Pointers",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1992-images",
+      "leaf": 24,
+      "area": [
+       198,
+       841,
+       4506,
+       6075
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e35af9ec06eb): its quad's bounding box, grid s0-L024-g1 23x19"
+     }
+    },
+    {
+     "pid": "games1992-02-01-L028",
+     "issue": "1992-02-01",
+     "title": "SET PIECE",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-02-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2754984,
+      "seconds": 179.0,
+      "adjudicator_tokens": 282320,
+      "dollars": 1.8517,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1992-images",
+      "leaf": 28,
+      "area": [
+       1714,
+       575,
+       4395,
+       3270
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1e688d9c6211): its quad's bounding box, grid s0-L028-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-02-01-L030",
+     "issue": "1992-02-01",
+     "title": "CRIMINAL ACTS",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-02-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3248124,
+      "seconds": 213.6,
+      "adjudicator_tokens": 283703,
+      "dollars": 1.9959,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1992-images",
+      "leaf": 30,
+      "area": [
+       1030,
+       543,
+       4408,
+       3949
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:efcd54b508b6): its quad's bounding box, grid s0-L030-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1992-02-01-L038",
+     "issue": "1992-02-01",
+     "title": "Crazy Eights",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-02-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 6680734,
+      "seconds": 442.6,
+      "adjudicator_tokens": 282251,
+      "dollars": 3.5136,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-February-1992-images",
+      "leaf": 38,
+      "area": [
+       512,
+       187,
+       4208,
+       3912
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:21d3dadc949e): its quad's bounding box, grid s0-L038-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L024",
+     "issue": "1992-04-01",
+     "title": "PAGING CLINT",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-04-01f",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1745003,
+      "seconds": 133.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.1908,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 24,
+      "area": [
+       1685,
+       598,
+       4372,
+       3295
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1189fa90c0d7): its quad's bounding box, grid s0-L024-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L026",
+     "issue": "1992-04-01",
+     "title": "Pencil Pointers",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 26,
+      "area": [
+       216,
+       804,
+       4528,
+       6050
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e1690e77302b): its quad's bounding box, grid s0-L026-g1 23x19"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L030",
+     "issue": "1992-04-01",
+     "title": "STYLE WITH A TWIST",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-04-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [
+      {
+       "value": "clue:A10",
+       "printed": "unspecifed",
+       "meant": "unspecified",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 2286511,
+      "seconds": 131.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3114,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 30,
+      "area": [
+       1725,
+       559,
+       4415,
+       3261
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f89ab3b09e64): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L037",
+     "issue": "1992-04-01",
+     "title": "Wet Bodies",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-04-01b",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2182622,
+      "seconds": 125.6,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2877,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 37,
+      "area": [
+       1767,
+       2682,
+       4465,
+       5401
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7c299a31f882): its quad's bounding box, grid s0-L037-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L038",
+     "issue": "1992-04-01",
+     "title": "YOU OXED FOR IT",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-04-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2417113,
+      "seconds": 170.2,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4909,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 38,
+      "area": [
+       1020,
+       549,
+       4392,
+       3941
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:66354bfa7ead): its quad's bounding box, grid s0-L038-g1 19x19"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L039",
+     "issue": "1992-04-01",
+     "title": "Food Fight!",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “38 Food Fight!”, 1992-04-01 Games-Magazine-April-1992-images leaf 43 box [364, 2168, 2003, 3389], answer-layout, read 16x22 against the puzzle's 17x17: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 39,
+      "area": [
+       1800,
+       507,
+       4504,
+       3233
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:43fb810c0bef): its quad's bounding box, grid s0-L039-g1 17x17"
+     }
+    },
+    {
+     "pid": "games1992-04-01-L040",
+     "issue": "1992-04-01",
+     "title": "Words Fail Me",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “39 Words Fail Me”, 1992-04-01 Games-Magazine-April-1992-images leaf 43 box [2058, 2177, 3036, 3474], answer-layout, read 21x16 against the puzzle's 21x21; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-April-1992-images",
+      "leaf": 40,
+      "area": [
+       1002,
+       565,
+       4381,
+       3972
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2400d7922be5): its quad's bounding box, grid s0-L040-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1992-06-01-L024",
+     "issue": "1992-06-01",
+     "title": "HEY, BIG SPENDER!",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-06-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1924348,
+      "seconds": 104.3,
+      "adjudicator_tokens": 283287,
+      "dollars": 1.3392,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 24,
+      "area": [
+       1770,
+       570,
+       4456,
+       3268
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2a2a3d0ce1d6): its quad's bounding box, grid s0-L024-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-06-01-L026",
+     "issue": "1992-06-01",
+     "title": "Pencil Pointers",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 26,
+      "area": [
+       232,
+       819,
+       4571,
+       6063
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d083e5120204): its quad's bounding box, grid s0-L026-g1 23x19"
+     }
+    },
+    {
+     "pid": "games1992-06-01-L030",
+     "issue": "1992-06-01",
+     "title": "Tipping Permitted",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “29 TIPPING PERMITTED”, 1992-06-01 Games-Magazine-June-1992-images leaf 42 box [3354, 699, 4386, 1733], answer-layout, read 12x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 30,
+      "area": [
+       1733,
+       510,
+       4436,
+       3217
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:39c55dd39000): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-06-01-L032",
+     "issue": "1992-06-01",
+     "title": "GUESS THE THEME",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-06-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2789986,
+      "seconds": 212.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.6611,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 32,
+      "area": [
+       1007,
+       501,
+       4411,
+       3911
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:06bd38c8eca2): its quad's bounding box, grid s0-L032-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1992-06-01-L040",
+     "issue": "1992-06-01",
+     "title": "Crossroads",
+     "state": "waiting",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A77^Easy",
+       "why": "reading 1 proposes 'Me' be corrected to 'Men' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "clue:A77^Easy: reading 1 proposes 'Me' be corrected to 'Men' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [
+      {
+       "value": "clue:A65",
+       "printed": "Procastinator's",
+       "meant": "Procrastinator's",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 7798066,
+      "seconds": 483.4,
+      "adjudicator_tokens": 282658,
+      "dollars": 4.0274,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-June-1992-images",
+      "leaf": 40,
+      "area": [
+       529,
+       153,
+       4243,
+       3874
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b8a7f85b37f3): its quad's bounding box, grid s0-L040-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1992-08-01-L024",
+     "issue": "1992-08-01",
+     "title": "STAG PARTY",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-08-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1916387,
+      "seconds": 122.9,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2245,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 24,
+      "area": [
+       1733,
+       628,
+       4418,
+       3332
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f8dc3610d446): its quad's bounding box, grid s0-L024-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-08-01-L026",
+     "issue": "1992-08-01",
+     "title": "Pencil Pointers",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 26,
+      "area": [
+       190,
+       863,
+       4506,
+       6111
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:30dd3d6bfc6b): its quad's bounding box, grid s0-L026-g1 23x19"
+     }
+    },
+    {
+     "pid": "games1992-08-01-L030",
+     "issue": "1992-08-01",
+     "title": "Train of Thought",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “29 TRAIN OF THOUGHT”, 1992-08-01 Games-Magazine-August-1992-images leaf 42 box [309, 2245, 1594, 2847], answer-layout, read 7x15 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 30,
+      "area": [
+       1717,
+       624,
+       4405,
+       3328
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:f7c8eecafd7b): its quad's bounding box, grid s0-L030-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-08-01-L032",
+     "issue": "1992-08-01",
+     "title": "BY THE BOOK",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-08-01c",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3162310,
+      "seconds": 206.9,
+      "adjudicator_tokens": 0,
+      "dollars": 1.7264,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 32,
+      "area": [
+       1038,
+       615,
+       4420,
+       4029
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:7624b8b170e8): its quad's bounding box, grid s0-L032-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1992-08-01-L040",
+     "issue": "1992-08-01",
+     "title": "Variety Pack",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-08-01d",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 6717482,
+      "seconds": 361.4,
+      "adjudicator_tokens": 285246,
+      "dollars": 3.3359,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-August-1992-images",
+      "leaf": 40,
+      "area": [
+       517,
+       189,
+       4207,
+       3904
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:5a5c804de116): its quad's bounding box, grid s0-L040-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1992-10-01-L026",
+     "issue": "1992-10-01",
+     "title": "ALL THE BEST",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-10-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 1763637,
+      "seconds": 106.5,
+      "adjudicator_tokens": 0,
+      "dollars": 1.1498,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 26,
+      "area": [
+       1738,
+       592,
+       4412,
+       3278
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2a58eb23911a): its quad's bounding box, grid s0-L026-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-10-01-L028",
+     "issue": "1992-10-01",
+     "title": "Pencil Pointers",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 28,
+      "area": [
+       244,
+       843,
+       4538,
+       6070
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:277c4b06dd92): its quad's bounding box, grid s0-L028-g1 23x19"
+     }
+    },
+    {
+     "pid": "games1992-10-01-L032",
+     "issue": "1992-10-01",
+     "title": "Presidential Race",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-10-01g",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2643323,
+      "seconds": 146.1,
+      "adjudicator_tokens": 280496,
+      "dollars": 1.5698,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 32,
+      "area": [
+       1738,
+       599,
+       4407,
+       3291
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:2e8b05af81af): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-10-01-L034",
+     "issue": "1992-10-01",
+     "title": "BE SPECIFIC",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: square r19c10 holds the digit 4 (A104 THE4HSHILLELAGH, D85 JULY4TH); the grid format allows only letters; reading 2: square r19c10 holds the digit 4 (A104 THE4HSHILLELAGH / D85 JULY4TH); grid format allows only letters, written as 4"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2640651,
+      "seconds": 219.9,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5998,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 34,
+      "area": [
+       1039,
+       594,
+       4409,
+       3992
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:33fed3ea430e): its quad's bounding box, grid s0-L034-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1992-10-01-L042",
+     "issue": "1992-10-01",
+     "title": "Crazy Nines",
+     "state": "waiting",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A71",
+       "why": "reading 2 proposes 'Columbian' be corrected to 'Columbus' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "clue:A71: reading 2 proposes 'Columbian' be corrected to 'Columbus' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 6124820,
+      "seconds": 349.4,
+      "adjudicator_tokens": 0,
+      "dollars": 2.9562,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-October-1992-images",
+      "leaf": 42,
+      "area": [
+       499,
+       158,
+       4196,
+       3874
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:dabcd7800d80): its quad's bounding box, grid s0-L042-g1 25x25"
+     }
+    },
+    {
+     "pid": "games1992-12-01-L031",
+     "issue": "1992-12-01",
+     "title": "Pencil Pointers",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: an arrow-word (its clues are printed inside the grid's squares, no clue lists): no reader rule or trace holds it yet; counted, a new stage decides its form"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 31,
+      "area": [
+       255,
+       835,
+       4539,
+       6057
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:1be9915d5446): its quad's bounding box, grid s0-L031-g1 23x19"
+     }
+    },
+    {
+     "pid": "games1992-12-01-L032",
+     "issue": "1992-12-01",
+     "title": "ODE TO TOM AND JERRY",
+     "state": "shipped",
+     "publication": "games",
+     "grade": "clean",
+     "xdid": "games1992-12-01",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2460514,
+      "seconds": 128.5,
+      "adjudicator_tokens": 280708,
+      "dollars": 1.5176,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 32,
+      "area": [
+       1694,
+       581,
+       4367,
+       3273
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bb354f9761cf): its quad's bounding box, grid s0-L032-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-12-01-L036",
+     "issue": "1992-12-01",
+     "title": "BY THE DOZENS",
+     "state": "held",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: five key squares print \"12\" (two digits) in one square: r1c8, r1c10, r5c1, r10c12, r11c4; the grid holds one character per square, so each is written as \"1\"; reading 2: five rebus squares print the digits \"12\" (r1c8, r1c10, r5c1, r10c12, r11c4); a square holding two digits cannot be written in the grid, written as its first character 1"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2351231,
+      "seconds": 157.2,
+      "adjudicator_tokens": 0,
+      "dollars": 1.36,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 36,
+      "area": [
+       1725,
+       613,
+       4399,
+       3307
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:53053ca46c06): its quad's bounding box, grid s0-L036-g1 15x15"
+     }
+    },
+    {
+     "pid": "games1992-12-01-L038",
+     "issue": "1992-12-01",
+     "title": "DÉJÀ VU ALL OVER AGAIN",
+     "state": "waiting",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "clue:A40",
+       "why": "reading 1 proposes 'Cl-' be corrected to 'CI-' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "clue:A40: reading 1 proposes 'Cl-' be corrected to 'CI-' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3532655,
+      "seconds": 213.2,
+      "adjudicator_tokens": 280557,
+      "dollars": 1.9785,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 38,
+      "area": [
+       1039,
+       588,
+       4412,
+       3981
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:d95e8e82e3e5): its quad's bounding box, grid s0-L038-g1 21x21"
+     }
+    },
+    {
+     "pid": "games1992-12-01-L046",
+     "issue": "1992-12-01",
+     "title": "Wordly-Wise",
+     "state": "waiting",
+     "publication": "games",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Feature",
+       "why": "the readings differ (the text's box is loose)",
+       "kind": "differ"
+      },
+      {
+       "value": "clue:D147",
+       "why": "reading 2 proposes '\"DONT\"' be corrected to '\"DON'T\"' (an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "header:Feature: the readings differ (the text's box is loose)",
+      "check no-clue-inside-clue: a later clue's number inside: A61^Easy",
+      "clue:D147: reading 2 proposes '\"DONT\"' be corrected to '\"DON'T\"' (an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 6426010,
+      "seconds": 409.7,
+      "adjudicator_tokens": 284736,
+      "dollars": 3.401,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "Games-Magazine-December-1992-images",
+      "leaf": 46,
+      "area": [
+       516,
+       160,
+       4207,
+       3878
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:246c44c58bb5): its quad's bounding box, grid s0-L046-g1 25x25"
+     }
+    }
+   ],
+   "line": "32 puzzles: 16 shipped (16 clean), 4 waiting, 12 held, $3.14 and 5,292,227 tokens per shipped puzzle",
+   "repeats_out": [],
+   "parts_out": [],
+   "rules_proposed": [],
+   "audit": null,
+   "stop_rules": [
+    {
+     "rule": "any grid error in the audit",
+     "value": "no audit drawn",
+     "threshold": "0 grids wrong",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
+     "value": "no audit drawn",
+     "threshold": "the bound's low end above 1 in 70",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
+     "value": "20 of 24 = 83%",
+     "threshold": "4 in 5 (80%)",
+     "met": false,
+     "on": "16 shipped + 4 waiting on at most 3 calls, of 32 counted less 8 held for shape"
+    },
+    {
+     "rule": "tight boxes under 90% of the clues",
+     "value": "98.1%",
+     "threshold": "90%",
+     "met": false,
+     "on": "3549 tight of 3619 clue lines and headers, as the traces recorded them"
+    },
+    {
+     "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
+     "value": "$3.14",
+     "threshold": "$15",
+     "met": false,
+     "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
+    },
+    {
+     "rule": "more than one owner message per five shipped puzzles",
+     "value": "0 for 16 shipped: 0.00 per five",
+     "threshold": "1 per five",
+     "met": false,
+     "on": "the operating rows' owner_messages"
+    }
+   ],
+   "unconfirmed": [
+    {
+     "pid": "games1992-04-01-L030",
+     "title": "STYLE WITH A TWIST",
+     "state": "shipped",
+     "value": "clue:A10",
+     "printed": "unspecifed",
+     "meant": "unspecified",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1992-04-01-L030&v=clue:A10"
+    },
+    {
+     "pid": "games1992-06-01-L040",
+     "title": "Crossroads",
+     "state": "waiting",
+     "value": "clue:A65",
+     "printed": "Procastinator's",
+     "meant": "Procrastinator's",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=games1992-06-01-L040&v=clue:A65"
+    }
+   ],
+   "editions": {
+    "published": null,
+    "rows": {
+     "held": 16
+    },
+    "shipped_in": [
+     "games-1992"
+    ],
+    "shipped_in_published": {
+     "games-1992": null
+    }
+   }
   }
  ],
  "over_time": [
@@ -32199,9 +34294,9 @@
    "shipped": 33,
    "waiting": 9,
    "held": 13,
-   "tokens": 216884149,
-   "dollars": 106.53,
-   "dollars_per_shipped": 3.23,
+   "tokens": 227069735,
+   "dollars": 110.21,
+   "dollars_per_shipped": 3.34,
    "dollars_floor": false,
    "owner_messages": 0,
    "accuracy": "no audit yet"
@@ -32233,27 +34328,41 @@
    "dollars_floor": false,
    "owner_messages": 0,
    "accuracy": "no audit yet"
+  },
+  {
+   "batch": "games-1992",
+   "began": "2026-12-14",
+   "puzzles": 32,
+   "shipped": 16,
+   "waiting": 4,
+   "held": 12,
+   "tokens": 84675626,
+   "dollars": 50.17,
+   "dollars_per_shipped": 3.14,
+   "dollars_floor": false,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
   }
  ],
  "whole": {
-  "puzzles": 1262,
+  "puzzles": 1355,
   "states": {
    "counted": 42,
    "located": 74,
    "read": 0,
    "settled": 0,
-   "shipped": 202,
-   "waiting": 79,
-   "held": 73,
-   "out": 792
+   "shipped": 218,
+   "waiting": 83,
+   "held": 85,
+   "out": 853
   },
   "shipped_by_grade": {
-   "clean": 196,
+   "clean": 212,
    "unsolved": 6
   },
   "held_by_reason": {
-   "pages (solution)": 24,
-   "shape": 49
+   "pages (solution)": 28,
+   "shape": 57
   },
   "reopened": [
    "games1984-03-01-L048"
@@ -32264,23 +34373,23 @@
    "puzzles": 28,
    "says": "1 wrong of 726 values audited"
   },
-  "line": "1262 puzzles: 202 shipped (196 clean, 6 unsolved), 79 waiting, 73 held, $2.50 and 3,594,999 tokens per shipped puzzle",
+  "line": "1355 puzzles: 218 shipped (212 clean, 6 unsolved), 83 waiting, 85 held, $2.61 and 3,802,462 tokens per shipped puzzle",
   "cost": {
-   "tokens": 726189814,
-   "hours": 35.37,
-   "dollars": 505.0,
+   "tokens": 828936758,
+   "hours": 37.18,
+   "dollars": 569.12,
    "per_shipped": {
-    "tokens": 3594999.0,
-    "hours": 0.18,
+    "tokens": 3802462.0,
+    "hours": 0.17,
     "owner_messages": 0.0,
-    "dollars": 2.5
+    "dollars": 2.61
    },
    "measured": {
-    "tasks": 853,
-    "measured": 470,
+    "tasks": 913,
+    "measured": 530,
     "unmeasured_attempts": 0,
     "floor": true,
-    "says": "dollars measured for 470 of 853 model tasks; for the other 383, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
+    "says": "dollars measured for 530 of 913 model tasks; for the other 383, their tokens are what the Agent tool's usage notice gave: the agent's last context size, not all it used, so these dollars are a floor (GAMES 1985: recorded $29.64, re-priced from the transcripts $114.65; design/run-driver.md)"
    }
   }
  }
