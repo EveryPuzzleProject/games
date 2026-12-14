@@ -1,0 +1,562 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1991-10-01-L032",
+ "publication": "games",
+ "issue": "1991-10-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "Great Notions",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-October-1991-images",
+   "scan": "Games-Magazine-October-1991-images",
+   "leaf": 32,
+   "role": "grid",
+   "folio": 29,
+   "area": [
+    1075,
+    541,
+    4445,
+    3932
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:60b156f9d375): its quad's bounding box, grid s0-L032-g1 21x21",
+   "grid": "s0-L032-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-October-1991-images",
+   "scan": "Games-Magazine-October-1991-images",
+   "leaf": 32,
+   "role": "clues",
+   "folio": 29,
+   "area": [
+    372,
+    262,
+    4474,
+    6206
+   ],
+   "area_from": "OCR text blocks b1, b3, b5, b4, b7, b9 of s0-L032 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b5",
+    "b4",
+    "b7",
+    "b9"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-October-1991-images",
+   "scan": "Games-Magazine-October-1991-images",
+   "leaf": 42,
+   "role": "solution",
+   "area": [
+    336,
+    3351,
+    3004,
+    6032
+   ],
+   "area_from": "the grid finder (s0-L042-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2ef16b3695b69dd88231b87189266a44516c5b292c346ffc00172977980aa24e",
+  "map_json": "sha256:6b7291a4d976a0b5cb49ae387f80011c1f0a3b76c02f6834f629ecbbabd0f2b7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 39",
+   "page": "s0-L042",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1991-10-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-14T03:15:38Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T03:16:03Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-October-1991-images leaf 42"
+  },
+  {
+   "at": "2026-12-14T03:39:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T03:39:32Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T03:40:00Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "587 values agreed, 9 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T03:40:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 148, loose 1, page only 1; squares grid tight, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T03:40:02Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T03:40:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: nine squares hold a picture (rebus word) in the answer key; written as first letter of the pictured word, see notes; reading 2: rebus picture squares: key prints pictures (pin, thread, spool, buttons, thimble, scissors, needle) in 9 squares; xd cannot hold a picture, written ?",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: nine squares hold a picture (rebus word) in the answer key; written as first letter of the pictured word, see notes; reading 2: rebus picture squares: key prints pictures (pin, thread, spool, buttons, thimble, scissors, needle) in 9 squares; xd cannot hold a picture, written ?"
+  ],
+  "waits": [
+   "cell:r3c13: the readings differ (not adjudicated)",
+   "cell:r5c21: the readings differ (not adjudicated)",
+   "cell:r10c4: the readings differ (not adjudicated)",
+   "cell:r11c5: the readings differ (not adjudicated)",
+   "cell:r11c6: the readings differ (not adjudicated)",
+   "cell:r11c17: the readings differ (not adjudicated)",
+   "cell:r12c18: the readings differ (not adjudicated)",
+   "cell:r17c5: the readings differ (not adjudicated)",
+   "cell:r19c10: the readings differ (not adjudicated)",
+   "cell:r3c13: reading 2 guessed “?” (picture of a pin in the key, no letters)",
+   "cell:r5c21: reading 2 guessed “?” (picture of a curly thread in the key, no letters)",
+   "cell:r10c4: reading 2 guessed “?” (picture of a spool of thread in the key, no letters)",
+   "cell:r11c5: reading 2 guessed “?” (picture of a button in the key, no letters)",
+   "cell:r11c6: reading 2 guessed “?” (picture of a button in the key, no letters)",
+   "cell:r11c17: reading 2 guessed “?” (picture of a button in the key, no letters)",
+   "cell:r12c18: reading 2 guessed “?” (picture of a thimble in the key, no letters)",
+   "cell:r17c5: reading 2 guessed “?” (picture of a scissors in the key, no letters)",
+   "cell:r19c10: reading 2 guessed “?” (picture of a needle in the key, no letters)",
+   "no box on the page for 1 clue(s): A124"
+  ],
+  "solved_not_read": [
+   "cell:r10c4"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r3c13",
+   "cell:r5c21",
+   "cell:r10c4",
+   "cell:r11c5",
+   "cell:r11c6",
+   "cell:r11c17",
+   "cell:r12c18",
+   "cell:r17c5",
+   "cell:r19c10"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "P T S B B B T S N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "full words PIN THREAD SPOOL BUTTON BUTTON BUTTON THIMBLE SCISSORS NEEDLE",
+    "why": "nine squares hold a picture (rebus word) in the answer key; written as first letter of the pictured word, see notes"
+   },
+   {
+    "value": "cell:r10c4",
+    "reading": 1,
+    "where": "cell r10c4",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "REEL",
+    "why": "spool picture read as SPOOL (CESSPOOL across, TAPE+SPOOL down); picture word not printed"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rebus picture squares: key prints pictures (pin, thread, spool, buttons, thimble, scissors, needle) in 9 squares; xd cannot hold a picture, written ?"
+   },
+   {
+    "value": "cell:r3c13",
+    "reading": 2,
+    "where": "cell r3c13",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a pin in the key, no letters"
+   },
+   {
+    "value": "cell:r5c21",
+    "reading": 2,
+    "where": "cell r5c21",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a curly thread in the key, no letters"
+   },
+   {
+    "value": "cell:r10c4",
+    "reading": 2,
+    "where": "cell r10c4",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a spool of thread in the key, no letters"
+   },
+   {
+    "value": "cell:r11c5",
+    "reading": 2,
+    "where": "cell r11c5",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a button in the key, no letters"
+   },
+   {
+    "value": "cell:r11c6",
+    "reading": 2,
+    "where": "cell r11c6",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a button in the key, no letters"
+   },
+   {
+    "value": "cell:r11c17",
+    "reading": 2,
+    "where": "cell r11c17",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a button in the key, no letters"
+   },
+   {
+    "value": "cell:r12c18",
+    "reading": 2,
+    "where": "cell r12c18",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a thimble in the key, no letters"
+   },
+   {
+    "value": "cell:r17c5",
+    "reading": 2,
+    "where": "cell r17c5",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a scissors in the key, no letters"
+   },
+   {
+    "value": "cell:r19c10",
+    "reading": 2,
+    "where": "cell r19c10",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "picture of a needle in the key, no letters"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "GREAT NOTIONS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Great Notions",
+    "why": "printed in display capitals"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r3c13",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r5c21",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r10c4",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r11c5",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r11c6",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r11c17",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r12c18",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r17c5",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r19c10",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r3c13",
+    "why": "reading 2 guessed “?” (picture of a pin in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r5c21",
+    "why": "reading 2 guessed “?” (picture of a curly thread in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r10c4",
+    "why": "reading 2 guessed “?” (picture of a spool of thread in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r11c5",
+    "why": "reading 2 guessed “?” (picture of a button in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r11c6",
+    "why": "reading 2 guessed “?” (picture of a button in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r11c17",
+    "why": "reading 2 guessed “?” (picture of a button in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r12c18",
+    "why": "reading 2 guessed “?” (picture of a thimble in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r17c5",
+    "why": "reading 2 guessed “?” (picture of a scissors in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r19c10",
+    "why": "reading 2 guessed “?” (picture of a needle in the key, no letters)",
+    "kind": "guess"
+   },
+   {
+    "value": "clue:A124",
+    "why": "no box on the page",
+    "kind": "nobox"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r1c19": 15,
+   "r1c20": 16,
+   "r1c21": 17,
+   "r2c1": 18,
+   "r2c6": 19,
+   "r2c10": 20,
+   "r2c15": 21,
+   "r2c18": 22,
+   "r3c1": 23,
+   "r3c5": 24,
+   "r3c9": 25,
+   "r3c15": 26,
+   "r4c1": 27,
+   "r4c9": 28,
+   "r4c13": 29,
+   "r4c14": 30,
+   "r4c17": 31,
+   "r5c1": 32,
+   "r5c5": 33,
+   "r5c8": 34,
+   "r5c12": 35,
+   "r5c16": 36,
+   "r5c20": 37,
+   "r5c21": 38,
+   "r6c4": 39,
+   "r6c11": 40,
+   "r6c18": 41,
+   "r7c1": 42,
+   "r7c2": 43,
+   "r7c3": 44,
+   "r7c7": 45,
+   "r7c10": 46,
+   "r7c15": 47,
+   "r7c17": 48,
+   "r7c19": 49,
+   "r8c1": 50,
+   "r8c6": 51,
+   "r8c8": 52,
+   "r8c14": 53,
+   "r8c18": 54,
+   "r9c1": 55,
+   "r9c7": 56,
+   "r9c9": 57,
+   "r9c13": 58,
+   "r9c17": 59,
+   "r10c1": 60,
+   "r10c6": 61,
+   "r10c8": 62,
+   "r10c10": 63,
+   "r10c12": 64,
+   "r10c16": 65,
+   "r11c1": 66,
+   "r11c5": 67,
+   "r11c9": 68,
+   "r11c15": 69,
+   "r11c19": 70,
+   "r11c20": 71,
+   "r11c21": 72,
+   "r12c4": 73,
+   "r12c8": 74,
+   "r12c14": 75,
+   "r12c18": 76,
+   "r13c1": 77,
+   "r13c2": 78,
+   "r13c3": 79,
+   "r13c7": 80,
+   "r13c11": 81,
+   "r13c13": 82,
+   "r13c15": 83,
+   "r13c17": 84,
+   "r14c1": 85,
+   "r14c6": 86,
+   "r14c10": 87,
+   "r14c14": 88,
+   "r14c16": 89,
+   "r15c1": 90,
+   "r15c5": 91,
+   "r15c9": 92,
+   "r15c15": 93,
+   "r15c17": 94,
+   "r16c1": 95,
+   "r16c4": 96,
+   "r16c6": 97,
+   "r16c8": 98,
+   "r16c13": 99,
+   "r16c16": 100,
+   "r17c1": 101,
+   "r17c5": 102,
+   "r17c12": 103,
+   "r17c19": 104,
+   "r17c20": 105,
+   "r17c21": 106,
+   "r18c3": 107,
+   "r18c7": 108,
+   "r18c11": 109,
+   "r18c15": 110,
+   "r18c18": 111,
+   "r19c1": 112,
+   "r19c2": 113,
+   "r19c6": 114,
+   "r19c9": 115,
+   "r19c10": 116,
+   "r19c14": 117,
+   "r20c1": 118,
+   "r20c9": 119,
+   "r20c14": 120,
+   "r20c18": 121,
+   "r21c1": 122,
+   "r21c5": 123,
+   "r21c9": 124,
+   "r21c14": 125,
+   "r21c18": 126
+  },
+  "transcription": "sha256:02b40cc204fd51db09695ef35a124590bb9202df36393cf9df66b5afe9977e46",
+  "inputs": {
+   "readings/1.xd": "sha256:90e0a953a94d027b8ea0bc3bdf430ca37519da56c8b5b18d774dfd28bc56f510",
+   "readings/1.doubts.tsv": "sha256:727dbf5fb14faf65bb3bd85e10e2761d43cad0d13aa6b15c983b7ca9dc997c40",
+   "readings/2.xd": "sha256:5157b4951b69a681642498fd39988dfcb4b0aac9d2701e6f8e7be5c33e0aa6e0",
+   "readings/2.doubts.tsv": "sha256:4cf6a1f6517ab3302f01dc7f4da35be33698c38ce2fdb92f783385e0981db6c0",
+   "compare.json": "sha256:07cf6393295797856691358905838d8f743c3c7de0de1c1c4f7c7077d19cedf0",
+   "trace.json": "sha256:515828816bce00a6644ee3be7813338769810577bab559c4cd2ef19329e88f68",
+   "checks.json": "sha256:d0127d8a1d2a5b084b4948137b25af684dc9479559358c31dc167991ef35ab86",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

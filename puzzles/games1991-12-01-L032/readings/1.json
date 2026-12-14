@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:91c03c7d447549967425b1acddc6dfb6943ea113efae9fb3d57a371e1927abcb",
+  "leaf0044": "sha256:db805441420f60edc1b8b5b4c7ff1427edc07fca96e4c69f48f4d5a5e0a076b1"
+ },
+ "tokens": 804516,
+ "seconds": 74.0,
+ "made": "2026-12-14T03:39:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:48820806ab97cc6c6be95ad63e454feb1def51475421d61a35c5e383dc0bb2dc",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# EEEK! (GAMES, December 1991, page 31)\n\n- GRID: 15x15 (15 across by 15 down), counted from the puzzle grid on leaf0032; column 1 is black in rows 1-3, so the printed \"1\" square is in column 2.\n- Solution used: the grid headed \"31 EEEK!\" on leaf0044 (top left of the left column, the one outlined in leaf0044_where.jpg). Its title and page number match, and its black-square pattern and the numbering it gives match every clue number printed on leaf0032.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- Theme entries hold \"EEE\" (FREEENTERPRISE, SEEEYETOEYE, TENNESSEEERNIE, LEEELIA), written as the key prints them.\n- Byline printed in capitals as \"BY PETER GORDON\"; difficulty ★★ beside the title.\n- Italics (Who's Afraid of Virginia Woolf?, The Graduate, Kate & Allie, Deathtrap) are not marked.\n- Nothing was unreadable.\n\nSELF-CHECK: script over out.xd: grid 15x15, all rows the same length; the grid's numbering gives exactly the 35 across and 43 down clue numbers printed; every answer is the slot's letters taken from the grid (lengths match). OK.\n",
+ "usage": {
+  "input": 20,
+  "output": 7487,
+  "cache_read": 742739,
+  "cache_write": 54270
+ },
+ "dollars": 0.5697,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aee8886e8eb4ccb6c.jsonl): every model call's usage, at list prices"
+}
