@@ -3,7 +3,7 @@
  "id": "games1988-07-01-L043",
  "publication": "games",
  "issue": "1988-07-01",
- "kind": "crossword",
+ "kind": "diagramless",
  "grid_size": {
   "cols": 19,
   "rows": 19
@@ -27,7 +27,7 @@
    "twins": [
     "s1-L041-g1"
    ],
-   "how": "tier one found the grid; the issue map's model said what it is"
+   "how": "tier one found the grid; the issue map's model said what it is; grid from the answer key (diagramless): the printed grid is blank, its black squares are the key's (games-92-1988-july leaf 46)"
   },
   {
    "source": "ia:Games-Magazine-Deluxe-July-1988-images",
@@ -52,24 +52,24 @@
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
   },
   {
-   "source": "ia:Games-Magazine-Deluxe-July-1988-images",
-   "scan": "Games-Magazine-Deluxe-July-1988-images",
-   "leaf": 47,
+   "source": "ia:games-92-1988-july",
+   "scan": "games-92-1988-july",
+   "leaf": 46,
    "role": "solution",
    "area": [
-    1731,
-    1168,
-    4423,
-    3118
+    96,
+    942,
+    674,
+    1509
    ],
-   "area_from": "the grid finder (s0-L047-g1): 0 squares disagree with the puzzle's",
-   "how": "paired (pair/1): same issue; 2 candidate(s) in the window"
+   "area_from": "the answer grid s1-L046-g1 (19x19, for a 19x19 blank grid), found by the printed title (a diagramless: its blank grid has no black squares to fit)",
+   "how": "paired (pair/1): same issue, same printed title; 1 candidate(s) in the window; grid from the answer key (diagramless): its black squares are the grid's"
   }
  ],
  "located_by": {
   "how": "the harvest's issue map (blitz harvest count)",
   "version": "count/2",
-  "pages_json": "sha256:cc0da6ba2f3f620b1f3348c34b2642ee0f51a6ab9805171bc7d9229088492c9c",
+  "pages_json": "sha256:8ce643f4a90e483e284c03a0d56887a57f442ce79d1daf32dc51cef3dcaf0c56",
   "map_json": "sha256:d0dd6a4c7980bc8684a7e6b35830efa7cec9d37865fc407ea1cc54d6c7356069",
   "map_model": "claude-opus-5-5",
   "map_rules": "map/3 sha256:853458b465a0",
@@ -79,16 +79,33 @@
    "where": "not said"
   },
   "doubts": [
+   "kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-07-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid",
    "numbers-fit: 34 of the grid's 37 clue numbers start OCR lines in the areas named (92%, at least 40%); 34 of the 87 numbers read are start squares of the grid (39%, at least 90%)"
   ],
+  "kind_from": "kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-07-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid",
+  "grid_from": {
+   "from": "grid from the answer key (diagramless)",
+   "key": "s1-L046-g1",
+   "issue": "1988-07-01",
+   "scan": "games-92-1988-july",
+   "leaf": 46,
+   "box": [
+    96,
+    942,
+    674,
+    1509
+   ],
+   "key_size": "19x19",
+   "grid_size": "19x19"
+  },
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1988-07-01/pairing.json"
   }
  },
  "batches": [],
- "state": "counted",
+ "state": "located",
  "log": [
   {
    "at": "2026-12-13T20:26:45Z",
@@ -102,6 +119,19 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: Games-Magazine-Deluxe-July-1988-images leaf 47"
+  },
+  {
+   "at": "2026-12-14T01:48:40Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "diagramless, located (kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-07-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid; numbers-fit: 34 of the grid's 37 clue numbers start OCR lines in the areas named (92%, at least 40%); 34 of the 87 numbers read are start squares of the grid (39%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T01:49:09Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-92-1988-july leaf 46; grid from the answer key (diagramless)"
   }
  ]
 }
