@@ -27,18 +27,21 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BLITZ_REF: 0bfcb089f9463a391674f38ca1e9c6d48309488c   # the blitz commit whose site-sync runs here
+  BLITZ_REF: 5a99d24053d630de8d2f6d6f77813efbe1dbcb49   # the blitz commit whose site-sync runs here
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: EveryPuzzleProject/blitz
           ref: ${{ env.BLITZ_REF }}
           path: .blitz
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
