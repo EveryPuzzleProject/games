@@ -1,0 +1,27 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0034": "sha256:c2b36d517ffe65576a21a6b10daabef0e1f704fbb331417c42ad28577bbd98e0"
+ },
+ "tokens": 858258,
+ "seconds": 169.8,
+ "made": "2026-12-14T21:30:51Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3ac59fc78d9ff5a34f5880770e5f409b450d8cd1535a780c328903ae52315402",
+ "doubts": "sha256:f551257b5c2721ec0ff7e41f4f111dde4d9526ed3877df779765a77e8c056816",
+ "notes": "GRID: 21x21 (counted on leaf0034; 21 columns, 21 rows). Black squares found by sampling cell centres of the scan; the resulting numbering matches every printed grid number and every printed clue number.\n\nNo printed solution supplied (\"ANSWER, PAGE 42\" is printed but that page is not in the folder), so every letter square is `.`.\n\nNo circled or shaded letter squares seen. Title printed in red capitals with ★★★; byline \"BY RANDOLPH ROSS\" in capitals (written in mixed case, noted in doubts).\n\nThe title \"Around the Bend\" suggests themed answers may turn corners; with no solution this cannot be checked, and the standard numbering fits the printed numbers.\n\nItalics in the print (not marked): A73 Diff'rent Strokes, A82 The Lion King, A85 Casino, A95 BC, A109 Tabulae rasae, D107 Rendezvous With, D115 Chaud, D119 Henry & June.\n\nClean scan; all clue text legible.\n\nSELF-CHECK: script work/check.py: grid 21x21, all rows equal length; across clue numbers = grid across numbering (65 = 65), down = 75 = 75; no answers to check (no solution).\n",
+ "usage": {
+  "input": 20,
+  "output": 7188,
+  "cache_read": 784994,
+  "cache_write": 66056
+ },
+ "dollars": 0.6311,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af414d12468d3fed6.jsonl): every model call's usage, at list prices"
+}

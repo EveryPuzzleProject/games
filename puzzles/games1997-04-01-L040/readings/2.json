@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0040": "sha256:14ff623f9038594ab4b132025bdc8da812e404a04d3e10d262c8473ed451f053",
+  "leaf0038": "sha256:aff7e9c5a92f7371e1aef4c09ae989ddc5e8544001776c9941f6951fc15fb3df",
+  "leaf0039": "sha256:8c1a7df4da0516937dbe7a361d74a51c49423498cb5bd45261ef89e6fc2dac76",
+  "leaf0042": "sha256:a304c50e6e508c571021b8a7e24ecbb9a8bc34923c04a2d81688d9d3a50631e2"
+ },
+ "tokens": 4231183,
+ "seconds": 519.9,
+ "made": "2026-12-14T21:30:38Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:23087fa9450313e849fc720c1082acf75aa9c110de78fda805dd9f796e9de9af",
+ "doubts": "sha256:44e265359cf8943d398b21a90ddec5d6fec532fc2dcdf95e151a7318fc01cbbc",
+ "notes": "GRID: 25x25 (25 across by 25 down), counted on the puzzle grid on leaf0040 and on the key.\n\n- Key used: leaf0042, \"37 A RIVER RUNS THROUGH IT\" (the outlined key). Its title matches this puzzle's title on leaf0038, it is 25x25, and its black-square pattern gives exactly the printed numbering of the leaf0040 grid (row starts 1, 23, 26, 29, 36, 44, 51, 57, 62, 69, 74, 87, 93, 94, 95, 101, 109, 118, 125, 130, 135, 144, 152, 159, 162; last numbers 164 across, 158 down).\n- Two clue sets: Hard clues (leaf0038 right column, continued under the grid on leaf0040) are the A/D lines; Easy clues (leaf0039, \"EASY CLUES ★\") are the `^Easy` lines.\n- Feature header \"THE WORLD'S MOST ORNERY CROSSWORD\" (printed in caps; written in title case); title \"A River Runs Through It\".\n- No circled or shaded letter squares in the puzzle grid.\n- Every grid word has a clue in both sets.\n- Easy D89 is printed without an opening quotation mark; written as printed.\n- Easy D85's number has a stray backtick-like mark before it on the page (ignored, not part of the clue).\n- Nothing unreadable.\n\nSELF-CHECK: grid 25x25, all rows equal length; 97 across + 87 down slots, 97 + 87 main clues, 184 ^Easy lines; every answer matches its slot's letters and length; clue numbers match the grid numbering; no missing or extra clues.\n",
+ "usage": {
+  "input": 80,
+  "output": 22051,
+  "cache_read": 4113545,
+  "cache_write": 95507
+ },
+ "dollars": 1.7416,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a57808c3c9020bc0a.jsonl): every model call's usage, at list prices"
+}

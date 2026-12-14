@@ -1,0 +1,338 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1998-02-01-L024",
+ "publication": "games",
+ "issue": "1998-02-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "COSMIC CLUSTER",
+ "pages": [
+  {
+   "source": "ia:games-143-1998-february",
+   "scan": "games-143-1998-february",
+   "leaf": 24,
+   "role": "grid",
+   "folio": 23,
+   "area": [
+    1672,
+    528,
+    4251,
+    3092
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:baf78afd707d): its quad's bounding box, grid s0-L024-g1 15x15",
+   "grid": "s0-L024-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-143-1998-february",
+   "scan": "games-143-1998-february",
+   "leaf": 24,
+   "role": "clues",
+   "folio": 23,
+   "area": [
+    310,
+    257,
+    4264,
+    5926
+   ],
+   "area_from": "OCR text blocks b1, b3, b2, b7, b6 of s0-L024 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b2",
+    "b7",
+    "b6"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:games-143-1998-february",
+   "scan": "games-143-1998-february",
+   "leaf": 41,
+   "role": "solution",
+   "area": [
+    1635,
+    4690,
+    2868,
+    5922
+   ],
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the GAMES 1995-99 driving session), after both readers found the wrong key outlined: 2026-12-14: Cosmic Clusters' printed key is the grid headed '23 COSMIC CLUSTERS' (leaf 41, printed page 40, bottom middle). The grid finder found it as 12x10, so pairing left it 'choose' and the reader's page outlined Choice Words' key; both readers used 23 COSMIC CLUSTERS by its heading. Box checked by eye on the page"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:1e7825e9ca9313eeb6eab7dbbc9edb401c727ae4b14e889969dcfdebdeabcd6b",
+  "map_json": "sha256:d99c34c31fd216b6550060590c23ec24ba5334111cae1037f31b5c0f80b507d0",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 40",
+   "page": "s0-L041",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "pinned",
+   "pairing_json": "issues/1998-02-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-14T21:20:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T21:25:25Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-14T21:44:47Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-143-1998-february leaf 41"
+  },
+  {
+   "at": "2026-12-14T21:50:06Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T21:50:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T21:51:40Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T21:51:42Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T21:51:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T21:51:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T21:53:51Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1998-02-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1998; edition made, manifest held (not-published: the edition of the batch games-1998 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-14T21:54:18Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1998 (seed 3560525374): 21 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "letters from the key headed \"23 COSMIC CLUSTERS\" on leaf0041",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "all squares \".\" (the outlined key is \"27 CHOICE WORDS\", not this puzzle's)",
+    "why": "outlined key belongs to another puzzle; used the key on the same page whose heading names this puzzle and page 23"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "SUSAN GELFAND",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Susan Gelfand",
+    "why": "byline printed in all capitals; case of the name uncertain"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "COSMIC CLUSTER",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cosmic Cluster",
+    "why": "display type in all caps; key heading prints COSMIC CLUSTERS (plural)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c7": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r4c11": 23,
+   "r5c1": 24,
+   "r5c4": 25,
+   "r5c9": 26,
+   "r6c4": 27,
+   "r6c8": 28,
+   "r6c13": 29,
+   "r6c14": 30,
+   "r7c1": 31,
+   "r7c2": 32,
+   "r7c3": 33,
+   "r7c7": 34,
+   "r7c12": 35,
+   "r7c15": 36,
+   "r8c1": 37,
+   "r8c6": 38,
+   "r8c12": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c11": 42,
+   "r10c2": 43,
+   "r10c5": 44,
+   "r10c10": 45,
+   "r11c4": 46,
+   "r11c9": 47,
+   "r11c13": 48,
+   "r11c14": 49,
+   "r11c15": 50,
+   "r12c1": 51,
+   "r12c2": 52,
+   "r12c3": 53,
+   "r12c8": 54,
+   "r12c13": 55,
+   "r13c1": 56,
+   "r13c6": 57,
+   "r13c7": 58,
+   "r13c12": 59,
+   "r14c1": 60,
+   "r14c6": 61,
+   "r14c11": 62,
+   "r15c1": 63,
+   "r15c6": 64,
+   "r15c11": 65
+  },
+  "transcription": "sha256:299e191efe357e4f9d9ad06677af6f0faadc7896091bf6b6ab1a3ee3cb91012a",
+  "inputs": {
+   "readings/1.xd": "sha256:299e191efe357e4f9d9ad06677af6f0faadc7896091bf6b6ab1a3ee3cb91012a",
+   "readings/1.doubts.tsv": "sha256:2edcd21506c2a7dcad65b04ec3f4b77fc834149a166094e8cd268f8c100f970e",
+   "readings/2.xd": "sha256:299e191efe357e4f9d9ad06677af6f0faadc7896091bf6b6ab1a3ee3cb91012a",
+   "readings/2.doubts.tsv": "sha256:9f41b09b03567fdc29937bc8da15b7034234612bdfe8586e413dfa031c9b73f7",
+   "compare.json": "sha256:cebce6fc1ddef3cf4a69bc65c984d1259d3536a9b49fcd03f0c5badf43e1b5bf",
+   "trace.json": "sha256:d190b9abeebddfac19d7c64ef361726afdab0a0c3d155e97617b23efd4aa8920",
+   "checks.json": "sha256:68a3135ffd8f5d784c2285c37db33a637b2bc387264cdeee6f56ccda7c4f35e9",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T21:53:50Z",
+  "xdid": "games1998-02-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1998",
+  "xd": "xd/games1998-02-01.xd",
+  "xd_sha256": "sha256:c28190fe711c2c18e899916fd4e3b80a6b58bb2df3736a130833cbcf245e9536",
+  "xd_fp": "38a9c05f71e4",
+  "transcription": "sha256:299e191efe357e4f9d9ad06677af6f0faadc7896091bf6b6ab1a3ee3cb91012a",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1998-02-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-143-1998-february/page/n24/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-143-1998-february leaf 24)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-143-1998-february/page/n41/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-143-1998-february leaf 41)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1998-02-01.xd",
+   "sha256": "c28190fe711c2c18e899916fd4e3b80a6b58bb2df3736a130833cbcf245e9536",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1998 has not been published",
+   "updated_at": "2026-12-14"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g600695e",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
+}
