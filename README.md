@@ -36,6 +36,7 @@ issue, in the "Answer Drawer". The scans come from the Internet Archive.
 | `review-notes.md` | What a reviewer needs to know about *GAMES*'s pages; `blitz instructions games` prints it with the general rules. |
 | `reviews/<puzzle>/` | Reviews sent as pull requests: the OCR reading (`ocr.json`) and the review (`review.json`). |
 | `xd/` | The current .xd of every reviewed puzzle (from the OCR plus `fixes/`). |
+| `fixes/errata.jsonl` | GAMES's own corrections (the "Laundry" column) to printed crosswords, one row per corrected clue: the puzzle and value, the clue as printed, a stable `id`, the kind (wrong clue, clue misprint, clue or answer fact error), the erratum's text and who read it (`by`: the OCR record's hash, or an agent), and its source crop (issue, scan, leaf, boxes, and the page image's hash from pipeline/ia). Evidence only: a row changes no puzzle's state or xd. |
 | `fixes/fixes.toml` | Hand fixes to the harvest: page hints, typed grids. The corrections ledger (`fixes/corrections.jsonl`) starts with the first import. |
 | `tools/render.py` | Builds the status page (`site/index.html`) from `puzzles.tsv` (every crossword found) and `shipped.tsv` (which are transcribed, which published), and `site/status.tsv`, the page's rows, which the project's home page counts. CI runs it and publishes the page on every push to main. |
 | Releases | Review packets (scan crops + OCR), one `.tar.gz` per puzzle. |
