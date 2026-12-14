@@ -47,6 +47,20 @@
     "b2"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1992-images",
+   "scan": "Games-Magazine-February-1992-images",
+   "leaf": 39,
+   "role": "solution",
+   "area": [
+    3080,
+    740,
+    4361,
+    2035
+   ],
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Set Piece's key is the grid headed '27 SET PIECE' (leaf 39, right of '21 FUNNY DUOS'); pairing left it 'choose' with only Funny Duos' grid as a candidate (the grid finder drew one box over both keys). Both readers used 27 SET PIECE; box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -62,27 +76,9 @@
    "where": "page"
   },
   "doubts": [],
-  "solution_candidates": [
-   {
-    "issue": "1992-02-01",
-    "scan": "Games-Magazine-February-1992-images",
-    "leaf": 39,
-    "box": [
-     1692,
-     735,
-     3343,
-     2030
-    ],
-    "by": "grid finder",
-    "mismatches": 24,
-    "relation": "same issue",
-    "pointer": true,
-    "title_match": false
-   }
-  ],
   "pairing": {
    "version": "pair/2",
-   "decision": "choose",
+   "decision": "pinned",
    "pairing_json": "issues/1992-02-01/pairing.json"
   }
  },
@@ -177,6 +173,38 @@
    "step": "audit",
    "tool": "blitz 0.1.0",
    "says": "drawn for the audit of games-1992 (seed 3852997349): 4 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-14T13:52:02Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution pinned after the shipped step: Games-Magazine-February-1992-images leaf 39 [3080, 740, 4361, 2035] (was none: 1 candidate(s) left for the readers to choose); the readings, decision and xd stand, and trace runs again"
+  },
+  {
+   "at": "2026-12-14T13:52:05Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 76, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T13:52:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:52:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T13:52:13Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: games1992-02-01c (the id it shipped with), batch games-1992; edition made, manifest held (not-published: the edition of the batch games-1992 has not been published); the form alone changed (--reform), the diff:\n--- xd/games1992-02-01c.xd (shipped)\n+++ xd/games1992-02-01c.xd (the form now)\n@@ -4,6 +4,7 @@\n Byline: BY CHARLES GERSCH\n Date: 1992-02-01\n Source: https://archive.org/details/Games-Magazine-February-1992-images/page/n28/mode/2up\n+Solution-Source: https://archive.org/details/Games-Magazine-February-1992-images/page/n39/mode/2up\n \n \n MOTTO#THEA#CHIC\n",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -305,22 +333,66 @@
    "readings/2.xd": "sha256:4f66cae51fc2d72a25207baef4a8cbead8239428726908110d1462cede190c32",
    "readings/2.doubts.tsv": "sha256:c7881b99a1cf6f0002cc9eb0ac94d6aa599b69568145c8b718d98b6367f30b03",
    "compare.json": "sha256:12b8c7374fea9b9e315d59101b4702c74275058ce35920afa42c62aa30972617",
-   "trace.json": "sha256:03b39b3494d7da9c7919c60bd6a6cd99692e42d002881970fb784fbc74436339",
-   "checks.json": "sha256:ce3dd58807acf245db8e406efab27b92ca77c1b6954837f3a055c13f665078ff",
+   "trace.json": "sha256:7401ed32b0e438a809b854d00a8ff5c6f2cc286e8765f7e7cb0c9bbe2a50931f",
+   "checks.json": "sha256:b9b9a9933f560215d9c5a606902cd3c20f213b6327a8be1965a211350d618f66",
    "calls.jsonl": "sha256:eed06054ad26baeeae87e57e153800d1ebcf21681de256f38b8a7b81af03be2d",
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-14T12:57:14Z",
+   "xdid": "games1992-02-01c",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "games-1992",
+   "xd": "xd/games1992-02-01c.xd",
+   "xd_sha256": "sha256:403e296215f85a744c191c194814b808d896c0b9c4c9fa894733ed6f7151bf81",
+   "xd_fp": "e7478185008f",
+   "transcription": "sha256:c65bb8c748dcfdbfec8bb6fb9fbcf2c11fbe8f35da6ce8ca336e34d79f7966d4",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1992-02-01",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    },
+    {
+     "header": "Source",
+     "value": "https://archive.org/details/Games-Magazine-February-1992-images/page/n28/mode/2up",
+     "from": "puzzle.json pages: the grid page (Games-Magazine-February-1992-images leaf 28)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/games1992-02-01c.xd",
+    "sha256": "403e296215f85a744c191c194814b808d896c0b9c4c9fa894733ed6f7151bf81",
+    "held": [],
+    "kinds": []
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch games-1992 has not been published",
+    "updated_at": "2026-12-14"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+gf512a2d",
+    "ship": "ship/1",
+    "decide": "decide/7",
+    "trace": "xword-ocr==1.1.0",
+    "edition": "9327091f78c4763e"
+   },
+   "grade": "clean"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-14T12:57:14Z",
+  "at": "2026-12-14T13:52:13Z",
   "xdid": "games1992-02-01c",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "the id it shipped with",
   "batch": "games-1992",
   "xd": "xd/games1992-02-01c.xd",
-  "xd_sha256": "sha256:403e296215f85a744c191c194814b808d896c0b9c4c9fa894733ed6f7151bf81",
-  "xd_fp": "e7478185008f",
+  "xd_sha256": "sha256:650d7bee0942a47f46ee04cac782aa4d969575af23641941b9309cbcef884fea",
+  "xd_fp": "9ce51656bebf",
   "transcription": "sha256:c65bb8c748dcfdbfec8bb6fb9fbcf2c11fbe8f35da6ce8ca336e34d79f7966d4",
   "headers": [
    {
@@ -332,12 +404,17 @@
     "header": "Source",
     "value": "https://archive.org/details/Games-Magazine-February-1992-images/page/n28/mode/2up",
     "from": "puzzle.json pages: the grid page (Games-Magazine-February-1992-images leaf 28)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-February-1992-images/page/n39/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-February-1992-images leaf 39)"
    }
   ],
   "edition": {
    "status": "made",
    "path": "edition/games1992-02-01c.xd",
-   "sha256": "403e296215f85a744c191c194814b808d896c0b9c4c9fa894733ed6f7151bf81",
+   "sha256": "650d7bee0942a47f46ee04cac782aa4d969575af23641941b9309cbcef884fea",
    "held": [],
    "kinds": []
   },
@@ -347,7 +424,7 @@
    "updated_at": "2026-12-14"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+gf512a2d",
+   "blitz": "blitz 0.1.0+g024024f",
    "ship": "ship/1",
    "decide": "decide/7",
    "trace": "xword-ocr==1.1.0",
