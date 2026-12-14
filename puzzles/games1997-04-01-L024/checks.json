@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T21:36:56Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0cd98ef0d2b895e67eb02e237db919110c8c743aadc86d52b5ea0223bf77f14b",
+  "readings/2.xd": "sha256:0cd98ef0d2b895e67eb02e237db919110c8c743aadc86d52b5ea0223bf77f14b",
+  "compare.json": "sha256:625149fbe26bb051452fb71b09270ac6d56575a5d6b099d3bc873ee114cd35d7",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:c5dd2603ca9084282296b40842f1356b90f181cd7fc5baca8d173c78e8bb3093",
+  "trace.json": "sha256:dc9c0436723fa3f3cc756c60b3795bc0cf0ba231f25da02c0046aba4990577f1"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "76 clues for 76 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Cable channel: 2 wds.” at A17, A25; “Cable channel: 3 wds.” at A41, A54"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Cable channel: 2 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Cable channel: 2 wds.”"
+   }
+  ]
+ }
+}

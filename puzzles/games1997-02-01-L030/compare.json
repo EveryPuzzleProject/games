@@ -1,0 +1,82 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-14T21:36:41Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:d4f172f916153b0c67e3d321160be29dd490bcf4f210006c708c5f31dea44585",
+  "readings/2.xd": "sha256:48809a08b954d75fc10dde67c1d30bae6851aa024e6ae6011216a2c9ef3135fe"
+ },
+ "counts": {
+  "values": 308,
+  "agreed": 305,
+  "differ": 3,
+  "agreement": 0.9903,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 78,
+    "agreed": 78
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "Whim-Whams",
+    "2": "WHIM-WHAMS"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "John Greenman",
+    "2": "JOHN GREENMAN"
+   },
+   "settled": null,
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:ee38998fd3914aeed5ad550a2d69589455354a1fe84c0170fdd9596f678974e3"
+   }
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "by John Greenman",
+    "2": "BY JOHN GREENMAN"
+   },
+   "settled": null,
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:ee38998fd3914aeed5ad550a2d69589455354a1fe84c0170fdd9596f678974e3"
+   }
+  }
+ ]
+}
