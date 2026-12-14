@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T21:20:09Z",
+ "inputs": {
+  "readings/1.xd": "sha256:82fd1cd97f7def0ab54914b0aed383a79ee47c93f99b783ad24d405e034dea60",
+  "readings/2.xd": "sha256:6b48949c3fb792f122141806ae007e9e7e5a35a1409ca5dc2ed5891a4e3844bb",
+  "compare.json": "sha256:e9e175776073e1013dd860a1c895fe5c86d7abbfbd22ec0fb5680ea49874e961",
+  "calls.jsonl": "sha256:5f2a44516b8d99bec1ef0798c347598429982399179a8f4fb1c7c579004b6551",
+  "puzzle.json#pages": "sha256:ca977876a3e56738b80b57615128beb0fc098151b299501c6cc720763669487e",
+  "trace.json": "sha256:87cb10c35c22d1d30c7cbb6d2e3af4c29f868b7a5105f6b03881c483954dfdb7"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "140 clues for 140 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Children's game” at A111, D35"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Children's game”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Children's game”"
+   }
+  ]
+ }
+}

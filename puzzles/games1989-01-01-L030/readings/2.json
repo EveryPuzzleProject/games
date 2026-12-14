@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:d103622a4eed3dceba82876d5e921f3013377b764642a2809bd31a694adf7058",
+  "leaf0077": "sha256:90eb98f12c1bc5a06eb6b72461bdb56e43f366b77ca6779a5a11c3c385f6047c"
+ },
+ "tokens": 1100333,
+ "seconds": 64.8,
+ "made": "2026-12-13T23:36:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3844087536cadd8984dcdefa1d26c46b29bba03d839fd6a204efc56fab51bc70",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 15x15 (counted on leaf0030; matches the key on leaf0077).\n\n- Key used: leaf0077, top-left box headed \"27 JUST A PUT-ON\" (page 27 = this puzzle's page; the puzzle grid's footer says \"ANSWER, PAGE 56\"). Its black-square pattern matches the puzzle grid exactly.\n- Grid footer also prints \"STAMFORD\" and \"TIME LIMIT: 15 MINUTES\" (tournament puzzle label), not used as a header.\n- Title and byline are printed in all capitals (\"JUST A PUT-ON\", \"BY NORMA STEINBERG\"); Title and Author written in normal case, Byline exactly as printed.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- Clue italics (R.U.R., The Untouchables, Rosemary's Baby, Butterfield 8, \"completely\" in D4) not marked.\n\nSELF-CHECK: script over out.xd grid: 15x15, all rows equal length; numbering gives 37 across / 41 down slots, exactly matching the printed clue numbers (37 A, 41 D); answers taken from the slots, so all lengths match.\n",
+ "usage": {
+  "input": 30,
+  "output": 5775,
+  "cache_read": 1029698,
+  "cache_write": 64830
+ },
+ "dollars": 0.6457,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2bd01cbdfc227053.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T21:18:12Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0bcaf5f379ba211595220a3a8182428d8aca1adbf0f34b75aacb32d246dc7395",
+  "readings/2.xd": "sha256:74cf0442ac40104af32d54642e2292c8ca4d13f253096f9936fc7d9b15b5b06b"
+ },
+ "counts": {
+  "values": 1003,
+  "agreed": 1002,
+  "differ": 1,
+  "agreement": 0.999,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 372,
+    "agreed": 372
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "The World's Most Ornery Crossword",
+    "2": "THE WORLD'S MOST ORNERY CROSSWORD"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

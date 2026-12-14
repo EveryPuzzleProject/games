@@ -1,0 +1,29 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0072": "sha256:0b59d29378bb91152a1514b11a0af030738c0847efc2880dbdc871af1e5e7d21",
+  "leaf0071": "sha256:13586aecbc0a110b0de5df4f2663dfcdc1a1acee5069c25738a5cfe09b46c685",
+  "leaf0091": "sha256:be2bd6dd36b6ca7edcbc9f5dc712c63ffb29c29f07d5dcf2b5fa4dc1372a9ead"
+ },
+ "tokens": 2676885,
+ "seconds": 203.7,
+ "made": "2026-12-13T23:37:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8de77e3fcad47022647aa034ab545674eb51a429189ff01360b9262e89535a25",
+ "doubts": "sha256:238f10bae65dd4601499ac654c2d5606fcbff007c35a9507b7fd145d1460b132",
+ "notes": "# Notes\n\nGRID: 25x27 (25 across by 27 down), counted on the puzzle grid (leaf0072) and on the answer key (leaf0091); both agree.\n\n- Solution used: the key under \"36 CROSSWORD MARATHON\" on leaf0091 (answers page 54, as the clue page says \"ANSWER, PAGE 54\"), the grid outlined in leaf0091_where.jpg. Its black-square pattern matches the puzzle grid, and its geographical column (col 11: RALOVE / LIMINKA / VRSAR / BAK / LU) matches the letters printed in the puzzle grid.\n- Title \"MARATHON CROSSWORD\" with ★★ on leaf0071; byline \"BY MIKE SHENK AND TEAM GAMES\" at top of leaf0072. Intro: a section of the U.S. team puzzle from the International Crossword Marathon in Brno.\n- Shape: letters are printed above the grid (over cols 1,2,3,6,7,8,9,12,13,14,15,18,19,20,21) and below it (under cols 4,5,6,9,10,12,15,16,17,18,21,22,23,24,25), marked with \"+\", continuing the Down answers outside the grid. Top: E, D, I, CH, E, HEL, DERE, E, PL, WIL, BAKE, W, PI, PIN, SIEG. Bottom: DER, ED, S, OARS, ORN, S, AZIS, ZES, E, S, IEUP, NX, G, E, D. The xd answers contain only in-grid letters (e.g. D8 ~ K, printed answer DEREK). The printed numbering gives numbers to these extended Down words (e.g. 8, 13, 18 in row 1; 169-171 in row 27), so numbers do not follow standard numbering of the in-grid shape alone.\n- Column 11 holds the pre-filled geographical names; its Down words (RALOVE, LIMINKA, VRSAR, BAK, LU) have no printed number or clue.\n- No circled or shaded squares.\n- A72 is printed as five spaced zeros.\n\nSELF-CHECK: script over out.xd: numbering computed from the grid (with the above/below extensions and no Down numbers in col 11) gives 171 numbers; all 111 Across and 117 Down printed clue numbers exist as slots and every slot has a clue; answers are taken from the slots so lengths match; 25 columns in every one of 27 rows.\n",
+ "usage": {
+  "input": 54,
+  "output": 20551,
+  "cache_read": 2563589,
+  "cache_write": 92691
+ },
+ "dollars": 1.3874,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aaf28f3b8b0d22c14.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,302 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1989-06-01-L032",
+ "publication": "games",
+ "issue": "1989-06-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "How Sweet!",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-Deluxe-June_July-1989-images",
+   "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+   "leaf": 32,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1749,
+    664,
+    4440,
+    3382
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:d12902ad616c): its quad's bounding box, grid s0-L032-g1 15x15",
+   "grid": "s0-L032-g1",
+   "twins": [
+    "s1-L028-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-June_July-1989-images",
+   "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+   "leaf": 32,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    313,
+    362,
+    4462,
+    5038
+   ],
+   "area_from": "OCR text blocks b1, b15, b16, b14 of s0-L032 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b15",
+    "b16",
+    "b14"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-June_July-1989-images",
+   "scan": "Games-Magazine-Deluxe-June_July-1989-images",
+   "leaf": 80,
+   "role": "solution",
+   "area": [
+    1702,
+    2896,
+    2996,
+    4194
+   ],
+   "area_from": "the grid finder (s0-L080-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:3b8ef29430be339e6d96e46cd7b658aa340a34d860c5cc6abf719ba9d6f7fed7",
+  "map_json": "sha256:a2d6771fa18cd47fc3d6d275d67cdf5d055ab7961d41f37c90b058aa52461b00",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 55",
+   "page": "s0-L080",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1989-06-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T21:52:47Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T21:53:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-Deluxe-June_July-1989-images leaf 80"
+  },
+  {
+   "at": "2026-12-13T23:36:54Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:55Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:38:27Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:38:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 75, loose 1, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:38:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:38:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:06Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-06-01b (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 4 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c8": 15,
+   "r2c13": 16,
+   "r3c1": 17,
+   "r3c8": 18,
+   "r3c13": 19,
+   "r4c1": 20,
+   "r4c7": 21,
+   "r4c13": 22,
+   "r5c4": 23,
+   "r5c11": 24,
+   "r5c12": 25,
+   "r6c1": 26,
+   "r6c2": 27,
+   "r6c3": 28,
+   "r6c7": 29,
+   "r6c11": 30,
+   "r7c1": 31,
+   "r7c5": 32,
+   "r7c6": 33,
+   "r7c10": 34,
+   "r7c14": 35,
+   "r7c15": 36,
+   "r8c1": 37,
+   "r8c4": 38,
+   "r8c9": 39,
+   "r9c1": 40,
+   "r9c8": 41,
+   "r9c13": 42,
+   "r10c3": 43,
+   "r10c7": 44,
+   "r10c12": 45,
+   "r11c1": 46,
+   "r11c2": 47,
+   "r11c7": 48,
+   "r11c10": 49,
+   "r11c11": 50,
+   "r12c1": 51,
+   "r12c5": 52,
+   "r12c6": 53,
+   "r12c13": 54,
+   "r12c14": 55,
+   "r12c15": 56,
+   "r13c1": 57,
+   "r13c5": 58,
+   "r13c10": 59,
+   "r14c1": 60,
+   "r14c5": 61,
+   "r14c10": 62,
+   "r15c1": 63,
+   "r15c5": 64,
+   "r15c10": 65
+  },
+  "transcription": "sha256:bba677266daf2651f982485d84977f61e1c7390df49277c1daf392cfb11bdc07",
+  "inputs": {
+   "readings/1.xd": "sha256:bba677266daf2651f982485d84977f61e1c7390df49277c1daf392cfb11bdc07",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:bba677266daf2651f982485d84977f61e1c7390df49277c1daf392cfb11bdc07",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:b6167227ec55df403a2628a2a0a106031531b65f46c1b9247fa46c23d02025ed",
+   "trace.json": "sha256:b38bd4a26225ef9aff58c313805a72d509eabada5336745943eadfca42469e12",
+   "checks.json": "sha256:9422ff7940bd007428130b69b3e71f67e19d96eb12c95cfdba6c7e33ad163fa3",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:05Z",
+  "xdid": "games1989-06-01b",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-06-01b.xd",
+  "xd_sha256": "sha256:68fa0fdfd757157ebda3fc39d654b22f41b1dac3e7429b6d367e70f39fff0e79",
+  "xd_fp": "da7f0c802386",
+  "transcription": "sha256:bba677266daf2651f982485d84977f61e1c7390df49277c1daf392cfb11bdc07",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-06-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-June_July-1989-images/page/n32/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-June_July-1989-images leaf 32)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-June_July-1989-images/page/n80/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-Deluxe-June_July-1989-images leaf 80)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-06-01b.xd",
+   "sha256": "68fa0fdfd757157ebda3fc39d654b22f41b1dac3e7429b6d367e70f39fff0e79",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
+}

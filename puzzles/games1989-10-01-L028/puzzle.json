@@ -1,0 +1,342 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1989-10-01-L028",
+ "publication": "games",
+ "issue": "1989-10-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "In the Red",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-Deluxe-October_November-1989-images",
+   "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+   "leaf": 28,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1703,
+    477,
+    4426,
+    3214
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:b481b4995a62): its quad's bounding box, grid s0-L028-g1 15x15",
+   "grid": "s0-L028-g1",
+   "twins": [
+    "s1-L026-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-October_November-1989-images",
+   "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+   "leaf": 28,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    308,
+    556,
+    4470,
+    4776
+   ],
+   "area_from": "OCR text blocks b2, b5, b6, b4 of s0-L028 (issue-pages/5)",
+   "blocks": [
+    "b2",
+    "b5",
+    "b6",
+    "b4"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:ae4eabbb7013b9caa0aa596b318a2508f3c1615c9c442ac09fe6b034759a7d26",
+  "map_json": "sha256:e9ce9daf37965d4a1c5009a561b3a45fc42397dc40209f72c9d0a9795b6a10a7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 54",
+   "page": "s0-L091",
+   "where": "page"
+  },
+  "doubts": [],
+  "solution_candidates": [
+   {
+    "issue": "1989-10-01",
+    "scan": "Games-Magazine-Deluxe-October_November-1989-images",
+    "leaf": 91,
+    "box": [
+     1744,
+     517,
+     4434,
+     1829
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   },
+   {
+    "issue": "1989-10-01",
+    "scan": "games-100-1989-october",
+    "leaf": 87,
+    "box": [
+     1126,
+     272,
+     2102,
+     843
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": false,
+    "title_match": false
+   }
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "choose",
+   "pairing_json": "issues/1989-10-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T21:52:47Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T21:53:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-13T23:37:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:37:15Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:39:00Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:39:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 0, page only 0; squares grid tight, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:39:01Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:39:01Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T23:43:09Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1989-10-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1989; edition made, manifest held (not-published: the edition of the batch games-1989 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T23:43:55Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1989 (seed 3308576088): 3 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "IN THE RED",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "In the Red",
+    "why": "printed in all-caps headline type; case kept as printed"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "BY PETER GORDON",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "by Peter Gordon",
+    "why": "printed in all caps; case kept as printed"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c7": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c7": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c6": 21,
+   "r4c11": 22,
+   "r4c13": 23,
+   "r5c5": 24,
+   "r5c10": 25,
+   "r5c12": 26,
+   "r6c1": 27,
+   "r6c2": 28,
+   "r6c3": 29,
+   "r6c4": 30,
+   "r6c8": 31,
+   "r6c9": 32,
+   "r7c1": 33,
+   "r7c7": 34,
+   "r7c12": 35,
+   "r7c13": 36,
+   "r7c14": 37,
+   "r7c15": 38,
+   "r8c1": 39,
+   "r8c6": 40,
+   "r8c11": 41,
+   "r9c1": 42,
+   "r9c6": 43,
+   "r9c11": 44,
+   "r10c4": 45,
+   "r10c5": 46,
+   "r10c10": 47,
+   "r11c1": 48,
+   "r11c2": 49,
+   "r11c3": 50,
+   "r11c9": 51,
+   "r12c1": 52,
+   "r12c5": 53,
+   "r12c7": 54,
+   "r12c8": 55,
+   "r12c12": 56,
+   "r12c13": 57,
+   "r12c14": 58,
+   "r12c15": 59,
+   "r13c1": 60,
+   "r13c4": 61,
+   "r13c6": 62,
+   "r13c11": 63,
+   "r14c1": 64,
+   "r14c6": 65,
+   "r14c11": 66,
+   "r15c1": 67,
+   "r15c6": 68,
+   "r15c11": 69
+  },
+  "transcription": "sha256:1cb22767a6af8fc5a54a1becb9b3adbe78cddc69277bd88384dfeadf266294c2",
+  "inputs": {
+   "readings/1.xd": "sha256:1cb22767a6af8fc5a54a1becb9b3adbe78cddc69277bd88384dfeadf266294c2",
+   "readings/1.doubts.tsv": "sha256:fced860906d55b3cd8cabc9da7a6338365f3c36715ae05b7ca32ca8d5054dd0c",
+   "readings/2.xd": "sha256:1cb22767a6af8fc5a54a1becb9b3adbe78cddc69277bd88384dfeadf266294c2",
+   "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:aa0bc1db56a2f8307d1ae812073925f169a24e0cd50bbb98a2ddb387132748ed",
+   "trace.json": "sha256:f265d60f222d5e31ad630370af8962f5bc72bb9111a79507e5b90e138f03584c",
+   "checks.json": "sha256:74c6554455c4427016f583589a9575edbec020dabff0f66d6b5e1eb6ed9f46fb",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T23:43:08Z",
+  "xdid": "games1989-10-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1989",
+  "xd": "xd/games1989-10-01.xd",
+  "xd_sha256": "sha256:dc9712239feb4618af3a07e7f9c6cd88a72b89e0a6fcbdd0c810f00eccef37bc",
+  "xd_fp": "400398c50f15",
+  "transcription": "sha256:1cb22767a6af8fc5a54a1becb9b3adbe78cddc69277bd88384dfeadf266294c2",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1989-10-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-Deluxe-October_November-1989-images/page/n28/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-Deluxe-October_November-1989-images leaf 28)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1989-10-01.xd",
+   "sha256": "dc9712239feb4618af3a07e7f9c6cd88a72b89e0a6fcbdd0c810f00eccef37bc",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1989 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
+}

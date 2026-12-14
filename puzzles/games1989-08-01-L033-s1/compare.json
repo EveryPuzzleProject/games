@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T23:38:47Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:739efe7cef58860c5350a7988c741265cc9aaecc3ff50002fad43dc977b5252e",
+  "readings/2.xd": "sha256:bb10b416db2e9453c502a5919fd660e261243def5901cceb113a48fecab2bfdb"
+ },
+ "counts": {
+  "values": 390,
+  "agreed": 389,
+  "differ": 1,
+  "agreement": 0.9974,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 96,
+    "agreed": 96
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "SPREAD SHEET",
+    "2": "Spread Sheet"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "SPREAD SHEET",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:1659d4b7e3eb333e0cf6961b68fd2642e1e5f5d98daade64a9dbb181d0f1e914"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 279786,
+  "seconds": 9.4,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 526,
+   "cache_read": 242387,
+   "cache_write": 36865
+  },
+  "dollars": 0.2434,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-ac30324d59e3eb88d.jsonl): every model call's usage, at list prices"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:42:47Z",
+ "inputs": {
+  "readings/1.xd": "sha256:463bfa6e2b375364dff4989348925d9f64c2dd785c23d8a64ee30ccc1694348e",
+  "readings/2.xd": "sha256:631accd83371c54eb26a5876c9aac2c455ea719f0654d31fd63fbc63c7ebb772",
+  "compare.json": "sha256:7bbe0abe14b4f5067e26a36e461abeb6cb3187da63d34666af7051647881e4b8",
+  "calls.jsonl": "sha256:d16d0f5f902ad22b4475dcfdb1e639d6b10aa5ea8f933ecb240fefd6742989ba",
+  "puzzle.json#pages": "sha256:2f98634a3fcf6ca5442ef86aec17893c0dd486016d5a24f472fd401f885f3433",
+  "trace.json": "sha256:1846a98cbc433c2a61753cd8ecf3ff2c0900845b2a1b5a8e4e221aba88f87858"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 2,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "187 clues for 186 slots; no slot for A115"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": true,
+   "says": "^Easy 186 clues for 186 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “Like this number” (not every reading has it in the same slots)"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "186 clues for 186 slots; no clue for A116; no slot for A115"
+   },
+   {
+    "code": "labels-match^Easy",
+    "ok": false,
+    "says": "^Easy 186 clues for 186 slots; no ^Easy clue for A116; no slot for A115"
+   }
+  ]
+ }
+}

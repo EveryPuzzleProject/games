@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T21:20:03Z",
+ "inputs": {
+  "readings/1.xd": "sha256:4b4e6c64e4e75eb26c903e0cce023f7a6742ae8808069315a95a039a24a0b260",
+  "readings/2.xd": "sha256:eb53704ae33faa723205ca9a6fed2eb42d2df30cdab8905587d0181b56b2f2c2",
+  "compare.json": "sha256:dddfb357e9f966722abb49e08dbd52f14e015cd83af0f27f77cc6c18e9b604f1",
+  "calls.jsonl": "sha256:ca696ddf1e15a03a0a22385f699dc2e33dfad7b33d71f934f628279034518de2",
+  "puzzle.json#pages": "sha256:9f43f3dc45e1b216d660c2fe59444068cd2b06ac67dc28b2b27456f73431a226",
+  "trace.json": "sha256:8d1dbd46123ecdf70f302b48b08d0a89037f6c42bee4793867d29308c8afdf54"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "78 clues for 78 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Two more of the nine: 2 wds.” at A43, A58"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Two more of the nine: 2 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Two more of the nine: 2 wds.”"
+   }
+  ]
+ }
+}
