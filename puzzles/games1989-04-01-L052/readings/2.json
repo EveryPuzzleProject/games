@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0052": "sha256:ebfdf0d68d5a05486ef9df0dc3021265af1d427858fc71e5d7168f88d7e1d8d7",
+  "leaf0056": "sha256:ee19a014303fe26a4055bb2a1228b4f0ee85ae20965160ab6bd776ec11ddfcdb"
+ },
+ "tokens": 921188,
+ "seconds": 68.3,
+ "made": "2026-12-13T23:36:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:890281a291a63146842b1554181666442dae722d66dc9d1c297999434db81819",
+ "doubts": "sha256:607d2dd01fb204f96b8173c65bdd8932126dd3b34fc1982cf7f49a23287b79fd",
+ "notes": "GRID: 17x17 (counted on the puzzle grid on leaf0052: row 1 has 5+1+5+1+5 squares; 17 rows).\n\n- Solution used: \"A10 LONG OF THE SHORT\" on leaf0056 (the outlined key). Its black-square pattern matches the puzzle grid exactly and every slot's numbering lines up with the printed clue numbers (46 across, 50 down).\n- No circled or shaded letter squares.\n- Title printed \"THE LONG OF THE SHORT OF IT\"; byline \"By Richard Silvestri\"; difficulty ★★★.\n- An ink blot on the page covers part of D2 (\"Stand for a portrait\"): letters \"d fo\" are obscured; listed as a doubt.\n- Clue 37-Down \"Save the Tiger\" is in italics (not marked). 60-Down \"sew-and-sew\" is broken after \"sew-\" at a line end; the hyphen belongs to the phrase and is kept.\n- No grid words without clues.\n\nSELF-CHECK: script over out.xd: grid 17 rows x 17, all rows equal length; answers derived from the grid so every length matches its slot; computed numbering gives 46 across and 50 down slots, identical to the clue numbers (46 A, 50 D clues). OK.\n",
+ "usage": {
+  "input": 22,
+  "output": 6682,
+  "cache_read": 849533,
+  "cache_write": 64951
+ },
+ "dollars": 0.6284,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a886a9ad1a7b5b89b.jsonl): every model call's usage, at list prices"
+}

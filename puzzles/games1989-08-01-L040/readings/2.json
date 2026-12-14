@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0040": "sha256:799fd2dab056ce96c031f83481f230cdcb227c3eed84b463694314f6f4ea2379",
+  "leaf0038": "sha256:4249262d53dfb644e159fac0ecac81966d2a57980693e40592c04e616da27d5c",
+  "leaf0039": "sha256:4a4bf8a5409d6e59cfd85e649672165ae83a0286d5f65967505b6fe1b8395d6e",
+  "leaf0057": "sha256:16d6d1645e2a0c610bcfabdceab6257ce800e6ca84ae4eb00064eb8b2e1b97e1"
+ },
+ "tokens": 3842927,
+ "seconds": 346.8,
+ "made": "2026-12-13T23:37:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:aab23dd1fc707e540059b175694c7f17d5d3f3e0b67b968ac9967f84cf5fa1b1",
+ "doubts": "sha256:9a09d12373bbeb7fee045d932a634aace03e08ea7228d123cc6dc17d9ade7bc3",
+ "notes": "# Notes: Sit on It! (The World's Most Ornery Crossword, Henry Hook), GAMES Aug/Sep 1989\n\nGRID: 25x25 (counted on leaf0040 grid lines: 25 columns, 25 rows; numbers run 1-171).\n\n- Solution used: leaf0057, box \"35 SIT ON IT!\" (the one outlined in leaf0057_where). Its black-square pattern matches the puzzle grid on leaf0040 cell for cell (checked by sampling every cell of both grids), and its title matches the puzzle's printed title.\n- No circled or shaded letter squares in the puzzle grid.\n- Two clue sets: HARD CLUES (leaf0038 across 1-171 and down 1-4; continued under the grid on leaf0040, down 5-163) are the main A/D lines; EASY CLUES (leaf0039) are the `^Easy` lines. Both sets cover every slot; no unclued words.\n- Headers: title \"Sit on It!\" printed under the feature name; feature name and byline printed in all capitals (feature case normalized, byline kept as printed). Difficulty from \"HARD CLUES ★★★\" and \"EASY CLUES ★\".\n- Key print is clean; no `?` squares and no `[unreadable]` text.\n- D154 (Hard) is a single character read as the digit 0 (answer LOVE).\n- Easy clues carry printed anagram/hint notes in small capitals (e.g. \"(E.G., HAIR anag.)\"), kept as printed.\n\nSELF-CHECK: script over out.xd: 25x25 grid, rows equal length; 94 across / 94 across slots, 102 down / 102 down slots; clue numbers equal the grid's numbering; every answer equals its slot's letters (0 mismatches); 196 ^Easy lines (one per slot).\n",
+ "usage": {
+  "input": 70,
+  "output": 21304,
+  "cache_read": 3706553,
+  "cache_write": 115000
+ },
+ "dollars": 1.7427,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5d159a9f2226887a.jsonl): every model call's usage, at list prices"
+}

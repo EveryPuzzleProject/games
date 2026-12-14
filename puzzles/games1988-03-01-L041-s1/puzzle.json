@@ -1,0 +1,111 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-03-01-L041-s1",
+ "publication": "games",
+ "issue": "1988-03-01",
+ "kind": "diagramless",
+ "grid_size": {
+  "cols": 19,
+  "rows": 19
+ },
+ "title_printed": "Chance Encounters",
+ "pages": [
+  {
+   "source": "ia:games-90-1988-march",
+   "scan": "games-90-1988-march",
+   "leaf": 41,
+   "role": "grid",
+   "folio": 40,
+   "area": [
+    413,
+    560,
+    1506,
+    1701
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:a881e263c0e2): its quad's bounding box, grid s1-L041-g1 19x19",
+   "grid": "s1-L041-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-90-1988-march",
+   "scan": "games-90-1988-march",
+   "leaf": 41,
+   "role": "clues",
+   "folio": 40,
+   "area": [
+    197,
+    1742,
+    1746,
+    2705
+   ],
+   "area_from": "OCR text blocks b1, b5, b6, b7, b8 of s1-L041 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b5",
+    "b6",
+    "b7",
+    "b8"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:abf234e7baa0a0ae3334064abb306eca82219b09001ec3ae70c806f471e5435d",
+  "map_json": "sha256:219de62cdc545a2f016644c7dba6b6320e178d6cfd2ac7082c53a0c5c3ab41f7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "PENCILWISE PLUS ANSWERS BEGIN ON PAGE A14.",
+   "page": "s1-L046",
+   "where": "page"
+  },
+  "doubts": [
+   "kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-03-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid",
+   "numbers-fit: 37 of the grid's 37 clue numbers start OCR lines in the areas named (100%, at least 40%); 37 of the 70 numbers read are start squares of the grid (53%, at least 90%)",
+   "solution-quote: not found in the OCR of s1-L041 (best 0.413)"
+  ],
+  "kind_from": "kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-03-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid",
+  "held": [
+   "pages (solution): no answer key headed with its title, at its size, in the window: a diagramless's blank grid has no black squares to fit, so only its title and size say which key is its (nearest: a key headed “Chance Encounters”, 1988-03-01 games-90-1988-march leaf 46 box [715, 222, 1888, 853], answer-layout, read 19x37 against the puzzle's 19x19: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1988-03-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 37 of the grid's 37 clue numbers start OCR lines in the areas named (100%, at least 40%); 37 of the 70 numbers read are start squares of the grid (53%, at least 90%); solution-quote: not found in the OCR of s1-L041 (best 0.413)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-90-1988-march leaf 45"
+  },
+  {
+   "at": "2026-12-14T01:48:37Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "diagramless, located (kind diagramless (the map said crossword): decided by Claude (agent), blitz games-locate-fixes session 2026-12-13 (issues/1988-03-01/decisions.jsonl): GAMES 1988 review (games #74, 2a): a diagramless printed with a blank grid; numbers-fit: 37 of the grid's 37 clue numbers start OCR lines in the areas named (100%, at least 40%); 37 of the 70 numbers read are start squares of the grid (53%, at least 90%); solution-quote: not found in the OCR of s1-L041 (best 0.413)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T01:49:09Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0043": "sha256:cf2c456238e30a4ff7c7356573278ae3281ae8845fc21906dcaeecd679db2979",
+  "leaf0045": "sha256:55f26fee7e0da78080fdada4875a1d6a39eaa393231450c3810d45f1301966de"
+ },
+ "tokens": 1165085,
+ "seconds": 84.8,
+ "made": "2026-12-13T21:16:28Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e3a14770af473f131152c3f9a8e1a2d59d4c4062e6bb8ff040b722e85c0b3796",
+ "doubts": "sha256:bb79c7a2cadfd1b6116551c760c91f5f81b6314ad7612e5c9ab39465aa4543c3",
+ "notes": "GRID: 17x17 (counted 17 squares across and 17 down on the puzzle grid on leaf0043; the 15 printed numbers on the top row sit over 17 columns with black squares at columns 6 and 12).\n\nAnswer key: \"A12 FROM OUR MAILBAG\" on leaf0045 (top right, the box outlined in leaf0045_where.jpg). Its title and page number (A12) match this puzzle, and its black-square pattern gives exactly the numbering printed in the puzzle grid (47 across, 49 down slots, every printed clue number accounted for).\n\nHeader: title \"FROM OUR MAILBAG\", byline \"By Richard Silvestri\", difficulty ★★★ printed under it. No feature name.\n\nNo circled or shaded squares. Every grid word has a printed clue.\n\nD30's clue is a chemical formula printed with subscript 3, 2, 3; written as plain digits. A75 printed with a long dash, written \"--\". Italic titles (Mathew, As You Like It, Pictures ___ Exhibition, A Christmas Carol, Cats, Agnes of God, Egdon Heath, Le, The Good Earth) are not marked.\n\nSELF-CHECK: script over out.xd's grid: rows all 17 wide; computed numbering gives 47 across and 49 down slots, the same numbers as the 47 across and 49 down clues; each answer is taken from its slot, so all lengths match. Pass.\n",
+ "usage": {
+  "input": 28,
+  "output": 8212,
+  "cache_read": 1097467,
+  "cache_write": 59378
+ },
+ "dollars": 0.6807,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8a89600394638862.jsonl): every model call's usage, at list prices"
+}

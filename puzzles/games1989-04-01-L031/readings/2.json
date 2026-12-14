@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0031": "sha256:db0a1431d27820bdd7a1c76d7b0f4e7f6c7d78deed0bb774893f555ce380a467",
+  "leaf0084": "sha256:4085ec3a0f799115d1e3089251063d95ebcfedce9e3291882932813c32aa98bd"
+ },
+ "tokens": 829546,
+ "seconds": 61.8,
+ "made": "2026-12-13T23:36:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7d53a519e88944b042cee07ea42c2696a15f5b65faf8409f000fd9fac01afd86",
+ "doubts": "sha256:dc9fec5ceeafec2b5b2cd6f2ccd937478dea1c321048d10290cc49e440b40f1a",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0031; black-square pattern matches the key).\n\n- Key used: \"27 SHOWY NUMBERS\" on leaf0084 (Answers, page 54), the one outlined; heading matches the puzzle's title and page 27, and the puzzle page says \"ANSWER, PAGE 54\". Its black squares match the puzzle grid square for square.\n- No circled or shaded squares. No Feature line printed.\n- Clues: Across in the left two columns of leaf0031, Down continues there and runs into the four columns under the grid. Number 33 has both an Across (Hockey statistic) and a Down (Room for heirlooms) clue; 37, 38, 46, 47, 60 likewise.\n- A39 prints a square-root sign with a vinculum over 1000; written as √1000.\n- Italics (Persistence of Memory, Enterprise, The ___ Side, Animal House, de mots, meses) not marked.\n- Nothing unreadable.\n\nSELF-CHECK: script over out.xd grid: 39 across slots / 39 across clues, 39 down slots / 39 down clues, numbers match grid numbering, answers taken from grid slots so lengths match; all rows 15 wide. OK.\n",
+ "usage": {
+  "input": 24,
+  "output": 5569,
+  "cache_read": 724898,
+  "cache_write": 99055
+ },
+ "dollars": 0.7517,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af10ce99df60cc475.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,298 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1989-01-01-L050",
+ "publication": "games",
+ "issue": "1989-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Sleepwriting",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-Deluxe-January-1989-images",
+   "scan": "Games-Magazine-Deluxe-January-1989-images",
+   "leaf": 50,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    299,
+    3183,
+    3007,
+    5907
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:1e9ff8ef5465): its quad's bounding box, grid s0-L050-g1 15x15",
+   "grid": "s0-L050-g1",
+   "twins": [
+    "s1-L048-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-January-1989-images",
+   "scan": "Games-Magazine-Deluxe-January-1989-images",
+   "leaf": 50,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    294,
+    618,
+    2997,
+    3066
+   ],
+   "area_from": "OCR text blocks b2, b5, b8, b7 of s0-L050 (issue-pages/5)",
+   "blocks": [
+    "b2",
+    "b5",
+    "b8",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-Deluxe-January-1989-images",
+   "scan": "Games-Magazine-Deluxe-January-1989-images",
+   "leaf": 77,
+   "role": "solution",
+   "area": [
+    1790,
+    568,
+    3083,
+    1872
+   ],
+   "area_from": "the grid finder (s0-L077-g4): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:427d075a00ef7ad7eaa3e24c49a4dd703d595e8cc0b89721dfe7167d0fddbf66",
+  "map_json": "sha256:9013b479ed15ff8dfe5044512b325a44fa4385770a82675bf7689f8a729b1682",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER,PAGE56",
+   "page": "s0-L077",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1989-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T21:52:46Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T21:53:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-Deluxe-January-1989-images leaf 77"
+  },
+  {
+   "at": "2026-12-13T23:36:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T23:36:13Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T23:37:49Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T23:37:50Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 76, loose 2, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T23:37:50Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T23:37:50Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: rebus: six squares hold two letters (ZZ, printed small \"Zz\" in the key) at r3c3, r3c8, r4c12, r7c4, r13c15, r14c2; written as first letter Z; reading 2: rebus: key prints a small ZZ in one square in 6 squares (r3c3, r3c8, r4c12, r7c4, r13c15, r14c2); xd cannot hold two letters per square",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: rebus: six squares hold two letters (ZZ, printed small \"Zz\" in the key) at r3c3, r3c8, r4c12, r7c4, r13c15, r14c2; written as first letter Z; reading 2: rebus: key prints a small ZZ in one square in 6 squares (r3c3, r3c8, r4c12, r7c4, r13c15, r14c2); xd cannot hold two letters per square"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Author: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Author"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "Z",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ZZ",
+    "why": "rebus: six squares hold two letters (ZZ, printed small \"Zz\" in the key) at r3c3, r3c8, r4c12, r7c4, r13c15, r14c2; written as first letter Z"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "ZZ squares written as Z",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "one square holding ZZ",
+    "why": "rebus: key prints a small ZZ in one square in 6 squares (r3c3, r3c8, r4c12, r7c4, r13c15, r14c2); xd cannot hold two letters per square"
+   },
+   {
+    "value": "clue:A47",
+    "reading": 2,
+    "where": "A47",
+    "wrote": "Mini-musicmaker",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Minimusicmaker",
+    "why": "hyphen at a line break; kept as part of the word"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "DAVID DAVIDSON",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "David Davidson",
+    "why": "printed in all capitals in the heading"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Author",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c10": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c5": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r4c11": 23,
+   "r5c1": 24,
+   "r5c4": 25,
+   "r5c9": 26,
+   "r6c4": 27,
+   "r6c8": 28,
+   "r6c13": 29,
+   "r6c14": 30,
+   "r6c15": 31,
+   "r7c1": 32,
+   "r7c2": 33,
+   "r7c3": 34,
+   "r7c7": 35,
+   "r7c12": 36,
+   "r8c1": 37,
+   "r8c6": 38,
+   "r8c12": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c11": 42,
+   "r10c1": 43,
+   "r10c5": 44,
+   "r10c10": 45,
+   "r11c4": 46,
+   "r11c9": 47,
+   "r11c13": 48,
+   "r11c14": 49,
+   "r11c15": 50,
+   "r12c1": 51,
+   "r12c2": 52,
+   "r12c3": 53,
+   "r12c8": 54,
+   "r12c13": 55,
+   "r13c1": 56,
+   "r13c6": 57,
+   "r13c7": 58,
+   "r13c12": 59,
+   "r14c1": 60,
+   "r14c6": 61,
+   "r14c12": 62,
+   "r15c1": 63,
+   "r15c7": 64,
+   "r15c12": 65
+  },
+  "transcription": "sha256:852503cb9543e06174faa522faefe4fcd751ae7c95a693cf5d48fc668322ed53",
+  "inputs": {
+   "readings/1.xd": "sha256:852503cb9543e06174faa522faefe4fcd751ae7c95a693cf5d48fc668322ed53",
+   "readings/1.doubts.tsv": "sha256:b11851f80d7f8ff83fd6653003f0f3bf4d9c2d936b26109f40bf6bacf44ae9a7",
+   "readings/2.xd": "sha256:628f017772751a46153fc73278da4294f97e68e986b57db29e8abb54df4f59be",
+   "readings/2.doubts.tsv": "sha256:2d68b12ce267a6c5bfb091ce7f0804684a301f50053bbc69bd8362cc684a404e",
+   "compare.json": "sha256:085377ffda37b0ac94471d262646ca2e3a1023986552edc1d3c0edab30663ac5",
+   "trace.json": "sha256:ad1c8db5d65f449e78502e54d056f50371c6ed82cc9dbbd51e2e5268d7be44c6",
+   "checks.json": "sha256:6b700ef4feef45dc1be9f14aa5081455257ce90dbcfa16a88f788233cd39ac35",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

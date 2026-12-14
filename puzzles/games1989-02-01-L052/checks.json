@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:38:05Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b831cc1a6ab38ebb119b02916697f8c8283f807e8a03b1045ca46edea498015d",
+  "readings/2.xd": "sha256:b831cc1a6ab38ebb119b02916697f8c8283f807e8a03b1045ca46edea498015d",
+  "compare.json": "sha256:ff7d22cbbcdfdff2e5078cbd284fe25f380b2409c245309e78cbb81c6ab7c6bf",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:7155e9291e515f033bb0802404ef9249e16751aecb4cb9fa8ba1ede03a80bf4e",
+  "trace.json": "sha256:f7741476fed8c85726a425b26113aca3a46962f928203c3d501bf8f3fcf82e97"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "154 clues for 154 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Slot machine trio” at A74, D98"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": false,
+   "says": "a later clue's number inside: D41"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Slot machine trio”"
+   },
+   {
+    "code": "no-clue-inside-clue",
+    "ok": false,
+    "says": "a later clue's number inside: D41"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Slot machine trio”"
+   },
+   {
+    "code": "no-clue-inside-clue",
+    "ok": false,
+    "says": "a later clue's number inside: D41"
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0052": "sha256:6bf75972988e03924af2a49b4605cd78e78f1ad5da287f751e4dc8f4cb29f735",
+  "leaf0083": "sha256:3e4060134060be596b51be5d19873f643f855cad1d4b44bbb57f5bf12647c224"
+ },
+ "tokens": 983994,
+ "seconds": 106.7,
+ "made": "2026-12-13T23:36:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:950cc74d1960aeed8c76bb7fa468b9624b5748eae9999449531428f2b717d4f8",
+ "doubts": "sha256:86e71634b7a5722a7cf48bc3a181ef04cef3d442f53aef87ebc90e83e0595b3c",
+ "notes": "GRID: 20x19 (20 across by 19 down), counted on the puzzle grid and on the key.\n\n- Solution used: \"31 AMAZEMENT 2\" on leaf0083 (page 58), the grid outlined in red; title and page number match, and its shape/black squares match the puzzle grid exactly.\n- Special squares: 63-Across (row 10, cols 6-15) is printed shaded in the puzzle grid; written lower case with `Special: shaded`. The pink tint in the answer key marks the maze path solution and is not puzzle shading; ignored.\n- r1c1 and r19c20 are white squares holding only a triangle arrow (maze start/end), no letter, no number; written `#` per the ornament rule (numbering confirms they are not part of any word).\n- Puzzle is a crossword-maze; the instructions above the grid describe the maze; 63-Across clue is \"SEE INSTRUCTIONS\".\n- D50 \"Done in\" has a small comma-like speck between the words; taken as a speck.\n- Title printed in caps \"AMAZEMENT 2\", difficulty ★★★, byline \"BY MIKE SHENK\".\n\nSELF-CHECK: script over out.xd: grid rectangular 20x19; computed numbering gives 63 across + 64 down slots, matching exactly the 63 A and 64 D printed clue numbers; every answer is taken from its slot so lengths match. No ? squares, no [unreadable].\n",
+ "usage": {
+  "input": 24,
+  "output": 10797,
+  "cache_read": 898102,
+  "cache_write": 75071
+ },
+ "dollars": 0.771,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8c72449b7f0b496a.jsonl): every model call's usage, at list prices"
+}

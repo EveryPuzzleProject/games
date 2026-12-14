@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:42:38Z",
+ "inputs": {
+  "readings/1.xd": "sha256:a78196457a7cd0cf6b4b5b97e9cd8ebfdd944d6921f919c4b0bab2688eb4ac18",
+  "readings/2.xd": "sha256:4519d33bc07a5b8fdeaf21aa338a74068a667981edf42c8a377e8e706da4bc4c",
+  "compare.json": "sha256:3ee00deaa9bace6058aa6b8aa05b8fec90b89d1c27845468f594680c136437be",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:08d464295566a02b8532673291269a1e5058b59460074340f551dd73a8e9bd0c",
+  "trace.json": "sha256:19484945b8160e4d8fe6ee66194ce3d8c90b933b0a63dca5e4588e58484dc952"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (187 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "19x19"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "130 clues for 130 slots; no clue for A67, A68, A72, A73, A75, A77, A78, A80, A82, A83, A84, A86; no slot for A2, A3, A4, A6, A7, A8, A10, A11, A12, A14, A15, A16"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A1, A5, A9, A13, A17, A18, A19, A20, A21, A22, A23, A24"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "130 clues for 130 slots; no clue for A67, A68, A72, A73, A75, A77, A78, A80, A82, A83, A84, A86; no slot for A2, A3, A4, A6, A7, A8, A10, A11, A12, A14, A15, A16"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A1, A5, A9, A13, A17, A18, A19, A20, A21, A22, A23, A24"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ],
+  "2": []
+ }
+}
