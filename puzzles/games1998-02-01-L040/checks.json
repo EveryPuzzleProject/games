@@ -1,0 +1,86 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T21:53:47Z",
+ "inputs": {
+  "readings/1.xd": "sha256:8c986bf53a8e7e288d0190202e2289bbcb8a9c1bee8604536bbec37a6357b039",
+  "readings/2.xd": "sha256:1d269efbf2dd69a1f9790b9e43e51a29dc4292bd1b9d6124b26c11f2b30f0cea",
+  "compare.json": "sha256:88a0b198fcc37bb8873e5b9ca83d30e45e69fde65be0cdbf13816962cadc3c59",
+  "calls.jsonl": "sha256:f10c81b36d7f682c7a6b0af89e567e1cef1c7f4278db370ddaf65a7ecb78bb8f",
+  "puzzle.json#pages": "sha256:601932629c11569eaad3b3b65c7e7f358203691f5f9a1f6e7308e8533d3e6ee0",
+  "trace.json": "sha256:a02e36c7b6a4ff487b6843a39c1c78df01c6c9b6485c671555e6bfbf05ef03f5"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 10,
+ "failed": 0,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "194 clues for 194 slots"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": true,
+   "says": "^Easy 194 clues for 194 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “In the neighborhood” at D19, D132"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “In the neighborhood”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “In the neighborhood”"
+   }
+  ]
+ }
+}

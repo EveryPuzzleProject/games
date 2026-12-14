@@ -1,0 +1,31 @@
+{
+ "reading": 3,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0040": "sha256:60cffdd4b9c98db7e2ae73f4e8afd037aab4681908457e6728fa0de5ff720ac3",
+  "leaf0038": "sha256:0098aab823f4afc8fd57936793a8b09790d7de0d287a5e53d5951fd18a074666",
+  "leaf0039": "sha256:dac4e3c78894599aae13936a46e302c6c76aca3e3b8684ef00f369585f8bbd8f",
+  "leaf0042": "sha256:76884ef22fa10803ef65d04c758d6f04361017278d2d59f4089b6a56b0004cc2"
+ },
+ "tokens": 2649980,
+ "seconds": 247.6,
+ "made": "2026-12-14T21:52:06Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5df057f96fb02e4d7e48923540c79a385b7feff8dd29ba4384a14c4434eac989",
+ "doubts": "sha256:436b14f491258f438514ba8eb6ec366246353890fe2697a866dc2c57c146e7a6",
+ "notes": "# Notes\n\nGRID: 25x25 (25 across by 25 down), counted on the puzzle grid on leaf0040 (top row numbered 1-11, black, 12-17, black, 18-23) and on the key.\n\nSolution used: the grid headed \"37 MANNY-SPLENDORED THING\" on leaf0042 (the one outlined). The puzzle's intro on leaf0038 is headed \"A Manny-Splendored Thing\", and the key's black pattern gives exactly the numbering printed in the leaf0040 grid (143 numbers, row starts all agree).\n\nLayout: \"The World's Most Ornery Crossword\" by Manny Nosowsky, with two independent clue sets for the same grid. Hard Clues (★★★) start on leaf0038 (all Across, Down 1-3) and continue under the grid on leaf0040 (Down 4-137). Easy Clues (★) are on leaf0039. The hard set is the main A/D lines; easy clues follow as `^Easy` lines.\n\nNo circled or shaded squares. Every grid word has a clue in both sets. All key letters clearly legible; no `?` and no `[unreadable]`.\n\nPoints of note: Easy 69-Across prints \"Fréderic\" (one accent, written as printed). Hard 39-Down reads \"sito\" (as printed). Hard 111-Across hyphen \"travel-book\" falls at a line end; kept.\n\nSELF-CHECK: script over out.xd: grid 25x25, all rows equal length; 91 across and 91 down slots, 91 + 91 main clues with numbers matching the grid numbering; every answer equals its slot's letters (0 mismatches); 182 ^Easy lines, one per slot.\n",
+ "supersedes": 1,
+ "usage": {
+  "input": 50,
+  "output": 19696,
+  "cache_read": 2525219,
+  "cache_write": 105015
+ },
+ "dollars": 1.4242,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aaf0d515ba51930da.jsonl): every model call's usage, at list prices"
+}

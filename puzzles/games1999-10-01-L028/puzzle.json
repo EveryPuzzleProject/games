@@ -83,7 +83,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-14T21:21:36Z",
@@ -97,6 +97,229 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: games-155-1999-october leaf 53"
+  },
+  {
+   "at": "2026-12-14T21:48:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T21:48:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T21:48:47Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T21:48:51Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 75, loose 3, page only 0; squares grid tight, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T21:48:52Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T21:48:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T21:51:12Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1999-10-01b (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1999; edition made, manifest held (not-published: the edition of the batch games-1999 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-14T21:54:19Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1999 (seed 2944770556): 16 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A66",
+    "reading": 1,
+    "where": "A66",
+    "wrote": "Additionally",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Additionalfy",
+    "why": "ink blot over the \"ll\""
+   },
+   {
+    "value": "clue:A66",
+    "reading": 2,
+    "where": "A66",
+    "wrote": "Additionally",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "speck of ink over the second l of the word"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c11": 22,
+   "r5c4": 23,
+   "r5c9": 24,
+   "r5c10": 25,
+   "r6c1": 26,
+   "r6c2": 27,
+   "r6c3": 28,
+   "r6c5": 29,
+   "r6c8": 30,
+   "r6c12": 31,
+   "r6c13": 32,
+   "r6c14": 33,
+   "r6c15": 34,
+   "r7c1": 35,
+   "r7c4": 36,
+   "r7c8": 37,
+   "r7c12": 38,
+   "r8c1": 39,
+   "r8c7": 40,
+   "r8c11": 41,
+   "r9c1": 42,
+   "r9c6": 43,
+   "r9c10": 44,
+   "r10c1": 45,
+   "r10c5": 46,
+   "r10c9": 47,
+   "r10c13": 48,
+   "r11c5": 49,
+   "r11c9": 50,
+   "r11c12": 51,
+   "r12c1": 52,
+   "r12c2": 53,
+   "r12c3": 54,
+   "r12c4": 55,
+   "r12c7": 56,
+   "r12c8": 57,
+   "r12c13": 58,
+   "r12c14": 59,
+   "r12c15": 60,
+   "r13c1": 61,
+   "r13c7": 62,
+   "r13c12": 63,
+   "r14c1": 64,
+   "r14c7": 65,
+   "r14c12": 66,
+   "r15c1": 67,
+   "r15c7": 68,
+   "r15c12": 69
+  },
+  "transcription": "sha256:634c209521dc1aad25bb9dbae13f25de198de024a0f80d4e14658da4e91be7be",
+  "inputs": {
+   "readings/1.xd": "sha256:634c209521dc1aad25bb9dbae13f25de198de024a0f80d4e14658da4e91be7be",
+   "readings/1.doubts.tsv": "sha256:023745a768f972bec7ac0b4d9ffa95d98e7de35a04b5b566a91545559c0805d8",
+   "readings/2.xd": "sha256:634c209521dc1aad25bb9dbae13f25de198de024a0f80d4e14658da4e91be7be",
+   "readings/2.doubts.tsv": "sha256:8891d89d8fa03d89a6d960ef5e5018be924467a5e171185ce233a80a5751678a",
+   "compare.json": "sha256:089b665c5e9b86081e0b50369e53384c3549ec0f7ff0164a1cff9db4fe91e798",
+   "trace.json": "sha256:89a764039180c85828166d5e0b24a5d6c0b8b39c3e99e562d3173bcbb1016a16",
+   "checks.json": "sha256:f6e9d239bc8ee1fbf5fa07015adc3ee737c0536b5acabfc94e596c9ba80d3a6c",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T21:51:12Z",
+  "xdid": "games1999-10-01b",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1999",
+  "xd": "xd/games1999-10-01b.xd",
+  "xd_sha256": "sha256:2e44fe6f9265f6979402d30e813de7db4458d7839e414dfd68bcbffa28585ffb",
+  "xd_fp": "bef37f850e3a",
+  "transcription": "sha256:634c209521dc1aad25bb9dbae13f25de198de024a0f80d4e14658da4e91be7be",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1999-10-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-155-1999-october/page/n28/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-155-1999-october leaf 28)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-155-1999-october/page/n53/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-155-1999-october leaf 53)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1999-10-01b.xd",
+   "sha256": "2e44fe6f9265f6979402d30e813de7db4458d7839e414dfd68bcbffa28585ffb",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1999 has not been published",
+   "updated_at": "2026-12-14"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g600695e",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
 }

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0028": "sha256:65b410241ac99319f341699eefb4b190df2c60988d9f74a752def63bb88f8d69",
+  "leaf0041": "sha256:d242142769fbbcdada6b73b088472eb46319de44845d0a593850b5ae777afc82"
+ },
+ "tokens": 1018565,
+ "seconds": 122.8,
+ "made": "2026-12-14T21:50:14Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a6da8b497bc733c1eae8fdb8348bf66a59987153391e91352cd4d0893762dbb4",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0028; 39 across, 37 down slots).\n\n- Solution used: \"27 CHOICE WORDS\" on leaf0041 (bottom right, the one outlined in leaf0041_where.jpg). Its title and page number (the puzzle page is 27) match, and its black-square pattern matches the puzzle grid square for square.\n- No circled or shaded letter squares; no special squares.\n- Every grid word has a printed clue.\n- Title, difficulty (★★) and byline \"BY RAYMOND HAMEL\" are printed in the header bar; Title and Author written in normal case, the byline as printed (caps).\n- Clue italics (sei, Bain du soleil, M*A*S*H, Revelations, Mad TV, 90210) not marked.\n- Key and clues are clean and fully legible; nothing unreadable.\n\nSELF-CHECK: script (work/build.py) numbered the grid: across and down numbers exactly match the printed clue numbers (39 across, 37 down); every answer is taken from its slot so lengths match; clue counts equal slot counts.\n",
+ "usage": {
+  "input": 26,
+  "output": 6750,
+  "cache_read": 948652,
+  "cache_write": 63137
+ },
+ "dollars": 0.6405,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5d6526c66e41d61c.jsonl): every model call's usage, at list prices"
+}

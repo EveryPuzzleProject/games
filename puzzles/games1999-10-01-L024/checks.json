@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T21:48:47Z",
+ "inputs": {
+  "readings/1.xd": "sha256:17ec9f27c879b2e4a0a10709e4f2a754aeccc2060d081402862225926a9198ba",
+  "readings/2.xd": "sha256:17ec9f27c879b2e4a0a10709e4f2a754aeccc2060d081402862225926a9198ba",
+  "compare.json": "sha256:064daa4410437468986a224c8259b316a47472f7004e89b10657ebbaf1ec1182",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:180dd90e53dd1658fa3eadd43cd968d307fcccc6b86850237d9d1eac6fe2b623",
+  "trace.json": "sha256:3caea29013c41463ac115a60ebe692b4c2c9cea3bf21a0f8722fd1d6fc4d1fe5"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "76 clues for 76 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Part of a clown's getup: 2 wds.” at A20, A33, A42, A52"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of a clown's getup: 2 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of a clown's getup: 2 wds.”"
+   }
+  ]
+ }
+}

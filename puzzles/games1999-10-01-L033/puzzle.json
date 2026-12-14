@@ -85,7 +85,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-14T21:21:36Z",
@@ -99,6 +99,301 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: games-155-1999-october leaf 51"
+  },
+  {
+   "at": "2026-12-14T21:48:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T21:48:25Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T21:48:52Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "391 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T21:48:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 100, loose 0, page only 0; squares grid tight, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T21:48:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T21:48:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T21:49:31Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T21:51:03Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T21:51:04Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T21:51:05Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T21:51:13Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1999-10-01c (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1999; edition made, manifest held (not-published: the edition of the batch games-1999 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-14T21:54:19Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1999 (seed 2944770556): 20 clue line(s), 4 header(s)"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Title",
+   "header:Author",
+   "header:Byline"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "NUMBER FIVE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Number Five",
+    "why": "printed in all caps display type; case kept as printed"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "EDGAR FONTAINE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Edgar Fontaine",
+    "why": "byline printed in all caps; case kept as printed"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Number Five",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "NUMBER FIVE",
+    "why": "printed in all caps; may be the issue's sequence label rather than a title"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "by Edgar Fontaine",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "BY EDGAR FONTAINE",
+    "why": "printed in all caps; case normalized"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r2c1": 16,
+   "r2c7": 17,
+   "r2c13": 18,
+   "r3c1": 19,
+   "r3c7": 20,
+   "r3c12": 21,
+   "r4c1": 22,
+   "r4c5": 23,
+   "r4c6": 24,
+   "r4c10": 25,
+   "r5c2": 26,
+   "r5c4": 27,
+   "r5c8": 28,
+   "r5c9": 29,
+   "r5c14": 30,
+   "r5c15": 31,
+   "r5c16": 32,
+   "r5c17": 33,
+   "r6c1": 34,
+   "r6c6": 35,
+   "r6c13": 36,
+   "r7c1": 37,
+   "r7c5": 38,
+   "r7c8": 39,
+   "r7c10": 40,
+   "r7c11": 41,
+   "r7c12": 42,
+   "r7c14": 43,
+   "r8c1": 44,
+   "r8c5": 45,
+   "r8c7": 46,
+   "r8c9": 47,
+   "r8c14": 48,
+   "r9c4": 49,
+   "r9c8": 50,
+   "r9c13": 51,
+   "r10c1": 52,
+   "r10c2": 53,
+   "r10c3": 54,
+   "r10c6": 55,
+   "r10c11": 56,
+   "r10c15": 57,
+   "r10c16": 58,
+   "r10c17": 59,
+   "r11c1": 60,
+   "r11c6": 61,
+   "r11c10": 62,
+   "r11c12": 63,
+   "r11c14": 64,
+   "r12c1": 65,
+   "r12c5": 66,
+   "r12c9": 67,
+   "r12c11": 68,
+   "r12c14": 69,
+   "r13c1": 70,
+   "r13c6": 71,
+   "r13c7": 72,
+   "r13c8": 73,
+   "r13c13": 74,
+   "r14c5": 75,
+   "r14c11": 76,
+   "r14c15": 77,
+   "r14c17": 78,
+   "r15c1": 79,
+   "r15c2": 80,
+   "r15c3": 81,
+   "r15c4": 82,
+   "r15c9": 83,
+   "r15c10": 84,
+   "r15c13": 85,
+   "r15c14": 86,
+   "r16c1": 87,
+   "r16c7": 88,
+   "r16c13": 89,
+   "r17c1": 90,
+   "r17c7": 91,
+   "r17c13": 92
+  },
+  "transcription": "sha256:92be2b19a8d834f20b184cd27b2009d8d821d83e02109822cb354df0abe189cc",
+  "inputs": {
+   "readings/1.xd": "sha256:76ecc109e9cb94da7c0c6866c87eb6e83249a04ec6657f9753d0556c7efa5441",
+   "readings/1.doubts.tsv": "sha256:be163a5df469d88aa99ec061e9e481479ebdac37eccf67f04f705eb2f181d568",
+   "readings/2.xd": "sha256:3beb223bb3bffe1bd405dceb7f9701fbc01d65a55c0762ad1f0795a9f0cf661f",
+   "readings/2.doubts.tsv": "sha256:0c4d0ce704d9e08d6928fada6390bdc1306b726e65ba71e410dbb00142065005",
+   "compare.json": "sha256:3a194966452545a894f43ea5db3de08c0e3d9a41f183c2cf7ae0ddd3f64e55b0",
+   "trace.json": "sha256:0cae65fc942e3a2178c068963eab5aef25a26c5fceed0dce99652b87821d6b06",
+   "checks.json": "sha256:c003d00c02cdec01286554183f3cbc7e4a202adda836eed8d860c98e04aeeabd",
+   "calls.jsonl": "sha256:29b32cce6c4db60cfdd651c68f449366e2ebb389de043777eed8f2b68e4a221d",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T21:51:12Z",
+  "xdid": "games1999-10-01c",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1999",
+  "xd": "xd/games1999-10-01c.xd",
+  "xd_sha256": "sha256:c23add58b850c489c7e11a802a24ab5601c8ee1ec2712ac15ac2a5d00cd91c6a",
+  "xd_fp": "00ab51d81035",
+  "transcription": "sha256:92be2b19a8d834f20b184cd27b2009d8d821d83e02109822cb354df0abe189cc",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1999-10-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-155-1999-october/page/n33/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-155-1999-october leaf 33)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-155-1999-october/page/n51/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-155-1999-october leaf 51)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1999-10-01c.xd",
+   "sha256": "c23add58b850c489c7e11a802a24ab5601c8ee1ec2712ac15ac2a5d00cd91c6a",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1999 has not been published",
+   "updated_at": "2026-12-14"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g600695e",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
 }

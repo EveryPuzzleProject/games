@@ -84,7 +84,7 @@
   }
  },
  "batches": [],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-14T21:14:37Z",
@@ -136,6 +136,19 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-14T21:53:10Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1997-04-01 (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1997; edition made, manifest held (not-published: the edition of the batch games-1997 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-14T21:54:17Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1997 (seed 2124515039): 42 clue line(s), 4 header(s)"
   }
  ],
  "decision": {
@@ -273,5 +286,54 @@
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T21:53:07Z",
+  "xdid": "games1997-04-01",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1997",
+  "xd": "xd/games1997-04-01.xd",
+  "xd_sha256": "sha256:7531c292fb7781b80bd76bc9006984c5fc4df6d87ec8b845536fc6eb8b7b3b88",
+  "xd_fp": "a1486709e7e2",
+  "transcription": "sha256:0cd98ef0d2b895e67eb02e237db919110c8c743aadc86d52b5ea0223bf77f14b",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1997-04-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-138-1997-april/page/n24/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-138-1997-april leaf 24)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-138-1997-april/page/n42/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-138-1997-april leaf 42)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1997-04-01.xd",
+   "sha256": "7531c292fb7781b80bd76bc9006984c5fc4df6d87ec8b845536fc6eb8b7b3b88",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1997 has not been published",
+   "updated_at": "2026-12-14"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g600695e",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
  }
 }

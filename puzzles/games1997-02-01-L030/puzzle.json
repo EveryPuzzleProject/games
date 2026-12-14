@@ -142,6 +142,25 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "2 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-14T21:52:19Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T21:52:19Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T21:52:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -150,12 +169,13 @@
   "grade": null,
   "held": [],
   "waits": [
-   "header:Title: the readings differ (not adjudicated)",
-   "header:Author: the readings differ (not adjudicated)",
-   "header:Byline: the readings differ (not adjudicated)"
+   "header:Title: the readings differ (the text's box is loose)"
   ],
   "solved_not_read": [],
-  "settled_by_model": [],
+  "settled_by_model": [
+   "header:Author",
+   "header:Byline"
+  ],
   "called_by_person": [],
   "typed": [],
   "misprints": [],
@@ -164,9 +184,7 @@
   "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
-   "header:Title",
-   "header:Author",
-   "header:Byline"
+   "header:Title"
   ],
   "doubts": [
    {
@@ -193,17 +211,7 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (not adjudicated)",
-    "kind": "differ"
-   },
-   {
-    "value": "header:Author",
-    "why": "the readings differ (not adjudicated)",
-    "kind": "differ"
-   },
-   {
-    "value": "header:Byline",
-    "why": "the readings differ (not adjudicated)",
+    "why": "the readings differ (the text's box is loose)",
     "kind": "differ"
    }
   ],
@@ -271,16 +279,16 @@
    "r15c6": 61,
    "r15c12": 62
   },
-  "transcription": "sha256:d4f172f916153b0c67e3d321160be29dd490bcf4f210006c708c5f31dea44585",
+  "transcription": "sha256:07d985f046a0dca5cd3c5e165e25c9c8c870be113453aa6b3d44790a322e9f00",
   "inputs": {
    "readings/1.xd": "sha256:d4f172f916153b0c67e3d321160be29dd490bcf4f210006c708c5f31dea44585",
    "readings/1.doubts.tsv": "sha256:3684fa85dcade3f34ec0d7b99696b201972e6249cf725ef786e6058dff113ab3",
    "readings/2.xd": "sha256:48809a08b954d75fc10dde67c1d30bae6851aa024e6ae6011216a2c9ef3135fe",
    "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
-   "compare.json": "sha256:1e32dc1853a464987342ab52dc3f877e365cfa68328433b8493ddbba71cdd034",
+   "compare.json": "sha256:70cc7b3d5782a68fc9aaa0d782875e5c0f5887f2e1f1443a11673e015b54c0ac",
    "trace.json": "sha256:7e30be810a5706bfd5854ac28b050bf9cc5c9717755d63810ecf6503ca714fbc",
-   "checks.json": "sha256:038c7a084110df456bf4a981f3105446a61787ea6d09ec5a075c19279037d201",
-   "calls.jsonl": null,
+   "checks.json": "sha256:ab2a1f61862d3c95dc5c70a490f963b08a3b662219898da7fdd3d9731393eb34",
+   "calls.jsonl": "sha256:65d6f6ea84e4c0353e47d9f13a33f107c994a0e59e0786efd84758e680f4bcd1",
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
  }

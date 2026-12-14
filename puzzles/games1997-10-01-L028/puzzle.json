@@ -83,7 +83,7 @@
   }
  },
  "batches": [],
- "state": "read",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-14T21:14:38Z",
@@ -130,10 +130,223 @@
    "step": "read",
    "tool": "blitz 0.1.0",
    "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-14T21:52:08Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "304 values agreed, 2 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-14T21:52:10Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 64, loose 12, page only 0; squares grid tight, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T21:52:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T21:52:10Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 3: key prints digits in single squares (2 at r1c12, r3c1, r5c4, r13c6, r13c8; 0 at r14c14); grid charset has no digits, written as printed; reading 4: key prints digits 2 (and one 0) as single-square entries; theme puts a number in a square, form holds A-Z only",
+   "state": "held"
   }
  ],
  "voting": [
   3,
   4
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 3: key prints digits in single squares (2 at r1c12, r3c1, r5c4, r13c6, r13c8; 0 at r14c14); grid charset has no digits, written as printed; reading 4: key prints digits 2 (and one 0) as single-square entries; theme puts a number in a square, form holds A-Z only"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Author: the readings differ (not adjudicated)",
+   "check squares-letters: squares that are not one letter: 0 2"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Author"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 3,
+    "where": "shape",
+    "wrote": "2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints digits in single squares (2 at r1c12, r3c1, r5c4, r13c6, r13c8; 0 at r14c14); grid charset has no digits, written as printed"
+   },
+   {
+    "value": "cell:r14c14",
+    "reading": 3,
+    "where": "cell r14c14",
+    "wrote": "0",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "key prints a narrow digit zero in IZOD/POOF where a letter O would be expected; misprint?"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 3,
+    "where": "Byline",
+    "wrote": "BY HENRY HOOK",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "by Henry Hook",
+    "why": "printed in all caps as a display heading"
+   },
+   {
+    "value": "header:Title",
+    "reading": 3,
+    "where": "Title",
+    "wrote": "What's the Score?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "WHAT'S THE SCORE?",
+    "why": "printed in all-caps display type; case chosen by me"
+   },
+   {
+    "value": "shape",
+    "reading": 4,
+    "where": "shape",
+    "wrote": "2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints digits 2 (and one 0) as single-square entries; theme puts a number in a square, form holds A-Z only"
+   },
+   {
+    "value": "cell:r14c14",
+    "reading": 4,
+    "where": "cell r14c14",
+    "wrote": "0",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "misprint? key prints a narrow digit zero in IZOD/POOF; other O squares are letter-shaped"
+   },
+   {
+    "value": "cell:r3c2",
+    "reading": 4,
+    "where": "cell r3c2",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "0",
+    "why": "square is both 20 (MULE TEAM) and LOON; key glyph is letter-shaped O"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "header:Author",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c6": 14,
+   "r2c12": 15,
+   "r3c1": 16,
+   "r3c5": 17,
+   "r3c12": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c11": 21,
+   "r5c4": 22,
+   "r5c10": 23,
+   "r6c1": 24,
+   "r6c2": 25,
+   "r6c3": 26,
+   "r6c7": 27,
+   "r6c9": 28,
+   "r7c1": 29,
+   "r7c5": 30,
+   "r7c6": 31,
+   "r7c8": 32,
+   "r7c13": 33,
+   "r7c14": 34,
+   "r7c15": 35,
+   "r8c1": 36,
+   "r8c7": 37,
+   "r8c9": 38,
+   "r9c1": 39,
+   "r9c8": 40,
+   "r9c10": 41,
+   "r10c4": 42,
+   "r10c9": 43,
+   "r10c12": 44,
+   "r11c1": 45,
+   "r11c2": 46,
+   "r11c3": 47,
+   "r11c8": 48,
+   "r11c10": 49,
+   "r11c11": 50,
+   "r12c1": 51,
+   "r12c7": 52,
+   "r12c13": 53,
+   "r12c14": 54,
+   "r12c15": 55,
+   "r13c1": 56,
+   "r13c6": 57,
+   "r13c12": 58,
+   "r14c1": 59,
+   "r14c6": 60,
+   "r14c12": 61,
+   "r15c1": 62,
+   "r15c6": 63,
+   "r15c12": 64
+  },
+  "transcription": "sha256:287c8ddb18f5b3bfb0a4780cd7ef11ae962b485911ef7247ad5d89d4f371ff0d",
+  "inputs": {
+   "readings/3.xd": "sha256:287c8ddb18f5b3bfb0a4780cd7ef11ae962b485911ef7247ad5d89d4f371ff0d",
+   "readings/3.doubts.tsv": "sha256:5b4134bc18f1495dd41c85473263ec3b1b36563e81aca6d983a78f9bd3a1d20f",
+   "readings/4.xd": "sha256:477701b1e71f1a6ea728c1de563c07b17c71db1fc91fe9e4519bdb9907d24cfb",
+   "readings/4.doubts.tsv": "sha256:08bfbbe7346c195598166dfd2f6b9805a5ae6853374f106acb22e673add13c4c",
+   "compare.json": "sha256:d0a5355840cbeabc3c2f771f88a4b7dc36e7d30afeed67285f4a0fde1d4ea7fc",
+   "trace.json": "sha256:42ac2c1d10cde9f4d948b682562f695fdeddd5eba57266f367114093aeb5c6db",
+   "checks.json": "sha256:5960a1cec08024b342b0338c5870fa3a18ac6a72ff3605632f2abe310c3a9539",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
 }
