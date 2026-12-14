@@ -1,0 +1,86 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T12:57:09Z",
+ "inputs": {
+  "readings/1.xd": "sha256:ad57855df87c776599683d94c131bb046136f1d9711ed5f0f107776b70cbe13b",
+  "readings/2.xd": "sha256:7df2da240f98d70044a9c58db93d0ef392ea4c05db5d064a3cc9c0ff53a97c12",
+  "compare.json": "sha256:05040e1434eeddce082268dcb0ebe7de5afdb74a8f31e3204456933476ceb8a7",
+  "calls.jsonl": "sha256:7ae71c82874f43d06694a14f8269d91c4084d0ad9b6ac1c8caf55d37e6a5c64d",
+  "puzzle.json#pages": "sha256:c1c74e9f85efe047d3dee9607e84a94c61f7f34882c25e71a7aec1784570884c",
+  "trace.json": "sha256:dad16711f6afdd4b1157c13a32614a97e91eb35f32fb2293371122c9bbf29a47"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 9,
+ "failed": 1,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "198 clues for 198 slots"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": true,
+   "says": "^Easy 198 clues for 198 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": false,
+   "says": "a later clue's number inside: A61^Easy"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-clue-inside-clue",
+    "ok": false,
+    "says": "a later clue's number inside: A61^Easy"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-clue-inside-clue",
+    "ok": false,
+    "says": "a later clue's number inside: A61^Easy"
+   }
+  ]
+ }
+}

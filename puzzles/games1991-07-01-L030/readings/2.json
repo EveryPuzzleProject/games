@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:252e63fdb915795bd43210c77735780ea95b7e186cdacb75395a38ccb3b92048",
+  "leaf0040": "sha256:7bcea31e66964442aedf856ee070f49cc180b0e526cb8e7392d4595c59933592"
+ },
+ "tokens": 2000704,
+ "seconds": 135.9,
+ "made": "2026-12-14T03:39:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5af4723506040de61c0e71af2d57fc1735d3366c242945927a605e45971a3a17",
+ "doubts": "sha256:efd22dd84023449b45158fa65f79f6aabfa7ca4ab2bef5efc61c898bfe8158d3",
+ "notes": "GRID: 21x21 (counted on the puzzle grid on leaf0030 and on the key; 180-degree symmetric).\n\n- Solution used: \"29 WE'RE BA-A-A-ACK!\" on leaf0040 (the grid outlined in leaf0040_where.jpg). Its heading matches this puzzle's title, it is 21x21, and its black squares match the puzzle grid; every printed clue number lines up with the key's slots.\n- Puzzle page says \"ANSWER, PAGE 39\"; the answers page is page 39.\n- No circled or shaded letter squares. The light patterns in the puzzle grid are bleed-through from the other side of the leaf.\n- A small dot in the key's O at row 3, column 8 is a print speck, not a mark of the puzzle grid.\n- Title, author and byline are printed in capitals and transcribed that way.\n- Every slot has a printed clue. Nothing unreadable.\n- D71: the title \"How to Succeed ...\" is in italics. The space before the ellipsis is hard to see in the small type.\n\nSELF-CHECK: work/check.py over out.xd: 21 rows of 21; 132 slots (61 across, 71 down) and 132 clues; every clue number matches the grid numbering; every answer matches its slot's letters and length; no mismatches.\n",
+ "usage": {
+  "input": 46,
+  "output": 13308,
+  "cache_read": 1920780,
+  "cache_write": 66570
+ },
+ "dollars": 0.9834,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa30c0d369bb1af04.jsonl): every model call's usage, at list prices"
+}

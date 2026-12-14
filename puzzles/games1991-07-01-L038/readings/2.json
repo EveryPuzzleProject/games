@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0038": "sha256:ce59e230cc7827d33cf554387b9a49f59590b75612677209be2718997580bdd2",
+  "leaf0036": "sha256:9c75315e552683ea2917db0b600450ef8092622b1e5d064e34749a0a2ea109bc",
+  "leaf0037": "sha256:6895231792e6ee49b725b091f2d699207d032f115ba796dde9bc6e89a728f15c",
+  "leaf0041": "sha256:fc22908f7d196d2218f63af96680c74d1757f55a1d7ac0c1b8b8287ad3ebb552"
+ },
+ "tokens": 3060878,
+ "seconds": 187.3,
+ "made": "2026-12-14T03:39:23Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e4348fdf498d9566737ec62c707712e503b7461d4482c367730a7fc89a9c07ff",
+ "doubts": "sha256:5f5e5d98db0e72cd9494683afa1b9192ccfdebc9f7c6ae391cd8f721ad4e3d60",
+ "notes": "GRID: 25x25 (counted from the puzzle grid on leaf0038 and the key on leaf0041; black-square pattern of both matches).\n\nSolution: \"35 THIS AND THAT\" grid on leaf0041 (the outlined one). Its heading matches the puzzle's printed title \"This and That\", and its black squares and numbering match the puzzle grid (156 numbered squares). All letters were clear in the key; no `?`.\n\nClues: two independent sets. Hard clues (main set, A/D lines) start on leaf0036 (Across 1-156, Down 1) and continue on leaf0038 under the grid (Down 2-150). Easy clues (on leaf0037) are given as `^Easy` lines. Both sets print ★★★ after their heading.\n\nTitle is the puzzle's subtitle \"This and That\"; Feature is the series heading \"The World's Most Ornery Crossword\".\n\nNo circled or shaded squares; the grid page has bleed-through from the facing page, which is not shading.\n\nPrinted oddities kept as printed: Easy D62 \"Cab diver's question\" (misprint?); Hard D85 \"Messhall offering\"; Hard D1 \"A Midsummer's Night Dream\" (the clue's own wordplay).\n\nSmall-caps anagram letters in Easy clues (ELK RESTS, DOUR, GET REB, DROPS IT, REMASS, ANNO) written in capitals.\n\nSELF-CHECK: script over out.xd: every answer equals its slot in the grid (0 mismatches); numbering from the grid gives 156 numbers, 85 across and 97 down slots, and the Hard and Easy lists each have exactly those 85 across and 97 down numbers.\n",
+ "usage": {
+  "input": 58,
+  "output": 19006,
+  "cache_read": 2918843,
+  "cache_write": 122971
+ },
+ "dollars": 1.579,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af16409d71657f8ae.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,97 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-14T12:54:48Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:abfecb115ffc40608c4bb4a7f90a3d82dd1c436908dc4b4575db052eff8689f1",
+  "readings/2.xd": "sha256:8cbdfcfe43b6356fe9d8bc046b839108d4a3973b1d810e84981e6c806fe09695"
+ },
+ "counts": {
+  "values": 1011,
+  "agreed": 1009,
+  "differ": 2,
+  "agreement": 0.998,
+  "by_kind": {
+   "header": {
+    "values": 5,
+    "agreed": 4
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 625,
+    "agreed": 625
+   },
+   "clue": {
+    "values": 380,
+    "agreed": 379
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "BY HENRY HOOK",
+    "2": "by Henry Hook"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY HENRY HOOK",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:547de6f8d1387438f68f23cc2cdd9677e51596d6fa314f365d2110c2a2be3fce"
+   }
+  },
+  {
+   "id": "clue:D5",
+   "kind": "clue",
+   "values": {
+    "1": "H2O",
+    "2": "H₂0"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "H₂0",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:bfe6e8a24c688f50ea078c0ec1edbae91812f415688263220069b88471bf2746"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 282658,
+  "seconds": 11.1,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 899,
+   "cache_read": 243646,
+   "cache_write": 38105
+  },
+  "dollars": 0.2573,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a50d062b22f191ed7.jsonl): every model call's usage, at list prices"
+ }
+}

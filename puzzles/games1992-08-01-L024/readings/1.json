@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0024": "sha256:78ad7b0f9b1d8ab4611fdf9e2f5ba72ca8f3f263b816ba102ae6a13e8d936c4d",
+  "leaf0041": "sha256:44cc11f38ae951678fb0e0cee2160319f1c41bee04be70acd8aa5d3be23fd569"
+ },
+ "tokens": 1091722,
+ "seconds": 66.7,
+ "made": "2026-12-14T12:32:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0c62dda9c458208dad028fea2cb3ecd9f75a0a210a202de572eb1bad3704648f",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 15x15 (counted on the puzzle grid, leaf0024; same block pattern as the key).\n\nSolution: the \"23 STAG PARTY\" key on leaf0041 (page 40), the one outlined in leaf0041_where.jpg. Its title matches, the puzzle page says \"ANSWER, PAGE 40\", and its 15x15 block pattern matches the puzzle grid square for square.\n\nNo circled or shaded letter squares. Every word in the grid has a printed clue. Clues printed in two places: Across and Down 1-20 in the left column, Down 24-56 in four columns below the grid.\n\nTitle and byline are printed in capitals (\"STAG PARTY\", \"BY ERIC ALBERT\"); written as printed. Difficulty one star. Italic titles (Ghost, Cheers, Hee Haw, Quixote, Laugh-In, Guys and Dolls) are not marked.\n\nNothing unreadable; the key is sharp and the clue type clear.\n\nSELF-CHECK: script work/build.py numbered the grid: 32 across and 40 down slots, matching the 32 across and 40 down printed clue numbers exactly; answers taken from the slots, so all lengths match.\n",
+ "usage": {
+  "input": 28,
+  "output": 6270,
+  "cache_read": 1022970,
+  "cache_write": 62454
+ },
+ "dollars": 0.6424,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abd4ac58a505bf26c.jsonl): every model call's usage, at list prices"
+}
