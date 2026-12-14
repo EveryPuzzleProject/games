@@ -2,9 +2,9 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1992-10-01",
- "made": "2026-12-14T04:02:35Z",
+ "made": "2026-12-14T13:20:37Z",
  "tool": "blitz 0.1.0",
- "pins": "none",
+ "pins": "sha256:d8268d77ff298f3c023749c096a6cd09993306a2a9ef8ab40ebd914ffeba8114",
  "puzzles": [
   {
    "pid": "games1992-10-01-L026",
@@ -90,84 +90,21 @@
     "1992-10-01",
     "1992-12-01"
    ],
-   "candidates": [
-    {
-     "issue": "1992-10-01",
-     "page": "s0-L044",
-     "scan": "Games-Magazine-October-1992-images",
-     "source": "ia",
-     "leaf": 44,
-     "folio": 41,
-     "box": [
-      3097,
-      718,
-      4382,
-      2009
-     ],
-     "by": "grid finder",
-     "key": "s0-L044-g2",
-     "copy_of": "s0-L044-g2",
-     "window_at": null,
-     "mismatches": 0,
-     "title": "29 Presidential Race",
-     "answers": {
-      "quote": "29 PRESIDENTIAL RACE",
-      "title": "Presidential Race",
-      "folio": 29
-     },
-     "relation": "same issue",
-     "era": 0,
-     "distance": 0,
-     "pointer": true,
-     "title_match": true,
-     "rank": [
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "issue": "1992-10-01",
-     "page": "s0-L044",
-     "scan": "Games-Magazine-October-1992-images",
-     "source": "ia",
-     "leaf": 44,
-     "folio": 41,
-     "box": [
-      3100,
-      2220,
-      4380,
-      3507
-     ],
-     "by": "grid finder",
-     "key": "s0-L044-g1",
-     "copy_of": "s0-L044-g1",
-     "window_at": null,
-     "mismatches": 0,
-     "title": "Governor Clinton's answer grid",
-     "answers": {
-      "quote": "Governor Clinton's answer grid:",
-      "title": "Presidential Race",
-      "folio": 29
-     },
-     "relation": "same issue",
-     "era": 0,
-     "distance": 0,
-     "pointer": true,
-     "title_match": true,
-     "rank": [
-      0,
-      0,
-      0,
-      0,
-      0
-     ]
-    }
-   ],
-   "decision": "choose",
-   "level": 2
+   "paired": {
+    "issue": "1992-10-01",
+    "source": "ia",
+    "scan": "Games-Magazine-October-1992-images",
+    "leaf": 44,
+    "box": [
+     3097,
+     718,
+     4382,
+     2009
+    ],
+    "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Presidential Race's printed key is the grid headed '29 PRESIDENTIAL RACE' (leaf 44, top); the grid below it, 'Governor Clinton's answer grid', is a handwritten solver's grid in the answers, not the key. Pairing left it 'choose' between the two; box checked by eye on the page",
+    "pinned": true
+   },
+   "decision": "pinned"
   },
   {
    "pid": "games1992-10-01-L034",
@@ -208,6 +145,10 @@
       "quote": "31 BE SPECIFIC",
       "title": "Be Specific",
       "folio": 31
+     },
+     "fit": {
+      "mismatches": 0,
+      "record": "sha256:3247ddb3d8a196e93510c5a363288fe621b41082659c4de4c8a15301123cb0c1"
      },
      "relation": "same issue",
      "era": 0,
@@ -319,9 +260,9 @@
  ],
  "counts": {
   "paired": 3,
-  "pinned": 0,
+  "pinned": 1,
   "unsolved": 0,
-  "choose": 1,
+  "choose": 0,
   "none": 0
  },
  "inputs": {
@@ -330,6 +271,6 @@
   "1992-10-01/pages.json": "sha256:47fae8c23107658dce616f0c7d283c2782f05fccba08ecef9ee97f09018e6827",
   "1992-12-01/pages.json": "sha256:080ef38aebd43c6219e31e2bbc7fbec829631b0ee0b8c3db1c7112be4bd2b71d",
   "rules/harvest.json": "sha256:331ac96a83f9f425af475a382598b478ad08fc30c6cd88bedfabedb6d02972a0",
-  "rules/pins.tsv": "none"
+  "rules/pins.tsv": "sha256:d8268d77ff298f3c023749c096a6cd09993306a2a9ef8ab40ebd914ffeba8114"
  }
 }

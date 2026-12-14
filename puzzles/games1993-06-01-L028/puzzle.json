@@ -47,6 +47,20 @@
     "b4"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-June-1993-images",
+   "scan": "Games-Magazine-June-1993-images",
+   "leaf": 40,
+   "role": "solution",
+   "area": [
+    3033,
+    728,
+    4314,
+    2020
+   ],
+   "area_from": "pinned by a person",
+   "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Movietime Menagerie's key is the grid headed '27 MOVIETIME MENAGERIE' (leaf 40, top right). The grid finder drew one 42x42 box over three keys (Pencil Pointers, Movietime Menagerie, Mixed Vegetables), so no key fit and the puzzle was held on pages (solution); box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -62,17 +76,14 @@
    "where": "page"
   },
   "doubts": [],
-  "held": [
-   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1993-06-01 Games-Magazine-June-1993-images leaf 40 box [1731, 859, 4317, 3460], answer-layout: 37 squares disagree, at most 28 for a fit)"
-  ],
   "pairing": {
    "version": "pair/2",
-   "decision": "none",
+   "decision": "pinned",
    "pairing_json": "issues/1993-06-01/pairing.json"
   }
  },
  "batches": [],
- "state": "held",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-14T12:39:55Z",
@@ -87,6 +98,245 @@
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window",
    "state": "held"
+  },
+  {
+   "at": "2026-12-14T13:20:37Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-June-1993-images leaf 40",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-14T13:22:39Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T13:22:40Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T13:22:40Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "307 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T13:22:42Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 76, loose 2, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T13:22:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:22:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T13:22:43Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T13:23:56Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-14T13:23:57Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:23:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T13:24:02Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1993-06-01b (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1993; edition made, manifest held (not-published: the edition of the batch games-1993 has not been published)",
+   "state": "shipped"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Author"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A34",
+    "reading": 2,
+    "where": "A34",
+    "wrote": "\"___ was saying ...\": 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"___ was saying ... \": 2 wds.",
+    "why": "ellipsis and closing quote split over a line break, spacing unclear"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c5": 14,
+   "r2c11": 15,
+   "r3c1": 16,
+   "r3c4": 17,
+   "r3c10": 18,
+   "r4c1": 19,
+   "r4c6": 20,
+   "r4c10": 21,
+   "r5c1": 22,
+   "r5c5": 23,
+   "r5c9": 24,
+   "r5c13": 25,
+   "r5c14": 26,
+   "r5c15": 27,
+   "r6c1": 28,
+   "r6c7": 29,
+   "r6c8": 30,
+   "r6c12": 31,
+   "r7c4": 32,
+   "r7c6": 33,
+   "r7c8": 34,
+   "r7c12": 35,
+   "r8c2": 36,
+   "r8c3": 37,
+   "r8c7": 38,
+   "r8c11": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c10": 42,
+   "r10c1": 43,
+   "r10c6": 44,
+   "r10c9": 45,
+   "r10c11": 46,
+   "r10c13": 47,
+   "r10c14": 48,
+   "r10c15": 49,
+   "r11c1": 50,
+   "r11c5": 51,
+   "r11c9": 52,
+   "r11c10": 53,
+   "r12c3": 54,
+   "r12c4": 55,
+   "r12c8": 56,
+   "r12c12": 57,
+   "r13c1": 58,
+   "r13c2": 59,
+   "r13c7": 60,
+   "r13c11": 61,
+   "r14c1": 62,
+   "r14c7": 63,
+   "r14c13": 64,
+   "r15c1": 65,
+   "r15c7": 66,
+   "r15c13": 67
+  },
+  "transcription": "sha256:ab338b96145386d280db217e91ee27ccec2eed089c90c61cae36450782d06243",
+  "inputs": {
+   "readings/1.xd": "sha256:f42399e658cbe901cbe004eae5ad9e9d2ebb0e7e3c0d9fd8bad4282abf25a219",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:2d547e565e9d7e12ef20323fff4a3d5cc707ea28b7184a32d6d5032165589e2a",
+   "readings/2.doubts.tsv": "sha256:bc292ac44ad36a394a6dc23be6399280721252223b8486184cbdb61f4f674244",
+   "compare.json": "sha256:a8ee4b9e1fd042d5fcfb9153460342fe6a04cacf7af7542fe34556f24fc24b15",
+   "trace.json": "sha256:079d261650d60ecc429add84177af32e5430bd257b88c05ad804a0922d970159",
+   "checks.json": "sha256:8f2bb72fb160a055af4d318037c368bcb1db7eb68adeedb7523d934ffe1025e7",
+   "calls.jsonl": "sha256:c20f36b4366836c7e3194e1791f9ac5976a77754eec3d09d69ca80c70c1b37f1",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T13:24:00Z",
+  "xdid": "games1993-06-01b",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1993",
+  "xd": "xd/games1993-06-01b.xd",
+  "xd_sha256": "sha256:4ac6c11ec5aa62016af1250722b224b69a7db38b387455e2ffb92b94a5bbba2a",
+  "xd_fp": "c45a2b0ee22c",
+  "transcription": "sha256:ab338b96145386d280db217e91ee27ccec2eed089c90c61cae36450782d06243",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1993-06-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-June-1993-images/page/n28/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-June-1993-images leaf 28)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-June-1993-images/page/n40/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-June-1993-images leaf 40)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1993-06-01b.xd",
+   "sha256": "4ac6c11ec5aa62016af1250722b224b69a7db38b387455e2ffb92b94a5bbba2a",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1993 has not been published",
+   "updated_at": "2026-12-14"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gf512a2d",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
 }
