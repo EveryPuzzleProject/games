@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "games",
- "made": "2026-12-14T12:59:29Z",
+ "made": "2026-12-14T13:00:33Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -32276,7 +32276,7 @@
       {
        "at": "2026-12-13",
        "kind": "operating",
-       "what": "games 1991: the driving session (Claude Code, Opus 5.5), which merged main into the branch, started the 42 model tasks (4 map, 30 read, 8 adjudicate) as subagents, ran blitz drive five times and drew the audit",
+       "what": "games 1991: the driving session (Claude Code, Opus 5.5), which merged main into the branch, started the 42 model tasks (4 map, 30 read, 8 adjudicate) as subagents, ran blitz drive (the three runs that collected model tasks have the rows above; the runs that only listed tasks or ran the harvest write no row) and drew the audit",
        "tokens": "24008100",
        "hours": "0.65",
        "owner_messages": "0",
@@ -34143,8 +34143,8 @@
      "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
     },
     "operating": {
-     "tokens": 0,
-     "hours": 0.04,
+     "tokens": 48678418,
+     "hours": 1.09,
      "owner_messages": 0,
      "rows": [
       {
@@ -34179,9 +34179,20 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 10 adjudicate the session ran as subagents ($2.54 from their transcripts, counted in their records, not here); wall clock 0.8 min; 0 exception(s); summary games-1992-20261214T075739.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "games 1992: the driving session (Claude Code, Opus 5.5), which merged main into the branch, started the 60 model tasks (6 map, 44 read, 10 adjudicate) as subagents, ran blitz drive (the three runs that collected model tasks after the disk was freed have the rows above; the run at 23:02 local that collected the 6 maps was cut off when the disk filled, so it has no row, and the maps' costs are in the issues' map records; runs that only listed tasks or ran the harvest write no row) and drew the audit",
+       "tokens": "48678418",
+       "hours": "1.05",
+       "owner_messages": "0",
+       "dollars": "12.82",
+       "by": "Claude Code session (Opus 5.5)",
+       "note": "measured from the session's own transcript at list prices, 03:58Z-04:10Z and 12:00Z-13:00Z on 2026-12-14 (the gap is the disk-full stop); the 1993 harvest, maps and its first 28 reads were started in the second span, so the session's tokens for starting them are here (their own costs are in their records); stopping one reader to keep to three at once is in read 12-01-L032 reading 2's cost"
       }
      ],
-     "dollars": 0.0,
+     "dollars": 12.82,
      "from": "batches/games-1992.cost.tsv"
     },
     "development": {
@@ -34192,10 +34203,10 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 84675626,
-    "hours": 1.52,
+    "tokens": 133354044,
+    "hours": 2.57,
     "owner_messages": 0,
-    "dollars": 50.17,
+    "dollars": 62.99,
     "measured": {
      "tasks": 60,
      "measured": 60,
@@ -34205,10 +34216,10 @@
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 5292227.0,
-     "hours": 0.1,
+     "tokens": 8334628.0,
+     "hours": 0.16,
      "owner_messages": 0.0,
-     "dollars": 3.14
+     "dollars": 3.94
     }
    },
    "boxes": {
@@ -36007,25 +36018,553 @@
      }
     }
    ],
-   "line": "32 puzzles: 16 shipped (16 clean), 4 waiting, 12 held, $3.14 and 5,292,227 tokens per shipped puzzle",
+   "line": "32 puzzles: 16 shipped (16 clean), 4 waiting, 12 held, $3.94 and 8,334,628 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "rules_proposed": [],
-   "audit": null,
+   "audit": {
+    "task": {
+     "auditor": "oops6498",
+     "puzzles": 16,
+     "marks": 216,
+     "marked": 0,
+     "left": 216,
+     "names": [],
+     "says": "The audit is oops6498's: open each of the 16 puzzles below; each opens in check mode; mark every drawn value Right or Wrong (on Wrong, say what kind of error). 216 of 216 marks left, as of the marks taken into the puzzles (each puzzle's page counts the marks made since, recorded and not yet taken in)."
+    },
+    "taken_in": {},
+    "drawn_values": {
+     "games1992-02-01-L022": [
+      "clue:A19",
+      "clue:A39",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-02-01-L028": [
+      "clue:A53",
+      "clue:D10",
+      "clue:D46",
+      "clue:D53",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-02-01-L030": [
+      "clue:A82",
+      "clue:A120",
+      "clue:A123",
+      "clue:D7",
+      "clue:D11",
+      "clue:D15",
+      "clue:D90",
+      "clue:D118",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-02-01-L038": [
+      "clue:A26",
+      "clue:A26^Easy",
+      "clue:A46",
+      "clue:A54",
+      "clue:A77",
+      "clue:A78^Easy",
+      "clue:A79^Easy",
+      "clue:A88",
+      "clue:A95",
+      "clue:A118",
+      "clue:A121",
+      "clue:D5^Easy",
+      "clue:D32^Easy",
+      "clue:D37^Easy",
+      "clue:D54",
+      "clue:D64",
+      "clue:D73^Easy",
+      "clue:D74^Easy",
+      "clue:D80",
+      "clue:D81",
+      "clue:D84",
+      "clue:D84^Easy",
+      "clue:D98",
+      "clue:D102^Easy",
+      "clue:D126^Easy",
+      "clue:D138",
+      "clue:D139",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-04-01-L024": [
+      "clue:D32",
+      "clue:D47",
+      "clue:D57",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-04-01-L030": [
+      "clue:A24",
+      "clue:A27",
+      "clue:A32",
+      "clue:A33",
+      "clue:A41",
+      "clue:D7",
+      "clue:D21",
+      "clue:D25",
+      "clue:D50",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-04-01-L037": [
+      "clue:A14",
+      "clue:A21",
+      "clue:D27",
+      "clue:D53",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-04-01-L038": [
+      "clue:A1",
+      "clue:A22",
+      "clue:A34",
+      "clue:A40",
+      "clue:D7",
+      "clue:D32",
+      "clue:D38",
+      "clue:D88",
+      "clue:D93",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-06-01-L024": [
+      "clue:A16",
+      "clue:D26",
+      "clue:D31",
+      "clue:D37",
+      "clue:D40",
+      "clue:D61",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-06-01-L032": [
+      "clue:A1",
+      "clue:A43",
+      "clue:A50",
+      "clue:A51",
+      "clue:A73",
+      "clue:A84",
+      "clue:A100",
+      "clue:A106",
+      "clue:A111",
+      "clue:A119",
+      "clue:A123",
+      "clue:D12",
+      "clue:D18",
+      "clue:D35",
+      "clue:D41",
+      "clue:D69",
+      "clue:D107",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-08-01-L024": [
+      "clue:A16",
+      "clue:A42",
+      "clue:D2",
+      "clue:D4",
+      "clue:D25",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-08-01-L032": [
+      "clue:A20",
+      "clue:A22",
+      "clue:A36",
+      "clue:A60",
+      "clue:A62",
+      "clue:A65",
+      "clue:A87",
+      "clue:D4",
+      "clue:D8",
+      "clue:D16",
+      "clue:D18",
+      "clue:D46",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-08-01-L040": [
+      "clue:A17",
+      "clue:A26^Easy",
+      "clue:A30",
+      "clue:A32",
+      "clue:A37^Easy",
+      "clue:A51",
+      "clue:A64",
+      "clue:A70",
+      "clue:A95",
+      "clue:A116^Easy",
+      "clue:A143",
+      "clue:A146",
+      "clue:A154",
+      "clue:A155",
+      "clue:A155^Easy",
+      "clue:D20",
+      "clue:D20^Easy",
+      "clue:D49",
+      "clue:D63^Easy",
+      "clue:D72",
+      "clue:D111",
+      "clue:D112",
+      "clue:D113",
+      "clue:D122^Easy",
+      "clue:D126",
+      "clue:D147",
+      "clue:D147^Easy",
+      "header:Title",
+      "header:Feature",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-10-01-L026": [
+      "clue:A24",
+      "clue:A35",
+      "clue:D12",
+      "clue:D30",
+      "clue:D59",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-10-01-L032": [
+      "clue:A5",
+      "clue:A17",
+      "clue:A25",
+      "clue:A34",
+      "clue:D1",
+      "clue:D5",
+      "clue:D28",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ],
+     "games1992-12-01-L032": [
+      "clue:A26",
+      "clue:D6",
+      "clue:D11",
+      "clue:D28",
+      "clue:D38",
+      "header:Title",
+      "header:Difficulty",
+      "header:Author",
+      "header:Byline"
+     ]
+    },
+    "whose": {
+     "auditor": "oops6498",
+     "names": [],
+     "accounts": []
+    },
+    "sample": "batches/games-1992.audit.json",
+    "seed": 3852997349,
+    "seed_from": "derived: the first 8 hex digits of sha256(\"<batch> <population sha>\"), so no one chose it",
+    "made": "2026-12-14T12:59:41Z",
+    "how": "random.Random(seed): first sample() of the clue-line indexes (puzzles in pid order, each transcription's lines in its order), then sample() of the shipped pids with a grid; then every header of each puzzle with a line or its grid drawn (B section 2's 1 in 70 counts header errors)",
+    "auditor": "oops6498",
+    "replaces": null,
+    "population": {
+     "puzzles": 16,
+     "lines": 2036,
+     "headers": 66,
+     "puzzles_with_grid": 16
+    },
+    "drawn": {
+     "headers": 66,
+     "items": 216,
+     "lines": 150,
+     "grids": 0,
+     "adjudicated_lines": 12
+    },
+    "lines": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet",
+     "by_fault": {
+      "words": 0,
+      "punctuation": 0,
+      "missing": 0,
+      "header": 0,
+      "grid": 0,
+      "other": 0,
+      "unstated": 0
+     },
+     "verdict": "not marked yet",
+     "met": null,
+     "against": "the old pipeline: about 1 in 70 lines, header errors among them (B section 2)"
+    },
+    "clue_lines": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "headers": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "not_adjudicated": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet"
+    },
+    "adjudicated": {
+     "marked": 0,
+     "wrong": 0,
+     "rate": null,
+     "bound95": [
+      0.0,
+      1.0
+     ],
+     "says": "none marked yet",
+     "drawn": 12
+    },
+    "grids": {
+     "drawn": 0,
+     "marked": 0,
+     "wrong": 0,
+     "says": "none marked yet",
+     "how": null,
+     "backed": "the two readings agreed on every square in 0 of 0, and every check passed in 0 of 0 (compare.json, checks.json)",
+     "rows": []
+    },
+    "methods": {},
+    "others": {
+     "marks": 0,
+     "wrong": 0,
+     "people": [],
+     "says": "marks by people other than the auditor: shown here, never scored"
+    },
+    "wrong_lines": [],
+    "puzzles": [
+     {
+      "pid": "games1992-02-01-L022",
+      "lines": 2,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-02-01-L022&check=1"
+     },
+     {
+      "pid": "games1992-02-01-L028",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-02-01-L028&check=1"
+     },
+     {
+      "pid": "games1992-02-01-L030",
+      "lines": 8,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-02-01-L030&check=1"
+     },
+     {
+      "pid": "games1992-02-01-L038",
+      "lines": 27,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-02-01-L038&check=1"
+     },
+     {
+      "pid": "games1992-04-01-L024",
+      "lines": 3,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-04-01-L024&check=1"
+     },
+     {
+      "pid": "games1992-04-01-L030",
+      "lines": 9,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-04-01-L030&check=1"
+     },
+     {
+      "pid": "games1992-04-01-L037",
+      "lines": 4,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-04-01-L037&check=1"
+     },
+     {
+      "pid": "games1992-04-01-L038",
+      "lines": 9,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-04-01-L038&check=1"
+     },
+     {
+      "pid": "games1992-06-01-L024",
+      "lines": 6,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-06-01-L024&check=1"
+     },
+     {
+      "pid": "games1992-06-01-L032",
+      "lines": 17,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-06-01-L032&check=1"
+     },
+     {
+      "pid": "games1992-08-01-L024",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-08-01-L024&check=1"
+     },
+     {
+      "pid": "games1992-08-01-L032",
+      "lines": 12,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-08-01-L032&check=1"
+     },
+     {
+      "pid": "games1992-08-01-L040",
+      "lines": 27,
+      "headers": 5,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-08-01-L040&check=1"
+     },
+     {
+      "pid": "games1992-10-01-L026",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-10-01-L026&check=1"
+     },
+     {
+      "pid": "games1992-10-01-L032",
+      "lines": 7,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-10-01-L032&check=1"
+     },
+     {
+      "pid": "games1992-12-01-L032",
+      "lines": 5,
+      "headers": 4,
+      "marked": 0,
+      "wrong": 0,
+      "grid": false,
+      "taken": {},
+      "link": "/review/puzzle/?p=games1992-12-01-L032&check=1"
+     }
+    ]
+   },
    "stop_rules": [
     {
      "rule": "any grid error in the audit",
-     "value": "no audit drawn",
+     "value": "this audit draws no grids (clue lines and headers only)",
      "threshold": "0 grids wrong",
      "met": null,
-     "on": "no audit sample"
+     "on": "0 grids drawn"
     },
     {
      "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
-     "value": "no audit drawn",
+     "value": "not marked yet",
      "threshold": "the bound's low end above 1 in 70",
      "met": null,
-     "on": "no audit sample"
+     "on": "216 items drawn, 0 marked"
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
@@ -36043,7 +36582,7 @@
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$3.14",
+     "value": "$3.94",
      "threshold": "$15",
      "met": false,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
@@ -36242,9 +36781,9 @@
    "shipped": 16,
    "waiting": 4,
    "held": 12,
-   "tokens": 84675626,
-   "dollars": 50.17,
-   "dollars_per_shipped": 3.14,
+   "tokens": 133354044,
+   "dollars": 62.99,
+   "dollars_per_shipped": 3.94,
    "dollars_floor": false,
    "owner_messages": 0,
    "accuracy": "no audit yet"
