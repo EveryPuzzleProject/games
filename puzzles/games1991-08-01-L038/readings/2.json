@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0038": "sha256:1a1e5209cde696a65018da39786efb577e14dee96e4c026031acc7cd8a9081f5",
+  "leaf0036": "sha256:f68290ff74195f3637fbbddf6cea16a8f9a82fcae306e3768fbef4f48f374709",
+  "leaf0037": "sha256:8d391018e25b61e102209862da506c813c99a56e4179b2aa748cfb824fb6089f",
+  "leaf0041": "sha256:81c025f28216219917e7f23bc32bbf7a66c97d469fa0b523beb00290b6ccde2b"
+ },
+ "tokens": 3645480,
+ "seconds": 192.3,
+ "made": "2026-12-14T03:39:28Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:05a5cd567c7a095970d59e34ca50b05f343521e801f3f67cb7b6eab7fe31104f",
+ "doubts": "sha256:7f3913c54f06a9efc83922f78b30403bf8115af057415198f6ad8b016bcd2ae0",
+ "notes": "GRID: 25x25 (counted from the puzzle grid on leaf0038 and the key: 25 squares across, 25 rows).\n\n- Answer key: leaf0041, \"35 WORD TOUR\" (the outlined key). Its black squares and numbering match the puzzle grid on leaf0038 (1-157), and its entries fit the clues, so it is this puzzle's key. Letters are clear throughout; no `?`.\n- Headers: page 35 (leaf0036) prints the red series head \"THE WORLD'S MOST ORNERY CROSSWORD\", \"BY TRIP PAYNE\", then the subhead \"Word Tour\" (used as Title). Difficulty: \"HARD CLUES ★★★\" (leaf0036) and \"EASY CLUES ★\" (leaf0037).\n- Two independent clue sets. Hard set (main, A/D lines): Across 1-157 and Down 1-8 on leaf0036; Down 9-151 continue under the grid on leaf0038 (\"HARD CLUES (CONTINUED)\"). Easy set (`^Easy` lines): leaf0037, complete.\n- No circled or shaded squares. Every grid word has a printed clue in both sets.\n- Bleed-through from the reverse page shows faintly in the puzzle grid; it did not affect reading.\n- Italic titles in clues are not marked; the em dash in Hard D61 (\"Enemies--A Love Story\") is written `--`.\n\nSELF-CHECK: script over out.xd (work/selfcheck.py): grid 25x25, rows equal length; across 89 clues = 89 slots, down 95 clues = 95 slots, clue numbers equal the grid's numbering; 0 answer/slot mismatches; Easy lines 89 + 95, one per slot; 0 `?`, 0 [unreadable].\n",
+ "usage": {
+  "input": 64,
+  "output": 19444,
+  "cache_read": 3493076,
+  "cache_write": 132896
+ },
+ "dollars": 1.7522,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aea73fbaccce392b8.jsonl): every model call's usage, at list prices"
+}
