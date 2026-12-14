@@ -1,0 +1,30 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0040": "sha256:7e3d921a47421790451c95b1994a6402d19d0379c5b90ba88041be4cc5b45f45",
+  "leaf0038": "sha256:88668ea29ece3c882a5dc944f811b80e6411cc26569c974a06db4e7ece16624b",
+  "leaf0039": "sha256:5f33d2e33a9999509c07be6dbb873b21418985961e9e205710cbf225c234c823",
+  "leaf0044": "sha256:b50afb4cbd936d37d22bf53a55f36731012b29d88e7b754309d9d45a80db0417"
+ },
+ "tokens": 2616597,
+ "seconds": 156.5,
+ "made": "2026-12-14T13:04:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:00d852407d19ded3a6c91cca7bc02050ccf549c9405d06987dd5fcbacf425558",
+ "doubts": "sha256:ca2c533f3d200dad85be253915c1f57cb0f56ef8e9e94d5608976b0ebdc5949d",
+ "notes": "GRID: 25x25 (counted on the puzzle grid on leaf0040 and on the key; numbers run 1-147).\n\nSolution used: \"37 SNAKES AND LADDERS\" on leaf0044 (page 43), top left, the outlined key. It matches this puzzle: same title as the \"Snakes and Ladders\" heading on leaf0038, 25x25, and its black-square pattern gives exactly the printed clue numbers (75 across, 117 down).\n\nHeaders: title \"Snakes and Ladders\" is the heading of the intro text on leaf0038 and of the answer key; \"The World's Most Ornery Crossword\" is the feature banner, \"by Eric Albert\" the byline. Two clue sets: \"Hard Clues ★★★\" (leaf0038 across + down 1-20, continued under the grid on leaf0040, down 21-141) and \"Easy Clues ★\" (leaf0039). Hard is the main set; Easy clues are the ^Easy lines.\n\nNo circled or shaded letter squares. The puzzle grid has heavy bleed-through from the reverse page but the black squares are clear. Small-caps words in Easy clues (anagram fodder like ONE PATH, BRADSHAW) are written in capitals. Italics not marked. Hard D83 and D104 print the closing quote above the blank on the next line; written as \"...___\".\n\nSELF-CHECK: script over out.xd: all 25 rows 25 wide; computed numbering gives 75 across and 117 down slots, exactly matching the 75 across and 117 down clue numbers (Hard and Easy); every answer is taken from its slot, so lengths match. 0 '?', 0 [unreadable].\n",
+ "usage": {
+  "input": 46,
+  "output": 15869,
+  "cache_read": 2478126,
+  "cache_write": 122556
+ },
+ "dollars": 1.426,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a91be55987441db7c.jsonl): every model call's usage, at list prices"
+}

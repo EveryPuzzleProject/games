@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T13:05:13Z",
+ "inputs": {
+  "readings/1.xd": "sha256:8203d6e267f5a0760cf8c46b03f79229f8a5222cbdc03d19554371257c1dfb90",
+  "readings/2.xd": "sha256:8203d6e267f5a0760cf8c46b03f79229f8a5222cbdc03d19554371257c1dfb90",
+  "compare.json": "sha256:5ce9ad1ec53a1387a526e4ddc36543f9fa3639faacab9e3e664fb23e02a49f7f",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:96b8a1d82d61f65f7e02af6d58ea0b270932102afc1e9facda3452ee10e3b299",
+  "trace.json": "sha256:82b1fffb93a2e6adc84550a7112783c9f22e26d93f9059d0920d40612b6f584e"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "140 clues for 140 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “SEE INSTRUCTIONS” at A21, A43, A61, A85, A107"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “SEE INSTRUCTIONS”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “SEE INSTRUCTIONS”"
+   }
+  ]
+ }
+}

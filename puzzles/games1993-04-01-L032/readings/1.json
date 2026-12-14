@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:b3db3440a76633911dd00be36bd9cf029f81e0c4122d483a85ffb8523aa2bbd6",
+  "leaf0042": "sha256:b58909a8c808674f650e41843406d9419fef680ebd4f7861f6a6b167dca2547b"
+ },
+ "tokens": 1883148,
+ "seconds": 92.3,
+ "made": "2026-12-14T13:04:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8203d6e267f5a0760cf8c46b03f79229f8a5222cbdc03d19554371257c1dfb90",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 21x21 (counted on the puzzle grid on leaf0032 and in the key: 21 squares across, 21 down).\n\n- Solution used: leaf0042, \"29 SEASON'S GREETINGS\" (the outlined key, top right). Its title matches the puzzle and its black-square pattern matches the puzzle grid square for square; the computed numbering from it gives exactly the printed clue numbers.\n- No circled or shaded squares.\n- Printed instructions beside the grid (not a clue): \"Solve the four long entries at 21-, 43-, 85-, and 107-Across to find out how to decode the special message at 61-Across.\" Clues 21, 43, 61, 85, 107 Across are printed as \"SEE INSTRUCTIONS\".\n- The key page adds an explanation below the solution grid (61-Across read right to left: \"Read every fourth letter\"; message \"Happy April Fools' Day\"). Not transcribed into out.xd.\n- Every grid word has a printed clue. All key letters and clues were clear; nothing unreadable.\n- Italics in clues (Havana, The Tin Drum, Superman, Alice's, Funny Girl, A Letter for, Sharkey) not marked.\n\nSELF-CHECK: script over out.xd: 21 rows x 21 cols, all equal length; 61 across slots = 61 across clues, 79 down slots = 79 down clues; clue numbers equal the grid's numbering; every answer is taken from its slot so lengths match.\n",
+ "usage": {
+  "input": 44,
+  "output": 8930,
+  "cache_read": 1800449,
+  "cache_write": 73725
+ },
+ "dollars": 0.9075,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0a47f788ada07c23.jsonl): every model call's usage, at list prices"
+}

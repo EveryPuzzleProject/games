@@ -1,0 +1,86 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T13:06:13Z",
+ "inputs": {
+  "readings/1.xd": "sha256:dcd91945fe0ecbb5f3166e51bf224360e704d01cc29aec86caeedaf912ebc89a",
+  "readings/2.xd": "sha256:db77c88410f3f551d82ef6cf2808ea6da718d7d945bd178a3461fe260632a7c5",
+  "compare.json": "sha256:6a9dc7a3d4d64944de1e08c73c39be62716648d55c288ba607d56489fcdb08b6",
+  "calls.jsonl": "sha256:a22cff54acaf4f3c9e2de22c63c4458674f839e2734fe40fcb9ae469e0051395",
+  "puzzle.json#pages": "sha256:a249170db4cf59bb317c9c477564de521a8420439353fa9704ffd4726a827ff3",
+  "trace.json": "sha256:971c74321474f90374e46e02b1fe1c7464015eda0a46273911195500664eecce"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 10,
+ "failed": 0,
+ "skipped": 0,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x25"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "192 clues for 192 slots"
+  },
+  {
+   "code": "labels-match^Easy",
+   "ok": true,
+   "says": "^Easy 192 clues for 192 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Concerning: 2 wds.” at A62, D163"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": true,
+   "says": "the pages name Hard Clues, Easy Clues; the transcription has ^Easy"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Concerning: 2 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Concerning: 2 wds.”"
+   }
+  ]
+ }
+}

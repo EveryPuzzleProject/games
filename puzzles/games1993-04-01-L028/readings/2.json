@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0028": "sha256:77384cf2159528594dedb698c9c03ed883cad632eca5e7af6dd2358467d25121",
+  "leaf0042": "sha256:b58909a8c808674f650e41843406d9419fef680ebd4f7861f6a6b167dca2547b"
+ },
+ "tokens": 988808,
+ "seconds": 60.7,
+ "made": "2026-12-14T13:04:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c6b02b2e86636eb5d9667dbe1f6f8d14f7c82b77467ef23bfeda1921b76ac99b",
+ "doubts": "sha256:cda1c6ca18bc6921ad08be383b1de0d93d8440c5f88e3c91c8c98c059bbc8ffe",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0028; matches the key).\n\n- Solution used: \"25 CHECK, CHECK ...\" on leaf0042 (GAMES p. 39), lower left, the area outlined in leaf0042_where.jpg. Its title and page number (puzzle page 25) match, and its black-square pattern matches the puzzle grid square for square.\n- No circled or shaded letter squares; the grey shapes behind the grid are bleed-through from the reverse page.\n- Header printed as \"CHECK, CHECK ... ★★\" and \"BY TRIP PAYNE\" in all caps; written as printed.\n- Clues on leaf0028: Across in two columns left of the grid; Down continues under the grid (28-62). Italics (Happy Days, Plain Sight, Star Wars, Show Boat, the French motto) not marked.\n- No unreadable text; no ? squares.\n\nSELF-CHECK: script over out.xd (work/build.py): 37 across and 37 across slots, 39 down and 39 down slots; clue numbers equal grid numbering; every answer taken from its slot, so lengths match.\n",
+ "usage": {
+  "input": 30,
+  "output": 5692,
+  "cache_read": 923262,
+  "cache_write": 59824
+ },
+ "dollars": 0.5977,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8f4e0ad886fcd257.jsonl): every model call's usage, at list prices"
+}
