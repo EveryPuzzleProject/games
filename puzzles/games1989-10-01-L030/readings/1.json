@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:d78a4fc78f1f28193b2a6e0733bd3e9185d76e75535d7222eb8134426254e975",
+  "leaf0091": "sha256:be2bd6dd36b6ca7edcbc9f5dc712c63ffb29c29f07d5dcf2b5fa4dc1372a9ead"
+ },
+ "tokens": 1155959,
+ "seconds": 92.0,
+ "made": "2026-12-13T23:37:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:532a1be1c81b21e77bd71169baef75731d5429b85aabe60013100245206ba348",
+ "doubts": "sha256:bb74fa6961c63ccf1d695d5e1eab9fedc7979d9479d51e14c877eb61a7e7f296",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0030; black squares and numbering match the key).\n\nKey used: the grid headed \"27 CLEF NOTES\" on leaf0091 (answers page 54), the one outlined in leaf0091_where.jpg. Title, page number and the black-square pattern all match this puzzle.\n\nRebus squares: the key prints two letters (a solfege note) in seven squares. The grid holds the first letter only:\n- r1c12 FA (A6 WELFARE / D9 FALK)\n- r2c1 MI (A12 MINARETS / D12 MISTREAT)\n- r4c15 SO (A21 SOSO / D15 ESSO)\n- r5c6 LA (A23 LATER / D5 STELLAR)\n- r10c2 DO (A42 DOOR / D42 DOODLED)\n- r13c1 RE (A55 RELATIVE / D51 DRED)\n- r13c11 TI (A57 ESTIMATE / D58 TINA)\nAnswers in out.xd are taken from the grid as written, so they lack the second letter of each note.\n\nNo circled or shaded squares. A small stain near r4c4/r4c5 on the puzzle grid; it does not affect any value (letters come from the key). D11 key prints ENROLS (as printed).\nAll clues legible; no unclued words.\n\nSELF-CHECK: script over out.xd: 35 across and 35 down slots, numbering matches printed numbers 1-62, every answer length equals its slot length, clue counts equal slot counts.\n",
+ "usage": {
+  "input": 28,
+  "output": 8250,
+  "cache_read": 1088154,
+  "cache_write": 59527
+ },
+ "dollars": 0.6804,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1e477999d9e01720.jsonl): every model call's usage, at list prices"
+}

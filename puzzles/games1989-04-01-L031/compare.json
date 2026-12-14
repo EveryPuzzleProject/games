@@ -1,0 +1,97 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T23:38:13Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:910c28c4c5f92ad7e269cb3d8306c71c5093f8d3013a9c8ef9c33ffe7c27fbab",
+  "readings/2.xd": "sha256:7d53a519e88944b042cee07ea42c2696a15f5b65faf8409f000fd9fac01afd86"
+ },
+ "counts": {
+  "values": 308,
+  "agreed": 306,
+  "differ": 2,
+  "agreement": 0.9935,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 78,
+    "agreed": 78
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "SHOWY NUMBERS",
+    "2": "Showy Numbers"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "SHOWY NUMBERS",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:ee4f17fb52e61282b278577575695423339d5177ab7c2546f92a88561d05939b"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "PETER GORDON",
+    "2": "Peter Gordon"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "PETER GORDON",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:05ef554262ee84af5b46c7b29677ef7afdfc6f6a3006c93d8bbbb65461a54d28"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 281187,
+  "seconds": 10.3,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 675,
+   "cache_read": 242860,
+   "cache_write": 37644
+  },
+  "dollars": 0.2503,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a2330e912487b72c4.jsonl): every model call's usage, at list prices"
+ }
+}

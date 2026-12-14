@@ -1,0 +1,393 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-01-01-L043-s1",
+ "publication": "games",
+ "issue": "1988-01-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 17,
+  "rows": 17
+ },
+ "title_printed": "From Our Mailbag",
+ "pages": [
+  {
+   "source": "ia:games-89-1988-january",
+   "scan": "games-89-1988-january",
+   "leaf": 43,
+   "role": "grid",
+   "folio": 70,
+   "area": [
+    372,
+    450,
+    1543,
+    1635
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:f4e7198388e5): its quad's bounding box, grid s1-L043-g1 17x17",
+   "grid": "s1-L043-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:games-89-1988-january",
+   "scan": "games-89-1988-january",
+   "leaf": 43,
+   "role": "clues",
+   "folio": 70,
+   "area": [
+    162,
+    1715,
+    1766,
+    2659
+   ],
+   "area_from": "OCR text blocks b1, b4, b5, b6, b7 of s1-L043 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b4",
+    "b5",
+    "b6",
+    "b7"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:games-89-1988-january",
+   "scan": "games-89-1988-january",
+   "leaf": 45,
+   "role": "solution",
+   "area": [
+    1275,
+    514,
+    1849,
+    1116
+   ],
+   "area_from": "the grid finder (s1-L045-g3): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:a7d0d618e86dd455024ce1063edda3c203728e8cfdebbd5bbbf37d5350c35064",
+  "map_json": "sha256:b441474b3e7f997a08711679d18270c9fcf89f5be2934094584ec3e50c003088",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "PENCILWISE PLUS ANSWERS BEGIN ON PAGE A14.",
+   "page": "s1-L045",
+   "where": "page"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s1-L043 (best 0.391)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1988-01-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s1-L043 (best 0.391)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: games-89-1988-january leaf 45"
+  },
+  {
+   "at": "2026-12-13T21:16:28Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T21:16:28Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T21:17:25Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "389 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T21:17:26Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 95, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T21:17:26Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:17:26Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:18:32Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:20:05Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:20:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:20:05Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:20:15Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1988-01-01e (pinned for its place: games-89-1988-january leaf 43, 17x17), batch games-1988; edition made, manifest held (not-published: the edition of the batch games-1988 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T21:22:37Z",
+   "step": "audit",
+   "tool": "blitz 0.1.0",
+   "says": "drawn for the audit of games-1988 (seed 2526805944): 1 clue line(s), 4 header(s)"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [
+   "header:Title"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D30",
+    "reading": 1,
+    "where": "D30",
+    "wrote": "CH3CH2CH3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CH₃CH₂CH₃",
+    "why": "digits printed as subscripts; written as plain digits"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "Sings à la Ella",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sings a la Ella",
+    "why": "accent on a is small type"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FROM OUR MAILBAG",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "From Our Mailbag",
+    "why": "printed in all-caps display type; case written as printed"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 2,
+    "where": "D30",
+    "wrote": "CH3CH2CH3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CH₃CH₂CH₃",
+    "why": "printed with subscript digits; written as plain digits"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r2c1": 16,
+   "r2c7": 17,
+   "r2c13": 18,
+   "r3c1": 19,
+   "r3c7": 20,
+   "r3c13": 21,
+   "r4c1": 22,
+   "r4c6": 23,
+   "r4c10": 24,
+   "r4c12": 25,
+   "r5c1": 26,
+   "r5c6": 27,
+   "r5c9": 28,
+   "r5c11": 29,
+   "r6c4": 30,
+   "r6c5": 31,
+   "r6c10": 32,
+   "r6c12": 33,
+   "r6c14": 34,
+   "r6c15": 35,
+   "r6c16": 36,
+   "r6c17": 37,
+   "r7c1": 38,
+   "r7c2": 39,
+   "r7c3": 40,
+   "r7c8": 41,
+   "r7c11": 42,
+   "r7c14": 43,
+   "r8c1": 44,
+   "r8c7": 45,
+   "r8c9": 46,
+   "r8c14": 47,
+   "r9c1": 48,
+   "r9c7": 49,
+   "r9c8": 50,
+   "r9c13": 51,
+   "r10c1": 52,
+   "r10c6": 53,
+   "r10c11": 54,
+   "r10c12": 55,
+   "r11c1": 56,
+   "r11c6": 57,
+   "r11c10": 58,
+   "r11c12": 59,
+   "r12c1": 60,
+   "r12c5": 61,
+   "r12c8": 62,
+   "r12c11": 63,
+   "r13c5": 64,
+   "r13c7": 65,
+   "r13c9": 66,
+   "r13c15": 67,
+   "r13c16": 68,
+   "r13c17": 69,
+   "r14c1": 70,
+   "r14c2": 71,
+   "r14c3": 72,
+   "r14c4": 73,
+   "r14c8": 74,
+   "r14c10": 75,
+   "r14c13": 76,
+   "r14c14": 77,
+   "r15c1": 78,
+   "r15c7": 79,
+   "r15c9": 80,
+   "r15c13": 81,
+   "r16c1": 82,
+   "r16c7": 83,
+   "r16c13": 84,
+   "r17c1": 85,
+   "r17c7": 86,
+   "r17c13": 87
+  },
+  "transcription": "sha256:299596ab446fee1c087961a5581afc95251f27bff360bc91ccc582a93bc4a697",
+  "inputs": {
+   "readings/1.xd": "sha256:e3a14770af473f131152c3f9a8e1a2d59d4c4062e6bb8ff040b722e85c0b3796",
+   "readings/1.doubts.tsv": "sha256:bb79c7a2cadfd1b6116551c760c91f5f81b6314ad7612e5c9ab39465aa4543c3",
+   "readings/2.xd": "sha256:228eef6ea80f3cf31abf56e6a30e3f712ddd31104e46ba40478ca44154d707a1",
+   "readings/2.doubts.tsv": "sha256:d86b727058a4e05238f99be3c645f01b5ef3ba1bbeefaf18031efae433d71a46",
+   "compare.json": "sha256:4297ec29d40e79bec30c89c789254da3f1b2d649550395e8f16c4edb53e232c8",
+   "trace.json": "sha256:4a4a802876a7b6e2e63a997ef96ea2665d34479aff9159a566439c65a0fd5816",
+   "checks.json": "sha256:3ec3f9aeea63f207d3d1fa9ba6ed6b33a165c1571b9b9f56694b3f5f05d251ac",
+   "calls.jsonl": "sha256:836848bcbfe06da74c4ffae91584d7abade10b87b44f397e1a70421e09719f1e",
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T21:20:15Z",
+  "xdid": "games1988-01-01e",
+  "xdid_from": "pinned for its place: games-89-1988-january leaf 43, 17x17",
+  "batch": "games-1988",
+  "xd": "xd/games1988-01-01e.xd",
+  "xd_sha256": "sha256:c8343fcc78faf2074cf3ec9ae4691589d6c0f09c213dffc0a4a0e0a42ac6eb09",
+  "xd_fp": "e594f688cf76",
+  "transcription": "sha256:299596ab446fee1c087961a5581afc95251f27bff360bc91ccc582a93bc4a697",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1988-01-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/games-89-1988-january/page/n43/mode/2up",
+    "from": "puzzle.json pages: the grid page (games-89-1988-january leaf 43)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/games-89-1988-january/page/n45/mode/2up",
+    "from": "puzzle.json pages: the solution page (games-89-1988-january leaf 45)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1988-01-01e.xd",
+   "sha256": "c8343fcc78faf2074cf3ec9ae4691589d6c0f09c213dffc0a4a0e0a42ac6eb09",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1988 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g0864003",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "e83d153f758d274d"
+  },
+  "grade": "clean"
+ }
+}

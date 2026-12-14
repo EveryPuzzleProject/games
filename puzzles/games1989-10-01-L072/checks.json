@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:39:10Z",
+ "inputs": {
+  "readings/1.xd": "sha256:8de77e3fcad47022647aa034ab545674eb51a429189ff01360b9262e89535a25",
+  "readings/2.xd": "sha256:8de77e3fcad47022647aa034ab545674eb51a429189ff01360b9262e89535a25",
+  "compare.json": "sha256:1c64bb956b487d8af8a21ea95eda0ccc735216d83c1a06b9ac2d9da9bacc4ee2",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:453aff5d97a877814c934f9ca9cca60174264f8d72d7b12a2edc08f1907a84fb",
+  "trace.json": "sha256:6f1f4a3251d4d0ebd1039906b88aa3e52a537d4b2bc20cf7d51a64e572c758fc"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "25x27"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "228 clues for 227 slots; no clue for A8, A12, A17, A18, A19, A25, A27, A29, A39, A43, A45, A50; no slot for A9, A14, A22, A23, A24, A36, A40, A42, A46, A47, A57, A59"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A20, A21, A28, A30, A31, A32, A33, A34, A35, A37, A38, A41; reading 2: answer not the slot's: A20, A21, A28, A30, A31, A32, A33, A34, A35, A37, A38, A41"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "228 clues for 227 slots; no clue for A8, A12, A17, A18, A19, A25, A27, A29, A39, A43, A45, A50; no slot for A9, A14, A22, A23, A24, A36, A40, A42, A46, A47, A57, A59"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A20, A21, A28, A30, A31, A32, A33, A34, A35, A37, A38, A41"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "228 clues for 227 slots; no clue for A8, A12, A17, A18, A19, A25, A27, A29, A39, A43, A45, A50; no slot for A9, A14, A22, A23, A24, A36, A40, A42, A46, A47, A57, A59"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A20, A21, A28, A30, A31, A32, A33, A34, A35, A37, A38, A41"
+   }
+  ]
+ }
+}

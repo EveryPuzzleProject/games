@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0035": "sha256:4618f531a8ad0d0d904da441f658a39c25efd1b47bc6341c8c94e60f560042fa",
+  "leaf0047": "sha256:a2733a6469acdc42ed390075c8f0246b91d2235de462c0deee73305646b02705"
+ },
+ "tokens": 1390656,
+ "seconds": 84.0,
+ "made": "2026-12-13T23:36:04Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:026eb4850cfc606a6e9e1ac15e7eb83cbf4202f433e9941b5df57cb73ff70a73",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 17x17 (counted on the puzzle grid on leaf0035 and on the key; black-square pattern of key and puzzle grid agree).\n\n- Solution used: leaf0047, top-left box headed \"A2 BRRR!\" (same title as the puzzle, page A2 of January 1989 GAMES); it is the box outlined in leaf0047_where.jpg. Its black squares match the puzzle grid square for square.\n- Header: title \"BRRR!\", byline \"By Mike Shenk\", one star under the byline (written as Difficulty). No feature name printed.\n- No circled or shaded letter squares. Every grid word has a printed clue.\n- Clues in six columns below the grid; all clearly legible. Italic titles (Days of ___ Lives, The Taming ___ Shrew, A Room With a ___, Alice, The Untouchables, Lawrence of Arabia, ___ Lisa) written without marking. D6 \"once-\" breaks at a line end inside the word \"once-over\"; hyphen kept. A double space after the colon in D6 written as one space.\n- Nothing unreadable.\n\nSELF-CHECK: script over out.xd: grid 17 rows x 17 cols; numbering from the grid gives 47 across and 47 down slots, exactly the printed numbers (47 A, 47 D clues); every answer equals its slot's letters and length. All pass.\n",
+ "usage": {
+  "input": 32,
+  "output": 7851,
+  "cache_read": 1315796,
+  "cache_write": 66977
+ },
+ "dollars": 0.7552,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8a2eb2584c8014fe.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T23:42:45Z",
+ "inputs": {
+  "readings/1.xd": "sha256:e00ef5b4e8381fac995f69aba5aab5eeedeeafccde59065f273a78b8b72121af",
+  "readings/2.xd": "sha256:2fb792c7cef27c91329fd4cb070fd0d0b78e1cd3c3c2e770316475614bdae139",
+  "compare.json": "sha256:bb5e9eb87d9a517c76ee8e3916512111e3923b8f87a457eab17dcc678ae8bdfa",
+  "calls.jsonl": "sha256:8afa33a3bea7390723854e17bebe824902c68d966e3a72108eb3c7bb1d2f963d",
+  "puzzle.json#pages": "sha256:230a1933450245d25fb76c1b9798e4fcfc1c2923d5ad01589736912e7a8a32de",
+  "trace.json": "sha256:7e7201e0283926becc8833054d3060a58ec4e498bd60f4e222cc616b5b1c619d"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "76 clues for 76 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Phrase for 36-Across: 4 wds.” at A20, A48"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Phrase for 36-Across: 4 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Phrase for 36-Across: 4 wds.”"
+   }
+  ]
+ }
+}

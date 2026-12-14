@@ -1,0 +1,381 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-03-01-L036",
+ "publication": "games",
+ "issue": "1988-03-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 21,
+  "rows": 21
+ },
+ "title_printed": "Can You Dig It?",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-March-1988-images",
+   "scan": "Games-Magazine-March-1988-images",
+   "leaf": 36,
+   "role": "grid",
+   "folio": 31,
+   "area": [
+    1051,
+    587,
+    4403,
+    3963
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:833661a03056): its quad's bounding box, grid s0-L036-g1 21x21",
+   "grid": "s0-L036-g1",
+   "twins": [
+    "s1-L048-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-March-1988-images",
+   "scan": "Games-Magazine-March-1988-images",
+   "leaf": 36,
+   "role": "clues",
+   "folio": 31,
+   "area": [
+    310,
+    330,
+    4443,
+    6018
+   ],
+   "area_from": "OCR text blocks b1, b3, b4, b5, b6 of s0-L036 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-March-1988-images",
+   "scan": "Games-Magazine-March-1988-images",
+   "leaf": 66,
+   "role": "solution",
+   "area": [
+    315,
+    687,
+    1622,
+    2001
+   ],
+   "area_from": "the grid finder (s0-L066-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:288253a5f444dbe74e655b65c12e817f673ea7cb036b618cd590f91c41a0b1a5",
+  "map_json": "sha256:219de62cdc545a2f016644c7dba6b6320e178d6cfd2ac7082c53a0c5c3ab41f7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 56",
+   "page": "s0-L066",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1988-03-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-March-1988-images leaf 66"
+  },
+  {
+   "at": "2026-12-13T21:16:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T21:16:32Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T21:17:29Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "583 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T21:17:31Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 137, loose 3, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T21:17:31Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:17:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the grid has 10 outlined areas (thin boxes around runs of squares, theme: digits zero to nine); xd cannot hold outlines; listed in notes.md; reading 2: Grid has 10 outlined areas (boxed runs of squares spelling ZERO..NINE in the key); neither circles nor shading, so the form cannot hold them",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-14T01:49:09Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-March-1988-images leaf 66"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: the grid has 10 outlined areas (thin boxes around runs of squares, theme: digits zero to nine); xd cannot hold outlines; listed in notes.md; reading 2: Grid has 10 outlined areas (boxed runs of squares spelling ZERO..NINE in the key); neither circles nor shading, so the form cannot hold them"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Author: the readings differ (not adjudicated)",
+   "header:Byline: the readings differ (not adjudicated)"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Author",
+   "header:Byline"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "outlined areas not marked",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the grid has 10 outlined areas (thin boxes around runs of squares, theme: digits zero to nine); xd cannot hold outlines; listed in notes.md"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "(outlines not recorded)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Grid has 10 outlined areas (boxed runs of squares spelling ZERO..NINE in the key); neither circles nor shading, so the form cannot hold them"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 2,
+    "where": "A12",
+    "wrote": "\"When I was ___...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"When I was ___\"...",
+    "why": "closing quote printed raised above the ellipsis; order of quote and dots unclear"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "\"It's a bird! It's ___...\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "\"It's a bird! It's ___\"...",
+    "why": "closing quote printed raised above the ellipsis; order of quote and dots unclear"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Can You Dig It?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CAN YOU DIG IT?",
+    "why": "printed in all capitals; case is a convention"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Author",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Byline",
+    "why": "the readings differ (not adjudicated)"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c16": 12,
+   "r1c17": 13,
+   "r1c18": 14,
+   "r1c19": 15,
+   "r2c1": 16,
+   "r2c6": 17,
+   "r2c8": 18,
+   "r2c16": 19,
+   "r2c20": 20,
+   "r3c1": 21,
+   "r3c8": 22,
+   "r3c15": 23,
+   "r3c21": 24,
+   "r4c1": 25,
+   "r4c7": 26,
+   "r4c9": 27,
+   "r4c13": 28,
+   "r4c17": 29,
+   "r5c1": 30,
+   "r5c6": 31,
+   "r5c8": 32,
+   "r5c12": 33,
+   "r5c14": 34,
+   "r5c16": 35,
+   "r5c18": 36,
+   "r6c5": 37,
+   "r6c12": 38,
+   "r6c13": 39,
+   "r6c19": 40,
+   "r7c2": 41,
+   "r7c3": 42,
+   "r7c4": 43,
+   "r7c8": 44,
+   "r7c10": 45,
+   "r7c12": 46,
+   "r7c17": 47,
+   "r7c18": 48,
+   "r8c1": 49,
+   "r8c8": 50,
+   "r8c11": 51,
+   "r8c13": 52,
+   "r8c17": 53,
+   "r9c1": 54,
+   "r9c6": 55,
+   "r9c7": 56,
+   "r9c10": 57,
+   "r9c12": 58,
+   "r9c16": 59,
+   "r10c1": 60,
+   "r10c5": 61,
+   "r10c10": 62,
+   "r10c14": 63,
+   "r10c15": 64,
+   "r10c19": 65,
+   "r10c20": 66,
+   "r10c21": 67,
+   "r11c1": 68,
+   "r11c10": 69,
+   "r11c15": 70,
+   "r11c18": 71,
+   "r12c1": 72,
+   "r12c5": 73,
+   "r12c8": 74,
+   "r12c10": 75,
+   "r12c14": 76,
+   "r13c4": 77,
+   "r13c8": 78,
+   "r13c9": 79,
+   "r13c14": 80,
+   "r13c18": 81,
+   "r14c2": 82,
+   "r14c3": 83,
+   "r14c7": 84,
+   "r14c11": 85,
+   "r14c13": 86,
+   "r14c16": 87,
+   "r14c17": 88,
+   "r15c1": 89,
+   "r15c6": 90,
+   "r15c10": 91,
+   "r15c12": 92,
+   "r15c16": 93,
+   "r16c1": 94,
+   "r16c6": 95,
+   "r16c13": 96,
+   "r16c15": 97,
+   "r17c1": 98,
+   "r17c4": 99,
+   "r17c6": 100,
+   "r17c10": 101,
+   "r17c11": 102,
+   "r17c12": 103,
+   "r17c18": 104,
+   "r17c19": 105,
+   "r17c20": 106,
+   "r17c21": 107,
+   "r18c1": 108,
+   "r18c5": 109,
+   "r18c7": 110,
+   "r18c9": 111,
+   "r18c11": 112,
+   "r18c15": 113,
+   "r18c17": 114,
+   "r19c1": 115,
+   "r19c6": 116,
+   "r19c10": 117,
+   "r19c14": 118,
+   "r19c16": 119,
+   "r20c2": 120,
+   "r20c8": 121,
+   "r20c16": 122,
+   "r21c3": 123,
+   "r21c8": 124,
+   "r21c17": 125
+  },
+  "transcription": "sha256:d8e471ea2d7f144b8c08b5232d6f28f4cd2d484c23e88f0b4dd094dac32562c7",
+  "inputs": {
+   "readings/1.xd": "sha256:d8e471ea2d7f144b8c08b5232d6f28f4cd2d484c23e88f0b4dd094dac32562c7",
+   "readings/1.doubts.tsv": "sha256:93dfc2e026bbe8d7a96ec8858b825a35c34c97c4400927b952b8eaf491df29c2",
+   "readings/2.xd": "sha256:fc40e4ab7a299546981603a4bd8b27deee8d9677d7d004a8163b5c659a4580f0",
+   "readings/2.doubts.tsv": "sha256:8f32783ffef28d2efd9255a0abc35d14333050e511d16af4cddafd2076934d2c",
+   "compare.json": "sha256:6d4819c69d44323fbb2e9ac30d2f265df82180574d2ae0de7ef0682092c1e3f1",
+   "trace.json": "sha256:e9340a521b0633bfecac09baffc92079b486f551e91b05d8dc4b86b02c6bd34d",
+   "checks.json": "sha256:8d4de060885a79f1d225a641353cb2dde3a65f6bcc579e1cab6b5386bd03a216",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

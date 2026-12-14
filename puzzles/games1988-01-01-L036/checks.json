@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T21:17:17Z",
+ "inputs": {
+  "readings/1.xd": "sha256:08e7fbe1c34fee9c221d675c1eb47832278daf9d2d5028e653d7755e5f7493e8",
+  "readings/2.xd": "sha256:08e7fbe1c34fee9c221d675c1eb47832278daf9d2d5028e653d7755e5f7493e8",
+  "compare.json": "sha256:01f93c9c7d1f32fd9c923ef180921939d6e15ddd870e8d294a0732f50480c880",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:6ff4e5f40bb62b24d9a601738424a1e748241ab6ed1586f6a37ec996616d9e22",
+  "trace.json": "sha256:cc908880fc01b70d1db393992c808b01a09659fcd8bb8230685b67764724bae0"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": false,
+   "says": "5 square(s) not read ('?')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "140 clues for 140 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "5 square(s) not read ('?')"
+   }
+  ],
+  "2": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "5 square(s) not read ('?')"
+   }
+  ]
+ }
+}

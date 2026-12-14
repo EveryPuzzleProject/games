@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:625b58a7478ebe66372ebc92726c39c44c934344b1ac27c2bb8815169b395e6b",
+  "leaf0069": "sha256:303c9f2092e0bb5e8cfd72385457da8a6aba66888c1fa1abd3c50a1d5acfecd0"
+ },
+ "tokens": 1229478,
+ "seconds": 94.5,
+ "made": "2026-12-13T22:09:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:32ce01f8fa49fd96649ea5a02499c095deda0c82a5ec53ad12d3d3bc16f31913",
+ "doubts": "sha256:0f7d2b7bab37df5dd6006bb71f7910d147d8aeb28e2f8a9590eebc04f22b2916",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0030; 37 across, 41 down slots).\n\n- Solution: the \"25 RIDDLE ME THIS\" key on leaf0069 (page 60), outlined in leaf0069_where.jpg; title matches and its black-square pattern matches the puzzle grid square for square.\n- Special squares: 17 squares hold a gray, dot-screened filled circle (\"shaded circles\" in the intro). Written lower case with `Special: circle`; they could equally be called shaded (doubt listed). The key shades the same 17 squares. Read in order they spell A RECEDING HARE LINE, as the key page's caption says.\n- Intro text above the grid (riddle instructions, \"ANSWER, PAGE 60\") is not transcribed; no Notes header exists for it.\n- Difficulty: one star after the title.\n- A25: a small dot sits inside the printed blank; treated as a speck.\n- Clues are in four column blocks: Across and Down 1-25 at left; Down 26-60 in four columns under the grid.\n\nSELF-CHECK: script over out.xd: grid 15 rows x 15 cols; numbering from the grid gives 37 across and 41 down, exactly matching clue numbers A1-A66 and D1-D60; every answer is the slot's letters so lengths match; 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 32,
+  "output": 9222,
+  "cache_read": 1151877,
+  "cache_write": 68347
+ },
+ "dollars": 0.7567,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a79795a247d11f04e.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,101 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1988-03-01-L032",
+ "publication": "games",
+ "issue": "1988-03-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 8
+ },
+ "title_printed": "Quizword Puzzle",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-March-1988-images",
+   "scan": "Games-Magazine-March-1988-images",
+   "leaf": 32,
+   "role": "grid",
+   "folio": 27,
+   "area": [
+    1711,
+    1331,
+    4412,
+    2792
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:68f75f5329ae): its quad's bounding box, grid s0-L032-g1 8x15",
+   "grid": "s0-L032-g1",
+   "twins": [
+    "s1-L028-g1"
+   ],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-March-1988-images",
+   "scan": "Games-Magazine-March-1988-images",
+   "leaf": 32,
+   "role": "clues",
+   "folio": 27,
+   "area": [
+    326,
+    1319,
+    4369,
+    6012
+   ],
+   "area_from": "OCR text blocks b2, b6, b7, b4, b5 of s0-L032 (issue-pages/5)",
+   "blocks": [
+    "b2",
+    "b6",
+    "b7",
+    "b4",
+    "b5"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:288253a5f444dbe74e655b65c12e817f673ea7cb036b618cd590f91c41a0b1a5",
+  "map_json": "sha256:219de62cdc545a2f016644c7dba6b6320e178d6cfd2ac7082c53a0c5c3ab41f7",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "ANSWERS,PAGE 60",
+   "page": "s0-L069",
+   "where": "page"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Quizword Puzzle”, 1988-03-01 Games-Magazine-March-1988-images leaf 69 box [1770, 2564, 2960, 3259], answer-layout, read 8x14 against the puzzle's 8x15; its squares on the puzzle's, where it lies inside it: 0 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1988-03-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T20:26:45Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T20:27:13Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-14T01:49:09Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}
