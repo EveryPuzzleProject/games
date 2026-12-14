@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T12:57:04Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b8d097528a59b80e9ea81ee276d87c07ae398705df8e98bd965fbdb1ac721187",
+  "readings/2.xd": "sha256:806b684051dba88e55524edbf82ba3bf2102d030492a4e31769978c77a799158",
+  "compare.json": "sha256:51ea1e4f5552c055b1be743f8e51949363f7a1192a1a1203c42520e193935632",
+  "calls.jsonl": "sha256:b9678ad7e6ab46f52649e20de3247ed59e9268af4f91248833f5413770be0866",
+  "puzzle.json#pages": "sha256:3a56017072c8e2152126840c7ed5ba7a9d5f701fa2794e565d0e2855f7e708ff",
+  "trace.json": "sha256:e74ae2cea7d9ffd518a52c645410085d36b924a2b6bf60495d0365303b075a35"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "78 clues for 78 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Big spender's remark: 4 wds.” at A17, A39"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Big spender's remark: 4 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Big spender's remark: 4 wds.”"
+   }
+  ]
+ }
+}

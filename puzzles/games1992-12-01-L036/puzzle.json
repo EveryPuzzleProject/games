@@ -1,0 +1,282 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1992-12-01-L036",
+ "publication": "games",
+ "issue": "1992-12-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "By the Dozens",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-December-1992-images",
+   "scan": "Games-Magazine-December-1992-images",
+   "leaf": 36,
+   "role": "grid",
+   "folio": 35,
+   "area": [
+    1725,
+    613,
+    4399,
+    3307
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:53053ca46c06): its quad's bounding box, grid s0-L036-g1 15x15",
+   "grid": "s0-L036-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-December-1992-images",
+   "scan": "Games-Magazine-December-1992-images",
+   "leaf": 36,
+   "role": "clues",
+   "folio": 35,
+   "area": [
+    321,
+    333,
+    4433,
+    6106
+   ],
+   "area_from": "OCR text blocks b1, b5, b6, b4 of s0-L036 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b5",
+    "b6",
+    "b4"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-December-1992-images",
+   "scan": "Games-Magazine-December-1992-images",
+   "leaf": 48,
+   "role": "solution",
+   "area": [
+    3076,
+    706,
+    4352,
+    1997
+   ],
+   "area_from": "the grid finder (s0-L048-g3): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): same issue, the page the issue points to, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:080ef38aebd43c6219e31e2bbc7fbec829631b0ee0b8c3db1c7112be4bd2b71d",
+  "map_json": "sha256:12c13cbc14e8867d2f4a36cb9acd1c49a2eabf372a62922d63d2e6fd9ca4f7ba",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 47",
+   "page": "s0-L048",
+   "where": "page"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1992-12-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-14T04:02:14Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T04:02:36Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: Games-Magazine-December-1992-images leaf 48"
+  },
+  {
+   "at": "2026-12-14T12:32:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T12:32:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T12:55:12Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "309 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T12:55:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 2, page only 0; squares grid tight, solution tight (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T12:55:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T12:55:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five key squares print \"12\" (two digits) in one square: r1c8, r1c10, r5c1, r10c12, r11c4; the grid holds one character per square, so each is written as \"1\"; reading 2: five rebus squares print the digits \"12\" (r1c8, r1c10, r5c1, r10c12, r11c4); a square holding two digits cannot be written in the grid, written as its first character 1",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: five key squares print \"12\" (two digits) in one square: r1c8, r1c10, r5c1, r10c12, r11c4; the grid holds one character per square, so each is written as \"1\"; reading 2: five rebus squares print the digits \"12\" (r1c8, r1c10, r5c1, r10c12, r11c4); a square holding two digits cannot be written in the grid, written as its first character 1"
+  ],
+  "waits": [
+   "header:Author: the readings differ (not adjudicated)",
+   "check squares-letters: squares that are not one letter: 1"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Author"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "1 (first character of \"12\")",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "12 / TWELVE",
+    "why": "five key squares print \"12\" (two digits) in one square: r1c8, r1c10, r5c1, r10c12, r11c4; the grid holds one character per square, so each is written as \"1\""
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "1",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "12",
+    "why": "five rebus squares print the digits \"12\" (r1c8, r1c10, r5c1, r10c12, r11c4); a square holding two digits cannot be written in the grid, written as its first character 1"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Author",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c10": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c10": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c8": 22,
+   "r4c9": 23,
+   "r4c12": 24,
+   "r5c1": 25,
+   "r5c7": 26,
+   "r5c11": 27,
+   "r6c4": 28,
+   "r6c9": 29,
+   "r6c13": 30,
+   "r6c14": 31,
+   "r6c15": 32,
+   "r7c1": 33,
+   "r7c2": 34,
+   "r7c3": 35,
+   "r7c5": 36,
+   "r7c8": 37,
+   "r7c11": 38,
+   "r8c1": 39,
+   "r8c4": 40,
+   "r8c6": 41,
+   "r8c9": 42,
+   "r8c10": 43,
+   "r8c12": 44,
+   "r9c1": 45,
+   "r9c5": 46,
+   "r9c8": 47,
+   "r9c11": 48,
+   "r9c13": 49,
+   "r10c1": 50,
+   "r10c6": 51,
+   "r10c7": 52,
+   "r10c9": 53,
+   "r10c12": 54,
+   "r11c4": 55,
+   "r11c8": 56,
+   "r11c13": 57,
+   "r11c14": 58,
+   "r11c15": 59,
+   "r12c1": 60,
+   "r12c2": 61,
+   "r12c3": 62,
+   "r12c6": 63,
+   "r12c10": 64,
+   "r13c1": 65,
+   "r13c5": 66,
+   "r13c8": 67,
+   "r13c9": 68,
+   "r13c12": 69,
+   "r14c1": 70,
+   "r14c8": 71,
+   "r14c12": 72,
+   "r15c1": 73,
+   "r15c8": 74,
+   "r15c12": 75
+  },
+  "transcription": "sha256:cafb624b68321d85ad0b37bf396c2f76a6c50c348e1c5706d1dfd9bfd8c95286",
+  "inputs": {
+   "readings/1.xd": "sha256:cafb624b68321d85ad0b37bf396c2f76a6c50c348e1c5706d1dfd9bfd8c95286",
+   "readings/1.doubts.tsv": "sha256:f600ce31165954e51e14f8fb41b46f27954bb8ee38579878f78daa2bf2316133",
+   "readings/2.xd": "sha256:568cc586927d931ba8e067830cfc51569e8aa62314a054d40a02c093f4b5c1db",
+   "readings/2.doubts.tsv": "sha256:c1086e684b118102c1ac24daae5bc20f57a9c91d914276c0cbae886bb86e9ce6",
+   "compare.json": "sha256:36b399149cb42a9df0a2f9334cd5a81a96c3ae2a4599c5731e616e6c726f639f",
+   "trace.json": "sha256:1b862ca8f7df89e9739987b15719b4bceb532cdc5b05159e1cf2b61196df6930",
+   "checks.json": "sha256:6f83b7439b3d61cb4b1b979dc708828c244d5273dda2775442aa2dfcc48db60b",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ }
+}

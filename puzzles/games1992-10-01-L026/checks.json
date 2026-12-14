@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T12:55:02Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2afe245f2da6c25ec681243327215ab6403181784bac5a966e5d09060798a9e2",
+  "readings/2.xd": "sha256:2afe245f2da6c25ec681243327215ab6403181784bac5a966e5d09060798a9e2",
+  "compare.json": "sha256:a04e094671011dc4356a63f01a78ed9284dc3bf0cf991fb636a46ff5f477e3d8",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:adbb3a13a43ecb19ca4910b2287e4ff9762cafb94baa1f1982436cab62a3f13f",
+  "trace.json": "sha256:12d925a0185ab388ca9924593508c994269376793dfecaf49fb8ede40fd60550"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "74 clues for 74 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “The best: 4 wds.” at A20, A36, A49"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “The best: 4 wds.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “The best: 4 wds.”"
+   }
+  ]
+ }
+}

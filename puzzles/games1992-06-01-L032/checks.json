@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T12:54:48Z",
+ "inputs": {
+  "readings/1.xd": "sha256:e58e0f188ba9acd488f8428cf1f63dddaf13b506b982f65d34275277e3297d35",
+  "readings/2.xd": "sha256:e58e0f188ba9acd488f8428cf1f63dddaf13b506b982f65d34275277e3297d35",
+  "compare.json": "sha256:e8f0fe8550859868096bba16c793fa01c31501dd1ef189301ab4acda7fa0c318",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:bb07de7cc50b7cf7c997c1cee4cb7dd3d8d21b24423cbac4cafff9093ed48721",
+  "trace.json": "sha256:f3c49b6a43c7d6a2353e769924daa19a27328d2377a61dce7e981243bd8c3dde"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "144 clues for 144 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A THEME ENTRY” at A22, A24, A43, A55, A77, A87, A111, A113, D42, D47"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A THEME ENTRY”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A THEME ENTRY”"
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0030": "sha256:f7f2e313dc6770bd9605961ffd7296586e9fd0d0e9df6c1669d0129530d95d60",
+  "leaf0042": "sha256:67f09a40bd9fe0f6d4aae9f1d78ded54ce3539a568491fa7d89dc71716aa1441"
+ },
+ "tokens": 1105679,
+ "seconds": 68.2,
+ "made": "2026-12-14T12:32:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4db6121dcaf1329c078f0a55295b74bf8cf03cd8e46193f7e8b9cf278c05aca2",
+ "doubts": "sha256:1b17cb4397c4ca104078fafbe625936e2ae8dd4116436efb99f124a36d54295f",
+ "notes": "GRID: 15x15 (counted on leaf0030; 15 squares across, 15 down).\n\n- Puzzle: \"STYLE WITH A TWIST\" ★★ by Henry Hook, top of leaf0030 (GAMES April 1992, p. 29). Clues: Across and Down 1-26 in the left columns, Down 27-55 below the grid.\n- Solution: leaf0042 (p. 41), the key headed \"29 STYLE WITH A TWIST\" (the outlined one). Its black-square pattern matches the puzzle grid square for square, and its title matches.\n- No circled or shaded letter squares. All entries have printed clues.\n- A10 printed \"unspecifed\" (missing i); written as printed, listed as misprint?.\n- A23 \"Zip-___-Doo-Dah\": the hyphen at the line break after \"Doo\" is part of the phrase, kept.\n- Italics (Night Court, The Godfather) not marked.\n\nSELF-CHECK: script work/check.py: 76 slots, 76 clues (37 across, 39 down); every clue number matches the grid numbering and every answer equals its slot's letters.\n",
+ "usage": {
+  "input": 28,
+  "output": 6579,
+  "cache_read": 1035326,
+  "cache_write": 63746
+ },
+ "dollars": 0.6575,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8fcf4932e3bb00e6.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,116 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-14T12:54:32Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:de1a22f9843abeb50bbafba427bdbe6a063de7500ef47bf7161bf2cea0129867",
+  "readings/2.xd": "sha256:5d8e1944d642d62d2ca8690a4548ad525e8110f2eae780504c7a1d966506c60d"
+ },
+ "counts": {
+  "values": 584,
+  "agreed": 581,
+  "differ": 3,
+  "agreement": 0.9949,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 138,
+    "agreed": 138
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "CRIMINAL ACTS",
+    "2": "Criminal Acts"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "CRIMINAL ACTS",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:d380ca9da6f71b24933c6528e818e306e9a467244699a073719c011c404f40da"
+   }
+  },
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "RANDOLPH ROSS",
+    "2": "Randolph Ross"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "RANDOLPH ROSS",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:927539957c6450077efff1301850131d82ffbe3ad56639005763b064566c608c"
+   }
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "BY RANDOLPH ROSS",
+    "2": "by Randolph Ross"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "BY RANDOLPH ROSS",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:927539957c6450077efff1301850131d82ffbe3ad56639005763b064566c608c"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 283703,
+  "seconds": 10.4,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 3,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 800,
+   "cache_read": 244347,
+   "cache_write": 38548
+  },
+  "dollars": 0.2576,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a994b490688dd9179.jsonl): every model call's usage, at list prices"
+ }
+}
