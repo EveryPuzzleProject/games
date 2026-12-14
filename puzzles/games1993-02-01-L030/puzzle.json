@@ -1,0 +1,331 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "games1993-02-01-L030",
+ "publication": "games",
+ "issue": "1993-02-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Count Up",
+ "pages": [
+  {
+   "source": "ia:Games-Magazine-February-1993-images",
+   "scan": "Games-Magazine-February-1993-images",
+   "leaf": 30,
+   "role": "grid",
+   "folio": 29,
+   "area": [
+    1792,
+    533,
+    4471,
+    3230
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:c32099bd9bf2): its quad's bounding box, grid s0-L030-g1 15x15",
+   "grid": "s0-L030-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1993-images",
+   "scan": "Games-Magazine-February-1993-images",
+   "leaf": 30,
+   "role": "clues",
+   "folio": 29,
+   "area": [
+    398,
+    252,
+    3114,
+    5992
+   ],
+   "area_from": "OCR text blocks b1, b5, b4 of s0-L030 (issue-pages/5)",
+   "blocks": [
+    "b1",
+    "b5",
+    "b4"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:7be9ee3759cf4fd336bc995598fa421e2f30263e5ff8af195c5d6bef68838dea",
+  "map_json": "sha256:83d7187b7370dda180c159320573c2eba47f829dfbae11b12c84f9c8a8c995fa",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "ANSWER, PAGE 42",
+   "page": "s0-L043",
+   "where": "page"
+  },
+  "doubts": [],
+  "solution_candidates": [
+   {
+    "issue": "1993-02-01",
+    "scan": "Games-Magazine-February-1993-images",
+    "leaf": 43,
+    "box": [
+     1781,
+     2639,
+     3061,
+     5381
+    ],
+    "by": "grid finder",
+    "mismatches": 0,
+    "relation": "same issue",
+    "pointer": true,
+    "title_match": false
+   },
+   {
+    "issue": "1993-04-01",
+    "scan": "Games-Magazine-April-1993-images",
+    "leaf": 42,
+    "box": [
+     353,
+     747,
+     1632,
+     2037
+    ],
+    "by": "grid finder",
+    "mismatches": 22,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "choose",
+   "pairing_json": "issues/1993-02-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-14T12:39:54Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T12:40:23Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 2 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-14T13:04:41Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T13:04:41Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T13:05:00Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T13:05:02Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 77, loose 1, page only 0; squares grid tight, solution none (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T13:05:02Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:05:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T13:06:18Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: games1993-02-01b (pipeline/ids.tsv (pinned for this puzzle's id)), batch games-1993; edition made, manifest held (not-published: the edition of the batch games-1993 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "COUNT UP",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Count Up",
+    "why": "display type all caps; case of title as written is a convention choice"
+   },
+   {
+    "value": "clue:D24",
+    "reading": 2,
+    "where": "D24",
+    "wrote": "FOUR ...: 2 wds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FOUR ....: 2 wds.",
+    "why": "dots before the colon run together; read as an ellipsis plus colon"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c7": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r4c11": 23,
+   "r5c4": 24,
+   "r5c9": 25,
+   "r6c1": 26,
+   "r6c2": 27,
+   "r6c3": 28,
+   "r6c8": 29,
+   "r6c13": 30,
+   "r6c14": 31,
+   "r6c15": 32,
+   "r7c1": 33,
+   "r7c6": 34,
+   "r7c7": 35,
+   "r7c11": 36,
+   "r8c1": 37,
+   "r8c6": 38,
+   "r8c10": 39,
+   "r8c12": 40,
+   "r9c1": 41,
+   "r9c5": 42,
+   "r9c7": 43,
+   "r9c12": 44,
+   "r10c1": 45,
+   "r10c6": 46,
+   "r10c10": 47,
+   "r10c11": 48,
+   "r11c4": 49,
+   "r11c9": 50,
+   "r12c1": 51,
+   "r12c2": 52,
+   "r12c3": 53,
+   "r12c8": 54,
+   "r12c13": 55,
+   "r12c14": 56,
+   "r12c15": 57,
+   "r13c1": 58,
+   "r13c6": 59,
+   "r13c7": 60,
+   "r13c12": 61,
+   "r14c1": 62,
+   "r14c6": 63,
+   "r14c11": 64,
+   "r15c1": 65,
+   "r15c6": 66,
+   "r15c11": 67
+  },
+  "transcription": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
+  "inputs": {
+   "readings/1.xd": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
+   "readings/1.doubts.tsv": "sha256:9630833ae0939526d4e0e3b6cb54332e60b92cf7801cbb02bf64e4e631620ad5",
+   "readings/2.xd": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
+   "readings/2.doubts.tsv": "sha256:271dd053fe608152a16ee2f648b5eae54ab66debfcae91dda8df91ca67856f90",
+   "compare.json": "sha256:3898088d408ed9fcb9e5a0a4b3c0d53ed4aaf5f2ca0d853f6848273eecb2f6c6",
+   "trace.json": "sha256:c5ba97929f5403ab759728d238571cd97626af0b9a66b023f2c458188489993c",
+   "checks.json": "sha256:677a69bdd3f21cd178f698977899fb9abd05f03e16a4293ae3ae47d6b3089d07",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-14T13:06:18Z",
+  "xdid": "games1993-02-01b",
+  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "batch": "games-1993",
+  "xd": "xd/games1993-02-01b.xd",
+  "xd_sha256": "sha256:9b8b9462f243784b168cf235180a6383ab78f8bf44c9c7b07532d8ff18fa1082",
+  "xd_fp": "ba8a6ced21d2",
+  "transcription": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1993-02-01",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   },
+   {
+    "header": "Source",
+    "value": "https://archive.org/details/Games-Magazine-February-1993-images/page/n30/mode/2up",
+    "from": "puzzle.json pages: the grid page (Games-Magazine-February-1993-images leaf 30)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/games1993-02-01b.xd",
+   "sha256": "9b8b9462f243784b168cf235180a6383ab78f8bf44c9c7b07532d8ff18fa1082",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch games-1993 has not been published",
+   "updated_at": "2026-12-14"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gf512a2d",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.1.0",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
+}

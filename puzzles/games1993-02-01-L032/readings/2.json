@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:bc78d0d6238c36117f9dafe5ab8a7e288ca5a5f8b53a4af8311d736ab5169501",
+  "leaf0043": "sha256:b3eaec71d4f784ccf5ef954082fb6efe904b2395c099840e61cc7e9fb75d58f4"
+ },
+ "tokens": 1591933,
+ "seconds": 114.9,
+ "made": "2026-12-14T13:04:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2b04bc7a3dedaada16a21effc679116168b7718a3c947991db67a0904cd7cf5a",
+ "doubts": "sha256:e6096fec88da39a507624c5f39b2435f721008e48117b17cbfab44f9bdf977ee",
+ "notes": "GRID: 19x19 (counted from the puzzle grid on leaf0032 and the key on leaf0043; 120 numbered entries, last number 103).\n\nSolution used: \"31 OPEN-AND-SHUT CASE\" on leaf0043 (Answers, page 42), the grid outlined in leaf0043_where.jpg. Title matches, 19x19, black-square pattern and numbering match the puzzle grid; the puzzle page says \"ANSWER, PAGE 42\".\n\nHeader: \"OPEN-AND-SHUT CASE ★★★\" and \"BY MIKE SHENK\" (all caps as printed). Time limit 30 minutes (not transcribed).\n\nSpecial squares (rebus): the answer key prints a symbol instead of letters in 14 squares. Padlock symbol (= LOCK): r1c19, r4c13, r10c5, r11c13, r12c19, r17c14, r18c9. Key symbol (= KEY): r3c9, r4c4, r8c9, r15c4, r16c19, r19c6, r19c19. Each is written as its first letter (L or K) in out.xd, so answers read e.g. WARL (WARLOCK), MICKFINN (MICKEY FINN), DONKKONG (DONKEY KONG). The puzzle grid itself shows these as ordinary empty squares. No circled or shaded squares.\n\nThe puzzle grid on leaf0032 has pencil handwriting in it (a previous solver) and show-through text from the reverse page; ignored, letters come from the printed key only.\n\nSELF-CHECK: script over out.xd grid: computed numbering gives 63 across and 57 down slots; numbers match the printed clue numbers exactly (63 across clues, 57 down clues); every answer is taken from the grid slot, so lengths match.\n",
+ "usage": {
+  "input": 36,
+  "output": 12304,
+  "cache_read": 1494876,
+  "cache_write": 84717
+ },
+ "dollars": 0.9688,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a38378ab597339016.jsonl): every model call's usage, at list prices"
+}

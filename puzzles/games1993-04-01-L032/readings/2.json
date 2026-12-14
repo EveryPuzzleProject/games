@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0032": "sha256:b3db3440a76633911dd00be36bd9cf029f81e0c4122d483a85ffb8523aa2bbd6",
+  "leaf0042": "sha256:b58909a8c808674f650e41843406d9419fef680ebd4f7861f6a6b167dca2547b"
+ },
+ "tokens": 1060650,
+ "seconds": 102.9,
+ "made": "2026-12-14T13:04:49Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8203d6e267f5a0760cf8c46b03f79229f8a5222cbdc03d19554371257c1dfb90",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 21x21 (across by down), counted on the puzzle grid on leaf0032 and on the key.\n\nSolution used: key \"29 SEASON'S GREETINGS\" at top right of the Answers page (leaf0042). The red outline in leaf0042_where.jpg also takes in the right edge of \"24 PENCIL POINTERS\" and the top of \"21 IT'S ALL RELATIVE\"; the Season's Greetings key is the one wanted (its title matches, 21x21, black squares match the puzzle grid; numbering from it gives exactly the printed clue numbers).\n\nThe key is clearly printed; every letter read by sight. The grid has a light-tinted cartoon printed behind it (part of the page art), not shaded letter squares; no circles.\n\nPrinted instructions (not a clue): \"Solve the four long entries at 21-, 43-, 85-, and 107-Across to find out how to decode the special message at 61-Across.\" 21, 43, 61, 85, 107 Across are each clued \"SEE INSTRUCTIONS\". 61-Across is printed in the key as RETTELHTRUOFYREVEDAER (reversed message). The key's note says the message reads \"Happy April Fools' Day\" (every fourth letter, right to left).\n\nHeader case kept as printed (title and byline in capitals). No 103-Down (103 starts only an across). Italics in clues (Havana, Superman, The Tin Drum, Alice, Funny Girl, A Letter for, Sharkey) not marked.\n\nSELF-CHECK: script over out.xd: grid 21x21, all rows equal length; numbering gives 61 across / 79 down slots, matching the 61 across and 79 down printed clue numbers exactly; every answer taken from its slot so lengths match.\n",
+ "usage": {
+  "input": 26,
+  "output": 11191,
+  "cache_read": 976055,
+  "cache_write": 73378
+ },
+ "dollars": 0.786,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a136f6f790cfe3462.jsonl): every model call's usage, at list prices"
+}
