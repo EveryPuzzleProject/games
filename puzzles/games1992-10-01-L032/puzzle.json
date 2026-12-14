@@ -46,6 +46,20 @@
     "b4"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-October-1992-images",
+   "scan": "Games-Magazine-October-1992-images",
+   "leaf": 44,
+   "role": "solution",
+   "area": [
+    3097,
+    718,
+    4382,
+    2009
+   ],
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Presidential Race's printed key is the grid headed '29 PRESIDENTIAL RACE' (leaf 44, top); the grid below it, 'Governor Clinton's answer grid', is a handwritten solver's grid in the answers, not the key. Pairing left it 'choose' between the two; box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -61,43 +75,9 @@
    "where": "page"
   },
   "doubts": [],
-  "solution_candidates": [
-   {
-    "issue": "1992-10-01",
-    "scan": "Games-Magazine-October-1992-images",
-    "leaf": 44,
-    "box": [
-     3097,
-     718,
-     4382,
-     2009
-    ],
-    "by": "grid finder",
-    "mismatches": 0,
-    "relation": "same issue",
-    "pointer": true,
-    "title_match": true
-   },
-   {
-    "issue": "1992-10-01",
-    "scan": "Games-Magazine-October-1992-images",
-    "leaf": 44,
-    "box": [
-     3100,
-     2220,
-     4380,
-     3507
-    ],
-    "by": "grid finder",
-    "mismatches": 0,
-    "relation": "same issue",
-    "pointer": true,
-    "title_match": true
-   }
-  ],
   "pairing": {
    "version": "pair/2",
-   "decision": "choose",
+   "decision": "pinned",
    "pairing_json": "issues/1992-10-01/pairing.json"
   }
  },
@@ -192,6 +172,38 @@
    "step": "audit",
    "tool": "blitz 0.1.0",
    "says": "drawn for the audit of games-1992 (seed 3852997349): 7 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-14T13:52:02Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution pinned after the shipped step: Games-Magazine-October-1992-images leaf 44 [3097, 718, 4382, 2009] (was none: 2 candidate(s) left for the readers to choose); the readings, decision and xd stand, and trace runs again"
+  },
+  {
+   "at": "2026-12-14T13:52:06Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 75, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T13:52:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:52:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T13:52:14Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: games1992-10-01g (the id it shipped with), batch games-1992; edition made, manifest held (not-published: the edition of the batch games-1992 has not been published); the form alone changed (--reform), the diff:\n--- xd/games1992-10-01g.xd (shipped)\n+++ xd/games1992-10-01g.xd (the form now)\n@@ -4,6 +4,7 @@\n Byline: BY MIKE SHENK\n Date: 1992-10-01\n Source: https://archive.org/details/Games-Magazine-October-1992-images/page/n32/mode/2up\n+Solution-Source: https://archive.org/details/Games-Magazine-October-1992-images/page/n44/mode/2up\n \n \n MESH##BASIE#PEP\n",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -332,22 +344,66 @@
    "readings/2.xd": "sha256:b5f4d36d8f8613df3dba1950147fdd099d1c4e13c23b0c99f36f342638a1bc48",
    "readings/2.doubts.tsv": "sha256:a45c16175e7a5a5b73843dfd0b6ce1f6e95a0dcf4819db644b06d2911f6c0c42",
    "compare.json": "sha256:adbe606b09842c59ea78da60b28cd9541a0858db13f35bf00bc40f0825793301",
-   "trace.json": "sha256:43b23d85dde1570cf21869ee294edd2c6678541c5227023aef2b3ef30de27af1",
-   "checks.json": "sha256:6f9618b1d40f9f8fe46ee7a04af96dcc2ea6bfb428fbc236510fd8ca59aa5c51",
+   "trace.json": "sha256:c2338940fe7a63b2700a6fb00b20048f3cfddb0eee7f7726b3da4b0b3aeccd5e",
+   "checks.json": "sha256:e2d38301de79e5f3cbe259d952bb95063c4fa8e9140e9c5d5d8559ecfb0aa27b",
    "calls.jsonl": "sha256:1346da99bad157150a9a3865776e3e9cb3f29a9c3de82e625aaf86f7f6151018",
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-14T12:57:19Z",
+   "xdid": "games1992-10-01g",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "games-1992",
+   "xd": "xd/games1992-10-01g.xd",
+   "xd_sha256": "sha256:acdd00daad92d57a2389b5ddf4e5408cc56e5ac21728c860a2f861dd22defd30",
+   "xd_fp": "2ecbdd07f316",
+   "transcription": "sha256:4e08488f2136dca770b6e523215bb1f4df4b5f7b8ce8543678590281b7cf7c3f",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1992-10-01",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    },
+    {
+     "header": "Source",
+     "value": "https://archive.org/details/Games-Magazine-October-1992-images/page/n32/mode/2up",
+     "from": "puzzle.json pages: the grid page (Games-Magazine-October-1992-images leaf 32)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/games1992-10-01g.xd",
+    "sha256": "acdd00daad92d57a2389b5ddf4e5408cc56e5ac21728c860a2f861dd22defd30",
+    "held": [],
+    "kinds": []
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch games-1992 has not been published",
+    "updated_at": "2026-12-14"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+gf512a2d",
+    "ship": "ship/1",
+    "decide": "decide/7",
+    "trace": "xword-ocr==1.1.0",
+    "edition": "9327091f78c4763e"
+   },
+   "grade": "clean"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-14T12:57:19Z",
+  "at": "2026-12-14T13:52:13Z",
   "xdid": "games1992-10-01g",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "the id it shipped with",
   "batch": "games-1992",
   "xd": "xd/games1992-10-01g.xd",
-  "xd_sha256": "sha256:acdd00daad92d57a2389b5ddf4e5408cc56e5ac21728c860a2f861dd22defd30",
-  "xd_fp": "2ecbdd07f316",
+  "xd_sha256": "sha256:a99113ed3a23b94657bf841fc6273ca7f4d5e8b26702391329ab724fde65f46f",
+  "xd_fp": "6719f57b4476",
   "transcription": "sha256:4e08488f2136dca770b6e523215bb1f4df4b5f7b8ce8543678590281b7cf7c3f",
   "headers": [
    {
@@ -359,12 +415,17 @@
     "header": "Source",
     "value": "https://archive.org/details/Games-Magazine-October-1992-images/page/n32/mode/2up",
     "from": "puzzle.json pages: the grid page (Games-Magazine-October-1992-images leaf 32)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-October-1992-images/page/n44/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-October-1992-images leaf 44)"
    }
   ],
   "edition": {
    "status": "made",
    "path": "edition/games1992-10-01g.xd",
-   "sha256": "acdd00daad92d57a2389b5ddf4e5408cc56e5ac21728c860a2f861dd22defd30",
+   "sha256": "a99113ed3a23b94657bf841fc6273ca7f4d5e8b26702391329ab724fde65f46f",
    "held": [],
    "kinds": []
   },
@@ -374,7 +435,7 @@
    "updated_at": "2026-12-14"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+gf512a2d",
+   "blitz": "blitz 0.1.0+g024024f",
    "ship": "ship/1",
    "decide": "decide/7",
    "trace": "xword-ocr==1.1.0",

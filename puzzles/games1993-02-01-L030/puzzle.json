@@ -46,6 +46,20 @@
     "b4"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:Games-Magazine-February-1993-images",
+   "scan": "Games-Magazine-February-1993-images",
+   "leaf": 43,
+   "role": "solution",
+   "area": [
+    1781,
+    4096,
+    3061,
+    5381
+   ],
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Count Up's key is the grid headed '29 COUNT UP' (leaf 43, lower left, under '30 SOUND EFFECTS', whose black squares are the same); the grid finder drew one 32x15 box over both. Pairing left it 'choose'; the readers used 29 COUNT UP; box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -61,43 +75,9 @@
    "where": "page"
   },
   "doubts": [],
-  "solution_candidates": [
-   {
-    "issue": "1993-02-01",
-    "scan": "Games-Magazine-February-1993-images",
-    "leaf": 43,
-    "box": [
-     1781,
-     2639,
-     3061,
-     5381
-    ],
-    "by": "grid finder",
-    "mismatches": 0,
-    "relation": "same issue",
-    "pointer": true,
-    "title_match": false
-   },
-   {
-    "issue": "1993-04-01",
-    "scan": "Games-Magazine-April-1993-images",
-    "leaf": 42,
-    "box": [
-     353,
-     747,
-     1632,
-     2037
-    ],
-    "by": "grid finder",
-    "mismatches": 22,
-    "relation": "next issue",
-    "pointer": false,
-    "title_match": false
-   }
-  ],
   "pairing": {
    "version": "pair/2",
-   "decision": "choose",
+   "decision": "pinned",
    "pairing_json": "issues/1993-02-01/pairing.json"
   }
  },
@@ -167,6 +147,38 @@
    "step": "audit",
    "tool": "blitz 0.1.0",
    "says": "drawn for the audit of games-1993 (seed 2613873775): 6 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-14T13:52:02Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution pinned after the shipped step: Games-Magazine-February-1993-images leaf 43 [1781, 4096, 3061, 5381] (was none: 2 candidate(s) left for the readers to choose); the readings, decision and xd stand, and trace runs again"
+  },
+  {
+   "at": "2026-12-14T13:52:07Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 77, loose 1, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T13:52:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:52:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T13:52:14Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: games1993-02-01b (the id it shipped with), batch games-1993; edition made, manifest held (not-published: the edition of the batch games-1993 has not been published); the form alone changed (--reform), the diff:\n--- xd/games1993-02-01b.xd (shipped)\n+++ xd/games1993-02-01b.xd (the form now)\n@@ -4,6 +4,7 @@\n Byline: BY CATHY MILLHAUSER\n Date: 1993-02-01\n Source: https://archive.org/details/Games-Magazine-February-1993-images/page/n30/mode/2up\n+Solution-Source: https://archive.org/details/Games-Magazine-February-1993-images/page/n43/mode/2up\n \n \n START#FIBS#PLOW\n",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -284,22 +296,66 @@
    "readings/2.xd": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
    "readings/2.doubts.tsv": "sha256:271dd053fe608152a16ee2f648b5eae54ab66debfcae91dda8df91ca67856f90",
    "compare.json": "sha256:3898088d408ed9fcb9e5a0a4b3c0d53ed4aaf5f2ca0d853f6848273eecb2f6c6",
-   "trace.json": "sha256:c5ba97929f5403ab759728d238571cd97626af0b9a66b023f2c458188489993c",
-   "checks.json": "sha256:677a69bdd3f21cd178f698977899fb9abd05f03e16a4293ae3ae47d6b3089d07",
+   "trace.json": "sha256:9f54254aa61017c0dd3bdeaf144554e7fe81a8f103ad5cac444f59021bc9a172",
+   "checks.json": "sha256:55def65a20569950ddaa2be26c2a53083300e03c9533b081e6dad30d00abbc5b",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-14T13:06:18Z",
+   "xdid": "games1993-02-01b",
+   "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+   "batch": "games-1993",
+   "xd": "xd/games1993-02-01b.xd",
+   "xd_sha256": "sha256:9b8b9462f243784b168cf235180a6383ab78f8bf44c9c7b07532d8ff18fa1082",
+   "xd_fp": "ba8a6ced21d2",
+   "transcription": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1993-02-01",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    },
+    {
+     "header": "Source",
+     "value": "https://archive.org/details/Games-Magazine-February-1993-images/page/n30/mode/2up",
+     "from": "puzzle.json pages: the grid page (Games-Magazine-February-1993-images leaf 30)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/games1993-02-01b.xd",
+    "sha256": "9b8b9462f243784b168cf235180a6383ab78f8bf44c9c7b07532d8ff18fa1082",
+    "held": [],
+    "kinds": []
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch games-1993 has not been published",
+    "updated_at": "2026-12-14"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+gf512a2d",
+    "ship": "ship/1",
+    "decide": "decide/7",
+    "trace": "xword-ocr==1.1.0",
+    "edition": "9327091f78c4763e"
+   },
+   "grade": "clean"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-14T13:06:18Z",
+  "at": "2026-12-14T13:52:14Z",
   "xdid": "games1993-02-01b",
-  "xdid_from": "pipeline/ids.tsv (pinned for this puzzle's id)",
+  "xdid_from": "the id it shipped with",
   "batch": "games-1993",
   "xd": "xd/games1993-02-01b.xd",
-  "xd_sha256": "sha256:9b8b9462f243784b168cf235180a6383ab78f8bf44c9c7b07532d8ff18fa1082",
-  "xd_fp": "ba8a6ced21d2",
+  "xd_sha256": "sha256:87ef9efdd27b84c528c9b28aa84487ed8590dcd42d84f5d3b10d65c50910f86b",
+  "xd_fp": "e11c2e8d7cdd",
   "transcription": "sha256:333ea21f98847b10fc7590def8ee77bfb74831e69e0462afdac4c874e523d164",
   "headers": [
    {
@@ -311,12 +367,17 @@
     "header": "Source",
     "value": "https://archive.org/details/Games-Magazine-February-1993-images/page/n30/mode/2up",
     "from": "puzzle.json pages: the grid page (Games-Magazine-February-1993-images leaf 30)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "https://archive.org/details/Games-Magazine-February-1993-images/page/n43/mode/2up",
+    "from": "puzzle.json pages: the solution page (Games-Magazine-February-1993-images leaf 43)"
    }
   ],
   "edition": {
    "status": "made",
    "path": "edition/games1993-02-01b.xd",
-   "sha256": "9b8b9462f243784b168cf235180a6383ab78f8bf44c9c7b07532d8ff18fa1082",
+   "sha256": "87ef9efdd27b84c528c9b28aa84487ed8590dcd42d84f5d3b10d65c50910f86b",
    "held": [],
    "kinds": []
   },
@@ -326,7 +387,7 @@
    "updated_at": "2026-12-14"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+gf512a2d",
+   "blitz": "blitz 0.1.0+g024024f",
    "ship": "ship/1",
    "decide": "decide/7",
    "trace": "xword-ocr==1.1.0",

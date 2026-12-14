@@ -56,13 +56,13 @@
    "leaf": 40,
    "role": "solution",
    "area": [
-    1731,
-    859,
-    4317,
-    3460
+    3033,
+    2168,
+    4314,
+    3457
    ],
-   "area_from": "the grid finder (s0-L040-g1): 0 squares disagree with the puzzle's",
-   "how": "paired (pair/1): same issue, the page the issue points to; 1 candidate(s) in the window"
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the GAMES 1991-93 driving session), at the PM's request after the blitz reviewer's review of games #81/#82: 2026-12-14: Mixed Vegetables' key is the grid headed '29 MIXED VEGETABLES' (leaf 40, lower right). It was paired to a 21x21 window of the 42x42 box drawn over three keys, so its page drew Pencil Pointers' key; the readers used the right key; box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -80,7 +80,7 @@
   "doubts": [],
   "pairing": {
    "version": "pair/2",
-   "decision": "paired",
+   "decision": "pinned",
    "pairing_json": "issues/1993-06-01/pairing.json"
   }
  },
@@ -150,6 +150,38 @@
    "step": "audit",
    "tool": "blitz 0.1.0",
    "says": "drawn for the audit of games-1993 (seed 2613873775): 10 clue line(s), 4 header(s)"
+  },
+  {
+   "at": "2026-12-14T13:52:02Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution pinned after the shipped step: Games-Magazine-June-1993-images leaf 40 [3033, 2168, 4314, 3457] (was Games-Magazine-June-1993-images leaf 40 [1731, 859, 4317, 3460]); the readings, decision and xd stand, and trace runs again"
+  },
+  {
+   "at": "2026-12-14T13:52:09Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 140, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T13:52:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T13:52:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-14T13:52:14Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "unchanged: games1993-06-01c is this transcription, shipped 2026-12-14",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -300,8 +332,8 @@
    "readings/2.xd": "sha256:7118fd869e4c1387553cb98c63ad39ceadc7bea255d37ebece9ea73f650c8bdc",
    "readings/2.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
    "compare.json": "sha256:30ab4ae9123029861cef426cee436091d284cc98238d78d88c581875fca16253",
-   "trace.json": "sha256:e4a8a6012a812828f610e97f2f89dd976301c51e3df2087fbfd8cfb18d9d91f3",
-   "checks.json": "sha256:b2db1d3dff7a6a0db7aa9079594c0e647e34bb753efc7c5f24fb95103387c5e8",
+   "trace.json": "sha256:f7b397f35444cbe3d97eca5db3f623f03de17f6262e1aa1171d09d287033c83f",
+   "checks.json": "sha256:62d297d7a3352ee310398053aeffe256971450565153d8e4b5f816e28cc27b91",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:0da22c13a92298a7caf3747eea861981971af299c88f7c1eba4c0ee1a5bf4206"
   }
