@@ -1,0 +1,56 @@
+name: Review site sync
+
+# On a push to main, the review site (blitz.xwordapp.com/review/) shows what main says, as the status page does
+# (pages.yml): the results page (results/<pub>.json and the harvest results) and each batch's ship record
+# (pipeline/ship/<batch>.json and its as-shipped files), sent as committed by `blitz site-sync`. It writes only under
+# results/ and batch/<batch>/ on the bucket and deletes nothing; files the bucket has byte for byte are skipped.
+# blitz MAINTAINING.md, "The review site on merge".
+#
+# Needs four repository secrets: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET. Without them the
+# job says "skipped" and passes. A manual run (Actions, Run workflow) is a dry run unless dry_run is unticked.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Say what would be sent; send nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-sync   # one upload at a time: results/index.json is read, merged and written
+  cancel-in-progress: false
+
+env:
+  BLITZ_REF: 5a99d24053d630de8d2f6d6f77813efbe1dbcb49   # the blitz commit whose site-sync runs here
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: EveryPuzzleProject/blitz
+          ref: ${{ env.BLITZ_REF }}
+          path: .blitz
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "./.blitz[site]"
+      - name: blitz site-sync
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
+        run: blitz site-sync . --skip-without-secrets $DRY_RUN
